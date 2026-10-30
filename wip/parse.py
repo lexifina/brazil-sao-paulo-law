@@ -40,7 +40,7 @@ def is_note(inner):
 
 
 def body(s, current):
-    s = s[s.index('<h1'):]
+    s = s[s.index('<h1'):] if '<h1' in s else s[s.index('<body'):]
     s = s[:s.rindex('</body>')] if '</body>' in s else s
     s = re.sub(r'(?s)<script.*?</script>|<style.*?</style>|<!--.*?-->', '', s)
     s = re.sub(r'(?is)</?observacao>', '', s)

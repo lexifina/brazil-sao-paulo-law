@@ -24,14 +24,14 @@ def update_line(m):
 
 def page_text(raw, current):
     s = raw.decode('utf-8', 'replace')
-    s = s[s.index('<h1'):]
+    s = s[s.index('<h1'):] if '<h1' in s else s[s.index('<body'):]
     s = re.sub(r'(?is)<script.*?</script>|<!--.*?-->', '', s)
     s = re.sub(r'(?is)<(s|strike|del)\b[^>]*>.*?</\1>', '', s)
     s = re.sub(r'(?is)<h1\b[^>]*>(.*?)</h1>', update_line, s)
     if current:
         def note(m):
             inner = m.group(1)
-            if re.match(r'(?is)\s*(?:<(?:em|a|span|br)\b[^>]*>\s*)+(?:&nbsp;|\s)*-', inner) and not re.sub(
+            if re.match(r'(?is)(?:\s|&nbsp;|<[^>]+>)*-', inner) and '<em' in inner.lower() and not re.sub(
                     r'(?is)<em>.*?</em>|<[^>]+>|&nbsp;|[\s.;,]', '', inner):
                 return ''
             return m.group(0)

@@ -1,0 +1,14 @@
+# brazil-sao-paulo-law (gitlaw-scraper-dell, 2026-10-30)
+
+Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate: pass (robots no AI rule, no challenge).
+
+- fetch.py: Constituição (norma 155101) + the Leis Complementares "sem revogação expressa" (API idsTipo=2&idsSituacao=1,
+  1,173 normas): per norma the API record, texto original and texto com alterações. One process, 1 s apart. PIDs in my-pids.txt.
+- parse.py --only lc --today 2026-10-30 writes 20-lc-NN parts (50 acts, oldest first) only once every act in the part is
+  fetched; the fetch runs newest first, so parts appear from 24 downwards.
+- Verify a new part: `python -X utf8 check_letters.py corpus.d/20-lc-NN.json` (0 mismatches), build + check.py clean, then
+  write corpus.d/20-lc-NN.PUBLISH. Autopush (autopush_dell.py) publishes it.
+- Rule: unaltered act = texto original as enacted (dated by DOE publication); altered act = text in force only, credited to
+  ALESP, dated by the latest date its notes / ADI record cite. lc-2015-1272 has a 2027-01-01 date (goes to `futuro`).
+- Next: ordinary Leis (idsTipo=9, ~35k; most minor), Emendas Constitucionais, and real history from the struck-through
+  wordings (each annotated with its amending act and date).
