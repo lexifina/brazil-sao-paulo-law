@@ -197,6 +197,8 @@ AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources
 def act_of(rec, today):
     orig_u, cur_u = rec.get('urlIntegraOriginal'), rec.get('urlIntegraAtualizada')
     ob, cb = (raw(orig_u) if orig_u else None), (raw(cur_u) if cur_u else None)
+    # A few acts (budget amendments with tables) are published only as a PDF: no HTML text to build, left out.
+    ob, cb = (None if b is not None and b.lstrip()[:5] == b'%PDF-' else b for b in (ob, cb))
     if ob is None and cb is None:
         return None, {}
     slug = slug_of(rec)

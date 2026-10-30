@@ -1,0 +1,2382 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "49 acts in this part, 49 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2017-16613": {
+   "label": "Lei nº 16.613, de 15/12/2017",
+   "title": "Denomina \"Teodoro Simão Ierck\" o viaduto ferroviário VDT 072/270 localizado no km 72,450 da Rodovia Raposo Tavares - SP 270, em Alumínio",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184514",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16614": {
+   "label": "Lei nº 16.614, de 15/12/2017",
+   "title": "Denomina \"Gilberto de Barros Basile\" o viaduto localizado no km 398 da Rodovia Armando de Salles Oliveira - SP 322, em Bebedouro",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184515",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16615": {
+   "label": "Lei nº 16.615, de 15/12/2017",
+   "title": "Denomina \"Alice Amelia Ferraz Fernandes\" a ponte localizada no km 34,702 da Rodovia Miguel Jabur Elias - SP 479, sobre o Rio Lagoinha, em Américo de Campos",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184516",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16616": {
+   "label": "Lei nº 16.616, de 15/12/2017",
+   "title": "Denomina \"Ary Ribeiro de Mendonça\" o dispositivo de acesso e retorno SPD 100/425 localizado no km 99,900 da Rodovia Assis Chateaubriand - SP 425, em Barretos",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16617": {
+   "label": "Lei nº 16.617, de 15/12/2017",
+   "title": "Denomina \"Josué Corso Netto - Zico Corso\" o viaduto duplo localizado no km 227,100 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16618": {
+   "label": "Lei nº 16.618, de 15/12/2017",
+   "title": "Denomina \"Nelson de Andrade\" o dispositivo de acesso e retorno com viaduto SPD 084/280 localizado no km 84,005 da Rodovia Presidente Castello Branco - SP 280, em Sorocaba",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16619": {
+   "label": "Lei nº 16.619, de 15/12/2017",
+   "title": "Denomina \"Roberto Pinto Monteiro\" a passarela localizada no km 14,142 da Rodovia Raposo Tavares - SP 270, na Capital",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16620": {
+   "label": "Lei nº 16.620, de 15/12/2017",
+   "title": "Denomina \"Hélio Rodrigues de Barros\" o dispositivo de acesso e retorno com viaduto SPD 414/294 localizado no km 414,780 da Rodovia Comandante João Ribeiro de Barros - SP 294, em Garça",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16621": {
+   "label": "Lei nº 16.621, de 15/12/2017",
+   "title": "Denomina \"Tércio Augusto Garcia Junior\" o viaduto localizado entre o km 65,250 e o km 67,600 da Rodovia dos Imigrantes - SP 160, em São Vicente ",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16622": {
+   "label": "Lei nº 16.622, de 15/12/2017",
+   "title": "Denomina \"Maria Magdalena de Araujo Mançanares\" a passarela metálica localizada no km 227,430 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16623": {
+   "label": "Lei nº 16.623, de 15/12/2017",
+   "title": "Denomina \"Antonio Mançanares Gomes\" a passarela localizada no km 228,190 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista",
+   "kind": "law",
+   "enacted": "2017-12-15",
+   "published": "2017-12-16",
+   "url": "https://www.al.sp.gov.br/norma/184524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16625": {
+   "label": "Lei nº 16.625, de 18/12/2017",
+   "title": "Autoriza o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei Federal n° 9.496, de 11 de setembro de 1997, para adoção das condições estabelecidas pelas Leis Complementares Federais nº 148, de 25 de novembro de 2014, e n° 156, de 28 de dezembro de 2016 ",
+   "kind": "law",
+   "enacted": "2017-12-18",
+   "published": "2017-12-19",
+   "url": "https://www.al.sp.gov.br/norma/184542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16626": {
+   "label": "Lei nº 16.626, de 18/12/2017",
+   "title": "Autoriza o Poder Executivo a renegociar as operações de crédito firmadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, ao amparo do artigo 2° da Lei Complementar federal n° 156, de 28 de dezembro de 2016",
+   "kind": "law",
+   "enacted": "2017-12-18",
+   "published": "2017-12-19",
+   "url": "https://www.al.sp.gov.br/norma/184543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16627": {
+   "label": "Lei nº 16.627, de 20/12/2017",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2017-12-20",
+   "published": "2017-12-21",
+   "url": "https://www.al.sp.gov.br/norma/184662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16628": {
+   "label": "Lei nº 16.628, de 20/12/2017",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2017-12-20",
+   "published": "2017-12-21",
+   "url": "https://www.al.sp.gov.br/norma/184663",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16629": {
+   "label": "Lei nº 16.629, de 20/12/2017",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2017-12-20",
+   "published": "2017-12-21",
+   "url": "https://www.al.sp.gov.br/norma/184664",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16630": {
+   "label": "Lei nº 16.630, de 20/12/2017",
+   "title": "Institui o \"Dia da Igreja Assembleia de Deus Paulistana\" no Estado",
+   "kind": "law",
+   "enacted": "2017-12-20",
+   "published": "2017-12-21",
+   "url": "https://www.al.sp.gov.br/norma/184666",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-16631": {
+   "label": "Lei nº 16.631, de 28/12/2017",
+   "title": "Autoriza o Poder Executivo a realizar operações de crédito com instituições financeiras nacionais ou internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais ou internacionais, agência multilateral de garantia de financiamentos e dá providências correlatas",
+   "kind": "law",
+   "enacted": "2017-12-28",
+   "published": "2017-12-29",
+   "url": "https://www.al.sp.gov.br/norma/184800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16632": {
+   "label": "Lei nº 16.632, de 05/01/2018",
+   "title": "Institui o selo \"Amigo do Esporte\" no Estado",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16633": {
+   "label": "Lei nº 16.633, de 05/01/2018",
+   "title": "Institui o \"Mês Dezembro Vermelho\"",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16635": {
+   "label": "Lei nº 16.635, de 05/01/2018",
+   "title": "Institui a \"Semana Estadual de Prevenção e Conscientização dos Males Causados pela Endometriose\"",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184843",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16636": {
+   "label": "Lei nº 16.636, de 05/01/2018",
+   "title": "Institui o \"Dia Estadual da Síndrome de Williams\"",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16637": {
+   "label": "Lei nº 16.637, de 05/01/2018",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16638": {
+   "label": "Lei nº 16.638, de 05/01/2018",
+   "title": "Institui a \"Semana Estadual de Conscientização sobre a Misofonia\"",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16639": {
+   "label": "Lei nº 16.639, de 05/01/2018",
+   "title": "Institui o \"Dia Estadual de Combate ao Tráfico de Animais Silvestres\"",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16640": {
+   "label": "Lei nº 16.640, de 05/01/2018",
+   "title": "Declara o Município de Jaboticabal \"Capital do Amendoim\" no Estado",
+   "kind": "law",
+   "enacted": "2018-01-05",
+   "published": "2018-01-06",
+   "url": "https://www.al.sp.gov.br/norma/184848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16641": {
+   "label": "Lei nº 16.641, de 08/01/2018",
+   "title": "Inclui no Calendário Esportivo do Estado a Super Copa Piratininga Regional de Futebol, em Piraju",
+   "kind": "law",
+   "enacted": "2018-01-08",
+   "published": "2018-01-09",
+   "url": "https://www.al.sp.gov.br/norma/184860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16642": {
+   "label": "Lei nº 16.642, de 09/01/2018",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2018-01-09",
+   "published": "2018-01-10",
+   "url": "https://www.al.sp.gov.br/norma/184880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16643": {
+   "label": "Lei nº 16.643, de 09/01/2018",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2018-01-09",
+   "published": "2018-01-10",
+   "url": "https://www.al.sp.gov.br/norma/184881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16644": {
+   "label": "Lei nº 16.644, de 09/01/2018",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2018-01-09",
+   "published": "2018-01-10",
+   "url": "https://www.al.sp.gov.br/norma/184882",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16645": {
+   "label": "Lei nº 16.645, de 09/01/2018",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2018-01-09",
+   "published": "2018-01-10",
+   "url": "https://www.al.sp.gov.br/norma/184883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16647": {
+   "label": "Lei nº 16.647, de 11/01/2018",
+   "title": "Dispõe sobre a instalação de um restaurante do Programa Bom Prato no Município que especifica",
+   "kind": "law",
+   "enacted": "2018-01-11",
+   "published": "2018-01-12",
+   "url": "https://www.al.sp.gov.br/norma/184903",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16649": {
+   "label": "Lei nº 16.649, de 12/01/2018",
+   "title": "Obriga os postos de abastecimento de veículos movidos a gás natural - GNV a efetuar a operação apenas nos veículos identificados com o selo do Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO ",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184920",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16650": {
+   "label": "Lei nº 16.650, de 12/01/2018",
+   "title": "Institui a \"Semana Estadual de Conscientização da Cardiopatia Congênita\"",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184922",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16651": {
+   "label": "Lei nº 16.651, de 12/01/2018",
+   "title": "Declara como Patrimônios Culturais Imateriais do Estado os costumes, o esporte, as manifestações culturais e a gastronomia do bairro da Mooca, na Capital",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184923",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16652": {
+   "label": "Lei nº 16.652, de 12/01/2018",
+   "title": "Dispõe sobre obrigatoriedade da publicidade da relação dos médicos plantonistas nas unidades de saúde da rede pública do Estado e dá outras providências",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184924",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16653": {
+   "label": "Lei nº 16.653, de 12/01/2018",
+   "title": "Institui, o \"Dia da Conscientização sobre a Síndrome de Edwards\"",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184925",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16654": {
+   "label": "Lei nº 16.654, de 12/01/2018",
+   "title": "Institui a Campanha Estadual de Conscientização sobre o consumo de Opioides e dá outras providências",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184926",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16655": {
+   "label": "Lei nº 16.655, de 12/01/2018",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184927",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16657": {
+   "label": "Lei nº 16.657, de 12/01/2018",
+   "title": "Cria, em caráter permanente, na Secretaria da Saúde do Estado de São Paulo, a \"Central Única de Regulação de Oferta de Serviços de Saúde - CROSS-U\", e dá outras providências",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16658": {
+   "label": "Lei nº 16.658, de 12/01/2018",
+   "title": "Dispõe sobre a supervisão, orientação, controle e fiscalização das atividades desenvolvidas por entidades e profissionais credenciados para a aplicação de exames de habilitação para condução de veículos automotores",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16660": {
+   "label": "Lei nº 16.660, de 12/01/2018",
+   "title": "Dispõe sobre a regulamentação das atividades das farmácias no âmbito de sua atuação",
+   "kind": "law",
+   "enacted": "2018-01-12",
+   "published": "2018-01-13",
+   "url": "https://www.al.sp.gov.br/norma/184928",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16661": {
+   "label": "Lei nº 16.661, de 17/01/2018",
+   "title": "Institui o \"Dia Estadual do Regimento de Polícia Montada 9 de Julho\"",
+   "kind": "law",
+   "enacted": "2018-01-17",
+   "published": "2018-01-18",
+   "url": "https://www.al.sp.gov.br/norma/185000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16662": {
+   "label": "Lei nº 16.662, de 17/01/2018",
+   "title": "Institui o \"Dia Estadual de Combate ao Contrabando\"",
+   "kind": "law",
+   "enacted": "2018-01-17",
+   "published": "2018-01-18",
+   "url": "https://www.al.sp.gov.br/norma/185001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16663": {
+   "label": "Lei nº 16.663, de 18/01/2018",
+   "title": "Institui, no âmbito do Estado de São Paulo, o \"Dia da Umbanda\"",
+   "kind": "law",
+   "enacted": "2018-01-18",
+   "published": "2018-01-19",
+   "url": "https://www.al.sp.gov.br/norma/185022",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16664": {
+   "label": "Lei nº 16.664, de 18/01/2018",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/20783'>Lei nº 7.126, de 30 de abril de 1991</a>, que institui o Dia do Artesão",
+   "kind": "law",
+   "enacted": "2018-01-18",
+   "published": "2018-01-19",
+   "url": "https://www.al.sp.gov.br/norma/185023",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16665": {
+   "label": "Lei nº 16.665, de 18/01/2018",
+   "title": "Revaloriza os pisos salariais mensais dos trabalhadores que especifica, instituídos pela <a target='_blank' class='anotacao-link' href='/norma/72827'>Lei nº 12.640, de 11 de julho de 2007</a>",
+   "kind": "law",
+   "enacted": "2018-01-18",
+   "published": "2018-01-19",
+   "url": "https://www.al.sp.gov.br/norma/185024",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16666": {
+   "label": "Lei nº 16.666, de 18/01/2018",
+   "title": "Prorroga, para o exercício financeiro de 2018, os efeitos da <a target='_blank' class='anotacao-link' href='/norma/176941'>Lei nº 16.090, de 08 de janeiro de 2016</a>, que fixa o subsídio dos Deputados Estaduais",
+   "kind": "law",
+   "enacted": "2018-01-18",
+   "published": "2018-01-19",
+   "url": "https://www.al.sp.gov.br/norma/185025",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-16667": {
+   "label": "Lei nº 16.667, de 18/01/2018",
+   "title": "Dispõe sobre o subsídio do Governador, do Vice-Governador e dos Secretários de Estado para o exercício financeiro de 2018",
+   "kind": "law",
+   "enacted": "2018-01-18",
+   "published": "2018-01-19",
+   "url": "https://www.al.sp.gov.br/norma/185026",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2017-16613",
+   "short": "Lei 16613/2017",
+   "title": "Lei nº 16.613, de 15/12/2017 (Denomina \"Teodoro Simão Ierck\" o viaduto ferroviário VDT 072/270 localizado no km 72,450 da Rodovia Raposo Tavares - SP 270, em Alumínio)",
+   "url": "https://www.al.sp.gov.br/norma/184514",
+   "first_law": "lei-2017-16613",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16613-15.12.2017.html",
+     "sha256": "0aa4b07199b56b3903690888a53d6e782a52d64c3fc804ac1d917dfe5f46b7b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.613, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 285, de 2016, do Deputado Marcio Camargo - PSC)\nDenomina \"Teodoro Simão Ierck\" o viaduto ferroviário VDT 072/270 localizado no km 72,450 da Rodovia Raposo Tavares - SP 270, em Alumínio\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Teodoro Simão Ierck\" o viaduto ferroviário VDT 072/270 localizado no km 72,450 da Rodovia Raposo Tavares - SP 270, em Alumínio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16614",
+   "short": "Lei 16614/2017",
+   "title": "Lei nº 16.614, de 15/12/2017 (Denomina \"Gilberto de Barros Basile\" o viaduto localizado no km 398 da Rodovia Armando de Salles Oliveira - SP 322, em Bebedouro)",
+   "url": "https://www.al.sp.gov.br/norma/184515",
+   "first_law": "lei-2017-16614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16614-15.12.2017.html",
+     "sha256": "1b177507dd7f6596832acf74db2ed4e5600d9de3566cf92c861beca633228347",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.614, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 388, de 2016, do Deputado Roberto Engler - PSDB)\nDenomina \"Gilberto de Barros Basile\" o viaduto localizado no km 398 da Rodovia Armando de Salles Oliveira - SP 322, em Bebedouro\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Gilberto de Barros Basile\" o viaduto localizado no km 398 da Rodovia Armando de Salles Oliveira - SP 322, em Bebedouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16615",
+   "short": "Lei 16615/2017",
+   "title": "Lei nº 16.615, de 15/12/2017 (Denomina \"Alice Amelia Ferraz Fernandes\" a ponte localizada no km 34,702 da Rodovia Miguel Jabur Elias - SP 479, sobre o Rio Lagoinha, em Américo de Campos)",
+   "url": "https://www.al.sp.gov.br/norma/184516",
+   "first_law": "lei-2017-16615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16615-15.12.2017.html",
+     "sha256": "96bb62d600c189ce1f1050f32aa964fe67a49183cda26df132e059438178fc54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.615, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 396, de 2016, do Deputado Chico Sardelli - PV)\nDenomina \"Alice Amelia Ferraz Fernandes\" a ponte localizada no km 34,702 da Rodovia Miguel Jabur Elias - SP 479, sobre o Rio Lagoinha, em Américo de Campos\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Alice Amelia Ferraz Fernandes\" a ponte localizada no km 34,702 da Rodovia Miguel Jabur Elias - SP 479, sobre o Rio Lagoinha, em Américo de Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16616",
+   "short": "Lei 16616/2017",
+   "title": "Lei nº 16.616, de 15/12/2017 (Denomina \"Ary Ribeiro de Mendonça\" o dispositivo de acesso e retorno SPD 100/425 localizado no km 99,900 da Rodovia Assis Chateaubriand - SP 425, em Barretos)",
+   "url": "https://www.al.sp.gov.br/norma/184517",
+   "first_law": "lei-2017-16616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16616-15.12.2017.html",
+     "sha256": "ad74544c75ec03427aeeaddd3bde88e2da11d65affb9a3cd1ab58e6899dab3b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.616, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 427, de 2016, do Deputado Sebastião Santos - PRB)\nDenomina \"Ary Ribeiro de Mendonça\" o dispositivo de acesso e retorno SPD 100/425 localizado no km 99,900 da Rodovia Assis Chateaubriand - SP 425, em Barretos\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Ary Ribeiro de Mendonça\" o dispositivo de acesso e retorno SPD 100/425 localizado no km 99,900 da Rodovia Assis Chateaubriand - SP 425, em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16617",
+   "short": "Lei 16617/2017",
+   "title": "Lei nº 16.617, de 15/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184518",
+   "first_law": "lei-2017-16617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16617-15.12.2017.html",
+     "sha256": "bf437666482fdb9f5e738a28d5f641b6a034e6b2d42964f015d2b576553f0a65",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.617, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 607, de 2016, do Deputado Carlão Pignatari - PSDB)\nDenomina \"Josué Corso Netto - Zico Corso\" o viaduto duplo localizado no km 227,100 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Josué Corso Netto - Zico Corso\" o viaduto duplo localizado no km 227,100 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16618",
+   "short": "Lei 16618/2017",
+   "title": "Lei nº 16.618, de 15/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184519",
+   "first_law": "lei-2017-16618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16618-15.12.2017.html",
+     "sha256": "c020ab7958c5a6d74eb23980c67e1aea3f2ff55b1631ee0076dd8356a87cc4bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.618, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 832, de 2016, do Deputado Fernando Cury - PPS)\nDenomina \"Nelson de Andrade\" o dispositivo de acesso e retorno com viaduto SPD 084/280 localizado no km 84,005 da Rodovia Presidente Castello Branco - SP 280, em Sorocaba\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Nelson de Andrade\" o dispositivo de acesso e retorno com viaduto SPD 084/280, localizado no km 84,005 da Rodovia Presidente Castello Branco - SP 280, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16619",
+   "short": "Lei 16619/2017",
+   "title": "Lei nº 16.619, de 15/12/2017 (Denomina \"Roberto Pinto Monteiro\" a passarela localizada no km 14,142 da Rodovia Raposo Tavares - SP 270, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/184520",
+   "first_law": "lei-2017-16619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16619-15.12.2017.html",
+     "sha256": "7c75e349adef88a5f6ece1cb7159fee01ba298b7eae6d9bc6ecdf4cf11dbee7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.619, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 900, de 2016, do Deputado Itamar Borges - PMDB)\nDenomina \"Roberto Pinto Monteiro\" a passarela localizada no km 14,142 da Rodovia Raposo Tavares - SP 270, na Capital\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Roberto Pinto Monteiro\" a passarela localizada no km 14,142 da Rodovia Raposo Tavares - SP 270, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16620",
+   "short": "Lei 16620/2017",
+   "title": "Lei nº 16.620, de 15/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184521",
+   "first_law": "lei-2017-16620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16620-15.12.2017.html",
+     "sha256": "99ccb890b6b1afd85a6f49198fe2086732d66d613794023e46910cd281a11812",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.620, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 10, de 2017, do Deputado Pedro Tobias - PSDB)\nDenomina \"Hélio Rodrigues de Barros\" o dispositivo de acesso e retorno com viaduto SPD 414/294 localizado no km 414,780 da Rodovia Comandante João Ribeiro de Barros - SP 294, em Garça\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Hélio Rodrigues de Barros\" o dispositivo de acesso e retorno com viaduto SPD 414/294 localizado no km 414,780 da Rodovia Comandante João Ribeiro de Barros - SP 294, em Garça.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16621",
+   "short": "Lei 16621/2017",
+   "title": "Lei nº 16.621, de 15/12/2017 (Denomina \"Tércio Augusto Garcia Junior\" o viaduto localizado entre o km 65,250 e o km 67,600 da Rodovia dos Imigrantes - SP 160, em São Vicente )",
+   "url": "https://www.al.sp.gov.br/norma/184522",
+   "first_law": "lei-2017-16621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16621-15.12.2017.html",
+     "sha256": "40ffc133b035721e1a589fb1aaca9c09f74d8f6f185619b6b97f1b75d7313af8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.621, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 14, de 2017, do Deputado Caio França - PSB)\nDenomina \"Tércio Augusto Garcia Junior\" o viaduto localizado entre o km 65,250 e o km 67,600 da Rodovia dos Imigrantes - SP 160, em São Vicente\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Tércio Augusto Garcia Junior\" o viaduto localizado entre o km 65,250 e o km 67,600 da Rodovia dos Imigrantes - SP 160, em São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16622",
+   "short": "Lei 16622/2017",
+   "title": "Lei nº 16.622, de 15/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184523",
+   "first_law": "lei-2017-16622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16622-15.12.2017.html",
+     "sha256": "6cb2c88e1c5cb58d4456ce56dcb99528fa6a37cdfd309015dff83c8db3f53cc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.622, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 124, de 2017, do Deputado Luiz Fernando T. Ferreira - PT)\nDenomina \"Maria Magdalena de Araujo Mançanares\" a passarela metálica localizada no km 227,430 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Maria Magdalena de Araujo Mançanares\" a passarela metálica localizada no km 227,430 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16623",
+   "short": "Lei 16623/2017",
+   "title": "Lei nº 16.623, de 15/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184524",
+   "first_law": "lei-2017-16623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16623-15.12.2017.html",
+     "sha256": "c5b26406b0cca44d2a65e626d1ec2dcac498b40b98de04603a14d28c5d4f4774",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.623, DE 15 DE DEZEMBRO DE 2017\n(Projeto de lei nº 125, de 2017, do Deputado Luiz Fernando T. Ferreira - PT)\nDenomina \"Antonio Mançanares Gomes\" a passarela localizada no km 228,190 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Antonio Mançanares Gomes\" a passarela localizada no km 228,190 da Rodovia Governador Doutor Adhemar Pereira de Barros - SP 342, em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 15 de dezembro de 2017.\na) Lucia Helena Albani Prado Sumares - Secretária Geral Parlamentar em exercício\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16625",
+   "short": "Lei 16625/2017",
+   "title": "Lei nº 16.625, de 18/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184542",
+   "first_law": "lei-2017-16625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16625-18.12.2017.html",
+     "sha256": "1e40a33df54b94060d7d070a3212a3bb3206d42cf672dbc7110bd4702b41f7d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.625, DE 18 DE DEZEMBRO DE 2017\nAutoriza o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei Federal n° 9.496, de 11 de setembro de 1997, para adoção das condições estabelecidas pelas Leis Complementares Federais nº 148, de 25 de novembro de 2014, e n° 156, de 28 de dezembro de 2016\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a firmar termos aditivos aos contratos de refinanciamento de dívidas, celebrados entre a União e o Estado de São Paulo nos termos da Lei Federal nº 9.496, de 11 de setembro de 1997, e da Lei Estadual nº 9.466, de 27 de dezembro de 1996, relacionados com:\nI - o prazo adicional de que trata o artigo 1º da Lei Complementar Federal nº 156, de 28 de dezembro de 2016;\nII - o disposto nos artigos 3º e 5º da Lei Complementar Federal nº 156, de 28 de dezembro de 2016;\nIII - a modificação no Programa de Reestruturação e de Ajuste Fiscal de que tratam os artigos 8º a 10 da Lei Complementar Federal nº 156, de 28 de dezembro de 2016;\nIV - a modificação no Programa de Reestruturação e de Ajuste Fiscal de que tratam os artigos 8º e 9º da Lei Complementar Federal nº 148, de 25 de novembro de 2014.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para celebração dos termos aditivos de que tratam os incisos I e II do artigo 1º desta lei, o Estado de São Paulo compromete-se a estabelecer limitação, aplicável nos dois exercícios subsequentes à celebração dos aditamentos, do crescimento anual das despesas primárias correntes, exceto transferências constitucionais a Municípios e Programa de Formação do Patrimônio do Servidor Público - PASEP, à variação da inflação, aferida anualmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA ou por outro que venha a substituí-lo.\nParágrafo único - Fica o Poder Executivo autorizado a incluir, nos termos aditivos mencionados no \"caput\", cláusula de que o não cumprimento da medida implicará:\n1 - a revogação do prazo adicional de que trata o artigo 1º da Lei Complementar Federal nº 156, de 28 de dezembro de 2016;\n2 - a revogação da redução de que trata o artigo 3º da Lei Complementar Federal nº 156, de 28 de dezembro de 2016;\n3 - a restituição de que trata o artigo 4º, § 2º, da Lei Complementar Federal nº 156, de 28 de dezembro de 2016.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A autorização prevista nesta lei não impede, desde que observada, adicionalmente, a Lei Complementar Federal nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal):\nI - a concessão de reajustes ou adequação de remuneração de membros, servidores e empregados públicos, civis e militares, de Poder ou de Órgão;\nII - a concessão de promoções e progressão funcional;\nIII - a realização de concursos públicos e admissão de servidores, civis e militares, e empregados públicos.\nParágrafo único - Ficam preservados, observado o \"caput\" deste artigo, todos os direitos e vantagens de ordem pecuniária, tais como adicional por tempo de serviço, licença-prêmio, adicional de insalubridade, adicional de periculosidade, horas extras, férias, entre outros previstos na legislação em vigor.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Ficam mantidas as garantias originalmente convencionadas nos contratos de que trata o artigo 1º desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 2017\nGERALDO ALCKMIN\nHelcio Tokeshi\nSecretário da Fazenda\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16626",
+   "short": "Lei 16626/2017",
+   "title": "Lei nº 16.626, de 18/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184543",
+   "first_law": "lei-2017-16626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16626-18.12.2017.html",
+     "sha256": "7539cfd29cb991e43fd58f6cd3541a7ba1681068a64e68c096bc2b4a86de309e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.626, DE 18 DE DEZEMBRO DE 2017\nAutoriza o Poder Executivo a renegociar as operações de crédito firmadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, ao amparo do artigo 2° da Lei Complementar federal n° 156, de 28 de dezembro de 2016\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a renegociar as operações de crédito firmadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, ao amparo do artigo 2° da Lei Complementar federal n° 156, de 28 de dezembro de 2016, mantidas as garantias e contragarantias convencionadas originariamente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 2017\nGERALDO ALCKMIN\nHelcio Tokeshi\nSecretário da Fazenda\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16627",
+   "short": "Lei 16627/2017",
+   "title": "Lei nº 16.627, de 20/12/2017 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184662",
+   "first_law": "lei-2017-16627",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16627-20.12.2017.html",
+     "sha256": "4043ada64c6bc7b0893830ad502462f94ad3f5ea167c9317ab8c84d8a04effb1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.627, DE 20 DE DEZEMBRO DE 2017\n(Projeto de lei nº 1482, de 2015, do Deputado Afonso Lobato - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Projeto Esperança São Pedro Apóstolo, com sede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2017\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 20 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16628",
+   "short": "Lei 16628/2017",
+   "title": "Lei nº 16.628, de 20/12/2017 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184663",
+   "first_law": "lei-2017-16628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16628-20.12.2017.html",
+     "sha256": "fe60fb581554ea73859ba9c29ccfeea9c0a19fd584f312d38b2c56ad9359334f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.628, DE 20 DE DEZEMBRO DE 2017\n(Projeto de lei nº 1631, de 2015, do Deputado Campos Machado - PTB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Centro Cultural As Águas de São Paulo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2017\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 20 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16629",
+   "short": "Lei 16629/2017",
+   "title": "Lei nº 16.629, de 20/12/2017 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184664",
+   "first_law": "lei-2017-16629",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16629-20.12.2017.html",
+     "sha256": "7277a33893b8626e8290f7d09419ddd18044feaaeefdc714032dfba118be3ad4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.629, DE 20 DE DEZEMBRO DE 2017\n(Projeto de lei nº 564, de 2016, do Deputado Welson Gasparini - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Lar de Amparo à Criança Filhos de Deus, com sede em Sertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2017\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 20 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16630",
+   "short": "Lei 16630/2017",
+   "title": "Lei nº 16.630, de 20/12/2017 (Institui o \"Dia da Igreja Assembleia de Deus Paulistana\" no Estado)",
+   "url": "https://www.al.sp.gov.br/norma/184666",
+   "first_law": "lei-2017-16630",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16630-20.12.2017.html",
+     "sha256": "3ebd4ae8d2dd34df81e2100895353d1b2f5032c50ed58e684e0e43b7a03c5586",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.630, DE 20 DE DEZEMBRO DE 2017\n(Projeto de lei nº 690, de 2016, do Deputado Gil Lancaster - DEM)\nInstitui o \"Dia da Igreja Assembleia de Deus Paulistana\" no Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia da Igreja Assembleia de Deus Paulistana\" para homenagear os cidadãos evangélicos membros desta igreja em todo o Estado.\nParágrafo único - O \"Dia da Igreja Assembleia de Deus Paulistana\" será comemorado, anualmente, em 1º de julho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2017\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nFabricio Cobra Arbex\nRespondendo pelo Expediente da Secretaria de Turismo\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 20 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-16631",
+   "short": "Lei 16631/2017",
+   "title": "Lei nº 16.631, de 28/12/2017",
+   "url": "https://www.al.sp.gov.br/norma/184800",
+   "first_law": "lei-2017-16631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16631-28.12.2017.html",
+     "sha256": "44d07dcf19641fa56fa1553d88c46b668f79dd22454f9911663e79a50db8799e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.631, DE 28 DE DEZEMBRO DE 2017\nAutoriza o Poder Executivo a realizar operações de crédito com instituições financeiras nacionais ou internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais ou internacionais, agência multilateral de garantia de financiamentos e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a contratar operações de crédito junto a instituições financeiras nacionais ou internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais ou internacionais, agência multilateral de garantia de financiamentos, cujos recursos serão aplicados, obrigatoriamente, na execução total ou parcial dos seguintes projetos, observada a legislação vigente, em especial as disposições da Lei Complementar Federal nº 101, de 04 de maio de 2000:\nI - \"Rede Metroferroviária de São Paulo - Implantação da Linha 17 - Ouro - Sistema Monotrilho - trecho 1\", a cargo da Companhia do Metropolitano de São Paulo - METRÔ, até o valor de US$ 306.842.590,00 (trezentos e seis milhões, oitocentos e quarenta e dois mil, quinhentos e noventa dólares norte-americanos), ou alternativamente, até o valor de R$ 1.000.000.000,00 (um bilhão de reais);\nII - \"Programa de Apoio à Gestão e Integração dos Fiscos no Brasil - PROFISCO II-SP\", a cargo da Secretaria da Fazenda, até o valor equivalente a US$ 87.120.000,00 (oitenta e sete milhões e cento e vinte mil dólares norte-americanos);\nIII - \"Implantação de Sistema Monotrilho - Linha 15 - Prata\", a cargo da Companhia do Metropolitano de São Paulo - METRÔ, responsável pela execução do projeto, até o valor de R$ 324.726.000,00 (trezentos e vinte e quatro milhões setecentos e vinte e seis mil reais).\nParágrafo único - As taxas de câmbio, juros, os prazos, as comissões e os demais encargos serão os vigentes à época das contratações dos respectivos empréstimos, admitidos pelo Banco Central do Brasil, para registro de operações da espécie, obedecidas as demais prescrições e normas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As operações de crédito autorizadas por esta lei poderão ser garantidas diretamente pelo Estado, ou pela União, com contragarantia do Estado.\nParágrafo único - Para assegurar o pagamento integral das operações de crédito contratadas nos termos desta lei, inclusive a título de contragarantia da União, fica o Poder Executivo autorizado a ceder ou dar em garantia, por qualquer forma em direito admitida, observadas as disposições legais e regulamentares aplicáveis à espécie:\n1 - receitas próprias do Estado, oriundas da arrecadação dos impostos a que se referem os artigos 155 e 157 combinados com o § 4º do artigo 167, da Constituição Federal, quando o beneficiário da garantia ou contragarantia for a União;\n2 - os direitos e créditos relativos ou resultantes das cotas ou parcelas da participação do Estado na arrecadação da União, na forma do disposto no artigo 159, inciso I, alínea \"a\", e incisos II e III, da Constituição Federal;\n3 - a compensação da União ao Estado, pelos incentivos à exportação na forma do artigo 155, § 2º, inciso X, alínea \"a\", da Constituição Federal.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O negócio jurídico de cessão ou constituição de garantia celebrado pelo Estado deverá atender às condições usualmente praticadas pela instituição financeira credora, podendo prever, entre outras, as seguintes disposições:\nI - caráter irrevogável e irretratável;\nII - cessão dos direitos e créditos a título \"pro solvendo\", ficando a quitação condicionada ao efetivo recebimento dos valores cedidos pelo credor;\nIII - sub-rogação automática da vinculação em garantia ou da cessão sobre os direitos e créditos que venham a substituir os impostos previstos no artigo 159, inciso I, alínea \"a\", e inciso II, da Constituição Federal, no caso de sua extinção, assim como em relação aos novos fundos que sejam criados em substituição;\nIV - outorga de poderes ao credor para cobrar e receber diretamente da União, ou do banco centralizador que faça as vezes de seu agente financeiro, os direitos e créditos dados em garantia, até o montante necessário ao pagamento integral das parcelas da dívida vencidas e não pagas, incluindo os respectivos acessórios, no caso de inadimplemento do Estado;\nV - outorga de poderes ao credor para cobrar e receber diretamente da União, ou do banco centralizador que faça as vezes de seu agente financeiro, os direitos e créditos que tenham sido objeto de cessão, na data de vencimento das parcelas da dívida de responsabilidade do Estado, até o limite do valor devido, incluindo os respectivos acessórios.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Os recursos provenientes das operações de crédito serão consignados como receita no orçamento do Estado, ficando a Secretaria de Planejamento e Gestão autorizada a adotar as providências que se façam necessárias.\nParágrafo único - Fica o Poder Executivo autorizado a, por meio de decreto, abrir créditos suplementares ou especiais, na forma dos artigos 42 e 43, § 1º, inciso IV, da Lei Federal nº 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Os orçamentos do Estado consignarão, anualmente, os recursos necessários ao atendimento das despesas relativas a amortização, juros e demais encargos decorrentes da operação de crédito autorizada por esta lei.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de dezembro de 2017\nGERALDO ALCKMIN\nHelcio Tokeshi\nSecretário da Fazenda\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 28 de dezembro de 2017.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16632",
+   "short": "Lei 16632/2018",
+   "title": "Lei nº 16.632, de 05/01/2018 (Institui o selo \"Amigo do Esporte\" no Estado)",
+   "url": "https://www.al.sp.gov.br/norma/184840",
+   "first_law": "lei-2018-16632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16632-05.01.2018.html",
+     "sha256": "37a9f0c00c5c3161404f7c9dd0ab955fd722a259ac27af833b0f0d3cedf0ed92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.632, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 1447, de 2015, do Deputado Wellington Moura - PRB)\nInstitui o selo \"Amigo do Esporte\" no Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o selo \"Amigo do Esporte\", a ser conferido às empresas do setor privado que contribuem com projetos na área social, com o objetivo de incentivar a participação da sociedade em ações esportivas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Poder Executivo, através de seu órgão competente:\nI - fixará os requisitos para a obtenção do selo de que trata esta lei;\nII - indicará as empresas do setor privado habilitadas a recebê-lo;\nIII - determinará o modelo de selo a ser adotado.\nParágrafo único - Para obtenção do selo, as empresas interessadas deverão requerê-lo ao órgão competente do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O selo terá prazo de validade de um ano, sendo renovável, anualmente, a critério do órgão encarregado da concessão.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - A obtenção do selo proporcionará à empresa o direito ao uso publicitário do título Amigo do Esporte e da chancela oficial, que poderá ser utilizada nas veiculações publicitárias que promover, bem como em seus produtos, sob a forma de selo impresso.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O Poder Executivo, por intermédio do órgão competente, regulamentará esta lei no prazo de 90 (noventa) dias, contados da data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nPaulo Gustavo Maiurino\nSecretário de Esporte, Lazer e Juventude\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16633",
+   "short": "Lei 16633/2018",
+   "title": "Lei nº 16.633, de 05/01/2018 (Institui o \"Mês Dezembro Vermelho\")",
+   "url": "https://www.al.sp.gov.br/norma/184841",
+   "first_law": "lei-2018-16633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16633-05.01.2018.html",
+     "sha256": "5df09c0721cfc3d5ddc3464b520101f1e05b1e591928ee65c6fba12b8bae845f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.633, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 1539, de 2015, do Deputado Roberto Engler - PSDB)\nInstitui o \"Mês Dezembro Vermelho\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Mês Dezembro Vermelho\", dedicado a ações de prevenção do \"human immunodeficiency virus/acquired immunodeficiency syndrome\" - HIV/AIDS.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Poderá a Secretaria da Saúde incluir em seu calendário anual e promover, no mês de dezembro, as ações de que trata o artigo 1º desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As iniciativas provenientes do Dezembro Vermelho poderão contar com a cooperação da iniciativa privada, de entidades civis ou de organizações profissionais ou científicas que, a critério dos gestores da Secretaria da Saúde, poderão abordar a prevenção e prestar esclarecimentos e informações sobre a doença e suas formas de transmissão, detecção e tratamento, entre temas associados ao HIV/AIDS.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nDavid Everson Uip\nSecretário da Saúde\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16635",
+   "short": "Lei 16635/2018",
+   "title": "Lei nº 16.635, de 05/01/2018 (Institui a \"Semana Estadual de Prevenção e Conscientização dos Males Causados pela Endometriose\")",
+   "url": "https://www.al.sp.gov.br/norma/184843",
+   "first_law": "lei-2018-16635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16635-05.01.2018.html",
+     "sha256": "4839ca7ded0a0c979b727d50f5fb3f197cf7197a239559d356404bddbe911186",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.635, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 263, de 2017, do Deputado Cezinha de Madureira - DEM)\nInstitui a \"Semana Estadual de Prevenção e Conscientização dos Males Causados pela Endometriose\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a \"Semana Estadual de Prevenção e Conscientização dos Males Causados pela Endometriose\", a ser realizada, anualmente, na primeira semana de março.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nDavid Everson Uip\nSecretário da Saúde\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16636",
+   "short": "Lei 16636/2018",
+   "title": "Lei nº 16.636, de 05/01/2018 (Institui o \"Dia Estadual da Síndrome de Williams\")",
+   "url": "https://www.al.sp.gov.br/norma/184844",
+   "first_law": "lei-2018-16636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16636-05.01.2018.html",
+     "sha256": "199ce53e0c86b68f4da856761351d12660e1122c7a3338ec006146b2483c316c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.636, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 371, de 2017, do Deputado Carlos Giannazi - PSOL)\nInstitui o \"Dia Estadual da Síndrome de Williams\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual da Síndrome de Williams\", a ser celebrado, anualmente, em 7 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nDavid Everson Uip\nSecretário da Saúde\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16637",
+   "short": "Lei 16637/2018",
+   "title": "Lei nº 16.637, de 05/01/2018 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184845",
+   "first_law": "lei-2018-16637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16637-05.01.2018.html",
+     "sha256": "48111d9b3cf1f66c29336757fbffc13474993daedc528715585da43cc30b3a1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.637, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 372, de 2017, do Deputado Chico Sardelli - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Colorado Esporte Clube, com sede em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16638",
+   "short": "Lei 16638/2018",
+   "title": "Lei nº 16.638, de 05/01/2018 (Institui a \"Semana Estadual de Conscientização sobre a Misofonia\")",
+   "url": "https://www.al.sp.gov.br/norma/184846",
+   "first_law": "lei-2018-16638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16638-05.01.2018.html",
+     "sha256": "64da4c244a9be47e11c87172f4179750d8799be32fcc03634ce14606007a2bf8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.638, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 468, de 2017, do Deputado Gil Lancaster - DEM)\nInstitui a \"Semana Estadual de Conscientização sobre a Misofonia\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a \"Semana Estadual de Conscientização sobre a Misofonia\", a ser realizada, anualmente, na segunda semana de maio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nDavid Everson Uip\nSecretário da Saúde\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16639",
+   "short": "Lei 16639/2018",
+   "title": "Lei nº 16.639, de 05/01/2018 (Institui o \"Dia Estadual de Combate ao Tráfico de Animais Silvestres\")",
+   "url": "https://www.al.sp.gov.br/norma/184847",
+   "first_law": "lei-2018-16639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16639-05.01.2018.html",
+     "sha256": "6a1846bfbb69f928676e9fea169f3fa60759cb6d441c2422f51b22b16bf09be5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.639, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 688, de 2017, do Deputado Gil Lancaster - DEM)\nInstitui o \"Dia Estadual de Combate ao Tráfico de Animais Silvestres\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual de Combate ao Tráfico de Animais Silvestres\", a ser celebrado, anualmente, em 29 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nMaurício Benedini Brusadin\nSecretário do Meio Ambiente\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16640",
+   "short": "Lei 16640/2018",
+   "title": "Lei nº 16.640, de 05/01/2018 (Declara o Município de Jaboticabal \"Capital do Amendoim\" no Estado)",
+   "url": "https://www.al.sp.gov.br/norma/184848",
+   "first_law": "lei-2018-16640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16640-05.01.2018.html",
+     "sha256": "d5c1f55e6ef6fddaafadf54f66420854a380f5023429c0fe39c13d392f6ac22a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.640, DE 05 DE JANEIRO DE 2018\n(Projeto de lei nº 703, de 2017, do Deputado Marco Vinholi - PSDB)\nDeclara o Município de Jaboticabal \"Capital do Amendoim\" no Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica declarado o Município de Jaboticabal \"Capital do Amendoim\" no Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de janeiro de 2018\nGERALDO ALCKMIN\nArnaldo Calil Pereira Jardim\nSecretário de Agricultura e Abastecimento\nFabricio Cobra Arbex\nRespondendo pelo Expediente da Secretaria de Turismo\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 05 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16641",
+   "short": "Lei 16641/2018",
+   "title": "Lei nº 16.641, de 08/01/2018 (Inclui no Calendário Esportivo do Estado a Super Copa Piratininga Regional de Futebol, em Piraju)",
+   "url": "https://www.al.sp.gov.br/norma/184860",
+   "first_law": "lei-2018-16641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16641-08.01.2018.html",
+     "sha256": "f27ad14638af4d571ff52920570f34a7b7425ead1d6628fe9e8ef13bdf828290",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.641, DE 08 DE JANEIRO DE 2018\n(Projeto de lei nº 1049, de 2017, do Deputado Luiz Turco - PT)\nInclui no Calendário Esportivo do Estado a Super Copa Piratininga Regional de Futebol, em Piraju\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Esportivo do Estado a Super Copa Piratininga Regional de Futebol, que se realiza, anualmente, entre os meses de março e julho, em Piraju.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 08 de janeiro de 2018.\nGERALDO ALCKMIN\nPaulo Gustavo Maiurino\nSecretário de Esporte, Lazer e Juventude\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 08 de janeiro de 2018.\nRetificação do D.O. de 9-1-2018\nNo referendo leia-se como segue e não como constou:\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16642",
+   "short": "Lei 16642/2018",
+   "title": "Lei nº 16.642, de 09/01/2018 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184880",
+   "first_law": "lei-2018-16642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16642-09.01.2018.html",
+     "sha256": "73321adc244fc302b898c5dbd5ffa753286bedeeaf226b3a5b66e59aa0da4506",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.642, DE 09 DE JANEIRO DE 2018\n(Projeto de lei nº 1618, de 2015, do Deputado Gil Lancaster - DEM)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Projeto de Ação Social de Barueri - PROJAB, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 09 de janeiro de 2018.\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 09 de janeiro de 2018.\nRetificação do D.O. de 10-1-2018\nNo referendo leia-se como segue e não como constou:\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16643",
+   "short": "Lei 16643/2018",
+   "title": "Lei nº 16.643, de 09/01/2018 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184881",
+   "first_law": "lei-2018-16643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16643-09.01.2018.html",
+     "sha256": "072ea69eaf57f8822694d9b09dec568723ac394a1ef71cb5128848fde8881bd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.643, DE 09 DE JANEIRO DE 2018\n(Projeto de lei nº 405, de 2017, do Deputado Cássio Navarro - PMDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Beneficente Educativa Infanto-Juvenil - ABEIJU, com sede em Peruíbe.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 09 de janeiro de 2018.\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 09 de janeiro de 2018.\nRetificação do D.O. de 10-1-2018\nNo referendo leia-se como segue e não como constou:\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16644",
+   "short": "Lei 16644/2018",
+   "title": "Lei nº 16.644, de 09/01/2018 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/184882",
+   "first_law": "lei-2018-16644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16644-09.01.2018.html",
+     "sha256": "c2d4ed2c935441d7fe5d23adedb9481396e4b331f02abb8a666b2c6c4c894508",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.644, DE 09 DE JANEIRO DE 2018\n(Projeto de lei nº 443, de 2017, dos Deputados Marcia Lia - PT, Aldo Demarchi - DEM e Leci Brandão - PCdoB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a \"Black June\", que se realiza, anualmente, no segundo final de semana de junho, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 09 de janeiro de 2018.\nGERALDO ALCKMIN\nJosé Luiz de França Penna\nSecretário da Cultura\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nFabricio Cobra Arbex\nRespondendo pelo Expediente da Secretaria de Turismo\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 09 de janeiro de 2018.\nRetificação do D.O. de 10-1-2018\nNo referendo leia-se como segue e não como constou:\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16645",
+   "short": "Lei 16645/2018",
+   "title": "Lei nº 16.645, de 09/01/2018 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184883",
+   "first_law": "lei-2018-16645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16645-09.01.2018.html",
+     "sha256": "aad8415b124c7ed75e47670265aa9c23a35dd923888ccbd826d0a2e3bc2901bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.645, DE 09 DE JANEIRO DE 2018\n(Projeto de lei nº 961, de 2017, do Deputado Edson Giriboni - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Educacional e Recreativa Facmol - AERFAC, com sede em Pereira Barreto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 09 de janeiro de 2018.\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 09 de janeiro de 2018.\nRetificação do D.O. de 10-1-2018\nNo referendo leia-se como segue e não como constou:\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16647",
+   "short": "Lei 16647/2018",
+   "title": "Lei nº 16.647, de 11/01/2018 (Dispõe sobre a instalação de um restaurante do Programa Bom Prato no Município que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/184903",
+   "first_law": "lei-2018-16647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16647-11.01.2018.html",
+     "sha256": "b7903b55fe67a410e9ea361e0dcc7ab79b46050cad495ad54f58fdacaed62a98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.647, DE 11 DE JANEIRO DE 2018\n(Projeto de lei nº 926, de 2017, do Deputado Doutor Ulysses - PV)\nDispõe sobre a instalação de um restaurante do Programa Bom Prato no Município que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O Poder Executivo poderá instalar um restaurante do Programa Bom Prato no Município de Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As despesas decorrentes da aplicação desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 2018.\nGERALDO ALCKMIN\nAntonio Floriano Pereira Pesaro\nSecretário de Desenvolvimento Social\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 11 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16649",
+   "short": "Lei 16649/2018",
+   "title": "Lei nº 16.649, de 12/01/2018",
+   "url": "https://www.al.sp.gov.br/norma/184920",
+   "first_law": "lei-2018-16649",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16649-12.01.2018.html",
+     "sha256": "a432646b4d6f0db50b88f5af97c8b056061e08b7304afcca13565968faeed706",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.649, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 1017, de 2011, do Deputado Rodrigo Moraes - PSC)\nObriga os postos de abastecimento de veículos movidos a gás natural - GNV a efetuar a operação apenas nos veículos identificados com o selo do Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Todos os veículos movidos a gás natural como forma de combustível só poderão ser abastecidos com o selo do Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O selo exigido é o da Portaria INMETRO/MDIC nº 122, de 21 de junho de 2002.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nJoão Carlos de Souza Meirelles\nSecretário de Energia e Mineração\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16650",
+   "short": "Lei 16650/2018",
+   "title": "Lei nº 16.650, de 12/01/2018 (Institui a \"Semana Estadual de Conscientização da Cardiopatia Congênita\")",
+   "url": "https://www.al.sp.gov.br/norma/184922",
+   "first_law": "lei-2018-16650",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16650-12.01.2018.html",
+     "sha256": "8fccedb1a77c9175e43809b5221c5ca5fc352c8019cda5dcda015e2792e207fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.650, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 374, de 2012, do Deputado Luiz Carlos Gondim - PPS)\nInstitui a \"Semana Estadual de Conscientização da Cardiopatia Congênita\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a \"Semana Estadual de Conscientização da Cardiopatia Congênita\", a realizar-se, anualmente, na semana que abarca o dia 12 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Poder Público promoverá, durante a semana referida no artigo 1º, ações e atividades com o intuito de informar a sociedade acerca da necessidade do diagnóstico precoce das cardiopatias congênitas, bem como da possibilidade de seu tratamento e seguimento clínico.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nDavid Everson Uip\nSecretário da Saúde\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16651",
+   "short": "Lei 16651/2018",
+   "title": "Lei nº 16.651, de 12/01/2018 (Declara como Patrimônios Culturais Imateriais do Estado os costumes, o esporte, as manifestações culturais e a gastronomia do bairro da Mooca, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/184923",
+   "first_law": "lei-2018-16651",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16651-12.01.2018.html",
+     "sha256": "37971ced92e7c8a6137785a6212e069a0d2f089be3e6387861a1b36afe21e6f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.651, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 878, de 2016, do Deputado Chico Sardelli - PV)\nDeclara como Patrimônios Culturais Imateriais do Estado os costumes, o esporte, as manifestações culturais e a gastronomia do bairro da Mooca, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam declarados como Patrimônios Culturais Imateriais do Estado os costumes, o esporte, as manifestações culturais e a gastronomia do bairro da Mooca, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nJosé Luiz de França Penna\nSecretário da Cultura\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16652",
+   "short": "Lei 16652/2018",
+   "title": "Lei nº 16.652, de 12/01/2018 (Dispõe sobre obrigatoriedade da publicidade da relação dos médicos plantonistas nas unidades de saúde da rede pública do Estado e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/184924",
+   "first_law": "lei-2018-16652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16652-12.01.2018.html",
+     "sha256": "04c8a2d9a9777b3fb82a0312e6ccbc668c105bcfa15e21001d7a0c98ce95ec12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.652, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 891, de 2016, do Deputado Marcos Zerbini - PSDB)\nDispõe sobre obrigatoriedade da publicidade da relação dos médicos plantonistas nas unidades de saúde da rede pública do Estado e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - As unidades de saúde da rede pública do Estado ficam obrigadas a dar publicidade à relação dos médicos plantonistas.\nParágrafo único - A relação dos médicos deverá constar em um painel a ser fixado no \"hall\" de entrada das unidades de saúde, em local visível, contendo:\n1 - nome completo dos profissionais, CRM e especialidade;\n2 - horário de início e término da escala de cada profissional;\n3 - nome do diretor responsável da unidade de saúde;\n4 - informação da presença ou ausência dos plantonistas;\n5 - número do telefone da Ouvidoria da Saúde;\n6 - orientação quanto ao procedimento para eventual reclamação.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A relação dos médicos plantonistas deverá ser atualizada a cada troca de turno da escala de plantão.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Em caso do descumprimento da presente lei poderá o usuário fazer eventual reclamação, por meio de imediata comunicação ao diretor responsável pela unidade de saúde ou por meio da Ouvidoria da Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da aplicação desta lei correrão à conta de dotações próprias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nDavid Everson Uip\nSecretário da Saúde\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16653",
+   "short": "Lei 16653/2018",
+   "title": "Lei nº 16.653, de 12/01/2018 (Institui, o \"Dia da Conscientização sobre a Síndrome de Edwards\")",
+   "url": "https://www.al.sp.gov.br/norma/184925",
+   "first_law": "lei-2018-16653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16653-12.01.2018.html",
+     "sha256": "adea12e98a6229a2f8a72f918afbb739009fc22e9da010378246c4460845d2e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.653, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 755, de 2017, da Deputada Clélia Gomes - PHS)\nInstitui, o \"Dia da Conscientização sobre a Síndrome de Edwards\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia da Conscientização sobre a Síndrome de Edwards\", a ser comemorado, anualmente, em 6 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As despesas decorrentes desta lei serão cobertas pelas respectivas dotações orçamentárias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nDavid Everson Uip\nSecretário da Saúde\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16654",
+   "short": "Lei 16654/2018",
+   "title": "Lei nº 16.654, de 12/01/2018 (Institui a Campanha Estadual de Conscientização sobre o consumo de Opioides e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/184926",
+   "first_law": "lei-2018-16654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16654-12.01.2018.html",
+     "sha256": "e05322d5add5c23c82257cf51aca58871fa00c77fbf520cf70345b9cd12748d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.654, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 984, de 2017, da Deputada Marta Costa - PSD)\nInstitui a Campanha Estadual de Conscientização sobre o consumo de Opioides e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a Campanha Estadual de Conscientização sobre o consumo de Opioides.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado.\nI - Vetado.\nII - Vetado.\nIII - Vetado.\nParágrafo único - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Vetado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nJosé Renato Nalini\nSecretário da Educação\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nDavid Everson Uip\nSecretário da Saúde\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16655",
+   "short": "Lei 16655/2018",
+   "title": "Lei nº 16.655, de 12/01/2018 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/184927",
+   "first_law": "lei-2018-16655",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16655-12.01.2018.html",
+     "sha256": "2625762aafcb8b553971e46ada9c5515361a021fa037bd71ec81f08f23d47bb5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.655, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 243, de 2017, do Deputado Gileno Gomes - PSL)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam incluídas no Calendário Turístico do Estado as festividades de Carnaval realizadas pela Prefeitura do Município de Nazaré Paulista, anualmente, na data mencionada.\nParágrafo único - As festividades de Carnaval terão seu início de acordo com o calendário adotado em nosso País, no período compreendido entre o sábado que antecede o feriado e as 12h (doze horas) da Quarta-Feira de Cinzas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nFabricio Cobra Arbex\nRespondendo pelo Expediente da Secretaria de Turismo\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16657",
+   "short": "Lei 16657/2018",
+   "title": "Lei nº 16.657, de 12/01/2018",
+   "url": "https://www.al.sp.gov.br/norma/184930",
+   "first_law": "lei-2018-16657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16657-12.01.2018.html",
+     "sha256": "45ffb680ce1f5b370277b020df70b27c0c5e33f2c4ad5914c10b705a3e6beb05",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.657, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 858, de 2016, do Deputado Cezinha de Madureira - DEM)\nCria, em caráter permanente, na Secretaria da Saúde do Estado de São Paulo, a \"Central Única de Regulação de Oferta de Serviços de Saúde - CROSS-U\", e dá outras providências\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica criada, em caráter permanente, na Secretaria da Saúde do Estado, diretamente subordinada ao Secretário da Saúde, a \"Central Única de Regulação de Oferta de Serviços de Saúde - CROSS-U\", interligando todos os demais sistemas de Regulação existentes nos municípios e à disposição da população do Estado de São Paulo, criada pelo Decreto nº 56.061, de 2 de agosto de 2010, do Governo do Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A Central Única de Regulação de Oferta de Serviços de Saúde - CROSS-U tem por finalidade a interligação e integração de toda e qualquer oferta assistencial disponível às necessidades imediatas do cidadão, visando promover a equidade, a agilidade e eficiência de acesso, garantindo a integridade da assistência ao paciente do Sistema Único de Saúde do Estado de São Paulo - SUS/SP, no âmbito de sua área de abrangência.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A Secretaria Estadual da Saúde, por intermédio de suas unidades responsáveis, adotará medidas de interligação e integração dos bancos de dados dos pacientes, utilizando para isso o Número do Cartão Nacional de Saúde - SUS, com todos os sistemas municipais já existentes nas cidades do Estado de São Paulo com o CROSS-U, tomando para isso as providências necessárias de comunicação e usando tecnologia disponível no sistema, com a Central Única de Regulação de Oferta de Serviços de Saúde - CROSS-U, podendo, para tanto:\nI - firmar convênios ou parcerias com os municípios do Estado de São Paulo para integrar os sistemas em operação;\nII - firmar convênios com hospitais públicos e privados nos âmbitos federal e municipal para neurocirurgias, grandes traumas e vagas em terapia intensiva e cirurgias de alta complexidade;\nIII - criar aplicativos \"APPs\" e manter portais já existentes que facilitem ou deem maior celeridade no acesso às informações de disponibilidade de leitos, vagas e cirurgias, muito rapidamente e próximo do local de atendimento;\nIV - integrar-se com Ambulatórios Médicos de Especialidades (AME), Assistência Médica Ambulatorial (AMAS), Unidades Básicas de Saúde (UBS), Prontos Atendimentos (PS) e os demais equipamentos de saúde que venham a ser criados no âmbito do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Posterior regulamento definirá diretrizes para o cumprimento da presente lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 12 de janeiro de 2018.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 12 de janeiro de 2018.\na) Rodrigo del Nero - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16658",
+   "short": "Lei 16658/2018",
+   "title": "Lei nº 16.658, de 12/01/2018",
+   "url": "https://www.al.sp.gov.br/norma/184931",
+   "first_law": "lei-2018-16658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16658-12.01.2018.html",
+     "sha256": "008ece273baeb61f40957e7d1bae0d758d1451d70f1d8cb4413f21c658d05bd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.658, DE 12 DE JANEIRO DE 2018\n(Projeto de lei nº 692, de 2010, do Deputado João Caramez - PSDB)\nDispõe sobre a supervisão, orientação, controle e fiscalização das atividades desenvolvidas por entidades e profissionais credenciados para a aplicação de exames de habilitação para condução de veículos automotores\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - As atividades desenvolvidas pelas entidades credenciadas pelo órgão executivo estadual de trânsito, pessoas jurídicas de direito público ou privado, para fins de realização de exame de aptidão física e mental ou avaliação psicológica para a obtenção da Autorização para Conduzir Ciclomotor - ACC, da Carteira Nacional de Habilitação - CNH, renovação, adição ou mudança de categoria, serão submetidas à supervisão, orientação, controle e fiscalização estabelecidas nesta lei, complementarmente às normas federais que regem a matéria.\n§ 1º - Ficam também sujeitas ao disposto nesta lei, as atividades desenvolvidas pelos profissionais, médicos e psicólogos peritos examinadores de trânsito, responsáveis técnicos das entidades credenciadas, bem como as atividades desenvolvidas nas unidades de atendimento instaladas nos Postos de Serviço do Poupatempo - Centrais de Atendimento ao Cidadão.\n§ 2º - A supervisão, a orientação, o controle e a fiscalização das atividades desenvolvidas pelas entidades credenciadas, bem como pelos profissionais médicos e psicólogos peritos examinadores de trânsito, visam à legalidade, à moralidade, à imparcialidade e à qualidade dos serviços prestados, bem como à justa harmonização da demanda de exames com a disponibilidade das entidades credenciadas, para o equilíbrio econômico-financeiro da relação.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As entidades particulares credenciadas deverão ser constituídas, exclusivamente, por sócios médicos ou psicólogos inscritos nos respectivos Conselhos Regionais, devidamente habilitados e credenciados pelo órgão executivo estadual de trânsito, preservados os direitos das pessoas jurídicas constituídas e autorizadas pelo Departamento Estadual de Trânsito - DETRAN/SP antes da vigência desta lei, desde que mantidos o endereço de funcionamento e sua composição societária.\n§ 1º - Fica vedada a participação de médicos ou psicólogos em mais de uma sociedade destinada à prestação de serviços para a realização dos exames de aptidão física e mental e de avaliação psicológica, à exceção de cooperativas ou associações sem fins lucrativos, quando credenciadas pelo órgão executivo estadual de trânsito.\n§ 2º - A entidade deverá ter, obrigatoriamente, o nome de, pelo menos, um profissional responsável para fins societários e tributários, independentemente das responsabilidades técnicas relativas ao credenciamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As entidades credenciadas não poderão constituir filiais, independentemente do local de atuação, tampouco desenvolver atividades mercantis ou estranhas aos fins do credenciamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As entidades credenciadas deverão funcionar de segunda-feira a sexta-feira, facultado o seu funcionamento aos sábados.\nParágrafo único - O horário de funcionamento das entidades credenciadas e o horário de expediente dos responsáveis técnicos serão estabelecidos pelo Diretor do DETRAN ou da Circunscrição Regional e Seção de Trânsito do Interior - CIRETRAN competente, de acordo com a real demanda do município e de forma idêntica para todos os estabelecimentos e responsáveis técnicos sediados na mesma localidade.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - A distribuição dos exames periciais para as entidades credenciadas será feita de forma equitativa, imparcial e aleatória, por meio de sistema de distribuição eletrônico, garantindo-se um tratamento equânime entre os credenciados, o controle da real demanda e o equilíbrio econômico-financeiro.\n§ 1º - O sistema eletrônico a ser supervisionado, controlado e fiscalizado pelo DETRAN, na Capital, ou pelas CIRETRANs, no interior, deverá vincular o número de inscrição no Conselho Regional de Psicologia - CRP e o número de inscrição no Conselho Regional de Medicina - CRM dos peritos examinadores de trânsito ao número de inscrição no Cadastro de Pessoas Físicas - CPF do candidato ou condutor, com discriminação da entidade, endereço e telefone para agendamento.\n§ 2º - A vinculação de que trata o §1º permanecerá até o laudo final do perito examinador, ficando vedado qualquer outro tipo de distribuição de exames ou encaminhamento de candidatos sem a observância do disposto neste artigo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Caberá ao DETRAN e aos CIRETRANs a divulgação do descritivo completo das necessidades e providências do usuário para obtenção, mudança ou inclusão de categoria e renovação da CNH, os respectivos valores dos exames envolvidos e forma de pagamento prévio, bem como sobre o sistema eletrônico de distribuição de exames e proibição de escolha do perito.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - As infrações às disposições desta lei, bem como de seu regulamento, sujeitarão a quem concorrer para a sua prática ou dela se beneficiar à pena de multa ou descredenciamento, sem prejuízo das demais penalidades previstas na legislação em vigor.\n§ 1º - A pena de multa será aplicada à entidade credenciada, ao despachante ou ao Centro de Formação de Condutores de categorias A ou B, conforme a gravidade da infração, podendo variar de 100 (cem) a 500 (quinhentas) vezes o valor da Unidade Fiscal do Estado de São Paulo - UFESP, ou ao dobro desse valor, nos casos de reincidência, caracterizados pelo cometimento de nova infração da mesma natureza.\n§ 2º - A pena de descredenciamento será aplicada, cumulativamente, à entidade ou profissional credenciado infrator, nos termos previstos em Resolução do Conselho Nacional de Trânsito - CONTRAN.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - A fiscalização das atividades desenvolvidas pelas entidades e profissionais credenciados, que deverá ser realizada, no mínimo, uma vez ao ano ou quando houver indícios de comprometimento ético e profissional, bem como a aplicação das penalidades previstas nesta lei e em regulamento, são de competência do órgão estadual de trânsito com a colaboração dos Conselhos Regionais de Medicina e de Psicologia.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - As despesas resultantes da aplicação desta lei correrão à conta de dotações orçamentárias do Programa Sinal Verde da Secretaria da Segurança Pública, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 12 de janeiro de 2018.\na) CAUÊ MACRIS - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 12 de janeiro de 2018.\na) Rodrigo del Nero - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16660",
+   "short": "Lei 16660/2018",
+   "title": "Lei nº 16.660, de 12/01/2018 (Dispõe sobre a regulamentação das atividades das farmácias no âmbito de sua atuação)",
+   "url": "https://www.al.sp.gov.br/norma/184928",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-2018-16660"
+   ],
+   "versions": [
+    {
+     "from": "2018-06-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16660-12.01.2018.html",
+     "sha256": "b1bb45a4cba455ff3e301d878a27a4e7c1e2d8f9b7a9a143b400014e28dfb511",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 16.660, DE 12 DE JANEIRO DE 2018\n(Projeto de lei n° 638, de 2014, dos Deputados Fernando Capez - PSDB e Bruno Covas - PSDB)\nDispõe sobre a regulamentação das atividades das farmácias no âmbito de sua atuação\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - As farmácias do Estado ficam autorizadas, nos termos desta lei, respeitando-se a competência do profissional farmacêutico no âmbito de sua atividade, a prestar serviços farmacêuticos, bem como manipular ou dispensar produtos que contribuam para a saúde pública, de acordo com a legislação em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - As farmácias ficam autorizadas à prestação dos seguintes serviços relacionados à assistência farmacêutica, dentre outros:\nI - aferição de pressão arterial e temperatura corporal;\nII - inalação, observados os cuidados específicos de modo a garantir a segurança do procedimento;\nIII - teste de glicemia capilar;\nIV - perfuração de lóbulo auricular, executado pelo farmacêutico ou técnico habilitado, sob sua supervisão.\n§ 1° - Os serviços relacionados à assistência farmacêutica prestados nas farmácias deverão constar no manual de boas práticas e no procedimento operacional padrão do estabelecimento.\n§ 2° - Fica vedada a reutilização de brincos nos serviços de perfuração de lóbulo auricular, devendo este procedimento ser realizado mediante o emprego de equipamento específico e material esterilizado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica autorizada a manipulação, o reacondicionamento em embalagens individualizadas e a dispensação, conforme necessidade do usuário, de alimentos ou suplementos alimentares, na forma farmacêutica de cápsula oleaginosa mole, adquiridos a granel pela farmácia.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - As farmácias ficam autorizadas à manipulação e dispensação de medicamentos e produtos classificados como oficinais e medicamentos isentos de prescrição, mediante indicação do profissional farmacêutico, de acordo com as determinações constantes nas normas editadas pelo conselho profissional da categoria.\n§ 1° - Os medicamentos ou produtos considerados como dinamizados, homeopáticos, antroposóficos e anti-homotóxicos e cuja apresentação de prescrição é dispensada pela legislação também poderão ser manipulados e dispensados pela farmácia, mediante indicação do profissional farmacêutico.\n§ 2° - As farmácias ficam autorizadas à manipulação e dispensação de produtos classificados como cosméticos, dermocosméticos, perfumes, produtos de higiene pessoal ou ambiente e produtos de cuidado pessoal, mediante a indicação do profissional farmacêutico.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5°",
+       "kind": "article",
+       "text": "Artigo 5° - As farmácias ficam autorizadas à realização e prestação dos serviços que compõem o âmbito de atuação do profissional farmacêutico, observadas as determinações previstas na legislação e nos exatos termos estabelecidos pelo conselho profissional que regula a atividade profissional farmacêutica.\nParágrafo único - A realização dos serviços descritos no \"caput\" deste artigo tem como objetivo permitir a efetiva prestação da assistência farmacêutica, consistente na interação e resposta às demandas dos usuários do sistema de saúde, buscando a resolução de problemas de saúde que envolvam ou não o uso de medicamentos. Este processo pode compreender escuta ativa, identificação de necessidades, análise da situação, tomada de decisões, definição de condutas, documentação e avaliação, entre outros.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 12 de janeiro de 2018.\nGeraldo Alckmin\nDavid Everson Uip\nSecretário da Saúde\nTiago Antonio Morais\nChefe de Gabinete, respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 12 de janeiro de 2018.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 16.660, de 12/01/2018) was altered 1 time(s) by the dates the portal cites, the latest on 2018-06-19."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16661",
+   "short": "Lei 16661/2018",
+   "title": "Lei nº 16.661, de 17/01/2018 (Institui o \"Dia Estadual do Regimento de Polícia Montada 9 de Julho\")",
+   "url": "https://www.al.sp.gov.br/norma/185000",
+   "first_law": "lei-2018-16661",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16661-17.01.2018.html",
+     "sha256": "2e891c7ba199b7d8f65e3a3ca18e6e6965f7c651b1897b7ee57fdaf5639a6a3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.661, DE 17 DE JANEIRO DE 2018\n(Projeto de lei nº 897, de 2016, do Deputado Coronel Telhada - PSDB)\nInstitui o \"Dia Estadual do Regimento de Polícia Montada 9 de Julho\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual do Regimento de Polícia Montada 9 de Julho\", também conhecido como \"Regimento da Cavalaria\", a ser comemorado, anualmente, em 11 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A data instituída por esta lei passa a integrar o Calendário Oficial do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de janeiro de 2018.\nGERALDO ALCKMIN\nMágino Alves Barbosa Filho\nSecretário da Segurança Pública\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 17 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16662",
+   "short": "Lei 16662/2018",
+   "title": "Lei nº 16.662, de 17/01/2018 (Institui o \"Dia Estadual de Combate ao Contrabando\")",
+   "url": "https://www.al.sp.gov.br/norma/185001",
+   "first_law": "lei-2018-16662",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16662-17.01.2018.html",
+     "sha256": "94d6dcd69462a3db91bf441543fb7d8e15ba792d609958788fc14c29811b75b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.662, DE 17 DE JANEIRO DE 2018\n(Projeto de lei nº 584, de 2017, do Deputado Jorge Caruso - PMDB)\nInstitui o \"Dia Estadual de Combate ao Contrabando\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual de Combate ao Contrabando\", a ser celebrado, anualmente, em 3 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de janeiro de 2018.\nGERALDO ALCKMIN\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nMágino Alves Barbosa Filho\nSecretário da Segurança Pública\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 17 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16663",
+   "short": "Lei 16663/2018",
+   "title": "Lei nº 16.663, de 18/01/2018 (Institui, no âmbito do Estado de São Paulo, o \"Dia da Umbanda\")",
+   "url": "https://www.al.sp.gov.br/norma/185022",
+   "first_law": "lei-2018-16663",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16663-18.01.2018.html",
+     "sha256": "aaf7fb18d129cba56e4f8d5d3fc697fb27ce957c7c48c7d7750217d1fe04039e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.663, DE 18 DE JANEIRO DE 2018\n(Projeto de lei nº 361, de 2015, da Deputada Leci Brandão - PCdoB)\nInstitui, no âmbito do Estado de São Paulo, o \"Dia da Umbanda\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia da Umbanda\", a ser comemorado, anualmente, em 15 de novembro, fazendo parte do Calendário Oficial do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta Lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 18 de janeiro de 2018.\nGeraldo Alckmin\nJosé Luiz de França Penna\nSecretário da Cultura\nMárcio Fernando Elias Rosa\nSecretário da Justiça e da Defesa da Cidadania\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16664",
+   "short": "Lei 16664/2018",
+   "title": "Lei nº 16.664, de 18/01/2018 (Altera a <a target='_blank' class='anotacao-link' href='/norma/20783'>Lei nº 7.126, de 30 de abril de 1991</a>, que institui o Dia do Artesão)",
+   "url": "https://www.al.sp.gov.br/norma/185023",
+   "first_law": "lei-2018-16664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16664-18.01.2018.html",
+     "sha256": "729bf512626cca0609e66727545e22d943b44ae32abab449fe17c85e17a2dd85",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.664, DE 18 DE JANEIRO DE 2018\n(Projeto de lei nº 479, de 2016, do Deputado José Zico Prado - PT)\nAltera a Lei nº 7.126, de 30 de abril de 1991, que institui o Dia do Artesão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Dê-se à ementa da Lei n° 7.126, de 30 de abril de 1991, a seguinte redação:\n\"Institui o Dia do Artesão e a Semana do Artesanato.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Fica acrescentado o artigo 1°-A à Lei n° 7.126, de 30 de abril de 1991, com a seguinte redação:\nArtigo 1º-A - Fica instituída a \"Semana Estadual do Artesanato\", a ser comemorada, anualmente, no período de 19 a 26 de março.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 18 de janeiro de 2018.\nGeraldo Alckmin\nMárcio Luiz França Gomes\nSecretário de Desenvolvimento Econômico, Ciência, Tecnologia e Inovação\nFabricio Cobra Arbex\nRespondendo pelo Expediente da Secretaria de Turismo\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16665",
+   "short": "Lei 16665/2018",
+   "title": "Lei nº 16.665, de 18/01/2018",
+   "url": "https://www.al.sp.gov.br/norma/185024",
+   "first_law": "lei-2018-16665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16665-18.01.2018.html",
+     "sha256": "ce7bf9f570405e1113ebadd2a96b549e604bbc311ba2595a80815f15865b57e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.665, DE 18 DE JANEIRO DE 2018\nRevaloriza os pisos salariais mensais dos trabalhadores que especifica, instituídos pela Lei nº 12.640, de 11 de julho de 2007\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os incisos I e II do artigo 1º da Lei nº 12.640, de 11 de julho de 2007, passam a vigorar com a seguinte redação:\n\"Artigo 1º -.................................................................\nI - R$ 1.108,38 (mil e cento e oito reais e trinta e oito centavos), para os trabalhadores domésticos, serventes, trabalhadores agropecuários e florestais, pescadores, contínuos, mensageiros e trabalhadores de serviços de limpeza e conservação, trabalhadores de serviços de manutenção de áreas verdes e de logradouros públicos, auxiliares de serviços gerais de escritório, empregados não especializados do comércio, da indústria e de serviços administrativos, cumins, \"barboys\", lavadeiros, ascensoristas, \"motoboys\", trabalhadores de movimentação e manipulação de mercadorias e materiais e trabalhadores não especializados de minas e pedreiras, operadores de máquinas e implementos agrícolas e florestais, de máquinas da construção civil, de mineração e de cortar e lavrar madeira, classificadores de correspondência e carteiros, tintureiros, barbeiros, cabeleireiros, manicures e pedicures, dedetizadores, vendedores, trabalhadores de costura e estofadores, pedreiros, trabalhadores de preparação de alimentos e bebidas, de fabricação e confecção de papel e papelão, trabalhadores em serviços de proteção e segurança pessoal e patrimonial, trabalhadores de serviços de turismo e hospedagem, garçons, cobradores de transportes coletivos, \"barmen\", pintores, encanadores, soldadores, chapeadores, montadores de estruturas metálicas, vidreiros e ceramistas, fiandeiros, tecelões, tingidores, trabalhadores de curtimento, joalheiros, ourives, operadores de máquinas de escritório, datilógrafos, digitadores, telefonistas, operadores de telefone e de \"telemarketing\", atendentes e comissários de serviços de transporte de passageiros, trabalhadores de redes de energia e de telecomunicações, mestres e contramestres, marceneiros, trabalhadores em usinagem de metais, ajustadores mecânicos, montadores de máquinas, operadores de instalações de processamento químico e supervisores de produção e manutenção industrial.\" (NR);\nII - R$ 1.127,23 (mil e cento e vinte e sete reais e vinte e três centavos), para os administradores agropecuários e florestais, trabalhadores de serviços de higiene e saúde, chefes de serviços de transportes e de comunicações, supervisores de compras e de vendas, agentes técnicos em vendas e representantes comerciais, operadores de estação de rádio e de estação de televisão, de equipamentos de sonorização e de projeção cinematográfica.\" (NR).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor no primeiro dia do mês de janeiro de 2018.\nPalácio dos Bandeirantes, aos 18 de janeiro de 2018.\nGeraldo Alckmin\nJosé Luiz Ribeiro\nSecretário do Emprego e Relações do Trabalho\nHelcio Tokeshi\nSecretário da Fazenda\nMarcos Antonio Monteiro\nSecretário de Planejamento e Gestão\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16666",
+   "short": "Lei 16666/2018",
+   "title": "Lei nº 16.666, de 18/01/2018",
+   "url": "https://www.al.sp.gov.br/norma/185025",
+   "first_law": "lei-2018-16666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16666-18.01.2018.html",
+     "sha256": "af61866dd7ef6da460c1b4984282611670bd1ffef4aefd86648735b64912a66d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.666, DE 18 DE JANEIRO DE 2018\nProrroga, para o exercício financeiro de 2018, os efeitos da Lei nº 16.090, de 08 de janeiro de 2016, que fixa o subsídio dos Deputados Estaduais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam prorrogados, para o exercício financeiro de 2018, os efeitos da Lei nº 16.090, de 08 de janeiro de 2016, que fixa o subsídio dos Deputados Estaduais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2018.\nPalácio dos Bandeirantes, aos 18 de janeiro de 2018.\nGeraldo Alckmin\nMarcos Antonio Monteiro\nSecretário de Planejamento e Gestão\nHelcio Tokeshi\nSecretário da Fazenda\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-16667",
+   "short": "Lei 16667/2018",
+   "title": "Lei nº 16.667, de 18/01/2018 (Dispõe sobre o subsídio do Governador, do Vice-Governador e dos Secretários de Estado para o exercício financeiro de 2018)",
+   "url": "https://www.al.sp.gov.br/norma/185026",
+   "first_law": "lei-2018-16667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-01-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2018/lei-16667-18.01.2018.html",
+     "sha256": "eda3abec9d24694816295eccce46c73c2f78579657281b5b6e51582bca2b818e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 16.667, DE 18 DE JANEIRO DE 2018\nDispõe sobre o subsídio do Governador, do Vice-Governador e dos Secretários de Estado para o exercício financeiro de 2018\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Por força do artigo 20, inciso V, da Constituição do Estado, os subsídios do Governador e Vice-Governador do Estado e dos Secretários de Estado ficam fixados, para o exercício de 2018, na seguinte conformidade:\nI - Governador do Estado: R$ 22.388,14 (vinte e dois mil, trezentos e oitenta e oito reais e catorze centavos);\nII - Vice-Governador do Estado: R$ 21.268,84 (vinte e um mil, duzentos e sessenta e oito reais e oitenta e quatro centavos);\nIII - Secretários de Estado: R$ 20.149,32 (vinte mil, cento e quarenta e nove reais e vinte e trinta e dois centavos).\nParágrafo único - O subsídio de que trata o inciso III deste artigo absorve os valores correspondentes ao vencimento mensal e às vantagens pecuniárias atribuídas aos Secretários de Estado, nos termos do parágrafo único do artigo 2º e artigo 3º da Lei complementar nº 802, de 7 de dezembro de 1995, e do § 6º do artigo 1º da Lei complementar nº 957, de 13 de setembro de 2004.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2018.\nPalácio dos Bandeirantes, aos 18 de janeiro de 2018.\nGeraldo Alckmin\nHelcio Tokeshi\nSecretário da Fazenda\nMarcos Antonio Monteiro\nSecretário de Planejamento e Gestão\nSamuel Moreira da Silva Junior\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnica da Casa Civil, em 18 de janeiro de 2018.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}
