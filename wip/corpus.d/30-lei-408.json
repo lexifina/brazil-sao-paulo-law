@@ -1,0 +1,2192 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2025-18208": {
+   "label": "Lei nº 18.208, de 08/09/2025",
+   "title": "Declara de utilidade pública a Casa de Amparo Amor e Vida à Pessoas com Câncer - CAVIPEC, com sede em Campinas.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211427",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18209": {
+   "label": "Lei nº 18.209, de 08/09/2025",
+   "title": "Declara de utilidade pública a Associação Educacional Aicó, com sede na Capital.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18210": {
+   "label": "Lei nº 18.210, de 08/09/2025",
+   "title": "Declara de utilidade pública o Instituto Pablo Henrique, com sede em Franca.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18211": {
+   "label": "Lei nº 18.211, de 08/09/2025",
+   "title": "Declara de utilidade pública o Instituto de Gestão, Administração e Pesquisa em Saúde - IGAPS, com sede em Santo André.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18212": {
+   "label": "Lei nº 18.212, de 08/09/2025",
+   "title": "Declara de utilidade pública a Associação Protetora dos Animais SalvaCão Osvaldo Cruz, com sede naquele Município.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18213": {
+   "label": "Lei nº 18.213, de 08/09/2025",
+   "title": "Declara de utilidade pública a Associação de Valorização Humana - AVAHU, com sede em Dracena.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18214": {
+   "label": "Lei nº 18.214, de 08/09/2025",
+   "title": "Declara de utilidade pública a Comunidade Terapêutica \"Olaria de Deus\" - COTEOD, com sede em Piquete.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18215": {
+   "label": "Lei nº 18.215, de 08/09/2025",
+   "title": "Declara de utilidade pública a Creche Joanna de Angelis, com sede em Rosana.",
+   "kind": "law",
+   "enacted": "2025-09-08",
+   "published": "2025-09-10",
+   "url": "https://www.al.sp.gov.br/norma/211418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18216": {
+   "label": "Lei nº 18.216, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Americana.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18217": {
+   "label": "Lei nº 18.217, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Andradina.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18218": {
+   "label": "Lei nº 18.218, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Anhumas.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18219": {
+   "label": "Lei nº 18.219, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Arapeí.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18220": {
+   "label": "Lei nº 18.220, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Arealva.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18221": {
+   "label": "Lei nº 18.221, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Arujá.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211530",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18222": {
+   "label": "Lei nº 18.222, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Barão de Antonina.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18223": {
+   "label": "Lei nº 18.223, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Bariri.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18224": {
+   "label": "Lei nº 18.224, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Bastos.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18225": {
+   "label": "Lei nº 18.225, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Bauru.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18226": {
+   "label": "Lei nº 18.226, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Bom Jesus dos Perdões.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18227": {
+   "label": "Lei nº 18.227, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Borborema.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18228": {
+   "label": "Lei nº 18.228, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Caieiras.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18229": {
+   "label": "Lei nº 18.229, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Cajati.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18230": {
+   "label": "Lei nº 18.230, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Campinas.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18231": {
+   "label": "Lei nº 18.231, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Capão Bonito.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18232": {
+   "label": "Lei nº 18.232, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Casa Branca.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18233": {
+   "label": "Lei nº 18.233, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Cássia dos Coqueiros.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18234": {
+   "label": "Lei nº 18.234, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Castilho.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18235": {
+   "label": "Lei nº 18.235, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Catanduva.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18236": {
+   "label": "Lei nº 18.236, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Colina.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18237": {
+   "label": "Lei nº 18.237, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Colômbia.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18238": {
+   "label": "Lei nº 18.238, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Conchal.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18239": {
+   "label": "Lei nº 18.239, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Corumbataí.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18240": {
+   "label": "Lei nº 18.240, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Cravinhos.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18241": {
+   "label": "Lei nº 18.241, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Dumont.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18242": {
+   "label": "Lei nº 18.242, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Florínea.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18243": {
+   "label": "Lei nº 18.243, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Gália.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211473",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18244": {
+   "label": "Lei nº 18.244, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Guapiara.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18245": {
+   "label": "Lei nº 18.245, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Guaraci.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211475",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18246": {
+   "label": "Lei nº 18.246, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Ipaussu. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18247": {
+   "label": "Lei nº 18.247, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Itaí.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211477",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18248": {
+   "label": "Lei nº 18.248, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Itatinga.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211478",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18249": {
+   "label": "Lei nº 18.249, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Jaguariúna. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211479",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18250": {
+   "label": "Lei nº 18.250, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Lagoinha. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18251": {
+   "label": "Lei nº 18.251, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Lorena. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18252": {
+   "label": "Lei nº 18.252, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Louveira. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18253": {
+   "label": "Lei nº 18.253, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Lucélia.",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211483",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18254": {
+   "label": "Lei nº 18.254, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Maracaí. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211484",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18255": {
+   "label": "Lei nº 18.255, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Mesópolis. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18256": {
+   "label": "Lei nº 18.256, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Mogi Guaçu. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211486",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-18257": {
+   "label": "Lei nº 18.257, de 19/09/2025",
+   "title": "Classifica como de Interesse Turístico o Município de Monte Aprazível. ",
+   "kind": "law",
+   "enacted": "2025-09-19",
+   "published": "2025-09-22",
+   "url": "https://www.al.sp.gov.br/norma/211487",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-18208",
+   "short": "Lei 18208/2025",
+   "title": "Lei nº 18.208, de 08/09/2025 (Declara de utilidade pública a Casa de Amparo Amor e Vida à Pessoas com Câncer - CAVIPEC, com sede em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/211427",
+   "first_law": "lei-2025-18208",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18208-08.09.2025.html",
+     "sha256": "31f0e018a788feb14599dd4349a4814987d1611e0ce77b9b945a043f40c1d340",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.208, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 645/2024, do Deputado Rafa Zimbaldi - CIDADANIA)\nDeclara de utilidade pública a Casa de Amparo Amor e Vida à Pessoas com Câncer - CAVIPEC, com sede em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Casa de Amparo Amor e Vida à Pessoas com Câncer - CAVIPEC, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18209",
+   "short": "Lei 18209/2025",
+   "title": "Lei nº 18.209, de 08/09/2025 (Declara de utilidade pública a Associação Educacional Aicó, com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/211428",
+   "first_law": "lei-2025-18209",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18209-08.09.2025.html",
+     "sha256": "595981885a2f8276c1bb7499d5dee280f1d79e8a60c55767981f6d84eb3e190a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.209, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 750/2024, da Deputada Marina Helou - REDE)\nDeclara de utilidade pública a Associação Educacional Aicó, com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Associação Educacional Aicó, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18210",
+   "short": "Lei 18210/2025",
+   "title": "Lei nº 18.210, de 08/09/2025 (Declara de utilidade pública o Instituto Pablo Henrique, com sede em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/211426",
+   "first_law": "lei-2025-18210",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18210-08.09.2025.html",
+     "sha256": "a24e9df09c61d0c93dad0721a8f317f7c1b963da21e961eb1541a9302107d5c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.210, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 859/2024, da Deputada Delegada Graciela - PL))\nDeclara de utilidade pública o Instituto Pablo Henrique, com sede em Franca.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarado de utilidade pública o Instituto Pablo Henrique, com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18211",
+   "short": "Lei 18211/2025",
+   "title": "Lei nº 18.211, de 08/09/2025 (Declara de utilidade pública o Instituto de Gestão, Administração e Pesquisa em Saúde - IGAPS, com sede em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/211425",
+   "first_law": "lei-2025-18211",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18211-08.09.2025.html",
+     "sha256": "a36692ca8c5693127ec101afb8bedc792808f5baa3906dbe32f04a297cfc7887",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.211, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 869/2024, da Deputada Maria Lúcia Amary - PSDB)\nDeclara de utilidade pública o Instituto de Gestão, Administração e Pesquisa em Saúde - IGAPS, com sede em Santo André.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica declarado de utilidade pública o Instituto de Gestão, Administração e Pesquisa em Saúde - IGAPS, com sede em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18212",
+   "short": "Lei 18212/2025",
+   "title": "Lei nº 18.212, de 08/09/2025 (Declara de utilidade pública a Associação Protetora dos Animais SalvaCão Osvaldo Cruz, com sede naquele Município.)",
+   "url": "https://www.al.sp.gov.br/norma/211424",
+   "first_law": "lei-2025-18212",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18212-08.09.2025.html",
+     "sha256": "5e6b374eb660cc99720542389b65b3e2bdc73dcdf4087fb8baa964035e3ed751",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.212, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 94/2025, do Deputado Rafael Saraiva - UNIÃO)\nDeclara de utilidade pública a Associação Protetora dos Animais SalvaCão Osvaldo Cruz, com sede naquele Município.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Associação Protetora dos Animais SalvaCão Osvaldo Cruz, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18213",
+   "short": "Lei 18213/2025",
+   "title": "Lei nº 18.213, de 08/09/2025 (Declara de utilidade pública a Associação de Valorização Humana - AVAHU, com sede em Dracena.)",
+   "url": "https://www.al.sp.gov.br/norma/211422",
+   "first_law": "lei-2025-18213",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18213-08.09.2025.html",
+     "sha256": "6a0a30bd326195f0d1ed7f407452c761514de687a3cf5339f5149dac41389305",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.213, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 131/2025, do Deputado Itamar Borges - MDB)\nDeclara de utilidade pública a Associação de Valorização Humana - AVAHU, com sede em Dracena.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Associação de Valorização Humana - AVAHU, com sede em Dracena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18214",
+   "short": "Lei 18214/2025",
+   "title": "Lei nº 18.214, de 08/09/2025 (Declara de utilidade pública a Comunidade Terapêutica \"Olaria de Deus\" - COTEOD, com sede em Piquete.)",
+   "url": "https://www.al.sp.gov.br/norma/211420",
+   "first_law": "lei-2025-18214",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18214-08.09.2025.html",
+     "sha256": "884e3a0934e331194553749f32cea08bc5fddb098bf3a886359b4fa7dbdd0a0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.214, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 370/2025, da Deputada Letícia Aguiar - PP)\nDeclara de utilidade pública a Comunidade Terapêutica \"Olaria de Deus\" - COTEOD, com sede em Piquete.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Comunidade Terapêutica \"Olaria de Deus\" - COTEOD, com sede em Piquete.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18215",
+   "short": "Lei 18215/2025",
+   "title": "Lei nº 18.215, de 08/09/2025 (Declara de utilidade pública a Creche Joanna de Angelis, com sede em Rosana.)",
+   "url": "https://www.al.sp.gov.br/norma/211418",
+   "first_law": "lei-2025-18215",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18215-08.09.2025.html",
+     "sha256": "aab3cc006583028eb7bbc9c82a72df86f010e7290c6ac18a15cbc49153563dff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.215, DE 08 DE SETEMBRO DE 2025\n(Projeto de lei n.° 464/2025, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a Creche Joanna de Angelis, com sede em Rosana.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Creche Joanna de Angelis, com sede em Rosana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nFabio Prieto de Souza\nSecretário da Justiça e Cidadania\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nFraide Barrêto Sales\nSecretário Executivo respondendo pelo expediente da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18216",
+   "short": "Lei 18216/2025",
+   "title": "Lei nº 18.216, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/211522",
+   "first_law": "lei-2025-18216",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18216-19.09.2025.html",
+     "sha256": "00bfc6996a9a0cab1fe96335f0f7ac86ffa0772dcf549d0d7e37344fc6731a14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.216, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 759, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Americana.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18217",
+   "short": "Lei 18217/2025",
+   "title": "Lei nº 18.217, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/211524",
+   "first_law": "lei-2025-18217",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18217-19.09.2025.html",
+     "sha256": "23ecbf849126c90a309e1e1d75d0ba2895394ed83efbf44ba37b18b4c05a7414",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.217, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 760, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Andradina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Andradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18218",
+   "short": "Lei 18218/2025",
+   "title": "Lei nº 18.218, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Anhumas.)",
+   "url": "https://www.al.sp.gov.br/norma/211525",
+   "first_law": "lei-2025-18218",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18218-19.09.2025.html",
+     "sha256": "21bbe8022170dd1372c9b0df4902e59dfd3146c7a95481af997ba314b147f893",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.218, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 761, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Anhumas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Anhumas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18219",
+   "short": "Lei 18219/2025",
+   "title": "Lei nº 18.219, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Arapeí.)",
+   "url": "https://www.al.sp.gov.br/norma/211527",
+   "first_law": "lei-2025-18219",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18219-19.09.2025.html",
+     "sha256": "5512301b401702c3a9b87f307acb146015ab6c3a09726588668e61adac39b61f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.219, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 762, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS))\nClassifica como de Interesse Turístico o Município de Arapeí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Arapeí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18220",
+   "short": "Lei 18220/2025",
+   "title": "Lei nº 18.220, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Arealva.)",
+   "url": "https://www.al.sp.gov.br/norma/211529",
+   "first_law": "lei-2025-18220",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18220-19.09.2025.html",
+     "sha256": "01820d6d94ff947ff5f8b28cdb11704e2e0f89f50405f54e5c3664eb20139577",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.220, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 763, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Arealva.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Arealva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18221",
+   "short": "Lei 18221/2025",
+   "title": "Lei nº 18.221, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Arujá.)",
+   "url": "https://www.al.sp.gov.br/norma/211530",
+   "first_law": "lei-2025-18221",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18221-19.09.2025.html",
+     "sha256": "400933529ac64b48e675a0586308041272df026c989d66d17374a982f265c988",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.221, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 764, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Arujá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Arujá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18222",
+   "short": "Lei 18222/2025",
+   "title": "Lei nº 18.222, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Barão de Antonina.)",
+   "url": "https://www.al.sp.gov.br/norma/211532",
+   "first_law": "lei-2025-18222",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18222-19.09.2025.html",
+     "sha256": "63f14156174a0ecdfa4517a2495ec0ed709e314e03bab34d2d22cf05f0f7b617",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.222, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 765, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Barão de Antonina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Barão de Antonina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18223",
+   "short": "Lei 18223/2025",
+   "title": "Lei nº 18.223, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Bariri.)",
+   "url": "https://www.al.sp.gov.br/norma/211533",
+   "first_law": "lei-2025-18223",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18223-19.09.2025.html",
+     "sha256": "0d25f70ba9df724ad4a06494e78097e68c5048177ef64b4a9b643288466e4ca3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.223, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 766, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Bariri.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Bariri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18224",
+   "short": "Lei 18224/2025",
+   "title": "Lei nº 18.224, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Bastos.)",
+   "url": "https://www.al.sp.gov.br/norma/211535",
+   "first_law": "lei-2025-18224",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18224-19.09.2025.html",
+     "sha256": "b8f1ac0e8c458fff973c415161e95458d1d84da877875c360a4eab537462a64f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.224, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 767, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Bastos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Bastos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18225",
+   "short": "Lei 18225/2025",
+   "title": "Lei nº 18.225, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/211537",
+   "first_law": "lei-2025-18225",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18225-19.09.2025.html",
+     "sha256": "8eaeb569f750dad83a12f934228fb1b8059ec6090c3443679cb6ca37c2aa33ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.225, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 768, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18226",
+   "short": "Lei 18226/2025",
+   "title": "Lei nº 18.226, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Bom Jesus dos Perdões.)",
+   "url": "https://www.al.sp.gov.br/norma/211539",
+   "first_law": "lei-2025-18226",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18226-19.09.2025.html",
+     "sha256": "cee707a7eca4fb89b3c9f879331e3f4cc650c973cc7e88bbff3bdba3b70c3dbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.226, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 769, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Bom Jesus dos Perdões.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Bom Jesus dos Perdões.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18227",
+   "short": "Lei 18227/2025",
+   "title": "Lei nº 18.227, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Borborema.)",
+   "url": "https://www.al.sp.gov.br/norma/211458",
+   "first_law": "lei-2025-18227",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18227-19.09.2025.html",
+     "sha256": "a3570edb6acaf5c47d4ef003a4bbfd57b8333e9ca723afa53e2f9c007c8c2690",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.227, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 770, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Borborema.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Borborema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18228",
+   "short": "Lei 18228/2025",
+   "title": "Lei nº 18.228, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Caieiras.)",
+   "url": "https://www.al.sp.gov.br/norma/211541",
+   "first_law": "lei-2025-18228",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18228-19.09.2025.html",
+     "sha256": "9ecadc3eb777773d990cdcd4e9fdcacacb3a0ca52f7eb3c4221925e59d1af56d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.228, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 771, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Caieiras.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Caieiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18229",
+   "short": "Lei 18229/2025",
+   "title": "Lei nº 18.229, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Cajati.)",
+   "url": "https://www.al.sp.gov.br/norma/211459",
+   "first_law": "lei-2025-18229",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18229-19.09.2025.html",
+     "sha256": "cd43c1e1e5d520d7d79720d82ce746e5d6207e6263fe9f7ea7d8733b486f2f90",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.229, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 772, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Cajati.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Cajati.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18230",
+   "short": "Lei 18230/2025",
+   "title": "Lei nº 18.230, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/211460",
+   "first_law": "lei-2025-18230",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18230-19.09.2025.html",
+     "sha256": "17744e894d676dc428a2af2f2fc85fe34bd4a77737d8a299031d6de52160921e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.230, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 773, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18231",
+   "short": "Lei 18231/2025",
+   "title": "Lei nº 18.231, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Capão Bonito.)",
+   "url": "https://www.al.sp.gov.br/norma/211461",
+   "first_law": "lei-2025-18231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18231-19.09.2025.html",
+     "sha256": "3b73a2f1ac8a3ec02d705e0ed294e10d4ef6a23f4bb271aad8616af6ba0483cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.231, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 774, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Capão Bonito.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Capão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18232",
+   "short": "Lei 18232/2025",
+   "title": "Lei nº 18.232, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Casa Branca.)",
+   "url": "https://www.al.sp.gov.br/norma/211462",
+   "first_law": "lei-2025-18232",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18232-19.09.2025.html",
+     "sha256": "98db56a85d96053966def658d06923d0a24048ff17a1fbd0fb0c5abeec42e2cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.232, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 775, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Casa Branca.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Casa Branca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18233",
+   "short": "Lei 18233/2025",
+   "title": "Lei nº 18.233, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Cássia dos Coqueiros.)",
+   "url": "https://www.al.sp.gov.br/norma/211463",
+   "first_law": "lei-2025-18233",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18233-19.09.2025.html",
+     "sha256": "b4365baf6fa7323555b31f2e0dde0e991c0274431c171d42e0559c89b8a045cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.233, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 776, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Cássia dos Coqueiros.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Cássia dos Coqueiros.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18234",
+   "short": "Lei 18234/2025",
+   "title": "Lei nº 18.234, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Castilho.)",
+   "url": "https://www.al.sp.gov.br/norma/211464",
+   "first_law": "lei-2025-18234",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18234-19.09.2025.html",
+     "sha256": "f56016b54d84018a07ea1c902e36ac44f4f310ee4c081bec4a915bf4022d56e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.234, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 777, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Castilho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Castilho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18235",
+   "short": "Lei 18235/2025",
+   "title": "Lei nº 18.235, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Catanduva.)",
+   "url": "https://www.al.sp.gov.br/norma/211465",
+   "first_law": "lei-2025-18235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18235-19.09.2025.html",
+     "sha256": "a35972c7972dc71faf0f2b38a2b263080bb5fbe32f311b3ec1284927e2f7e5be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.235, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 778, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Catanduva.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18236",
+   "short": "Lei 18236/2025",
+   "title": "Lei nº 18.236, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Colina.)",
+   "url": "https://www.al.sp.gov.br/norma/211466",
+   "first_law": "lei-2025-18236",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18236-19.09.2025.html",
+     "sha256": "96dc3f289d63f5a1eb117cae30fc793e3f15c1f0c1689e6221e7dd4ba193715a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.236, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 779, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Colina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Colina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18237",
+   "short": "Lei 18237/2025",
+   "title": "Lei nº 18.237, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Colômbia.)",
+   "url": "https://www.al.sp.gov.br/norma/211467",
+   "first_law": "lei-2025-18237",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18237-19.09.2025.html",
+     "sha256": "b4c036a0d63004810cc6fa2c1774f298ecd4c503c8c8162ec3707ca171cf19f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.237, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 780, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Colômbia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Colômbia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18238",
+   "short": "Lei 18238/2025",
+   "title": "Lei nº 18.238, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Conchal.)",
+   "url": "https://www.al.sp.gov.br/norma/211468",
+   "first_law": "lei-2025-18238",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18238-19.09.2025.html",
+     "sha256": "95b5a530c306d14df7b547193066ac0101d9075c97c1ad4f960eafefde0d52ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.238, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 781, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Conchal.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Conchal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18239",
+   "short": "Lei 18239/2025",
+   "title": "Lei nº 18.239, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Corumbataí.)",
+   "url": "https://www.al.sp.gov.br/norma/211469",
+   "first_law": "lei-2025-18239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18239-19.09.2025.html",
+     "sha256": "a5f042a85fbcd11f4cbf9e1e4f206ad24972f3900b332b644ec83791191f950c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.239, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 782, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Corumbataí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Corumbataí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18240",
+   "short": "Lei 18240/2025",
+   "title": "Lei nº 18.240, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Cravinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/211470",
+   "first_law": "lei-2025-18240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18240-19.09.2025.html",
+     "sha256": "f47d1544d76eceb57ee11f0995ad69584e51bbd48b46be97341c8da6af89cda9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.240, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 783, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Cravinhos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Cravinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18241",
+   "short": "Lei 18241/2025",
+   "title": "Lei nº 18.241, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Dumont.)",
+   "url": "https://www.al.sp.gov.br/norma/211471",
+   "first_law": "lei-2025-18241",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18241-19.09.2025.html",
+     "sha256": "d454c72231a6d792ec5f877d11bd4527bf2d82a23269528c7170a872af3dd285",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.241, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 784, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Dumont.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Dumont.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18242",
+   "short": "Lei 18242/2025",
+   "title": "Lei nº 18.242, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Florínea.)",
+   "url": "https://www.al.sp.gov.br/norma/211472",
+   "first_law": "lei-2025-18242",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18242-19.09.2025.html",
+     "sha256": "4651e48f794d097be6b2171e16c6ebdafa8f799fed3eee4b8a1582401684584a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.242, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 785, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Florínea.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Florínea.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18243",
+   "short": "Lei 18243/2025",
+   "title": "Lei nº 18.243, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Gália.)",
+   "url": "https://www.al.sp.gov.br/norma/211473",
+   "first_law": "lei-2025-18243",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18243-19.09.2025.html",
+     "sha256": "5cb21083b94eb2a7f56330aeb52ba4347b96aa3f320eaa4c08c70c35cd45fa8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.243, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 786, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Gália.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Gália.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18244",
+   "short": "Lei 18244/2025",
+   "title": "Lei nº 18.244, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Guapiara.)",
+   "url": "https://www.al.sp.gov.br/norma/211474",
+   "first_law": "lei-2025-18244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18244-19.09.2025.html",
+     "sha256": "1b5a70291c97e7decd06d78e5250685ae57d402251f6e38dbf8eeeb7229dca54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.244, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 787, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Guapiara.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Guapiara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18245",
+   "short": "Lei 18245/2025",
+   "title": "Lei nº 18.245, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Guaraci.)",
+   "url": "https://www.al.sp.gov.br/norma/211475",
+   "first_law": "lei-2025-18245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18245-19.09.2025.html",
+     "sha256": "aed29eb7134ebb10ab8cc338899dd9af22c8b1510578607938a7038b5c5d34fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.245, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 788, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Guaraci.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Guaraci.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18246",
+   "short": "Lei 18246/2025",
+   "title": "Lei nº 18.246, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Ipaussu. )",
+   "url": "https://www.al.sp.gov.br/norma/211476",
+   "first_law": "lei-2025-18246",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18246-19.09.2025.html",
+     "sha256": "d0395085d53875d1686e26a693c240a02b2181e140570451d78ca60039f76933",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.246, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 789, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Ipaussu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Ipaussu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18247",
+   "short": "Lei 18247/2025",
+   "title": "Lei nº 18.247, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Itaí.)",
+   "url": "https://www.al.sp.gov.br/norma/211477",
+   "first_law": "lei-2025-18247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18247-19.09.2025.html",
+     "sha256": "4b3f25fcd1dc9baa97e5115cda7545126443b15fd0ee790a0ecac7f47a33cc28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.247, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 790, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Itaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Itaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18248",
+   "short": "Lei 18248/2025",
+   "title": "Lei nº 18.248, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Itatinga.)",
+   "url": "https://www.al.sp.gov.br/norma/211478",
+   "first_law": "lei-2025-18248",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18248-19.09.2025.html",
+     "sha256": "d48c85f087ac7894f2af148a614e61c5510896c413796030368d2143ae2c4b74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.248, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 791, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Itatinga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Itatinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18249",
+   "short": "Lei 18249/2025",
+   "title": "Lei nº 18.249, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Jaguariúna. )",
+   "url": "https://www.al.sp.gov.br/norma/211479",
+   "first_law": "lei-2025-18249",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18249-19.09.2025.html",
+     "sha256": "99470bf4a54faa88df16ab0795bfcb3ab4db6b564579fb0077e3a6cab413451e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.249, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 792, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Jaguariúna.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Jaguariúna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18250",
+   "short": "Lei 18250/2025",
+   "title": "Lei nº 18.250, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Lagoinha. )",
+   "url": "https://www.al.sp.gov.br/norma/211480",
+   "first_law": "lei-2025-18250",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18250-19.09.2025.html",
+     "sha256": "a044ee3ebdce135f9c0d1c1603ab193c95e68844fcac064a1d0318400e1c23a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.250, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 793, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Lagoinha.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Lagoinha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18251",
+   "short": "Lei 18251/2025",
+   "title": "Lei nº 18.251, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Lorena. )",
+   "url": "https://www.al.sp.gov.br/norma/211481",
+   "first_law": "lei-2025-18251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18251-19.09.2025.html",
+     "sha256": "0cc408c03fd8e9012ee2511620bfffc5c165743d23b8ce0988aeec19fb8df51c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.251, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 794, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Lorena.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Lorena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18252",
+   "short": "Lei 18252/2025",
+   "title": "Lei nº 18.252, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Louveira. )",
+   "url": "https://www.al.sp.gov.br/norma/211482",
+   "first_law": "lei-2025-18252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18252-19.09.2025.html",
+     "sha256": "9e0d1ab024f2b0c5c02128cb4eb2526b6fb1791cb8e3d1fad47393b0e549362e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.252, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 795, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Louveira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Louveira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18253",
+   "short": "Lei 18253/2025",
+   "title": "Lei nº 18.253, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Lucélia.)",
+   "url": "https://www.al.sp.gov.br/norma/211483",
+   "first_law": "lei-2025-18253",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18253-19.09.2025.html",
+     "sha256": "c1a556cfd673845d018a7647d8215b072b0efd37fb59066f9612b52320c8a003",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.253, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 796, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Lucélia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Lucélia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18254",
+   "short": "Lei 18254/2025",
+   "title": "Lei nº 18.254, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Maracaí. )",
+   "url": "https://www.al.sp.gov.br/norma/211484",
+   "first_law": "lei-2025-18254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18254-19.09.2025.html",
+     "sha256": "4b667601d08e0dc5fc1a00aae039ae4af6439ad93e7e4fb50bc6ffc5b0796b9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.254, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 797, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Maracaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Maracaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18255",
+   "short": "Lei 18255/2025",
+   "title": "Lei nº 18.255, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Mesópolis. )",
+   "url": "https://www.al.sp.gov.br/norma/211485",
+   "first_law": "lei-2025-18255",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18255-19.09.2025.html",
+     "sha256": "9624f33104ea9cf7e413a6909435aa748b1652d48ab43784e1829ea46b41bf5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.255, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 798, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Mesópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Mesópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18256",
+   "short": "Lei 18256/2025",
+   "title": "Lei nº 18.256, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Mogi Guaçu. )",
+   "url": "https://www.al.sp.gov.br/norma/211486",
+   "first_law": "lei-2025-18256",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18256-19.09.2025.html",
+     "sha256": "f1a3ce2a01a661b261ccc491a7eca1e18f0a8eeba1cf37af1abb13058beaa697",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.256, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 799, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Mogi Guaçu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Mogi Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-18257",
+   "short": "Lei 18257/2025",
+   "title": "Lei nº 18.257, de 19/09/2025 (Classifica como de Interesse Turístico o Município de Monte Aprazível. )",
+   "url": "https://www.al.sp.gov.br/norma/211487",
+   "first_law": "lei-2025-18257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18257-19.09.2025.html",
+     "sha256": "a36f92cc2a252ca38014827136ca7ced2f4d154722f3afebcce058d21451f589",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 18.257, DE 19 DE SETEMBRO DE 2025\n(Projeto de lei n.° 800, de 2025, dos Deputados Agente Federal Danilo Balas - PL, Alex Madureira - PL, Altair Moraes - REPUBLICANOS, Ana Carolina Serra - CIDADANIA, Ana Perugini - PT, Analice Fernandes - PSDB, André Bueno - PL, Andréa Werner - PSB, Atila Jacomussi - UNIÃO, Barros Munhoz - PSDB, Beth Sahão - PT, Bruno Zambelli - PL, Caio França - PSB, Capitão Telhada - PP, Carla Morando - PSDB, Carlão Pignatari - PSDB, Carlos Cezar - PL, Carlos Giannazi - PSOL, Clarice Ganem - PODE, Conte Lopes - PL, Dani Alonso - PL, Daniel Soares - UNIÃO, Danilo Campetti - REPUBLICANOS, Delegada Graciela - PL, Delegado Olim - PP, Dirceu Dalben - CIDADANIA, Donato - PT, Dr. Eduardo Nóbrega - PODE, Dr. Elton - UNIÃO, Dr. Jorge do Carmo - PT, Dra. Damaris Moura - PSDB, Ediane Maria - PSOL, Edna Macedo - REPUBLICANOS, Edson Giriboni - UNIÃO, Eduardo Suplicy - PT, Emídio de Souza - PT, Enio Tatto - PT, Fabiana Bolsonaro - PL, Fábio Faria de Sá - PODE, Felipe Franco - UNIÃO, Gil Diniz - PL, Gilmaci Santos - REPUBLICANOS, Guilherme Cortez - PSOL, Guto Zacarias - UNIÃO, Itamar Borges - MDB, Jorge Caruso - MDB, Jorge Wilson Xerife do Consumidor - REPUBLICANOS - Leci Brandão - PCdoB, Léo Oliveira - MDB, Letícia Aguiar - PL, Lucas Bove - PL, Luiz Claudio Marcolino - PT, Luiz Fernando T. Ferreira - PT, Major Mecca - PL, Marcelo Aguiar - PODE, Márcia Lia - PT, Marcio Nakashima - PDT, Marcos Damasio - PL, Maria Lúcia Amary - PSDB, Marina Helou - REDE, Marta Costa - PSD, Maurici - PT, Mauro Bragato - PSDB, Milton Leite Filho - UNIÃO, Monica Seixas do Movimento Pretas - PSOL, Oseias de Madureira - PSD, Paula da Bancada Feminista - PSOL, Paulo Correa Jr - PSD, Paulo Fiorilo - PT, Paulo Mansur - PL, Profª Camila Godoi - PSB, Professora Bebel - PT, Rafa Zimbaldi - CIDADANIA, Rafael Saraiva - UNIÃO, Rafael Silva - PSD, Reis - PT, Ricardo França - PODE, Ricardo Madalena - PL, Rodrigo Moraes - PL, Rogério Nogueira - PSDB, Rogério Santos - MDB, Rômulo Fernandes - PT, Sebastião Santos - REPUBLICANOS, Solange Freitas - UNIÃO, Tenente Coimbra - PL, Teonílio Barba - PT, Thainara Faria - PT, Thiago Auricchio - PL, Tomé Abduch - REPUBLICANOS, Valdomiro Lopes - PSB e Vitão do Cachorrão - REPUBLICANOS)\nClassifica como de Interesse Turístico o Município de Monte Aprazível.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica classificado como de Interesse Turístico o Município de Monte Aprazível.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, na data da assinatura digital.\nTarcísio de Freitas\nRoberto Alves de Lucena\nSecretário de Turismo e Viagens\nGilberto Kassab\nSecretário de Governo e Relações Institucionais\nArthur Luis Pinho de Lima\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -269,16 +269,20 @@ def main():
     ap.add_argument('--today', required=True)
     a = ap.parse_args()
     idx = json.loads((CACHE / 'index.json').read_text(encoding='utf-8'))
-    listing, page = [], 0
-    while True:  # the full list of Leis Complementares, as retrieved: fixes the parts before every act is fetched
-        b = raw(f'https://baleg-api-prd.al.sp.gov.br/normas?idsTipo=2&idsSituacao=1&page={page}&size=100')
-        if b is None:
-            break
-        d = json.loads(b)
-        listing += d['content']
-        if d.get('last', True) or not d['content']:
-            break
-        page += 1
+
+    def listing_of(tipo):
+        out, page = [], 0
+        while True:  # the full list of a type, as retrieved: fixes the parts before every act is fetched
+            b = raw(f'https://baleg-api-prd.al.sp.gov.br/normas?idsTipo={tipo}&idsSituacao=1&page={page}&size=100')
+            if b is None:
+                break
+            d = json.loads(b)
+            out += d['content']
+            if d.get('last', True) or not d['content']:
+                break
+            page += 1
+        return out
+    listing = listing_of(2)
     key = lambda r: (iso(r['data']), int(re.sub(r'\D', '', r['nuNorma'] or '0') or 0), r['idNorma'])
     if a.only in ('', 'constituicao'):
         r = idx['155101']
@@ -299,6 +303,23 @@ def main():
                 if act:
                     acts.append(act); laws.update(l); n += len(act['versions'])
             print(part(f'20-lc-{i // a.part_size + 1:02d}', acts, laws, a.today, n), len(acts), 'acts', n, 'versions')
+    if a.only in ('', 'lei'):
+        # Ordinary Leis "sem revogação expressa" (idsTipo=9), the same rules, parts 30-lei-NNN, oldest first.
+        leis = sorted(listing_of(9), key=key)
+        written = 0
+        for i in range(0, len(leis), a.part_size):
+            chunk = leis[i:i + a.part_size]
+            if any(r['idNorma'] not in idx for r in chunk):
+                continue
+            chunk = [idx[r['idNorma']] for r in chunk]
+            acts, laws, n = [], {}, 0
+            for r in chunk:
+                act, l = act_of(r, a.today)
+                if act:
+                    acts.append(act); laws.update(l); n += len(act['versions'])
+            part(f'30-lei-{i // a.part_size + 1:03d}', acts, laws, a.today, n)
+            written += 1
+        print(written, 'Lei parts complete of', -(-len(leis) // a.part_size))
 
 
 if __name__ == '__main__':

@@ -10,5 +10,11 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
   write corpus.d/20-lc-NN.PUBLISH. Autopush (autopush_dell.py) publishes it.
 - Rule: unaltered act = texto original as enacted (dated by DOE publication); altered act = text in force only, credited to
   ALESP, dated by the latest date its notes / ADI record cite. lc-2015-1272 has a 2027-01-01 date (goes to `futuro`).
-- Next: ordinary Leis (idsTipo=9, ~35k; most minor), Emendas Constitucionais, and real history from the struck-through
-  wordings (each annotated with its amending act and date).
+- 2026-10-30 12:35: all 24 LC parts + Constituição PUBLISHed (1,173 normas listed, 1,172 LCs built; check.py 1,173
+  versions clean); main 70c9acf (verified rebuild, older history merged in under the standing yes). Four 1978-1985
+  LibreOffice/ABBYY pages write <BODY> in capitals: parse.py and check_letters.py find <body case-insensitively now
+  (no published act changed). README "Partial" note now says the LCs are complete and ordinary Leis are coming.
+- Ordinary Leis: fetch.py --types 9 running since 12:36 (PID 20244, this session, BelowNormal, 1 s, newest first;
+  log fetch-leis.log). parse.py has no Lei parts yet: add a 30-lei-NN loop like the LC one (same rules) once parts fill.
+- Next: Emendas Constitucionais, and real history from the struck-through wordings (each annotated with its amending
+  act and date).
