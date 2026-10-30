@@ -24,7 +24,7 @@ def update_line(m):
 
 def page_text(raw, current):
     s = raw.decode('utf-8', 'replace')
-    s = s[s.index('<h1'):] if '<h1' in s else s[s.index('<body'):]
+    s = s[s.index('<h1'):] if '<h1' in s else s[s.lower().index('<body'):]  # some LibreOffice pages write <BODY>
     s = re.sub(r'(?is)<script.*?</script>|<!--.*?-->', '', s)
     s = re.sub(r'(?is)<(s|strike|del)\b[^>]*>.*?</\1>', '', s)
     s = re.sub(r'(?is)<h1\b[^>]*>(.*?)</h1>', update_line, s)
