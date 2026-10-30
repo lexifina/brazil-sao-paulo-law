@@ -12,6 +12,8 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 | `constituicao/` | Constituição do Estado de São Paulo (5 October 1989), text in force | 1 |
 | `lc-<year>-<number>/` | the Leis Complementares that ALESP lists as not expressly revoked ("sem revogação expressa"), added part by part | 1 each |
 
+**Partial:** the Leis Complementares are being added part by part, the newest first; the oldest ones (before about 1989) are not all in yet, so the history may still gain earlier commits.
+
 An act ALESP shows no alteration for is given **as enacted**, credited to the act itself. An altered act is given **only as its text in force**, credited to ALESP as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one. Ordinary Leis, decrees and the Emendas Constitucionais as acts are not included yet.
 
 ## Source
