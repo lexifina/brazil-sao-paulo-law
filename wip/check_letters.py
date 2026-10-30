@@ -3,8 +3,9 @@
     python -X utf8 check_letters.py [part.json ...]
 
 For each version: the page text from the first <h1> on, with struck-through text, the portal's alteration notes
-(for a "texto com alterações" page) and its "última atualização" line removed, reduced to letters and digits, must
-equal the version's unit files reduced the same way, each unit found at its place in document order.
+(for a "texto com alterações" page) and its update line (a heading in parentheses such as "(Última atualização: ...)"
+or "(Atualizada até ...)") removed, reduced to letters and digits, must equal the version's unit files reduced the same
+way, each unit found at its place in document order.
 """
 import hashlib, html, json, re, sys
 from pathlib import Path
@@ -16,16 +17,21 @@ def ld(s):
     return ''.join(ch for ch in s if ch.isalnum())
 
 
+def update_line(m):
+    t = html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
+    return '' if t.startswith('(') and 'tualiza' in t.lower() else m.group(0)
+
+
 def page_text(raw, current):
     s = raw.decode('utf-8', 'replace')
     s = s[s.index('<h1'):]
     s = re.sub(r'(?is)<script.*?</script>|<!--.*?-->', '', s)
     s = re.sub(r'(?is)<(s|strike|del)\b[^>]*>.*?</\1>', '', s)
-    s = re.sub(r'(?is)<h1\b[^>]*>\s*(<[^>]+>\s*)*\((?:&Uacute;|Ú)ltima atualiza.*?</h1>', '', s)
+    s = re.sub(r'(?is)<h1\b[^>]*>(.*?)</h1>', update_line, s)
     if current:
         def note(m):
             inner = m.group(1)
-            if re.match(r'(?is)\s*(?:<(?:em|a)\b[^>]*>\s*)+(?:&nbsp;|\s)*-', inner) and not re.sub(
+            if re.match(r'(?is)\s*(?:<(?:em|a|span|br)\b[^>]*>\s*)+(?:&nbsp;|\s)*-', inner) and not re.sub(
                     r'(?is)<em>.*?</em>|<[^>]+>|&nbsp;|[\s.;,]', '', inner):
                 return ''
             return m.group(0)
