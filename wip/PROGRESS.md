@@ -18,3 +18,4 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
   log fetch-leis.log). parse.py has no Lei parts yet: add a 30-lei-NN loop like the LC one (same rules) once parts fill.
 - Next: Emendas Constitucionais, and real history from the struck-through wordings (each annotated with its amending
   act and date).
+- 13:31: Lei parts 30-lei-405..413 (newest 442 Leis) PUBLISHed after a full build (check.py 1,615 clean, audit []). Re-run `parse.py --only lei --today ...` as the fetch fills; each new part needs check_letters + full build/check + audit before its .PUBLISH. Each rebuild now takes ~10 min (1,600+ acts) and grows.

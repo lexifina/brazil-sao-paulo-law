@@ -311,6 +311,9 @@ def main():
             chunk = leis[i:i + a.part_size]
             if any(r['idNorma'] not in idx for r in chunk):
                 continue
+            if (OUT / f'30-lei-{i // a.part_size + 1:03d}.PUBLISH').exists():
+                written += 1  # published parts stay as published (a later --today never rewrites them)
+                continue
             chunk = [idx[r['idNorma']] for r in chunk]
             acts, laws, n = [], {}, 0
             for r in chunk:
