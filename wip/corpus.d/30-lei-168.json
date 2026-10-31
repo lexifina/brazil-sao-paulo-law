@@ -1,0 +1,2262 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1987-05706": {
+   "label": "Lei nº 5.706, de 05/06/1987",
+   "title": "Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Cachoeira Paulista\", com sede em Cachoeira Paulista.",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26148",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05707": {
+   "label": "Lei nº 5.707, de 05/06/1987",
+   "title": "Declara de utilidade pública o \"Lar dos Velhinhos de Praia Grande\", com sede em Praia Grande.",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26149",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05708": {
+   "label": "Lei nº 5.708, de 05/06/1987",
+   "title": "Dá a denominação de \"Prefeito Genaro Vigorito\" ao acesso rodoviário que liga o Município de Rafard à SP-101",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05709": {
+   "label": "Lei nº 5.709, de 05/06/1987",
+   "title": "Dá a denominação de \"Prefeito Benedito Gomes de Souza\" à via de acesso que liga Paiol Grande à Rodovia SP-42, em São Bento do Sapucaí",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05710": {
+   "label": "Lei nº 5.710, de 05/06/1987",
+   "title": "Dá a denominação de \"João Batista Furquim\" à via de ligação que sai da SP-50, em Vila Rosas, no Município de Santo Antonio do Pinhal e vai até a divisa de Minas Gerais ",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26152",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05711": {
+   "label": "Lei nº 5.711, de 05/06/1987",
+   "title": "Dá a denominação de \"Geraldo Maximiano Leite\" ao acesso rodoviário que liga a sede do Município de Valparaíso à Via Rondon",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26153",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05712": {
+   "label": "Lei nº 5.712, de 05/06/1987",
+   "title": "Dá a denominação de \"Prefeito Benedito Santos\" à estrada situada no km 26 da SP-101, que liga essa rodovia à cidade de Monte-Mor",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05713": {
+   "label": "Lei nº 5.713, de 05/06/1987",
+   "title": "Dá a denominação de \"Miguel Melhado Campos\" à SP-324, que liga o Município de Vinhedo a Viracopos",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05714": {
+   "label": "Lei nº 5.714, de 05/06/1987",
+   "title": "Dá a denominação de \"Prof. Oscar Alves Janeiro\" à Escola Estadual de 1.º Grau do Bosque de Versalles, em Araras",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26156",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05715": {
+   "label": "Lei nº 5.715, de 05/06/1987",
+   "title": "Dá a denominação de \"Mário Meneguini\" à Escola Estadual de 1.º Grau das Laranjeiras, em Caieiras",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05716": {
+   "label": "Lei nº 5.716, de 05/06/1987",
+   "title": "Dá a denominação de \"Prefeito José Bezerra Sanches\" à Escola Estadual de 1.º Grau do Bairro da Água Vermelha, em Francisco Morato",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05717": {
+   "label": "Lei nº 5.717, de 05/06/1987",
+   "title": "Dá a denominação de \"Nabiha Abdalla Chohfi\" à Escola Estadual de 1.º Grau Cidade A. E. Carvalho II, no Distrito de Itaquera, na Capital",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05719": {
+   "label": "Lei nº 5.719, de 05/06/1987",
+   "title": "Dá a denominação de \"Genésio José Ribeiro\" à Casa da Agricultura de Morro Agudo, em Morro Agudo",
+   "kind": "law",
+   "enacted": "1987-06-05",
+   "published": "1987-06-06",
+   "url": "https://www.al.sp.gov.br/norma/26161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05720": {
+   "label": "Lei nº 5.720, de 08/06/1987",
+   "title": "Dá nova redação ao Artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/26682'>Lei n.º 5.276, de 2 de setembro de 1986</a>, que denominou \"Roque Barbosa de Miranda\" a Escola Estadual de 1.º Grau (Agrupada) do Jardim Josely, em Itaquaquecetuba",
+   "kind": "law",
+   "enacted": "1987-06-08",
+   "published": "1987-06-09",
+   "url": "https://www.al.sp.gov.br/norma/26162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05721": {
+   "label": "Lei nº 5.721, de 08/06/1987",
+   "title": "Dá a denominação de \"Doutor Oswaldo Brandi Faria\" à Unidade Integrada de Saúde de Mirandópolis, em Mirandópolis.",
+   "kind": "law",
+   "enacted": "1987-06-08",
+   "published": "1987-06-09",
+   "url": "https://www.al.sp.gov.br/norma/26163",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05722": {
+   "label": "Lei nº 5.722, de 12/06/1987",
+   "title": "Dá a denominação de \"Nozomu Abê\" à Delegacia Agrícola de Votuporanga, em Votuporanga",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26113",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05723": {
+   "label": "Lei nº 5.723, de 12/06/1987",
+   "title": "Dá a denominação de \"André Garcia Camacho\" à Casa da Agricultura de Jaboticabal",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05724": {
+   "label": "Lei nº 5.724, de 12/06/1987",
+   "title": "Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26901'>Lei n.º 5.100, de 12 de maio de 1986</a>",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05725": {
+   "label": "Lei nº 5.725, de 12/06/1987",
+   "title": "Dá a denominação de \"Prof. Dorival Reis Camargo Barrionuevo Sanchez\" à Escola Estadual de 1.º Grau (Agrupada) de Bento de Abreu, em Bento de Abreu",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05726": {
+   "label": "Lei nº 5.726, de 12/06/1987",
+   "title": "Altera a redação do artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/26879'>Lei n.º 5.127, de 22 de maio de 1986</a> ",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26117",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05727": {
+   "label": "Lei nº 5.727, de 12/06/1987",
+   "title": "Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26813'>Lei n.º 5.184, de 13 de junho de 1986</a>, que designou \"Professora Carmélia Mastrocola Martin\" a Escola Estadual de 1.º Grau (Isolada) do Bairro Catiguá de Cima I, em Catiguá",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05728": {
+   "label": "Lei nº 5.728, de 12/06/1987",
+   "title": "Dá a denominação de \"Dr. Militão Villela de Carvalho\" à Casa da Agricultura de Casa Branca",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05729": {
+   "label": "Lei nº 5.729, de 12/06/1987",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER a ceder, gratuitamente, ao Município de Tatuí, os direitos possessórios sobre faixa de terreno",
+   "kind": "law",
+   "enacted": "1987-06-12",
+   "published": "1987-06-13",
+   "url": "https://www.al.sp.gov.br/norma/26120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05730": {
+   "label": "Lei nº 5.730, de 17/06/1987",
+   "title": "Autoriza a Fazenda do Estado, a alienar, por doação, ao município de Pedra Bela, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1987-06-17",
+   "published": "1987-06-18",
+   "url": "https://www.al.sp.gov.br/norma/26123",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05731": {
+   "label": "Lei nº 5.731, de 17/06/1987",
+   "title": "Dá a denominação de \"Engenheiro Agrônomo Joel José Carlos da Silva\" à Casa da Agricultura de Irapuã, em Irapuã",
+   "kind": "law",
+   "enacted": "1987-06-17",
+   "published": "1987-06-18",
+   "url": "https://www.al.sp.gov.br/norma/26124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05732": {
+   "label": "Lei nº 5.732, de 17/06/1987",
+   "title": "Dá nova redação ao artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26597'>Lei n.º 5.328, de 25 de setembro de 1986</a>",
+   "kind": "law",
+   "enacted": "1987-06-17",
+   "published": "1987-06-18",
+   "url": "https://www.al.sp.gov.br/norma/26125",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05734": {
+   "label": "Lei nº 5.734, de 24/06/1987",
+   "title": "Autoriza o DER a ceder ao Município de Pirajuí direitos possessórios sobre imóvel",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05735": {
+   "label": "Lei nº 5.735, de 24/06/1987",
+   "title": "Dá a denominação de \"Augusto Ruschi\" à Reserva Ecológica e Biológica de Sertãozinho",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05736": {
+   "label": "Lei nº 5.736, de 24/06/1987",
+   "title": "Dá a denominação de \"Prof.ª Argemira de Almeida Barros\" à Escola Estadual de 1.° Grau (Agrupada) de Nova Alexandria, em Cândido Mota",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05737": {
+   "label": "Lei nº 5.737, de 24/06/1987",
+   "title": "Dá a denominação de \"Professor Alceu Magalhães Coutinho\" à EEPG do Parque Marengo, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05738": {
+   "label": "Lei nº 5.738, de 24/06/1987",
+   "title": "Dá a denominação de \"Francisca Lopes Negri\" à Escola Estadual de 1.° Grau do Jardim Zaíra IV, em Mauá",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26085",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05739": {
+   "label": "Lei nº 5.739, de 24/06/1987",
+   "title": "Dá a denominação de \"Dr. Waldomiro Pregnolatto\" ao Centro de Saúde II Cupecê, nesta Capital",
+   "kind": "law",
+   "enacted": "1987-06-24",
+   "published": "1987-06-25",
+   "url": "https://www.al.sp.gov.br/norma/26086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05740": {
+   "label": "Lei nº 5.740, de 03/07/1987",
+   "title": "Cria o Cartório de Registro Civil das Pessoas Naturais do Distrito de Itaim Paulista, na Comarca de São Paulo",
+   "kind": "law",
+   "enacted": "1987-07-03",
+   "published": "1987-07-04",
+   "url": "https://www.al.sp.gov.br/norma/26088",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05741": {
+   "label": "Lei nº 5.741, de 03/07/1987",
+   "title": "Dá nova redação ao artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26394'>Lei n.º 5.554, de 26 de janeiro de 1987</a>, que declarou de utilidade pública a Sociedade Amigos dos Pobres, com sede em Santos",
+   "kind": "law",
+   "enacted": "1987-07-03",
+   "published": "1987-07-04",
+   "url": "https://www.al.sp.gov.br/norma/26089",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05742": {
+   "label": "Lei nº 5.742, de 06/07/1987",
+   "title": "Autoriza a Fazenda do Estado a alienar imóvel, por doação, ao Município de Piraçununga",
+   "kind": "law",
+   "enacted": "1987-07-06",
+   "published": "1987-07-07",
+   "url": "https://www.al.sp.gov.br/norma/26090",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05743": {
+   "label": "Lei nº 5.743, de 06/07/1987",
+   "title": "Autoriza a Fazenda do Estado a receber, em comodato, imóvel destinado à Escola Estadual de Primeiro Grau (Agrupada) da Creche \"Baronesa de Limeira\", na Capital",
+   "kind": "law",
+   "enacted": "1987-07-06",
+   "published": "1987-07-07",
+   "url": "https://www.al.sp.gov.br/norma/26091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05745": {
+   "label": "Lei nº 5.745, de 10/07/1987",
+   "title": "Declara área de proteção ambiental a região \"Haras São Bernardo\" antiga \"Chácara da Baronesa\", localizada na divisa do município de Santo André com São Bernardo do Campo",
+   "kind": "law",
+   "enacted": "1987-07-10",
+   "published": "1987-07-11",
+   "url": "https://www.al.sp.gov.br/norma/26095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05746": {
+   "label": "Lei nº 5.746, de 10/07/1987",
+   "title": "Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/27626'>Lei n.º 4.579, de 7 de junho de 1985</a>",
+   "kind": "law",
+   "enacted": "1987-07-10",
+   "published": "1987-07-11",
+   "url": "https://www.al.sp.gov.br/norma/8792",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05747": {
+   "label": "Lei nº 5.747, de 10/07/1987",
+   "title": "Dá a denominação de \"Joaquim Simão\" a estabelecimento de ensino",
+   "kind": "law",
+   "enacted": "1987-07-10",
+   "published": "1987-07-11",
+   "url": "https://www.al.sp.gov.br/norma/26096",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05748": {
+   "label": "Lei nº 5.748, de 10/07/1987",
+   "title": "Dá a denominação de \"Antonio Duarte de Castro\" à Escola Estadual de 1.° Grau do Jardim, Botujuru, em Jacupiranga",
+   "kind": "law",
+   "enacted": "1987-07-10",
+   "published": "1987-07-11",
+   "url": "https://www.al.sp.gov.br/norma/26097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05749": {
+   "label": "Lei nº 5.749, de 13/07/1987",
+   "title": "Dá a denominação de \"Jacob Salvador Zveibil\" à Escola Estadual de 1.º Grau do Conjunto Habitacional Elíseo Teixeira Leite, Jaraguá, Capital",
+   "kind": "law",
+   "enacted": "1987-07-13",
+   "published": "1987-07-14",
+   "url": "https://www.al.sp.gov.br/norma/26098",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05750": {
+   "label": "Lei nº 5.750, de 16/07/1987",
+   "title": "Dá a denominação de \"Antonio Marques dos Santos Filho\" à Casa da Agricultura de Roseira, em Roseira",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05751": {
+   "label": "Lei nº 5.751, de 16/07/1987",
+   "title": "Altera a redação do artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/26744'>Lei n.º 5.244, de 8 de julho de 1986</a>, que denominou \"Mahatma Ghandi\" a Escola Estadual de 1.° Grau do Bairro INPS, em Mauá",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05752": {
+   "label": "Lei nº 5.752, de 16/07/1987",
+   "title": "Dá a denominação de \"João Antonio Mineiro\" à Escola Estadual de 1.° Grau (Agrupada) do Bairro do Tevó, em Santa Izabel",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05753": {
+   "label": "Lei nº 5.753, de 16/07/1987",
+   "title": "Dá a denominação de \"Professora Dora Peretti de Oliveira\" à Escola Estadual de 1.° Grau do Jardim São Pedro, em Moji das Cruzes",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05754": {
+   "label": "Lei nº 5.754, de 16/07/1987",
+   "title": "Dá denominação à Divisão Regional de Ensino 5 - Leste, em Moji das Cruzes",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05755": {
+   "label": "Lei nº 5.755, de 16/07/1987",
+   "title": "Dá a denominação de \"Prof. Arnaldo Moraes Ribeiro\" a Escola Estadual de 1.° Grau do Jardim Fernanda, em Santa Cruz do Rio Pardo",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05756": {
+   "label": "Lei nº 5.756, de 16/07/1987",
+   "title": "Dá a denominação de \"Profª Rosemary de Mello Moreira Pereira\" à EEPG do Bairro Vitória Régia, em Sorocaba.",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05757": {
+   "label": "Lei nº 5.757, de 16/07/1987",
+   "title": "Dá a denominação de \"Pedro Caminoto\" à Escola Estadual de 1.º Grau da Vila Furlan, em Teodoro Sampaio",
+   "kind": "law",
+   "enacted": "1987-07-16",
+   "published": "1987-07-17",
+   "url": "https://www.al.sp.gov.br/norma/26106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1987-05759": {
+   "label": "Lei nº 5.759, de 20/07/1987",
+   "title": "Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26617'>lei n.º 5.347, de 3 de outubro de 1986</a>",
+   "kind": "law",
+   "enacted": "1987-07-20",
+   "published": "1987-07-21",
+   "url": "https://www.al.sp.gov.br/norma/26109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1987-05706",
+   "short": "Lei 5706/1987",
+   "title": "Lei nº 5.706, de 05/06/1987 (Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Cachoeira Paulista\", com sede em Cachoeira Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/26148",
+   "first_law": "lei-1987-05706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5706-05.06.1987.html",
+     "sha256": "996637bac3724b4c9c0687768f5611aab8ca3db060fdb763597db39a1a7cf133",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.706, DE 05 DE JUNHO DE 1987\nDeclara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Cachoeira Paulista\", com sede em Cachoeira Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Cachoeira Paulista\", com sede em Cachoeira Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nVergilio Dalla Pria Netto\nSecretário da Promoção Social\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05707",
+   "short": "Lei 5707/1987",
+   "title": "Lei nº 5.707, de 05/06/1987 (Declara de utilidade pública o \"Lar dos Velhinhos de Praia Grande\", com sede em Praia Grande.)",
+   "url": "https://www.al.sp.gov.br/norma/26149",
+   "first_law": "lei-1987-05707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5707-05.06.1987.html",
+     "sha256": "365ee0e676bcae8fd38f45d2b1f895fdc1d261e8c01f6099cbc1cb18361ff1a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.707, DE 05 DE JUNHO DE 1987\nDeclara de utilidade pública o \"Lar dos Velhinhos de Praia Grande\", com sede em Praia Grande.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lar dos Velhinhos de Praia Grande\", com sede em Praia Grande.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nVergilio Dalla Pria Netto\nSecretário da Promoção Social\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05708",
+   "short": "Lei 5708/1987",
+   "title": "Lei nº 5.708, de 05/06/1987 (Dá a denominação de \"Prefeito Genaro Vigorito\" ao acesso rodoviário que liga o Município de Rafard à SP-101)",
+   "url": "https://www.al.sp.gov.br/norma/26150",
+   "first_law": "lei-1987-05708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5708-05.06.1987.html",
+     "sha256": "2844f26f453ad1ea9489d594b6881d4180d389d8b186c0f38c1703d96864c963",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.708, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Prefeito Genaro Vigorito\" ao acesso rodoviário que liga o Município de Rafard à SP-101\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Genaro Vigorito\" o acesso rodoviário que liga o Município de Rafard à Rodovia SP-101.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05709",
+   "short": "Lei 5709/1987",
+   "title": "Lei nº 5.709, de 05/06/1987 (Dá a denominação de \"Prefeito Benedito Gomes de Souza\" à via de acesso que liga Paiol Grande à Rodovia SP-42, em São Bento do Sapucaí)",
+   "url": "https://www.al.sp.gov.br/norma/26151",
+   "first_law": "lei-1987-05709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5709-05.06.1987.html",
+     "sha256": "c9bec6ea9b0ab9bf4326bb2ff12793e8f723ca22dc5822de6f7b9c19d993bb2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.709, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Prefeito Benedito Gomes de Souza\" à via de acesso que liga Paiol Grande à Rodovia SP-42, em São Bento do Sapucaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber qua a Assermbléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Benedito Gomes de Souza\" a via de acesso que liga Paiol Grande à Rodovia SP-42, em São Bento do Sapucaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05710",
+   "short": "Lei 5710/1987",
+   "title": "Lei nº 5.710, de 05/06/1987",
+   "url": "https://www.al.sp.gov.br/norma/26152",
+   "first_law": "lei-1987-05710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5710-05.06.1987.html",
+     "sha256": "bc8a3e6bcaa2bbf42403d96aaae31b9e8b5da29b220df89fb4375d2610332a86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.710, DE 05 DE JUNHO DE 1987\nDá a denominação de \"João Batista Furquim\" à via de ligação que sai da SP-50, em Vila Rosas, no Município de Santo Antonio do Pinhal e vai até a divisa de Minas Gerais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Batista Furquim\" a via de ligação que sai da SP-50, em Vila Rosas, no Município de Santo Antonio do Pinhal e vai até a divisa de Minas Gerais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05711",
+   "short": "Lei 5711/1987",
+   "title": "Lei nº 5.711, de 05/06/1987 (Dá a denominação de \"Geraldo Maximiano Leite\" ao acesso rodoviário que liga a sede do Município de Valparaíso à Via Rondon)",
+   "url": "https://www.al.sp.gov.br/norma/26153",
+   "first_law": "lei-1987-05711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5711-05.06.1987.html",
+     "sha256": "0d99f564cf4d4319d64e3898e4712b7eed53a4f7b8a61cb39cc3f853890b9aab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.711, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Geraldo Maximiano Leite\" ao acesso rodoviário que liga a sede do Município de Valparaíso à Via Rondon\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Geraldo Maximiano Leite\" o acesso rodoviário que liga a sede do Município de Valparaíso à Via Rondon.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05712",
+   "short": "Lei 5712/1987",
+   "title": "Lei nº 5.712, de 05/06/1987 (Dá a denominação de \"Prefeito Benedito Santos\" à estrada situada no km 26 da SP-101, que liga essa rodovia à cidade de Monte-Mor)",
+   "url": "https://www.al.sp.gov.br/norma/26154",
+   "first_law": "lei-1987-05712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5712-05.06.1987.html",
+     "sha256": "fac6d6023051516792e83fd9146f7f388c35b70c47a1d6c19a92f647632940ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.712, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Prefeito Benedito Santos\" à estrada situada no km 26 da SP-101, que liga essa rodovia à cidade de Monte-Mor\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Benedito Santos\" a estrada situada no km 26 da SP-101, que liga essa rodovia à cidade de Monte-Mor.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05713",
+   "short": "Lei 5713/1987",
+   "title": "Lei nº 5.713, de 05/06/1987 (Dá a denominação de \"Miguel Melhado Campos\" à SP-324, que liga o Município de Vinhedo a Viracopos)",
+   "url": "https://www.al.sp.gov.br/norma/26155",
+   "first_law": "lei-1987-05713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5713-05.06.1987.html",
+     "sha256": "b893398d464f41aacaf453462846b5611d3d3f47ad4d2ef7eda1256373a9318a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.713, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Miguel Melhado Campos\" à SP-324, que liga o Município de Vinhedo a Viracopos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Miguel Melhado Campos\" a Rodovia SP-324, que liga o Município de Vinhedo a Viracopos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05714",
+   "short": "Lei 5714/1987",
+   "title": "Lei nº 5.714, de 05/06/1987 (Dá a denominação de \"Prof. Oscar Alves Janeiro\" à Escola Estadual de 1.º Grau do Bosque de Versalles, em Araras)",
+   "url": "https://www.al.sp.gov.br/norma/26156",
+   "first_law": "lei-1987-05714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5714-05.06.1987.html",
+     "sha256": "bcdce329ff050d430250b3dce44dfe0520cafe0085ab778add10507bad42ff4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.714, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Prof. Oscar Alves Janeiro\" à Escola Estadual de 1.º Grau do Bosque de Versalles, em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Oscar Alves Janeiro\" a Escola Estadual de 1.º Grau do Bosque de Versalles, em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05715",
+   "short": "Lei 5715/1987",
+   "title": "Lei nº 5.715, de 05/06/1987 (Dá a denominação de \"Mário Meneguini\" à Escola Estadual de 1.º Grau das Laranjeiras, em Caieiras)",
+   "url": "https://www.al.sp.gov.br/norma/26157",
+   "first_law": "lei-1987-05715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5715-05.06.1987.html",
+     "sha256": "9a0d16916a81e79ece93519003ead073644177f21bf1cea00fd3791d0001dd6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.715, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Mário Meneguini\" à Escola Estadual de 1.º Grau das Laranjeiras, em Caieiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Mário Meneguini\" a Escola Estadual de 1.º Grau das Laranjeiras, em Caieiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05716",
+   "short": "Lei 5716/1987",
+   "title": "Lei nº 5.716, de 05/06/1987 (Dá a denominação de \"Prefeito José Bezerra Sanches\" à Escola Estadual de 1.º Grau do Bairro da Água Vermelha, em Francisco Morato)",
+   "url": "https://www.al.sp.gov.br/norma/26158",
+   "first_law": "lei-1987-05716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5716-05.06.1987.html",
+     "sha256": "7e7b4029518cc23118259340a71045f3218401cd2a64eea40002a7fb2e4d4ef2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.716, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Prefeito José Bezerra Sanches\" à Escola Estadual de 1.º Grau do Bairro da Água Vermelha, em Francisco Morato\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito José Bezerra Sanches\" a Escola Estadual de 1.º Grau do Bairro da Água Vermelha, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05717",
+   "short": "Lei 5717/1987",
+   "title": "Lei nº 5.717, de 05/06/1987 (Dá a denominação de \"Nabiha Abdalla Chohfi\" à Escola Estadual de 1.º Grau Cidade A. E. Carvalho II, no Distrito de Itaquera, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/26159",
+   "first_law": "lei-1987-05717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5717-05.06.1987.html",
+     "sha256": "7d975285fb668743788663b232031b74bf61526ae4d30d95ccf29f070d2668bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.717, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Nabiha Abdalla Chohfi\" à Escola Estadual de 1.º Grau Cidade A. E. Carvalho II, no Distrito de Itaquera, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Nabiha Abdalla Chohfi\" a Escola Estadual de 1.º Grau Cidade A. E. Carvalho II, no Distrito de Itaquera, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05719",
+   "short": "Lei 5719/1987",
+   "title": "Lei nº 5.719, de 05/06/1987 (Dá a denominação de \"Genésio José Ribeiro\" à Casa da Agricultura de Morro Agudo, em Morro Agudo)",
+   "url": "https://www.al.sp.gov.br/norma/26161",
+   "first_law": "lei-1987-05719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5719-05.06.1987.html",
+     "sha256": "c2b9ce06385713d2e9f214659fb71ac227e361c98aa9db4e5ff1a8cfec0398a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.719, DE 05 DE JUNHO DE 1987\nDá a denominação de \"Genésio José Ribeiro\" à Casa da Agricultura de Morro Agudo, em Morro Agudo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Genésio José Ribeiro\" a Casa da Agricultura de Morro Agudo, em Morro Agudo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntônio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05720",
+   "short": "Lei 5720/1987",
+   "title": "Lei nº 5.720, de 08/06/1987",
+   "url": "https://www.al.sp.gov.br/norma/26162",
+   "first_law": "lei-1987-05720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5720-08.06.1987.html",
+     "sha256": "2d71d2ec2e86626a555c6a8a79b465f077a249d5cfcd26379ba7ab098d965fff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.720, DE 08 DE JUNHO DE 1987\nDá nova redação ao Artigo 1.° da Lei n.º 5.276, de 2 de setembro de 1986, que denominou \"Roque Barbosa de Miranda\" a Escola Estadual de 1.º Grau (Agrupada) do Jardim Josely, em Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n.º 5.276, de 2 de setembro de 1986, que deu a denominação de \"Roque Barbosa de Miranda\" à Escola Estadual de 1.° Grau (Agrupada) do Jardim Josely, em Itaquaquecetuba, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Roque Barbosa de Miranda\" a Escola Estadual de 1.° Grau do Jardim Josely, em Itaquaquecetuba.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Catlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 8 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05721",
+   "short": "Lei 5721/1987",
+   "title": "Lei nº 5.721, de 08/06/1987 (Dá a denominação de \"Doutor Oswaldo Brandi Faria\" à Unidade Integrada de Saúde de Mirandópolis, em Mirandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/26163",
+   "first_law": "lei-1987-05721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/original-lei-5721-08.06.1987.html",
+     "sha256": "99c76de591aea5bc6d1baa72bfc0aa865a9d8aa159315dfc838e60f00fb585ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.721, DE 08 DE JUNHO DE 1987\nDá a denominação de \"Doutor Oswaldo Brandi Faria\" à Unidade Integrada de Saúde de Mirandópolis, em Mirandópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Doutor Oswaldo Brandi Faria\" a Unidade Integrada de Saúde de Mirandópolis, em Mirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de junho de 1987.\nORESTES QUÉRCIA\nJosé Aristodemo Pinotti\nSecretário da Saúde\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 8 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05722",
+   "short": "Lei 5722/1987",
+   "title": "Lei nº 5.722, de 12/06/1987 (Dá a denominação de \"Nozomu Abê\" à Delegacia Agrícola de Votuporanga, em Votuporanga)",
+   "url": "https://www.al.sp.gov.br/norma/26113",
+   "first_law": "lei-1987-05722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5722-12.06.1987.html",
+     "sha256": "7188b5d234d100e2f2da8e8c3a893dcf8bd720a266a72610230d5f6c54a2d3ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.722, DE 12 DE JUNHO DE 1987\nDá a denominação de \"Nozomu Abê\" à Delegacia Agrícola de Votuporanga, em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Nozomu Abê\" a Delegacia Agrícola de Votuporanga, em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05723",
+   "short": "Lei 5723/1987",
+   "title": "Lei nº 5.723, de 12/06/1987 (Dá a denominação de \"André Garcia Camacho\" à Casa da Agricultura de Jaboticabal)",
+   "url": "https://www.al.sp.gov.br/norma/26114",
+   "first_law": "lei-1987-05723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5723-12.06.1987.html",
+     "sha256": "de7dad455745f4decb6904de2c7a7030537e45c6d087e3377e7677ba3bf29b13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.723, DE 12 DE JUNHO DE 1987\nDá a denominação de \"André Garcia Camacho\" à Casa da Agricultura de Jaboticabal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"André Garcia Camacho\" a Casa da Agricultura de Jaboticabal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05724",
+   "short": "Lei 5724/1987",
+   "title": "Lei nº 5.724, de 12/06/1987 (Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26901'>Lei n.º 5.100, de 12 de maio de 1986</a>)",
+   "url": "https://www.al.sp.gov.br/norma/26115",
+   "first_law": "lei-1987-05724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5724-12.06.1987.html",
+     "sha256": "efb1ad62f48c78606b9da714750c71b0705c761c0dcfd02df2368b62ac0670d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.724, DE 12 DE JUNHO DE 1987\nAltera a redação do artigo 1.º da Lei n.º 5.100, de 12 de maio de 1986\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a vigorar com a seguinte redação o Artigo 1.° da Lei n.º 5.100, de 12 de maio de 1986:\n\"Artigo 1.° - Passa a denominar-se \"Fernando Pessoa\" a Escola Estadual de 1.° e 2.° Graus do Conjunto Habitacional Santa Etelvina, no Distrito de Guaianazes, nesta Capital.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05725",
+   "short": "Lei 5725/1987",
+   "title": "Lei nº 5.725, de 12/06/1987 (Dá a denominação de \"Prof. Dorival Reis Camargo Barrionuevo Sanchez\" à Escola Estadual de 1.º Grau (Agrupada) de Bento de Abreu, em Bento de Abreu)",
+   "url": "https://www.al.sp.gov.br/norma/26116",
+   "first_law": "lei-1987-05725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5725-12.06.1987.html",
+     "sha256": "c9206f373a8bffe6c0b36fd535a817690e647ed32721e2e3c9ee67d7eb82dd1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.725, DE 12 DE JUNHO DE 1987\nDá a denominação de \"Prof. Dorival Reis Camargo Barrionuevo Sanchez\" à Escola Estadual de 1.º Grau (Agrupada) de Bento de Abreu, em Bento de Abreu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Dorival Reis Camargo Barrionuevo Sanchez\" a Escola Estadual de 1.° Grau (Agrupada) de Bento de Abreu, em Bento de Abreu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05726",
+   "short": "Lei 5726/1987",
+   "title": "Lei nº 5.726, de 12/06/1987 (Altera a redação do artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/26879'>Lei n.º 5.127, de 22 de maio de 1986</a> )",
+   "url": "https://www.al.sp.gov.br/norma/26117",
+   "first_law": "lei-1987-05726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5726-12.06.1987.html",
+     "sha256": "a400fc8e89fa47e803261f78801843225f48a88802b499244e159801ad036742",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.726, DE 12 DE JUNHO DE 1987\nAltera a redação do artigo 1.° da Lei n.º 5.127, de 22 de maio de 1986\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n. 5.127, de 22 de maio de 1986, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se \"Professora Maria Pastana Menato\" a Escola Estadual de 1.° e 2.° Graus do Bairro Santa Luzia, em Ribeirão Pires.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05727",
+   "short": "Lei 5727/1987",
+   "title": "Lei nº 5.727, de 12/06/1987",
+   "url": "https://www.al.sp.gov.br/norma/26118",
+   "first_law": "lei-1987-05727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5727-12.06.1987.html",
+     "sha256": "d5e4f6efa4947fcd177b41abdd17441cff25c86f2285820b19a30e5a91301891",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.727, DE 12 DE JUNHO DE 1987\nAltera a redação do artigo 1.º da Lei n.º 5.184, de 13 de junho de 1986, que designou \"Professora Carmélia Mastrocola Martin\" a Escola Estadual de 1.º Grau (Isolada) do Bairro Catiguá de Cima I, em Catiguá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a vigorar com a seguinte redação o Artigo 1.° da Lei n.º 5.184, de 13 de junho de 1986:\n\"Artigo 1.° - Passa a denominar-se \"Prof.ª Carmélia Mastrocola Martin\" a Escola Estadual de 1.° Grau (Isolada) Fazenda Mastrocola, em Catiguá.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assesoria Técnico-Legislativa, aos 12 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05728",
+   "short": "Lei 5728/1987",
+   "title": "Lei nº 5.728, de 12/06/1987 (Dá a denominação de \"Dr. Militão Villela de Carvalho\" à Casa da Agricultura de Casa Branca)",
+   "url": "https://www.al.sp.gov.br/norma/26119",
+   "first_law": "lei-1987-05728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5728-12.06.1987.html",
+     "sha256": "58ce50fd3b47b908cd0351a907e904683c1983aae17f9e55b47df3d9ef14cf2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.728, DE 12 DE JUNHO DE 1987\nDá a denominação de \"Dr. Militão Villela de Carvalho\" à Casa da Agricultura de Casa Branca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Militão Villela de Carvalho\" a Casa da Agricultura de Casa Branca, em Casa Branca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05729",
+   "short": "Lei 5729/1987",
+   "title": "Lei nº 5.729, de 12/06/1987 (Autoriza o Departamento de Estradas de Rodagem - DER a ceder, gratuitamente, ao Município de Tatuí, os direitos possessórios sobre faixa de terreno)",
+   "url": "https://www.al.sp.gov.br/norma/26120",
+   "first_law": "lei-1987-05729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5729-12.06.1987.html",
+     "sha256": "c23b9edcad584c8a675600c3b4ec665d9b6b99b23b731e9d9c3d010cbe045e73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.729, DE 12 DE JUNHO DE 1987\nAutoriza o Departamento de Estradas de Rodagem - DER a ceder, gratuitamente, ao Município de Tatuí, os direitos possessórios sobre faixa de terreno\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem - DER autorizado a ceder, gratuitamente, os direitos possessórios sobre faixa de terreno, com benfeitorias, integrante do acesso da cidade à SP-227/127, com área de 21.620m², à Prefeitura Municipal de Tatuí, destinada a ser incorporada como via pública, ao perímetro da cidade, caracterizada na Planta Cadastral, integrante do Processo 169.017/79-DER, assim descrita e confrontada:\nI - inicia na estaca 4+13,24m (treze metros e vinte e quatro centímetros) - km 0+92m (noventa e dois metros) = 0, da estaca 0 à estaca 4+18m (dezoito metros) na extensão de 98m (noventa e oito metros), confrontando com Indústria Alpargatas S/A; da estaca 4+18m (dezoito metros) à estaca 6+3,20m (três metros e vinte centímetros) na extensão de 25,20m (vinte e cinco metros e vinte centímetros) confrontando com Rua 2; da estaca 6+3,20m (três metros e vinte centímetros) à estaca 10+9,50m (nove metros e cinqüenta centímetros) na extensão de 86,30m (oitenta e seis metros e trinta centímetros) confrontando com Ricardo Saba; da estaca 10+9,50m (nove metros e cinqüenta centímetros) à 11+4,20m (quatro metros e vinte centímetros) na extensão de 14,70m (quatorze metros e setenta centímetros) confrontando com Rua 1; da estaca 11+4,20m (quatro metros e vinte centímetros) a estaca 19+6,50m (seis metros e cinqüenta centímetros) na extensão de 162,30m (cento e sessenta e dois metros e trinta centímetros) confrontando com loteamento Andrea Ville; da estaca 19+6,50m (seis metros e cinqüenta centímetros) à estaca 19+18m (dezoito metros) na extensão de 11,50m (onze metros e cinqüenta centímetros) confrontando com Rua 2; da estaca 19+18m (dezoito metros) à estaca 23+6m (seis metros) na extensão de 68m (sessenta e oito metros) confrontando com loteamento Andrea Ville; da estaca 23+6m (seis metros) à estaca 23+16,50m (dezesseis metros e cinqüenta centímetros) na extensão de 10,50 (dez metros e cinqüenta centímetros) confrontando com Rua IV; da estaca 23+16,50m (dezesseis metros e cinqüenta centímetros) à estaca 24+5m (cinco metros) na extensão de 8,50m (oito metros e cinqüenta centímetros) confrontando com Rua III; da estaca 24+5m (cinco metros) à estaca 27+2m (dois metros) na extensão de 57m (cinqüenta e sete metros) confrontando com loteamento Andrea Ville; da estaca 27+2m (dois metros) à estaca 27+11,50m (onze metros e cinqüenta centímetros) na extensão de 9,50m (nove metros e cinqüenta centímetros) confrontando com a Rua II; da estaca 27+11,50m (onze metros e cinqüenta centímetros) a estaca 30 + 7 m (sete metros) na extensão de 55,50m (cinqüenta e cinco metros e cinqüenta centímetros) confrontando com Nelson Cardoso; da estaca 30+7m (sete metros) à estaca 30+16,50m (dezesseis metros e cinqüenta centímetros) na extensão de 9,50m (nove metros e cinqüenta centímetros) confrontando com Rua I; da estaca 30+16,50m (dezesseis metros e cinqüenta centímetros) à estaca 32+14m (quatorze metros) na extensão de 37+50m (cinqüenta metros) confrontando com Antonio Rossi; da estaca 32+14m (quatorze metros) à estaca 35+16,50m (dezesseis metros e cinqüenta centímetros) na extensão de 62,50m (sessenta e dois metros e cinqüenta centímetros) confrontando com herdeiros de Antonio Luciano de Avelar; da estaca 35+16,50m (dezesseis metros e cinqüenta centímetros) à estaca 37+12,50m (doze metros e cinqüenta centímetros) na extensão de 36m (trinta e seis metros) confrontando com Jardim Fortunato Minghini \"Loteamento\"; da estaca 37+12,50m (doze metros e cinqüenta centímetros) à estaca 38+3,50m (três metros e cinqüenta centímetros) na extensão de 11m (onze metros) confrontando com Rua Padre Donizete Tavares de Lima; da estaca 38+3,50m (três metros e cinqüenta centímetros) à estaca 41+6m (seis metros) na extensão de 62,50m (sessenta e dois metros e cinqüenta centímetros) confrontando com Jardim Fortunato Minghini \"Loteamento\"; da estaca 41+6m (seis metros) à estaca 41+15,50m (quinze metros e cinqüenta centímetros) na extensão de 9,50m (nove metros e cinqüenta centímetros) confrontando com Rua Padre Ernesto Odino; da estaca 41+15,50m (quinze metros e cinqüenta centímetros) à estaca 45+3,50m (três metros e cinqüenta centímetros) na extensão de 68m (sessenta e oito metros) confrontando com Jardim Fortunato Minghini \"Loteamento\"; da estaca 45+3,50m (três metros e cinqüenta centímetros) à estaca 45+13,50m (treze metros e cinqüenta centímetros) na extensão de 10m (dez metros) confrontando com Rua sem denominação; da estaca 45+13,50m (treze metros e cinqüenta centímetros) á estaca 46+7,50m (sete metros e cinqüenta centímetros) na extensão de 14m (quatorze metros) confrontando com Jardim Fortunato Minghini \"Loteamento\"; da estaca 46+7,50m (sete metros e cinqüenta centímetros) à estaca 51+15,50m (quinze metros e cinqüenta centímetros) na extensão de 108m (cento e oito metros) confrontando com Roque Ramos; da estaca 51+15,50m (quinze metros e cinqüenta centímetros) à estaca 53+0,50m (cinqüenta centímetros) na extensão de 25m (vinte e cinco metros) confrontando com Cláudio Mantovani; da estaca 53+0,50m (cinqüenta centímetros) à estaca 53+9,50m (nove metros e cinqüenta centímetros) na extensão de 9m (nove metros) confrontando com Rua sem denominação; da estaca 53+9,50m (nove metros e cinqüenta centímetros) à estaca 56+12,50m (doze metros e cinqüenta centímetros) na extensão de 63m (sessenta e três metros) confrontando com Antonio Marmo de Lima; da estaca 56+12,50m (doze metros e cinqüenta centímetros) à estaca 56+16,83m (dezesseis metros e oitenta e três centímetros) na extensão de 4,33m (quatro metros e trinta e três centímetros) confrontando com Rua não edificável. Todos esses confrontantes se referem ao lado direito da Rodovia, sentido SP-127 entrando para a cidade de Tatuí;\nII - estaca 4+13,24m (treze metros e vinte e quatro centímetros) = km 0+92m (noventa e dois metros) = 0, da estaca 0 à estaca 16+10,50m (dez metros e cinqüenta centímetros) na extensão de 330,50m (trezentos e trinta metros e cinqüenta centímetros) confrontando com Ogeniro Rodrigues da Silva; da estaca 16+10,50m (dez metros e cinqüenta centímetros) à estaca 16+17m( dezessete metros) na extensão de 6,50m (seis metros e cinqüenta centímetros) confrontando com Estrada Municipal; da estaca 16+17m (dezessete metros) à estaca 26+6,50m (seis metros e cinqüenta centímetros) na extensão de 189,50m (cento e oitenta e nove metros e cinqüenta centímetros) confrontando com José Bonifácio Martins Proença e Cia. Ltda.; da estaca 26+6,50m (seis metros e cinqüenta centímetros) à estaca 27+15,50m (quinze metros e cinqüenta centímetros) na extensão de 29m (vinte e nove metros) confrontando com Sebastião de Souza; da estaca 27+15,50m (quinze metros e cinqüenta centímetros) à estaca 28+5,50m (cinco metros e cinqüenta centímetros) na extensão de 10m (dez metros) confrontando com Sebastião de Souza; da estaca 28+5,50m (cinco metros e cinqüenta centímetros) à estaca 30+6,50m (seis metros e cinqüenta centímetros) na extensão de 31m (trinta e um metros) confrontando com Orlando de Oliveira Arruda; da estaca 30+6,50m (seis metros e cinqüenta centímetros) à estaca 30+14m (quatorze metros) na extensão de 7,50m (sete metros e cinqüenta centímetros) confrontando com Rua Arlindo Rolha; da estaca 30+14m (quatorze metros) à estaca 31+13,50m (treze metros e cinqüenta centímetros) na extensão de 19,50m (dezenove metros e cinqüenta centímetros) confrontando com Orlando Oliveira Arruda; da estaca 31+13,50m (treze metros e cinqüenta centímetros) à estaca 33+17m (dezessete metros) na extensão de 43,50m (quarenta e três metros e cinqüenta centímetros) confrontando com Amálio Vieira de Camargo; da estaca 33+17m (dezessete metros) à estaca 34+3m (três metros) na extensão de 6m (seis metros) confrontando com Rua Aristides Paes de Almeida; da estaca 34+3m (três metros) à estaca 34+15m (quinze metros) na extensão de 12m (doze metros) confrontando com João Barbosa, da estaca 34+15m (quinze metros) à estaca 35+4,50m (quatro metros e cinqüenta centímetros) na extensão de 9,50m (nove metros e cinqüenta centímetros) confrontando com José Pinto Oliveira Júnior; da estaca 35 + 4,50m (quatro metros e cinqüenta centímetros) à estaca 36+15m (quinze metros) na extensão de 30,50m (trinta metros e cinqüenta centímetros) confrontando com José Antonio da Silva; da estaca 36+15m (quinze metros) à estaca 37+5m (cinco metros) na extensão de 10m (dez metros) confrontando com herdeiros de Aristides da Costa Barros; da estaca 37+5m (cinco metros) à estaca 37+11m (onze metros) na extensão de 6m (seis metros) confrontando com Rua sem denominação; da estaca 37+11m (onze metros) à estaca 38+11m (onze metros) na extensão de 20m (vinte metros) confrontando com José Cassiano dos Santos; da estaca 38+11m (onze metros) à estaca 39+2m (dois metros) na extensão de 11m (onze metros) confrontando com Arlindo Vieira de Almeida; da estaca 39+2m (dois metros) à estaca 40+12,50m (doze metros e cinqüenta centímetros) na extensão de 30,50m (trinta metros e cinqüenta centímetros) confrontando com Milton Scalise; da estaca 40+12,50m (doze metros e cinqüenta centímetros) à estaca 40+19m (dezenove metros) na extensão de 6,50m (seis metros e cinqüenta centímetros) confrontando com Rua Miguel Orsi; da estaca 40+19m (dezenove metros) à estaca 41+7,50m (sete metros e cinqüenta centímetros) na extensão de 8,50m (oito metros e cinqüenta centímetros) confrontando com Luiz Alves da Silva; da estaca 41+7,50m (sete metros e cinqüenta centímetros) à estaca 41+19m (dezenove metros) na extensão de 11,50m (onze metros e cinqüenta centímetros) confrontando com Silvio Faustino; da estaca 41+19m (dezenove metros) à estaca 42+4m (quatro metros) na extensão de 5m (cinco metros) confrontando com Miguel Diniz; da estaca 42+4m (quatro metros) à estaca 42+9,50m (nove metros cinqüenta centímetros) na extensão de 5,50m (cinco metros cinqüenta centímetros) confrontando com Flávio Fernandes; da estaca 42+9,50m (nove metros e cinqüenta centímetros) à estaca 42+19,50m (dezenove metros e cinqüenta centímetros) na extensão de 10m (dez metros) confrontando com Izabel Olegário dos Santos; da estaca 42+19,50m (dezenove metros e cinqüenta centímetros) à estaca 43+10,50m (dez metros e cinqüenta centímetros), na extensão de 11m (onze metros) confrontando com Sucessores de Agostinho dos Santos; da estaca 43+10,50m (dez metros e cinqüenta centímetros) à estaca 44+2m (dois metros) na extensão de 11,50m (onze metros e cinqüenta centímetros) confrontando com Sucessores de Agostinho Tonny; da estaca 44+2m (dois metros) à estaca 44+9,50m (nove metros e cinqüenta centímetros) na extensão de 7,50m (sete metros e cinqüenta centímetros) confrontando com João Felipe de Barros; da estaca 44+9,50m (nove metros e cinqüenta centímetros) à estaca 46+15m (quinze metros) na extensão de 45,50m (quarenta e cinco metros e cinqüenta centímetros) confrontando com Benedito de Barros Proença; da estaca 46+15m (quinze metros) à estaca 54+17m (dezessete metros) na extensão de 162m (cento e sessenta e dois metros) confrontando com Clube de Campo de Tatuí; da estaca 54+17m (dezessete metros) à estaca 56+16,83m (dezesseis metros e oitenta e três centímetros) na extensão de 39,83m (trinta e nove metros e oitenta e três centímetros) confrontando com Pedro Vieira. Todos esses confrontantes se referem ao lado esquerdo da Rodovia, sentido SP-127 entrando para a cidade de Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Município de Tatuí assume a responsabilidade, sem quaisquer ônus para o Estado, de regularizar o domínio relativamente à área cuja posse lhe é transferida.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nWalter Bernardes Nory\nSecretário dos Transportes\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05730",
+   "short": "Lei 5730/1987",
+   "title": "Lei nº 5.730, de 17/06/1987 (Autoriza a Fazenda do Estado, a alienar, por doação, ao município de Pedra Bela, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/26123",
+   "first_law": "lei-1987-05730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5730-17.06.1987.html",
+     "sha256": "7a2a7375850b96852820a7d7c6829efdbe2ad8ea8e4736cd3f8ab239eedf12fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.730, DE 17 DE JUNHO DE 1987\nAutoriza a Fazenda do Estado, a alienar, por doação, ao município de Pedra Bela, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Pedra Bela, imóvel com área de 332,95m², destinado à abertura de via pública, caracterizado na Planta constante de fls. 23 do Processo n.° 83.993/82PPI, assim descrito e confrontado:\ninicia no ponto \"0\", situado no alinhamento da Rua Cesila, distante 67m (sessenta e sete metros) do cruzamento deste alinhamento com o da Rua Miguel Cesila; deste ponto, segue, em linha reta, cruzando a primeira rua citada, numa distância de 7,35m (sete metros e trinta e cinco centímetros), até encontrar o ponto \"1\"; desse ponto, deflete à direita e segue, em linha reta, numa distância de 45,30m (quarenta e cinco metros e trinta centímetros), até encontrar o ponto \"2\"; desse ponto, deflete à direita e segue, em linha reta, numa distância de 7,35m (sete metros e trinta e cinco centímetros), até encontrar o ponto \"3\", confrontando, nestes dois últimos alinhamentos, com imóvel de propriedade de João Schevenin ou sucessores; desse ponto, deflete à direita e segue, em linha reta, numa distância de 45,30m (quarenta e cinco metros e trinta centímetros), confrontando com próprio estadual remanescente de área maior da qual a faixa objeto da presente descrição é destacada, até encontrar o ponto \"0\", onde teve início a presente descrição, encerrando este perímetro a área de 332,95m² (trezentos e trinta e dois metros quadrados e noventa e cinco decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel, para o fim a que se destina e que impeçam a sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nRené Mendes\nRespondendo pelo expediente da Secretaria da Saúde\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05731",
+   "short": "Lei 5731/1987",
+   "title": "Lei nº 5.731, de 17/06/1987 (Dá a denominação de \"Engenheiro Agrônomo Joel José Carlos da Silva\" à Casa da Agricultura de Irapuã, em Irapuã)",
+   "url": "https://www.al.sp.gov.br/norma/26124",
+   "first_law": "lei-1987-05731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5731-17.06.1987.html",
+     "sha256": "f8711118bbd968e24f2992cd9b30c3a40bf059f304a0354b8bb5052523129a7d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.731, DE 17 DE JUNHO DE 1987\nDá a denominação de \"Engenheiro Agrônomo Joel José Carlos da Silva\" à Casa da Agricultura de Irapuã, em Irapuã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Engenheiro Agrônomo Joel José Carlos da Silva\" a Casa da Agricultura de Irapuã, em Irapuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 17 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05732",
+   "short": "Lei 5732/1987",
+   "title": "Lei nº 5.732, de 17/06/1987 (Dá nova redação ao artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26597'>Lei n.º 5.328, de 25 de setembro de 1986</a>)",
+   "url": "https://www.al.sp.gov.br/norma/26125",
+   "first_law": "lei-1987-05732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5732-17.06.1987.html",
+     "sha256": "8433e732eab96ff5f5b3ffe3700bef86d2627df5b49ac4813797d99845653cc6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.732, DE 17 DE JUNHO DE 1987\nDá nova redação ao artigo 1.º da Lei n.º 5.328, de 25 de setembro de 1986\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n.º 5.328, de 25 de setembro de 1986, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Prefeito Leonardo Reale\" a Escola Estadual de 1.º Grau do Bairro da Armação, em llhabela.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 17 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Moquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 17 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05734",
+   "short": "Lei 5734/1987",
+   "title": "Lei nº 5.734, de 24/06/1987 (Autoriza o DER a ceder ao Município de Pirajuí direitos possessórios sobre imóvel)",
+   "url": "https://www.al.sp.gov.br/norma/26135",
+   "first_law": "lei-1987-05734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5734-24.06.1987.html",
+     "sha256": "58c4dce5ca57a32657811fc35948b0f27c2ab0a7e9fed66b1a40f17d3847ac3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.734, DE 24 DE JUNHO DE 1987\nAutoriza o DER a ceder ao Município de Pirajuí direitos possessórios sobre imóvel\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem autorizado a ceder, gratuitamente, ao Município de Pirajuí, os direitos possessórios que detém sobre faixa de terreno com benfeitorias, com área de 73.101m² (setenta e três mil, cento e um metros quadrados), destinada a ser incorporada como via pública ao perímetro da cidade, caracterizada no Desenho n.º 552/85, constante do Processo n.º 189.196/84-DER, assim descrita e confrontada:\ncomeça no ponto 0 (zero), situado sobre o prolongamento do eixo da Rua João Justino da Silva, no início da ponte de concreto existente sobre o Córrego Dourado do Oeste; daí, deflete 90º (noventa graus) à direita e segue no rumo magnético 6º26'SW (seis graus e vinte e seis minutos, sudoeste) a distância de 15m (quinze metros), confrontando com a Rua João Justino da Silva e Augusto Ponze até ao ponto 1 (um); daí, deflete à esquerda e segue no rumo magnético 83º34'SE (oitenta e três graus e trinta e quatro minutos, sudeste) a distância de 6,30m (seis metros e trinta centímetros), confrontando com Augusto Ponze até o ponto 2 (dois); daí, segue no mesmo rumo magnético a distância de 21,50m (vinte e um metros e cinquenta centímetros), confrontando com Prefeitura Municipal de Pirajuí/SP até ao ponto 3 (três); daí, segue no mesmo rumo magnético a distância de 16,55m (dezesseis metros e cinquenta e cinco centímetros), confrontando com a Avenida São Sebastião do Pouso Alegre até ao ponto 4 (quatro); daí, segue no mesmo rumo magnético a distância de 15,27m (quinze metros e vinte e sete centímetros), confrontando com João Rodrigues até ao ponto 5 (cinco); daí, segue no mesmo rumo magnético a distância de 10,91m (dez metros e noventa e um centímetros), confrontando com Abdias Machado até ao ponto 6 (seis); daí, entra em curva circular à direita, de raio de 260,08m (duzentos e sessenta metros e oito centímetros) e desenvolve um arco de 41,79m (quarenta e um metros e setenta e nove centímetros), confrontando com Abdias Machado até ao ponto 7 (sete); daí, segue desenvolvendo a mesma curva numa distância de 92,67m (noventa e dois metros e sessenta e sete centimetros), confrontando com Prefeitura Municipal de Pirajuí/SP, até ao ponto 8 (oito); daí, entra em reta de rumo magnético 53º57'SE (cinquenta e três graus e cinquenta e sete minutos, sudeste) e segue a distância de 8m (oito metros), confrontando com Prefeitura Municipal de Pirajuí /SP até ao ponto 9 (nove); daí, deflete à direita e segue no rumo magnético 44º58'SE (quarenta e quatro graus e cinquenta e oito minutos, sudeste) a distância de 32m (trinta e dois metros), confrontando com Prefeitura Municipal de Pirajuí/SP até ao ponto 10 (dez); daí, deflete à esquerda e segue no rumo magnético 53º57'SE (cinquenta e três graus e cinquenta e sete minutos, sudeste) a distância de 9m (nove metros), confrontando com Prefeitura Municipal de Pirajuí/SP até ao ponto 11 (onze); daí, segue no mesmo rumo magnético a distância de 355,59m (trezentos e cinquenta e cinco metros e cinquenta e nove centímetros), confrontando com a Av. Cidade Jardim até ao ponto 12 (doze); daí, entra em curva circular à esquerda, de raio de 548,92m (quinhentos e quarenta e oito metros e noventa e dois centímetros) e desenvolve um arco de 74,47m (setenta e quatro metros e quarenta e sete centímetros), confrontando com a Av. Cidade Jardim até ao ponto 13 (treze); daí, segue desenvolvendo a mesma curva na distância de 251,98m (duzentos e cinquenta e um metros e noventa e oito centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até o ponto 14 (quatorze); daí, entra em reta de rumo magnético 87º40'SE (oitenta e sete graus e quarenta minutos, sudeste) e segue a distância de 351,95m (trezentos e cinquenta e um metros e noventa e cinco centímetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 15 (quinze); daí, deflete à direita e segue no rumo magnético 85º28'SE (oitenta e cinco graus e vinte e oito minutos, sudeste) a distância de 67,48m (sessenta e sete metros e quarenta e oito centímetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 16 (dezesseis); daí deflete à direita e segue no rumo magnético 74º18'SE (setenta e quatro graus e dezoito minutos, sudeste) a distância de 18,45m (dezoito metros e quarenta e cinco centímetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 17 (dezessete); daí, deflete à direita e segue no rumo magnético 62º29'SE (sessenta e dois graus e vinte e nove minutos, sudeste) a distância de 59,95m (cinquenta e nove metros e noventa e cinco centimetros), confrontando com Celestino Ferreira Goncalves e Outros até ao ponto 18 (dezoito); dai, deflete à direita e segue no rumo magnético 61º05'SE (sessenta e um graus e cinco minutos, sudeste) a distancia de 86,10m (oitenta e seis metros e dez centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 19 (dezenove); dai, deflete à direita e segue no rumo magnético 53º31'SE (cinquenta e três graus e trinta e um minutos, sudeste) a distância de 46,10m (quarenta e seis metros e dez centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 20 (vinte); dai, deflete à direita e segue no rumo magnético 48º50'SE (quarenta e oito graus e cinquenta minutos, sudeste) a distância de 57,25m (cinquenta e sete metros e vinte e cinco centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 21 (vinte e um); dai, deflete à direita e segue no rumo magnético 44º42'SE (quarenta e quatro graus e quarenta e dois minutos, sudeste) a distância de 54,65m (cinquenta e quatr metros e sessenta e cinco centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 22 (vinte e dois); dai, deflete à direita e segue no rumo magnético 42º07'SE (quarenta e dois graus e sete minutos, sudeste) a distância de 37m (trinta e sete metros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 23 (vinte e três); dai, deflete à direita e segue no rumo magnético 40º24'SE (quarenta graus e vinte e quatro minutos, sudeste) a distância de 28,20m (vinte e oito metros e vinte centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 24 (vinte e quatro); dai, deflete à direita e segue no rumo magnético 23º55'SE (vinte e três graus e cinquenta e cinco minutos, sudeste) a distância de 53,96m (cinquenta e três metros e noventa e seis centimetros), confrontando com Celestino Ferreira Gonçalves e Outros até ao ponto 25 (vinte e cinco); dai, deflete à esquerda e segue no rumo magnético 21º17'NW (vinte e um graus e dezessete minutos, noroeste) a distância de 214,32m (duzentos e quatorze metros e trinta e dois centimetros), confrontando com o DER/SP (faixa da SP-300) até ao ponto 16-A (dezesseis-A); dai, entra em curva circular à esquerda, de raio de 111,49m (cento e onze metros e quarenta e nove centimetros) e desenvolve um arco de 129,18m (cento e vinte e nove metros e dezoito centimetros), confrontando com o DER/SP até ao ponto 15-A (quinze-A); dai, deflete à direita e segue no rumo magnético 2º20'NE (dois graus e vinte minutos, nordeste) a distância de 42,38m (quarenta e dois metros e trinta e oito centimetros), confrontando com o DER/SP até ao ponto 31 (trinta e um); dai, deflete à esquerda e segue no rumo magnético 82º24'SW (oitenta e dois graus e vinte e quatro minutos, sudoeste) a distância de 13,81m (treze metros e oitenta e um centimetros), confrontando com Cia. Urano de Capitalização (loteamento Jardim Aclimação) até ao ponto 32 (trinta e dois); dai, deflete à direita e segue no rumo magnético 87º40'NW (oitenta e sete graus e quarenta minutos, noroeste) a distância de 220,54m (duzentos e vinte metros e cinquenta e quatro centimetros), confrontando com Cia. Urano de Capitalização (loteamento Jardim Aclimação) até o ponto 33 (trinta e três); dai, segue no mesmo rumo magnético a distância de 41,22m (quarenta e um metro e vinte e dois centimetros), confrontando com a Av. México até ao ponto 34 (trinta e quatro); daí, segue no mesmo rumo magnético a distância de 59,80m (cinquenta e nove metros e oitenta centimetros), confrontando com Osmar Paterlini até ao ponto 35 (trinta e cinco); dai, segue no mesmo rumo magnético a distância de 13,20m (treze metros e vinte centimetros), confrontando com a Rua 6 (seis) até ao ponto 36 (trinta e seis); daí, segue no mesmo rumo magnético a distância de 118,20m (cento e dezoito metros e vinte centimetros), confrontando com Dr. Airton Azuaga até ao ponto 37 (trinta e sete); daí, segue no mesmo rumo magnético a distância de 14m (quatorze metros), confrontando com a Rua Prefeito João Rosato até ao ponto 38 (trinta e oito); daí, segue no mesmo rumo magnético a distância de 60,40m (sessenta metros e quarenta centimetros), confrontando com Cia. Urano de Capitalização (loteamento Jardim Aclimação) até ao ponto 39 (trinta e nove); daí, segue no mesmo rumo magnético a distância de 14m (quatorze metros), confrontando com a Rua Prefeito Odeto Sandoval Carvalho até ao ponto 40 (quarenta); daí, segue no mesmo rumo magnético a distância de 11m (onze metros), confrontando com a Cia. Urano de Capitalização (loteamento Jardim Aclimação) até ao ponto 41 (quarenta e um), daí, entra em curva circular à direita, de raio de 508,92m (quinhentos e oito metros e noventa e dois centimetros) e desenvolve um arco de 51m (cinquenta e um metros), confrontando com Cia. Urano de Capitalização (loteamento Jardim Aclimação) até ao ponto 42 (quarenta e dois); daí, segue desenvolvendo a mesma curva na distância de 14m (quatorze metros), confrontando com a Rua Prefeito Joaquim do A. Melo até ao ponto 43 (quarenta e três); daí, ainda desenvolvendo a mesma curva, segue a distância de 63m (sessenta e três metros), confrontando com Cia. Urano de Capitalização (loteamento Jardim Aclimação) até ao ponto 44 (quarenta e quatro); daí, ainda desenvolvendo a mesma curva, segue a distância de 14m (quatorze metros), confrontando com a Rua Prefeito Carlos Rogner até ao ponto 45 (quarenta e cinco); daí, ainda desenvolvendo a mesma curva, segue a distância de 157,48m (cento e cinqüenta e sete metros e quarenta e oito centímetros), confrontando com Prefeitura Municipal de Pirajuí/SP, até ao ponto 46 (quarenta e seis); daí, entra em reta de rumo magnético 36º03'SW (trinta e seis graus e três minutos, sudoeste) e segue a distância de 4m (quatro metros), confrontando com Prefeitura Municipal de Pirajuí/SP, até ao ponto 47 (quarenta e sete); daí, deflete à direita e segue no rumo magnético 53º57'NW (cinqüenta e três graus e cinqüenta e sete minutos, noroeste) a distância de 119,37m (cento e dezenove metros e trinta e sete centímetros), confrontando com Prefeitura Municipal de Pirajuí/SP, até ao ponto 48 (quarenta e oito); daí, deflete à esquerda e segue no rumo magnético 54º36'NW (cinqüenta e quatro graus e trinta e seis minutos, noroeste) a distância de 115,83m (cento e quinze metros e oitenta e três centímetros), confrontando com Prefeitura Municipal de Pirajuí/SP até o ponto 49 (quarenta e nove); daí, deflete à esquerda e segue no rumo magnético 53º57'NW (cinqüenta e três graus e cinquenta e sete minutos, noroeste) a distância de 91,35m (noventa e um metros e trinta e cinco centímetros), confrontando com José Arruda Stip até ao ponto 50 (cinqüenta); daí, segue no mesmo rumo magnético a distância de 17m (dezessete metros), confrontando com Anésia Maria de Jesus até ao ponto 51 (cinqüenta e um); daí, segue ainda no mesmo rumo magnético a distância de 20,40m (vinte metros e quarenta centímetros), confrontando com Abdias Machado até ao ponto 52 (cinqüenta e dois); daí, ainda no mesmo rumo magnético segue a distância de 41,75m (quarenta e um metros e setenta e cinco centímetros), confrontando com Abias Cotrim até ao ponto 53 (cinqüenta e três); daí, entra em curva à esquerda de raio variável e segue a distância de 2,05m (dois metros e cinco centímetros), confrontando com Abias Cotrim até ao ponto 54 (cinqüenta e quatro); daí, ainda em curva à esquerda de raio variável segue a distância de 75,60m (setenta e cinco metros e sessenta centímetros), confrontando com Abdias Machado até ao ponto 55 (cinqüenta e cinco); daí, ainda em curva à esquerda de raio variável segue a distância de 7m (sete metros), confrontando com a Rua Professor Jaime de T. P. e Almeida até ao ponto 56 (cinqüenta e seis); daí, ainda pela mesma curva à esquerda de raio variável segue a distância de 64,80m (sessenta e quatro metros e oitenta centímetros), confrontando com Aristides Florêncio até ao ponto 57 (cinqüenta e sete); daí, entra em reta de rumo geral 81º34'NW (oitenta e um graus e trinta e quatro minutos, noroeste) e segue a distância de 64,30m (sessenta e quatro metros e trinta centímetros), confrontando com Aristides Florêncio até ao ponto 58 (cinqüenta e oito); daí, deflete à esquerda e segue no rumo magnético 83º34'NW (oitenta e três graus e trinta e quatro minutos, noroeste) a distância de 6,30m (seis metros e trinta centímetres), confrontando com Euclides Rapini até ao ponto 59 (cinquenta e nove); daí, deflete à esquerda e segue no rumo magnético 6º26'SW (seis graus e vinte e seis minutos, sudoeste) a distância de 14,30m (quatorze metros e trinta centímetros), confrontando com a Rua João Justino da Silva e Euclides Rapini até ao ponto 0 (zero) inicial do polígono que delimita a área de 73.101m² (setenta e três mil e cento e um metros quadrados), sendo referentes a 6/2/85 os rumos citados.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Município de Pirajuí assume a responsabilidade de regularizar o domínio, relativamente à área a que se refere o Artigo 1.º, sem quaisquer ônus para o Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nWalter Bernardes Nory\nSecretário dos Transportes\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\nLEI N. 5.734, DE 24 DE JUNHO DE 1987\nAutoriza o DER a ceder ao Município de Pirajuí direitos possessórios sobre imóvel\nRetificação\nArtigo 1.° - 100.ª linha\nonde se lê:\n... a distância de 54,65m (cinquenta e quatr metros...)\nleia-se:\n... a distância de 54,65m (cinquenta e quatro metros...)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05735",
+   "short": "Lei 5735/1987",
+   "title": "Lei nº 5.735, de 24/06/1987 (Dá a denominação de \"Augusto Ruschi\" à Reserva Ecológica e Biológica de Sertãozinho)",
+   "url": "https://www.al.sp.gov.br/norma/26112",
+   "first_law": "lei-1987-05735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5735-24.06.1987.html",
+     "sha256": "4aa4f0400f3c7aa3268ef79e5845d4897bd3c3c4c182df8b9d99646f26b0d48c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.735, DE 24 DE JUNHO DE 1987\nDá a denominação de \"Augusto Ruschi\" à Reserva Ecológica e Biológica de Sertãozinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Augusto Ruschi\" a Reserva Ecológica e Biológica de Sertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nJorge Wilheim\nSecretário do Meio Ambiente\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05736",
+   "short": "Lei 5736/1987",
+   "title": "Lei nº 5.736, de 24/06/1987 (Dá a denominação de \"Prof.ª Argemira de Almeida Barros\" à Escola Estadual de 1.° Grau (Agrupada) de Nova Alexandria, em Cândido Mota)",
+   "url": "https://www.al.sp.gov.br/norma/26083",
+   "first_law": "lei-1987-05736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5736-24.06.1987.html",
+     "sha256": "c8af93f76621c3345e561769a364b717f0fbbcf3aafe7b5ee714ac1a1636a336",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.736, DE 24 DE JUNHO DE 1987\nDá a denominação de \"Prof.ª Argemira de Almeida Barros\" à Escola Estadual de 1.° Grau (Agrupada) de Nova Alexandria, em Cândido Mota\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Argemira de Almeida Barros\" a Escola Estadual de 1.° Grau (Agrupada) de Nova Alexandria, em Cândido Mota.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05737",
+   "short": "Lei 5737/1987",
+   "title": "Lei nº 5.737, de 24/06/1987 (Dá a denominação de \"Professor Alceu Magalhães Coutinho\" à EEPG do Parque Marengo, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/26084",
+   "first_law": "lei-1987-05737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5737-24.06.1987.html",
+     "sha256": "d61ecc762b9076269aede7b5316918b3a0ebbf02d0fc404ccdd0622b797b18f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.737, DE 24 DE JUNHO DE 1987\nDá a denominação de \"Professor Alceu Magalhães Coutinho\" à EEPG do Parque Marengo, em Itaquaquecetuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Alceu Magalhães Coutinho\" a Escola Estadual de 1.° Grau do Parque Marengo, em Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05738",
+   "short": "Lei 5738/1987",
+   "title": "Lei nº 5.738, de 24/06/1987 (Dá a denominação de \"Francisca Lopes Negri\" à Escola Estadual de 1.° Grau do Jardim Zaíra IV, em Mauá)",
+   "url": "https://www.al.sp.gov.br/norma/26085",
+   "first_law": "lei-1987-05738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5738-24.06.1987.html",
+     "sha256": "7c99f8974d0e6bdd7faca017f8c681a2e75d2099566b7c34f3e3de87e23a79a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.738, DE 24 DE JUNHO DE 1987\nDá a denominação de \"Francisca Lopes Negri\" à Escola Estadual de 1.° Grau do Jardim Zaíra IV, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Francisca Lopes Negri\" a Escola Estadual de 1.° Grau do Jardim Zaíra IV, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05739",
+   "short": "Lei 5739/1987",
+   "title": "Lei nº 5.739, de 24/06/1987 (Dá a denominação de \"Dr. Waldomiro Pregnolatto\" ao Centro de Saúde II Cupecê, nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/26086",
+   "first_law": "lei-1987-05739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5739-24.06.1987.html",
+     "sha256": "4e1e9dfb509d05d74a66b85f4bd58fd8852ed285bb91174122003fbabb28702f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.739, DE 24 DE JUNHO DE 1987\nDá a denominação de \"Dr. Waldomiro Pregnolatto\" ao Centro de Saúde II Cupecê, nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Waldomiro Pregnolatto\" o Centro de Saúde II Cupecê, (vetado) nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de junho de 1987.\nORESTES QUÉRCIA\nJosé Aristodemo Pinotti\nSecretário da Saúde\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05740",
+   "short": "Lei 5740/1987",
+   "title": "Lei nº 5.740, de 03/07/1987 (Cria o Cartório de Registro Civil das Pessoas Naturais do Distrito de Itaim Paulista, na Comarca de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/26088",
+   "first_law": "lei-1987-05740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5740-03.07.1987.html",
+     "sha256": "bbe64ea3d5f3c869b72c49a6561b95ab6d6aa37d091263c6145a790d93334772",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.740, DE 03 DE JULHO DE 1987\nCria o Cartório de Registro Civil das Pessoas Naturais do Distrito de Itaim Paulista, na Comarca de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É criado o Cartório de Registro Civil das Pessoas Naturais do Distrito de Itaim Paulista, na Comarca de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duane Garcia\nSecretário da Justiça\nAntonio Catlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05741",
+   "short": "Lei 5741/1987",
+   "title": "Lei nº 5.741, de 03/07/1987",
+   "url": "https://www.al.sp.gov.br/norma/26089",
+   "first_law": "lei-1987-05741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5741-03.07.1987.html",
+     "sha256": "1dc0d334cb81f5d5f373d24b09e7201fb3b83662046d615a55e4c72a117add4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.741, DE 03 DE JULHO DE 1987\nDá nova redação ao artigo 1.º da Lei n.º 5.554, de 26 de janeiro de 1987, que declarou de utilidade pública a Sociedade Amigos dos Pobres, com sede em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n.º 5.554, de 26 de janeiro de 1987, que declarou de utilidade pública a Sociedade Amigos dos Pobres, com sede em Santos, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Fica declarada de utilidade pública a \"Sociedade Amiga dos Pobres Albergue Noturno\", com sede em Santos\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nVergílio Dalla Pria Netto\nSecretário da Promoção Social\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05742",
+   "short": "Lei 5742/1987",
+   "title": "Lei nº 5.742, de 06/07/1987 (Autoriza a Fazenda do Estado a alienar imóvel, por doação, ao Município de Piraçununga)",
+   "url": "https://www.al.sp.gov.br/norma/26090",
+   "first_law": "lei-1987-05742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5742-06.07.1987.html",
+     "sha256": "a43aa9fcd5e4b8e4dd6cb8106f3c154bb17ba03a73acb397e96e94787514d405",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.742, DE 06 DE JULHO DE 1987\nAutoriza a Fazenda do Estado a alienar imóvel, por doação, ao Município de Piraçununga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar por doação, ao Município de Piraçununga, imóvel com benfeitorias, destinado à instalação de centro comunitário e de desenvolvimento de atividades profissionalizantes, com área de 6.000m² (seis mil metros quadrados), caracterizado na Planta constante do Processo PR-5 n.° 510/85-PGE, assim descrito e confrontado:\ntem início no ponto 0, situado no cruzamento dos alinhamentos da Avenida Padre Leo Lunders e Rua José Aranha; desse ponto segue pelo alinhamento da Avenida Padre Leo Lunders, numa distância de 60m (sessenta metros), até encontrar o ponto 1, situado no cruzamento dessa avenida com o alinhamento da Rua José Lébeis; desse ponto deflete à direita e segue pelo alinhamento da Rua José Lébeis, numa distância de 100m (cem metros), até encontrar o ponto 2, situado no cruzamento desse alinhamento com o da Rua Ângelo Barreta Primo; desse ponto deflete à direita e segue, pelo alinhamento dessa última rua, numa distância de 60m (sessenta metros) até encontrar o ponto 3, situado no cruzamento desse alinhamento com o da Rua José Aranha; desse ponto deflete à direita e segue pelo alinhamento dessa última rua, numa distância de 100m (cem metros), até encontrar o ponto 0, onde teve início a presente descrição, encerrando esse perímetro a área de 6.000m² (seis mil metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para os fins a que se destina e que impeçam a sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de julho de 1987.\nORESTES QUÉRCIA\nMário Sérgio Duarte Garcia\nSecretário da Justiça\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05743",
+   "short": "Lei 5743/1987",
+   "title": "Lei nº 5.743, de 06/07/1987 (Autoriza a Fazenda do Estado a receber, em comodato, imóvel destinado à Escola Estadual de Primeiro Grau (Agrupada) da Creche \"Baronesa de Limeira\", na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/26091",
+   "first_law": "lei-1987-05743",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5743-06.07.1987.html",
+     "sha256": "fa9bf7aa9f77651fa89f1b3fe1f80954682dc7c29e762f7e7892c54c58cf0604",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.743, DE 06 DE JULHO DE 1987\nAutoriza a Fazenda do Estado a receber, em comodato, imóvel destinado à Escola Estadual de Primeiro Grau (Agrupada) da Creche \"Baronesa de Limeira\", na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a receber, em comodato, pelo prazo de 15 (quinze) anos, da \"Creche Baronesa de Limeira\", imóvel com a área de 1.600m² (um mil e seiscentos metros quadrados), situado nesta Capital, onde se acha instalada a Escola Estadual de Primeiro Grau (Agrupada) da Creche \"Baronesa de Limeira\", caracterizado na Planta n.° 5.886, constante do Processo n.° 71.874/79, da Procuradoria do Patrimônio Imobiliário, assim descrito e confrontado:\ninicia no ponto denominado \"0\", ponto esse situado no alinhamento da Rua Caetité, distante 5,80m (cinco metros e oitenta centímetros) da intersecção dos alinhamentos dessa via pública com a Alameda dos Tupinas; daí, pelo alinhamento da Rua Caetité segue em linha reta na distância de 40m (quarenta metros) até encontrar o ponto n.° \"1\"; daí, deflete à direita e segue em linha reta perpendicular e na distância de 40m (quarenta metros) até encontrar o ponto n.° \"2\"; daí, deflete à direita em linha reta na distância de 40m (quarenta metros) até encontrar o ponto n.° \"3\", recuado 5,80m (cinco metros e oitenta centímetros) do alinhamento da Alameda dos Tupinas; daí, deflete à direita em linha reta paralela ao alinhamento da referida via pública na distância de 40m (quarenta metros) até encontrar o ponto n.° \"0\", início da presente descrição e tendo como confrontante em toda a sua extensão, área pertencente à \"Creche Baronesa de Limeira\", perfazendo 1.600m² (um mil e seiscentos metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O imóvel será utilizado para o funcionamento da unidade escolar referida no Artigo 1.°.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O imóvel a que se refere esta lei ficará sob a administração da Secretaria da Educação e será restituído à entidade comodante, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05745",
+   "short": "Lei 5745/1987",
+   "title": "Lei nº 5.745, de 10/07/1987",
+   "url": "https://www.al.sp.gov.br/norma/26095",
+   "first_law": "lei-1987-05745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5745-10.07.1987.html",
+     "sha256": "9918357e9bdb62328f65c803a57ab6dfd7d4ef82fc86b4219bab8fde85afb036",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.745, DE 10 DE JULHO DE 1987\nDeclara área de proteção ambiental a região \"Haras São Bernardo\" antiga \"Chácara da Baronesa\", localizada na divisa do município de Santo André com São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada área de proteção ambiental a região localizada na divisão dos Municípios de Santo André e São Bernardo do Campo, conhecida como \"Haras São Bernardo\", antiga \"Chácara da Baronesa\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A área referida no artigo anterior assim se descreve: um imóvel denominado \"Chácara São Bernardo\" com a área de 340.990,00 metros quadrados, situado no Distrito, Município e Comarca de Santo André, na Avenida Marginal ao Córrego Taioca, antiga Rua dos Americanos, classificado pela Prefeitura Municipal de Santo André sob número 21.117.003, perímetro urbano, com as seguintes características, medidas e confrontações:\ncomeça na estaca zero, localizada no canto da ponte, lado direito de quem entra pelo acesso de entrada à propriedade; daí segue rumo 1º31'17\"SW, na distância de 16,20 metros até a estaca 1; daí segue rumo 22º36'03\"SE na distância de 30,34 metros até a estaca 2; daí segue rumo 29º34'55\"SE, na distância de 10,03 metros até a estaca 3; daí segue rumo 55º06'20'SE, na distância de 8,18 metros até a estaca 4; daí segue rumo 51º47'54\"SW na distância de 5,08 metros até a estaca 5; daí segue rumo 37º13'59\"SE na distância de 20,20 metros até a estaca 6; daí segue rumo 50º35'02\"SE na distância de 15,26 metros até a estaca 7; daí segue rumo 15º25'45\"SE na distância de 8,08 metros até a estaca 8; daí segue rumo 25C26'16\"SE na distância de 16,37 metros até a estaca 9; daí segue rumo 22º16'18\"SE na distância de 26,70 metros até a estaca 10; daí segue rumo 32º06'44\"SE na distância de 7,96 metros até a estaca 11; daí segue rumo 38º43'26\"SE na distância de 9,77 metros até a estaca 12; daí segue rumo 15º12'44\"SE na distância de 24,58 metros até a estaca 13; daí segue rumo 12º18'18\"SE na distância de 6,66 metros até a estaca 14; daí segue rumo 1º02'26\"SE na distância de 28,63 metros até a estaca 15; daí segue rumo 4º32'47\"SW na distância de 29,77 metros até a estaca 16; daí segue rumo 28º21'30\"SE na distância de 6,72 metros até a estaca 17; daí segue rumo 45º15'56\"SE na distância de 9,15 metros até a estaca 18; daí segue rumo 61º14'57\"SE na distância de 8,79 metros até a estaca 19; daí segue rumo 5º32'03\"SW na distância de 19,70 metros até a estaca 20; daí segue rumo 5º39'18\"SE na distância de 24,66 metros até a estaca 21; daí segue rumo 19º22'08\"SE na distância de 13,39 metros até a estaca 22; daí segue rumo 11º33'19\"SW na distância de 23,81 metros até a estaca 23; daí segue rumo 7º50'11\"SW na distância de 25,67 metros até a estaca 24; daí segue rumo 18º33'52\"SW na distância de 11,18 metros até a estaca 25; daí segue rumo 29º26'18\"SW na distância de 23,19 metros até a estaca 26; daí segue rumo 14º06'32\"SW na distância de 32,57 metros até a estaca 27; daí segue rumo 8º59'48\"SW na distância de 26,09 metros até a estaca 28; daí segue rumo 1º19'07\"SE na distância de 29,55 metros até a estaca 29; daí segue rumo 9º47'47\"SE na distância de 49,08 metros até a estaca 30; daí segue rumo 9º12'51\"SW na distância de 14,05 metros até a estaca 31; daí segue rumo 21º51'10\"SW na distância de 14,48 metros até a estaca 32; daí segue rumo 56º09'11\"SW na distância de 11,15 metros até a estaca 33; daí segue rumo 17º52'55\"SW na distância de 10,81 metros até a estaca 34; daí segue rumo 7º08'30\"SE na distância de 12,79 metros até a estaca 35; daí segue rumo 5º20'45\"SW na distância de 32,20 metros até a estaca 36; daí segue rumo 12º08'53\"SE na distância de 18,77 metros até a estaca 37; daí segue rumo 22º40'19\"SW na distância de 10,14 metros até a estaca 38; daí segue rumo 2º05'36\"SW na distância de 14,51 metros até a estaca 39; daí segue rumo 8º29'38\"SE na distância de 15,37 metros até a estaca 40; daí segue rumo 20º17'30\"SW na distância de 24,60 metros até a estaca 41; daí segue rumo 11º21'06\"SW na distância de 24,18 metros até a estaca 42; daí segue rumo 67º17'53\"SW na distância de 15,60 metros até a estaca 43; daí segue rumo 40º26'34\"SW na distância de 26,25 metros até a estaca 44; daí segue rumo 17º33'40\"SW na distância de 21,77 metros até a estaca 45; daí segue rumo 2º00'19\"SW na distância de 22,86 metros até a estaca 46; daí segue rumo 18º03'02\"SE na distância de 24,04 metros até a estaca 47; daí segue rumo 69º03'09\"SW na distância de 32,89 metros até a estaca 48; daí segue rumo 14º43'16\"SW na distância de 11,77 metros até a estaca 49; daí segue rumo 4º44'16\"SE na distância de 22,87 metros até a estaca 50; daí segue rumo 29º04'56\"SW na distância de 14,05 metros até a estaca 51; daí segue rumo 18º44'58\"SE na distância de 15,56 metros até a estaca 52; daí segue rumo 2º08'39\"SW na distância de 22,99 metros até a estaca 53; daí segue rumo 39º33'25\"SE na distância de 7,08 metros até a estaca 54; daí segue rumo 64º41'17\"SE na distância de 7,16 metros até a estaca 55; daí segue rumo 9º31'06\"SW na distância de 6,71 metros até a estaca 56; daí segue rumo 78º39'00\"SE na distância de 11,18 metros até a estaca 57; daí segue rumo 24º25'43\"SE na distância de 12,48 metros até a estaca 58; daí segue rumo 82º17'15\"SE na distância de 9,31 metros até a estaca 59; daí segue rumo 35º07'21\"SW na distância de 11,87 metros até a estaca 60; daí segue rumo 57º38'31\"SE na distância de 19,81 metros até a estaca 61; daí segue rumo 11º39'02\"SE na distância de 13,52 metros até a estaca 62; daí segue rumo 85º40'34\"NE na distância de 15,25 metros até a estaca 63; daí segue rumo 82º16'32\"SE na distância de 26,56 metros até a estaca 64; daí segue rumo 33º15'05\"SW na distância de 10,87 metros até a estaca 65; daí segue rumo 56º04'53\"SE na distância de 13,21 metros até a estaca 66; daí segue rumo 70º11'41\"SE na distância de 13,49 metros até a estaca 67; daí segue rumo 7º09'03\"SE na distância de 16,55 metros até a estaca 68; daí segue rumo 56º33'24\"SE na distância de 13,52 metros até a estaca 69; daí segue rumo 56º32'04\"SE na distância de 17,68 metros até a estaca 70; daí segue rumo 23º33'10\"SE na distância de 22,30 metros até a estaca 71; daí segue rumo 50º11'22\"NE na distância de 15,01 metros até a estaca 72; daí segue rumo 37º34'26\"NE na distância de 19,86 metros até a estaca 73; daí segue rumo 37º43'37\"NE na distância de 53,62 metros até a estaca 74; daí segue rumo 90º00'00\"NE na distância de 1,79 metros até a estaca 75; daí segue rumo 37º46'04\"NE na distância de 29,10 metros até a estaca 76; daí segue rumo 37º28'00\"NE na distância de 126,70 metros até a estaca 77; daí segue rumo 47º02'06\"NW na distância de 1,39 metros até a estaca 78; daí segue rumo 38º32'56\"NE na distância de 49,28 metros até a estaca 79; daí segue rumo 86º15'12\"NE na distância de 40,10 metros até a estaca 80; daí segue rumo 16º51'57\"NE na distância de 86,96 metros até a estaca 81; daí segue rumo 37º21'27\"NE na distância de 52,64 metros até a estaca 82; daí segue rumo 37º34'44\"NE na distância de 40,57 metros até a estaca 83; daí segue rumo 37º42'52\"NE na distância de 11,26 metros até a estaca 84; daí segue rumo 10º08'03\"NE na distância de 2,10 metros até a estaca 85; daí segue rumo 34º11'44\"NE na distância de 0,94 metros até a estaca 86; daí segue rumo 36º10'35\"NE na distância de 123,26 metros até a estaca 87; daí segue rumo 35º55'58\"NE na distância de 55,28 metros até a estaca 88; daí segue rumo 35º42'40\"NE na distância de 65,67 metros até a estaca 89; daí segue rumo 36º52'12\"NE na distância de 4,30 metros até a estaca 90; daí segue rumo 35º09'57\"NW na distância de 50,51 metros até a estaca 91; daí segue rumo 44º10'44\"NW na distância de 17,76 metros até a estaca 92; daí segue rumo 8º06'18\"NW na distância de 19,29 metros até a estaca 93; daí segue rumo 18º21'40\"NW na distância de 26,98 metros até a estaca 94; daí segue rumo 18º41'51\"NW na distância de 24,83 metros até a estaca 95; daí segue rumo 17º59'14\"NW na distância de 0,81 metros até a estaca 96; daí segue rumo 18º26'58\"NW na distância de 37,70 metros até a estaca 97; daí segue rumo 25º24'17\"NW na distância de 8,83 metros até a estaca 98; daí segue rumo 30º36'42\"NW na distância de 13,12 metros até a estaca 99; daí segue rumo 33º45'44\"NW na distância de 6,60 metros até a estaca 100; daí segue rumo 41º56'24\"NW na distância de 13,51 metros até a estaca 101; daí segue rumo 41º46'03\"NW na distância de 10,66 metros até a estaca 102; daí segue rumo 52º08'03\"NW na distância de 10,93 metros até a estaca 103; daí segue rumo 56º45'12\"NW na distância de 13,26 metros até a estaca 104; daí segue rumo 62º18'12\"NW na distância de 8,61 metros até a estaca 105; daí segue rumo 66º46'22\"NW na distância de 13,13 metros até a estaca 106; daí segue rumo 72º53'09\"NW na distância de 11,11 metros até a estaca 107; daí segue rumo 79º22'02\"NW na distância de 16,10 metros até a estaca 108; daí segue rumo 87º53'52\"NW na distância de 21,26 metros até a estaca 109; daí segue rumo 86º10'05\"SW na distância de 81,55 metros até a estaca 110; daí segue rumo 86º04'10\"SW na distância de 43,91 metros até a estaca 111; daí segue rumo 85º51'25\"SW na distância de 15,64 metros até a estaca 112; daí segue rumo 85º37'12\"SW na distância de 18,72 metros até a estaca 113; daí segue rumo 89º42'19\"SW na distância de 9,72 metros até a estaca 114; daí segue rumo 84º41'16\"NW na distância de 11,02 metros até a estaca 115; daí segue rumo 79º57'54\"NW na distância de 11,02 metros até a estaca 116; daí segue rumo 73º04'49\"NW na distância de 15,43 metros até a estaca 117; daí segue rumo 64º48'37\"NW na distância de 13,42 metros até a estaca 118; daí segue rumo 62º30'37\"NW na distância de 153,28 metros até a estaca 119; daí segue rumo 62º23'03\"NW na distância de 14,39 metros até a estaca 120; daí segue rumo 64º52'44\"NW na distância de 38,16 metros até a estaca 121; daí segue rumo 56º14'12\"NW na distância de 26,05 metros até a estaca 122; daí segue rumo 19º17'54\"NW na distância de 29,38 metros até a estaca 123; daí segue rumo 89º30'59\"SW na distância de 7,11 metros até a estaca 124; daí segue rumo 77º22'04\"SW na distância de 7,82 metros até encontrar a estaca zero, que é o início desta descrição, confrontando da estaca zero à 71 com o Córrego Taioca, divisa entre os Municípios de Santo André, São Bernardo do Campo e Vila Baeta; da estaca 71 à estaca 90, com o lote 7, de propriedade de Bentevi S/A. Melhoramentos Urbanos e Rurais e lote 5, de propriedade de Arnaldo Luiz Martinelli; da estaca 90 à estaca 124, com a Avenida Marginal ao Córrego Taioca Antigo.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A implantação da área de proteção ambiental será coordenada pelo Conselho Estadual do Meio Ambiente, em colaboração com os órgãos e entidades da administração estadual centralizada e descentralizada ligados à preservação ambiental, com o Executivo e o Legislativo do Município e com a comunidade local.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Na implantação da área de proteção ambiental serão aplicadas as medidas previstas na legislação e poderão ser celebrados convênios visando evitar ou impedir o exercício de atividades causadoras de degradação da qualidade ambiental.\nParágrafo único - Tais medidas procurarão impedir, especialmente:\n1. A implantação de atividades potencialmente poluidoras, capazes de afetar mananciais de águas, o solo e o ar;\n2. A realização de obras de terraplanagem e a abertura de canais que importem em sensível alteração das condições ecológicas locais, principalmente nas zonas de vida silvestre;\n3. O exercício de atividades capazes de provocar acelerada erosão das terras ou acentuado assoreamento nas coleções hídricas;\n4. O exercício de atividades que ameacem extinguir as espécies raras da flora e da fauna locais.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Fica estabelecida uma zona de vida silvestre abrangendo todos os remanescentes da flora original existente nesta área de proteção ambiental e as áreas definidas como de preservação permanente, pelo Código Florestal.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Na zona de vida silvestre não será permitida nenhuma atividade degradadora ou potencialmente causadora de degradação ambiental, inclusive o porte de armas de fogo e de artefatos ou instrumentos de destruição da natureza.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nUebe Rezeck\nSecretário do Interior\nGetúlio Kyotomo Hanashiro\nSecretário dos Negócios Metropolitanos\nJorge Wilheim\nSecretário do Meio Ambiente\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1987.\nLEI N.º 5.745, DE 10 DE JULHO DE 1987\nDeclara Área de Proteção Ambiental a região \"Haras São Bernardo\"', antiga \"Chácara da Baronesa\", localizada na divisa do Município de Santo André com São Bernardo do Campo\nRetificação\nArtigo 2.° - na 14.ª linha\nonde se lê:\n...daí segue rumo 55°06'20' SE...\nleia-se:\n...daí segue rumo 55°06'20\"SE,...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05746",
+   "short": "Lei 5746/1987",
+   "title": "Lei nº 5.746, de 10/07/1987 (Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/27626'>Lei n.º 4.579, de 7 de junho de 1985</a>)",
+   "url": "https://www.al.sp.gov.br/norma/8792",
+   "first_law": "lei-1987-05746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5746-10.07.1987.html",
+     "sha256": "8b9a2cec2a8d6c0cb5cec6827b6209171773a2632adf433b9787c76ba0dce07a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.746, DE 10 DE JULHO DE 1987\nAltera a redação do artigo 1.º da Lei n.º 4.579, de 7 de junho de 1985\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n.º 4.579, de 7 de junho de 1985, que deu a denominação \"Ramiro Gonçalez Fernandes\" à 2.ª Escola Estadual de 1.º Grau do Bairro do Taboão, em São Bernardo do Campo, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Prof. Ramiro Gonçalvez Fernandes\" a 2.ª Escola Estadual de 1.ª Grau do Bairro do Taboão, em São Bernardo do Campo.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1987.\nLEI N.º 5.746, DE 10 DE JULHO DE 1987\nAltera a redação do Artigo 1.º, da Lei n.º 4.579, de 7 de junho de 1985\nRetificação\nArtigo 1.º - O Artigo 1 º da Lei n.º 4.579, de 7 de junho de 1985...\nonde se lê:\n\"Artigo 1 º - Passa a denominar-se \"Prof. Ramiro Gonçalvez Fernandes\" a 2.ª Escola Estadual de 1.º Grau do Bairro do Taboão, em São Bernardo do Campo\nleia-se:\n\"Artigo 1. º - Passa a denominar-se \"Prof. Ramiro Gonçalez Fernandes\" a 2.ª Escola Estadual de 1.º Grau do Bairro do Taboão, em São Bernardo do Campo\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05747",
+   "short": "Lei 5747/1987",
+   "title": "Lei nº 5.747, de 10/07/1987 (Dá a denominação de \"Joaquim Simão\" a estabelecimento de ensino)",
+   "url": "https://www.al.sp.gov.br/norma/26096",
+   "first_law": "lei-1987-05747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5747-10.07.1987.html",
+     "sha256": "d7d86fe77788314bfae45050ebfe820e2ce30b90fc3c880890829d690d632bb8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.747, DE 10 DE JULHO DE 1987\nDá a denominação de \"Joaquim Simão\" a estabelecimento de ensino\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Simão\" a Escola Estadual de 1.° Grau (Agrupada) da Fazenda Cidade do Redentor, em Santa Isabel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05748",
+   "short": "Lei 5748/1987",
+   "title": "Lei nº 5.748, de 10/07/1987 (Dá a denominação de \"Antonio Duarte de Castro\" à Escola Estadual de 1.° Grau do Jardim, Botujuru, em Jacupiranga)",
+   "url": "https://www.al.sp.gov.br/norma/26097",
+   "first_law": "lei-1987-05748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5748-10.07.1987.html",
+     "sha256": "eaf765f6818d3b6eb07c2c878992b30afb3ef9661eb4bd53c23d79fd11bec5d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.748, DE 10 DE JULHO DE 1987\nDá a denominação de \"Antonio Duarte de Castro\" à Escola Estadual de 1.° Grau do Jardim, Botujuru, em Jacupiranga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Duarte de Castro\" a Escola Estadual de 1.° Grau do Jardim Botujuru, em Jacupiranga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05749",
+   "short": "Lei 5749/1987",
+   "title": "Lei nº 5.749, de 13/07/1987 (Dá a denominação de \"Jacob Salvador Zveibil\" à Escola Estadual de 1.º Grau do Conjunto Habitacional Elíseo Teixeira Leite, Jaraguá, Capital)",
+   "url": "https://www.al.sp.gov.br/norma/26098",
+   "first_law": "lei-1987-05749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5749-13.07.1987.html",
+     "sha256": "d7f86880109359b9909a203d1c90aaf37d240b829e1d5ea8a922bf867bf78ab1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.749, DE 13 DE JULHO DE 1987\nDá a denominação de \"Jacob Salvador Zveibil\" à Escola Estadual de 1.º Grau do Conjunto Habitacional Elíseo Teixeira Leite, Jaraguá, Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jacob Salvador Zveibil\" a Escola Estadual de 1.° Grau do Conjunto Habitacional Elíseo Teixeira Leite, (vetado) Jaraguá, (vetado) Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 13 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05750",
+   "short": "Lei 5750/1987",
+   "title": "Lei nº 5.750, de 16/07/1987 (Dá a denominação de \"Antonio Marques dos Santos Filho\" à Casa da Agricultura de Roseira, em Roseira)",
+   "url": "https://www.al.sp.gov.br/norma/26099",
+   "first_law": "lei-1987-05750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5750-16.07.1987.html",
+     "sha256": "9b7e84c7f0ee06ec00c48e8268ff8ec91041dab8c22de3828fbe9a40b987e5d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.750, DE 16 DE JULHO DE 1987\nDá a denominação de \"Antonio Marques dos Santos Filho\" à Casa da Agricultura de Roseira, em Roseira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Marques dos Santos Filho'' a Casa da Agricultura de Roseira, em Roseira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nAntonio Tidei de Lima\nSecretário da Agricultura\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05751",
+   "short": "Lei 5751/1987",
+   "title": "Lei nº 5.751, de 16/07/1987",
+   "url": "https://www.al.sp.gov.br/norma/26100",
+   "first_law": "lei-1987-05751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5751-16.07.1987.html",
+     "sha256": "501a209ea9f16b6e4cb7a3fa75221ad3e468660c5f9f8546e553693bb7a2e554",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.751, DE 16 DE JULHO DE 1987\nAltera a redação do artigo 1.° da Lei n.º 5.244, de 8 de julho de 1986, que denominou \"Mahatma Ghandi\" a Escola Estadual de 1.° Grau do Bairro INPS, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n.º 5.244, de 8 de julho de 1986, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se \"Mahatma Ghandi\" a Escola Estadual de 1.° Grau do Jardim INPS, em Mauá.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05752",
+   "short": "Lei 5752/1987",
+   "title": "Lei nº 5.752, de 16/07/1987 (Dá a denominação de \"João Antonio Mineiro\" à Escola Estadual de 1.° Grau (Agrupada) do Bairro do Tevó, em Santa Izabel)",
+   "url": "https://www.al.sp.gov.br/norma/26101",
+   "first_law": "lei-1987-05752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5752-16.07.1987.html",
+     "sha256": "4b263b74767a1864b0d538e9d7eb11f849f18d0ccf66ceda581239678c743100",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.752, DE 16 DE JULHO DE 1987\nDá a denominação de \"João Antonio Mineiro\" à Escola Estadual de 1.° Grau (Agrupada) do Bairro do Tevó, em Santa Izabel\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Antonio Mineiro\" a Escola Estadual de 1.° Grau (Agrupada) do Bairro do Tevó, em Santa Izabel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05753",
+   "short": "Lei 5753/1987",
+   "title": "Lei nº 5.753, de 16/07/1987 (Dá a denominação de \"Professora Dora Peretti de Oliveira\" à Escola Estadual de 1.° Grau do Jardim São Pedro, em Moji das Cruzes)",
+   "url": "https://www.al.sp.gov.br/norma/26102",
+   "first_law": "lei-1987-05753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5753-16.07.1987.html",
+     "sha256": "da47be81df476e079dfeec444597b82e981b18150567a4bfa751b6e45dd13bd3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.753, DE 16 DE JULHO DE 1987\nDá a denominação de \"Professora Dora Peretti de Oliveira\" à Escola Estadual de 1.° Grau do Jardim São Pedro, em Moji das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Dora Peretti de Oliveira\" a Escola Estadual de 1.° Grau do Jardim São Pedro, em Moji das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05754",
+   "short": "Lei 5754/1987",
+   "title": "Lei nº 5.754, de 16/07/1987 (Dá denominação à Divisão Regional de Ensino 5 - Leste, em Moji das Cruzes)",
+   "url": "https://www.al.sp.gov.br/norma/26103",
+   "first_law": "lei-1987-05754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5754-16.07.1987.html",
+     "sha256": "1a1660ef6948b32aecca16e8b45c9eec23a56e1a843f18e550b98843130a65e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.754, DE 16 DE JULHO DE 1987\nDá denominação à Divisão Regional de Ensino 5 - Leste, em Moji das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Eulálio Gruppi\" a Divisão Regional de Ensino 5 - Leste, em Moji das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação.\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05755",
+   "short": "Lei 5755/1987",
+   "title": "Lei nº 5.755, de 16/07/1987 (Dá a denominação de \"Prof. Arnaldo Moraes Ribeiro\" a Escola Estadual de 1.° Grau do Jardim Fernanda, em Santa Cruz do Rio Pardo)",
+   "url": "https://www.al.sp.gov.br/norma/26104",
+   "first_law": "lei-1987-05755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5755-16.07.1987.html",
+     "sha256": "4e89c34f15d43f44603d68460c251aef7b0baaf36bfc4adc27aa7517b6bebedc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.755, DE 16 DE JULHO DE 1987\nDá a denominação de \"Prof. Arnaldo Moraes Ribeiro\" a Escola Estadual de 1.° Grau do Jardim Fernanda, em Santa Cruz do Rio Pardo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Arnaldo Moraes Ribeiro\" a Escola Estadual de 1.° Grau do Jardim Fernanda, em Santa Cruz do Rio Pardo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05756",
+   "short": "Lei 5756/1987",
+   "title": "Lei nº 5.756, de 16/07/1987 (Dá a denominação de \"Profª Rosemary de Mello Moreira Pereira\" à EEPG do Bairro Vitória Régia, em Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/26105",
+   "first_law": "lei-1987-05756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5756-16.07.1987.html",
+     "sha256": "ed9db83b428f3bdc86a19f62dd56e11baa04e5a473f092ad796c45dbc24e4603",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.756, DE 16 DE JULHO DE 1987\nDá a denominação de \"Profª Rosemary de Mello Moreira Pereira\" à EEPG do Bairro Vitória Régia, em Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.\" Rosemary de Mello Moreira Pereira\" a Escola Estadual de 1.° Grau do Bairro Vitória Régia, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Este lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05757",
+   "short": "Lei 5757/1987",
+   "title": "Lei nº 5.757, de 16/07/1987 (Dá a denominação de \"Pedro Caminoto\" à Escola Estadual de 1.º Grau da Vila Furlan, em Teodoro Sampaio)",
+   "url": "https://www.al.sp.gov.br/norma/26106",
+   "first_law": "lei-1987-05757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5757-16.07.1987.html",
+     "sha256": "e56a5a341b2a91f0e0c450af3d99c6e29878d8f8b61b4eec50684db40c7242f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.757, DE 16 DE JULHO DE 1987\nDá a denominação de \"Pedro Caminoto\" à Escola Estadual de 1.º Grau da Vila Furlan, em Teodoro Sampaio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pedro Caminoto\" a Escola Estadual de 1.° Grau da Vila Furlan, em Teodoro Sampaio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1987-05759",
+   "short": "Lei 5759/1987",
+   "title": "Lei nº 5.759, de 20/07/1987 (Altera a redação do artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/26617'>lei n.º 5.347, de 3 de outubro de 1986</a>)",
+   "url": "https://www.al.sp.gov.br/norma/26109",
+   "first_law": "lei-1987-05759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1987-07-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1987/lei-5759-20.07.1987.html",
+     "sha256": "7d5009fe00c97b0b794f2379967b680f976483d87886f1e6eddaefe12ca23b8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.759, DE 20 DE JULHO DE 1987\nAltera a redação do artigo 1.º da lei n.º 5.347, de 3 de outubro de 1986\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n.º 5.347, de 3 de outubro de 1986, passa a ter a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se \"André Vinha\" a Escola Estadual de 1.° Grau (Emergência) e Unidade Educacional de Ação Comunitária - UEAC do Córrego Azul, em Taciba.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeitantes, 20 de julho de 1987.\nORESTES QUÉRCIA\nChopin Tavares de Lima\nSecretário da Educação\nAntonio Carlos Mesquita\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 20 de julho de 1987.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

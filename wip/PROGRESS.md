@@ -19,3 +19,7 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
 - Next: Emendas Constitucionais, and real history from the struck-through wordings (each annotated with its amending
   act and date).
 - 13:31: Lei parts 30-lei-405..413 (newest 442 Leis) PUBLISHed after a full build (check.py 1,615 clean, audit []). Re-run `parse.py --only lei --today ...` as the fetch fills; each new part needs check_letters + full build/check + audit before its .PUBLISH. Each rebuild now takes ~10 min (1,600+ acts) and grows.
+- 2026-10-30/31 batches (verify_parts_local.py: build + check.py + audit_push on all parts, then every PUBLISH at once):
+  parts 364-404 (3,641 acts clean) -> main c4a1772 (23:51); parts 191-363 (12,267 acts clean) -> main 3cda5b7 (00:34).
+  parse.py now skips parts that already have .PUBLISH (a later --today never rewrites them) and leaves out the PDF-only
+  Leis (e.g. Lei 16.812/2018, a budget amendment with no HTML text). Rebuild now ~30 min; keep batches >= 2,000 Leis.
