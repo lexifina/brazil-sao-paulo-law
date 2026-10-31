@@ -1,0 +1,2242 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1979-02199": {
+   "label": "Lei nº 2.199, de 05/12/1979",
+   "title": "Declara de utilidade pública a Associação Metodista de Ação Social - AMAS, com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-12-05",
+   "published": "1979-12-06",
+   "url": "https://www.al.sp.gov.br/norma/31783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02200": {
+   "label": "Lei nº 2.200, de 05/12/1979",
+   "title": "Declara de utilidade pública a Casa da Criança de Santa Fé do Sul, com sede em Santa Fé do Sul.",
+   "kind": "law",
+   "enacted": "1979-12-05",
+   "published": "1979-12-06",
+   "url": "https://www.al.sp.gov.br/norma/31797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02201": {
+   "label": "Lei nº 2.201, de 05/12/1979",
+   "title": "Dá a denominação de \"Nilo Máximo\" à Rodovia SP-77, que liga Jacareí a Santa Branca e Salesópolis.",
+   "kind": "law",
+   "enacted": "1979-12-05",
+   "published": "1979-12-06",
+   "url": "https://www.al.sp.gov.br/norma/31798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02202": {
+   "label": "Lei nº 2.202, de 05/12/1979",
+   "title": "Declara de utilidade pública o Centro de Estudos da Religião - CER, com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-12-05",
+   "published": "1979-12-06",
+   "url": "https://www.al.sp.gov.br/norma/31800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02204": {
+   "label": "Lei nº 2.204, de 11/12/1979",
+   "title": "Dá denominação a estabelecimento de ensino.",
+   "kind": "law",
+   "enacted": "1979-12-11",
+   "published": "1979-12-12",
+   "url": "https://www.al.sp.gov.br/norma/31804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02205": {
+   "label": "Lei nº 2.205, de 13/12/1979",
+   "title": "Declara de utilidade pública a Associação de Pais e Mestres da EEPSG \"Cel. Pedro Dias de Campos\", em Capela do Alto.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02206": {
+   "label": "Lei nº 2.206, de 13/12/1979",
+   "title": "Dá a denominação de «D.ª Benedita Freire de Macedo» à Escola Estadual de 1.° Grau do Jardim Flórida, em Jacareí.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31808",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02207": {
+   "label": "Lei nº 2.207, de 13/12/1979",
+   "title": "Dá a denominação de «Prof.ª Laura Augusta de Carvalho Rosas» à Escola Estadual de 1.° Grau (Agrupada) da Fazenda Jacareí, em Jacareí.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02208": {
+   "label": "Lei nº 2.208, de 13/12/1979",
+   "title": "Dá a denominação de «Deputado Alfredo Farhat» à Escola Estadual de 1.º Grau do Jardim Cirino, em Osasco.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02209": {
+   "label": "Lei nº 2.209, de 13/12/1979",
+   "title": "Declara de utilidade pública o Centro Espírita \"Irmão Augusto\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02210": {
+   "label": "Lei nº 2.210, de 13/12/1979",
+   "title": "Dá a denominação de «Profa. Therezinha Closa Eleutério» à Escola Estadual de 1.° Grau do Parque Maria Helena, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02211": {
+   "label": "Lei nº 2.211, de 13/12/1979",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/30194'>Lei n. 1.577, de 7 de abril de 1978</a>, que deu a denominação de \"Dr. José da Costa e Silva Sobrinho\" à Escola Estadual de 1.° Grau do Jardim Piratininga, em Santos.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31822",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02212": {
+   "label": "Lei nº 2.212, de 13/12/1979",
+   "title": "Dá a denominação de \"Vereador Narciso Yague Guimarães\" à Escola Estadual de 1.° Grau de Vila Natal, em Moji das Cruzes.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31824",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02213": {
+   "label": "Lei nº 2.213, de 13/12/1979",
+   "title": "Dá a denominação de \"Alexandrina Bassith\" à Escola Estadual de 1.° Grau do Jardim Ângela, em Embu.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31826",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02214": {
+   "label": "Lei nº 2.214, de 13/12/1979",
+   "title": "Dá a denominação de «Prof.ª. Melânia Fortarel Barbosa» à Escola Estadual de 1.° Grau (Agrupada) do Bairro do Poste, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31828",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02215": {
+   "label": "Lei nº 2.215, de 13/12/1979",
+   "title": "Dá a denominação de «Prof. Luiz Biela de Souza» à Escola Estadual de 1.° Grau (Agrupada) do Bairro Castanho de Baixo, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02216": {
+   "label": "Lei nº 2.216, de 13/12/1979",
+   "title": "Dá a denominação de «Prof. João Campestrini» à Escola Estadual de 1.° Grau do Jardim Munhoz, em Osasco.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31832",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02217": {
+   "label": "Lei nº 2.217, de 13/12/1979",
+   "title": "Autoriza o Departamento de Estradas de Rodagem a alienar, por doação, ao Município de Alvares Machado, faixa de terra ali situada.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31834",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02218": {
+   "label": "Lei nº 2.218, de 13/12/1979",
+   "title": "Autoriza a Fazenda do Estado a ceder imóvel em comodato ao Município de Ribeirão Branco",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02219": {
+   "label": "Lei nº 2.219, de 13/12/1979",
+   "title": "Dá a denominação de \"Rodovia Péricles Bellini\" ao trecho da SP-485 que liga os Municípios de Cardoso, Votuporanga e Nhandeara.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02220": {
+   "label": "Lei nº 2.220, de 13/12/1979",
+   "title": "Dá a denominação de \"Prof.ª Eda Mantoanelli\" à Escola Estadual de 1.° e 2.° Graus de Vila Santa Maria, em São Caetano do Sul.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02221": {
+   "label": "Lei nº 2.221, de 13/12/1979",
+   "title": "Declara de utilidade pública a \"Associação William House de Otologia\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02222": {
+   "label": "Lei nº 2.222, de 13/12/1979",
+   "title": "Dá a denominação de «Profa. Zeicy Apparecida Nogueira Baptista» à Escola Estadual de 1.° Grau do Jardim Helena, em Taboão da Serra.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02223": {
+   "label": "Lei nº 2.223, de 13/12/1979",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Iacanga, com sede em Iacanga.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02224": {
+   "label": "Lei nº 2.224, de 13/12/1979",
+   "title": "Declara de utilidade pública a \"Fundação Pio XII\", com sede em Barretos.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02225": {
+   "label": "Lei nº 2.225, de 13/12/1979",
+   "title": "Dá a denominação de \"Prof.ª Marilena Santana Correa Fernandes\" à Escola Estadual de 1.° e 2.° Graus do Distrito de Roteiro, em Mirandópolis.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02226": {
+   "label": "Lei nº 2.226, de 13/12/1979",
+   "title": "Declara de utilidade pública a entidade \"Infância Feliz\", com sede em Tietê.",
+   "kind": "law",
+   "enacted": "1979-12-13",
+   "published": "1979-12-14",
+   "url": "https://www.al.sp.gov.br/norma/31856",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02227": {
+   "label": "Lei nº 2.227, de 18/12/1979",
+   "title": "Orça a Receita e fixa a Despesa do Orçamento-Programa para o exercício de 1980",
+   "kind": "law",
+   "enacted": "1979-12-18",
+   "published": "1979-12-19",
+   "url": "https://www.al.sp.gov.br/norma/31858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02230": {
+   "label": "Lei nº 2.230, de 20/12/1979",
+   "title": "Dá a denominação de \"José Salomé\" à Casa da Agricultura de Araras.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31869",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02231": {
+   "label": "Lei nº 2.231, de 20/12/1979",
+   "title": "Dá a denominação de Rodovia «Teófilo Joaquim Ribeiro» à via de acesso que liga a sede do Município de Paulo de Faria à Rodovia «Armando de Salles Oliveira».",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31871",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02232": {
+   "label": "Lei nº 2.232, de 20/12/1979",
+   "title": "Dá a denominação de Rodovia \"Luiz de Queiroz\" ao trecho da SP-304 que liga o Município de Piracicaba à Via Anhanguera.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31873",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02233": {
+   "label": "Lei nº 2.233, de 20/12/1979",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais  de Indaiatuba - APAE, com sede em Indaiatuba.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02234": {
+   "label": "Lei nº 2.234, de 20/12/1979",
+   "title": "Dá a denominação de \"Deputado Derville Allegretti\" à Escola Estadual de 1.° Grau do Jardim Santo Estevão, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02235": {
+   "label": "Lei nº 2.235, de 20/12/1979",
+   "title": "Dá a denominação de \"Aeroporto Estadual Muliterno\" ao Aeroporto Estadual de Dracena.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02236": {
+   "label": "Lei nº 2.236, de 20/12/1979",
+   "title": "Dá a denominação de «Fortunato Petrini» à Rodovia SP-266 (Rodovia do Trigo), que liga os Municípios de Cândido Mota e Florínea",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02237": {
+   "label": "Lei nº 2.237, de 20/12/1979",
+   "title": "Dá a denominação de «Profa. Zina de Castro Bicudo» à Escola Estadual de 1.° Grau de São Vicente, em São Vicente.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02238": {
+   "label": "Lei nº 2.238, de 20/12/1979",
+   "title": "Declara de utilidade pública o Centro Espírita «Pedro Lameira de Andrade», com sede em São Simão.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02239": {
+   "label": "Lei nº 2.239, de 20/12/1979",
+   "title": "Declara de utilidade pública a Associação dos Inativos do ABC, com sede em Santo André",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31887",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02240": {
+   "label": "Lei nº 2.240, de 20/12/1979",
+   "title": "Dá nova redação ao artigo 12 da <a target='_blank' class='anotacao-link' href='/norma/28755'>Lei n. 10.393, de 16 de dezembro de 1970</a>",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31894",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02241": {
+   "label": "Lei nº 2.241, de 20/12/1979",
+   "title": "Dá a denominação de «Mirinha Tonello» à Escola Estadual de 1.° Grau (Agrupada) do Bairro Guaraú, em Salto.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02242": {
+   "label": "Lei nº 2.242, de 20/12/1979",
+   "title": "Dá a denominação de \"Presidente Juscelino Kubitschek de Oliveira\" ao Aeroporto Internacional de Viracopos, no Município de Campinas.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31898",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02243": {
+   "label": "Lei nº 2.243, de 20/12/1979",
+   "title": "Dá a denominação de «Luiz Fiod» ao Centro de Saúde V de Buritizal.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31900",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02244": {
+   "label": "Lei nº 2.244, de 20/12/1979",
+   "title": "Dá a denominação de «Prof. Oswaldo Januzzi» à Escola Estadual de 2.° Grau de Buritama, em Buritama",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31902",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02245": {
+   "label": "Lei nº 2.245, de 20/12/1979",
+   "title": "Dá a denominação de \"Conde Francisco Matarazzo Jr.\" à rodovia que liga a Via Anhanguera (SP-330) ao Município de Santa Rosa de Viterbo.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31904",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02246": {
+   "label": "Lei nº 2.246, de 20/12/1979",
+   "title": "Dá a denominação de \"Clarice Lispector\" à Escola Estadual de 1.° Grau Torres Tibagi, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31906",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02247": {
+   "label": "Lei nº 2.247, de 20/12/1979",
+   "title": "Declara de utilidade pública a Sociedade União Feminina e Masculina dos Amigos do Bairro Jardim Maria Stela, com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31908",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02248": {
+   "label": "Lei nº 2.248, de 20/12/1979",
+   "title": "Dá a denominação de \"Juiz Francisco Chiaradia Netto\" ao Forum da Comarca de São Bento do Sapucaí.",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02249": {
+   "label": "Lei nº 2.249, de 20/12/1979",
+   "title": "Autoriza a Fazenda do Estado a constituir servidão de passagem, em favor da CESP - Companhia Energética de São Paulo, em imóvel situado no Município de Presidente Prudente",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02250": {
+   "label": "Lei nº 2.250, de 20/12/1979",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Araras, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31918",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02251": {
+   "label": "Lei nº 2.251, de 20/12/1979",
+   "title": "Altera disposições da <a target='_blank' class='anotacao-link' href='/norma/30051'>Lei n. 1.518, de 28 de dezembro de 1977</a>, que dispõe sobre a Taxa de Fiscalização e Serviços Diversos, e respectivas Tabelas",
+   "kind": "law",
+   "enacted": "1979-12-20",
+   "published": "1979-12-21",
+   "url": "https://www.al.sp.gov.br/norma/31920",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1979-02199",
+   "short": "Lei 2199/1979",
+   "title": "Lei nº 2.199, de 05/12/1979 (Declara de utilidade pública a Associação Metodista de Ação Social - AMAS, com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31783",
+   "first_law": "lei-1979-02199",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2199-05.12.1979.html",
+     "sha256": "6314249b13be1a63c0ac1cab83cf73c9e8690ec18df886da81c534c6a7fb6170",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.199, DE 5 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública a Associação Metodista de\nAção Social - AMAS, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação Metodista de Ação Social -\nA.M.A.S., com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02200",
+   "short": "Lei 2200/1979",
+   "title": "Lei nº 2.200, de 05/12/1979 (Declara de utilidade pública a Casa da Criança de Santa Fé do Sul, com sede em Santa Fé do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/31797",
+   "first_law": "lei-1979-02200",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2200-05.12.1979.html",
+     "sha256": "0d8851cc1587ec7a504e6d3cf2fcc30b842956c8beccb9cc6656b18b0be355bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.200, DE 5 DE DEZEMBRO DE 1979\nDeclara de utilidade pública a \"Casa da Criança de Santa Fé do Sul\", com sede em Santa Fé do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade\npública a «Casa da Criança de Santa Fé do\nSul», com sede em Santa Fé do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\nLEI N. 2.200, DE 5 DE DEZEMBRO DE 1979\nRetificação\nLeia-se a Ementa como segue e não como foi publicada.\nDeclara de utilidade pública a\n\"Casa da Criança de Santa Fé do Sul\", com sede em Santa\nFé do Sul\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02201",
+   "short": "Lei 2201/1979",
+   "title": "Lei nº 2.201, de 05/12/1979 (Dá a denominação de \"Nilo Máximo\" à Rodovia SP-77, que liga Jacareí a Santa Branca e Salesópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/31798",
+   "first_law": "lei-1979-02201",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2201-05.12.1979.html",
+     "sha256": "39fd012da3a64439fdc71b0a83fd94d033d1e10e9b78f2a253d4571105f8d251",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.201, DE 5 DE DEZEMBRO DE 1979\nDá a denominação de \"Nilo Máximo\" à Rodovia SP-77,\nque liga Jacareí a Santa Branca e Salesópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Nilo Máximo\" a\nRodovia SP-77, que liga Jacareí a Santa Branca e Salesópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 5 de\ndezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro\nde 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02202",
+   "short": "Lei 2202/1979",
+   "title": "Lei nº 2.202, de 05/12/1979 (Declara de utilidade pública o Centro de Estudos da Religião - CER, com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31800",
+   "first_law": "lei-1979-02202",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2202-05.12.1979.html",
+     "sha256": "d41114c91b402df2e0f0607b3bf73dd88b964d065b3c3f2ca4981a8e5037edec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.202, DE 5 DE DEZEMBRO DE 1979\nDeclara de utilidade pública o Centro de Estudos da Religião - CER, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarado de utilidade pública o Centro de Estudos da Religião - CER, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02204",
+   "short": "Lei 2204/1979",
+   "title": "Lei nº 2.204, de 11/12/1979 (Dá denominação a estabelecimento de ensino.)",
+   "url": "https://www.al.sp.gov.br/norma/31804",
+   "first_law": "lei-1979-02204",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2204-11.12.1979.html",
+     "sha256": "aa4e2e2dad07f27812c59bf46c2fc3d5263cf4d5db9c57a9c907d732b71cd849",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.204, DE 11 DE DEZEMBRO DE 1979\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da\nConstituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Dr. Honorino Fabbri» a Escola Estadual de\n1.° Grau do Bairro Sumarezinho, em Sumaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 11 de dezembro de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 11 de dezembro de 1979.\na) Nivaldo Campos Camargo, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02205",
+   "short": "Lei 2205/1979",
+   "title": "Lei nº 2.205, de 13/12/1979 (Declara de utilidade pública a Associação de Pais e Mestres da EEPSG \"Cel. Pedro Dias de Campos\", em Capela do Alto.)",
+   "url": "https://www.al.sp.gov.br/norma/31806",
+   "first_law": "lei-1979-02205",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2205-13.12.1979.html",
+     "sha256": "de42fa8a3f13403c1d0e5d60f93a68ec1931f5015a4d25c7da83bb0de7152cec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.205, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública a Associação de Pais e Mestres da EEPSG\n«Cel. Pedro Dias de Campos», com sede em Capela do Alto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação de\nPais e Mestres da EEPSG «Cel. Pedro Dias de Campos», com\nsede em Capela do Alto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro\nde 1979.\nEsther Zinsly\nDiretor (Divisão Nível II)\n- Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02206",
+   "short": "Lei 2206/1979",
+   "title": "Lei nº 2.206, de 13/12/1979 (Dá a denominação de «D.ª Benedita Freire de Macedo» à Escola Estadual de 1.° Grau do Jardim Flórida, em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31808",
+   "first_law": "lei-1979-02206",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2206-13.12.1979.html",
+     "sha256": "94176c3dfed2622ea52ffe8f4a05d41f83a9fd80e5d82fc315079d61cfd87396",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.206, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «D.ª Benedita Freire de\nMacedo» à Escola Estadual de 1.° Grau do Jardim\nFlórida, em Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «D.ª Benedita Freire de Macedo» a Escola\nEstadual de 1.° Grau do Jardim Flórida, em Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02207",
+   "short": "Lei 2207/1979",
+   "title": "Lei nº 2.207, de 13/12/1979 (Dá a denominação de «Prof.ª Laura Augusta de Carvalho Rosas» à Escola Estadual de 1.° Grau (Agrupada) da Fazenda Jacareí, em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31810",
+   "first_law": "lei-1979-02207",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2207-13.12.1979.html",
+     "sha256": "e37379917f3681209414bf67fc596d469bd195c3d8f791ce3bca6ab9bbec7bca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.207, DE 13 DE DEZEMBRO DE 1979\nDá a denominação de\n«Prof.ª Laura Augusta de Carvalho Rosas» à Escola Estadual\nde 1.° Grau (Agrupada) da Fazenda Jacareí, em Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof.ª Laura\nAugusta de Carvalho Rosas» a Escola Estadual de 1.° Grau\n(Agrupada) da Fazenda Jacareí, em Jacareí, criada pelo\nDecreto n. 13.529, de 15 de maio de 1979.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02208",
+   "short": "Lei 2208/1979",
+   "title": "Lei nº 2.208, de 13/12/1979 (Dá a denominação de «Deputado Alfredo Farhat» à Escola Estadual de 1.º Grau do Jardim Cirino, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/31812",
+   "first_law": "lei-1979-02208",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2208-13.12.1979.html",
+     "sha256": "cf3d65e630c069f9a6f2416226417da174a0a7f5cbae6b26c3cb7f1f574ff38e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.208, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Deputado Alfredo Farhat»\nà Escola Estadual de 1.º Grau do Jardim Cirino, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Deputado Alfredo Farhat» a Escola Estadual de 1.º Grau do Jardim Cirino, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02209",
+   "short": "Lei 2209/1979",
+   "title": "Lei nº 2.209, de 13/12/1979 (Declara de utilidade pública o Centro Espírita \"Irmão Augusto\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31814",
+   "first_law": "lei-1979-02209",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2209-13.12.1979.html",
+     "sha256": "5f768c71d6bcca66d8ae81ef100d2606a5977279c3e839a8bf0ab1a8c1591b33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.209, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade pública o Centro Espírita «Irmão Augusto», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Centro Espírita «Irmão Augusto», com sede\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntônio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02210",
+   "short": "Lei 2210/1979",
+   "title": "Lei nº 2.210, de 13/12/1979 (Dá a denominação de «Profa. Therezinha Closa Eleutério» à Escola Estadual de 1.° Grau do Parque Maria Helena, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/31820",
+   "first_law": "lei-1979-02210",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2210-13.12.1979.html",
+     "sha256": "823dd11161035f893548978711c41722476399c4febabcc599b11aac94b49bb5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.210, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Prof.ª Therezinha Closa\nEleutério» à Escola Estadual de 1.° Grau do\nParque Maria Helena, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Therezinha\nClosa Eleutério» a Escola Estadual de 1.° Grau do\nParque Maria Helena, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02211",
+   "short": "Lei 2211/1979",
+   "title": "Lei nº 2.211, de 13/12/1979",
+   "url": "https://www.al.sp.gov.br/norma/31822",
+   "first_law": "lei-1979-02211",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2211-13.12.1979.html",
+     "sha256": "356d9ae9c5af47eff78872d0f6900691ec6453d81b61ad033ff775025a8d71a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.211, DE 13 DE DEZEMBRO DE 1979\nAltera a Lei n. 1.577, de 7\nde abril de 1978, que deu a denominação de \"Dr.\nJosé da Costa e Silva Sobrinho\"\nà Escola Estadual de\n1.° Grau do Jardim Piratininga, em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a ter a seguinte redação o Artigo 1.° da Lei n. 1.577, de 7 de abril de 1978:\n\"Artigo 1.º - Passa a\ndenominar-se Escola Estadual de 1.° Grau (Agrupada) \"Dr. José da\nCosta e Silva Sobrinho\" a Escola Estadual de 1.° Grau do Jardim\nPiratininga, em Santos.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02212",
+   "short": "Lei 2212/1979",
+   "title": "Lei nº 2.212, de 13/12/1979 (Dá a denominação de \"Vereador Narciso Yague Guimarães\" à Escola Estadual de 1.° Grau de Vila Natal, em Moji das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/31824",
+   "first_law": "lei-1979-02212",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2212-13.12.1979.html",
+     "sha256": "15fc08c887cc050a08a0c56b7090d71519c4dd9c3790c1bf9d08065d3033ab24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.212, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Vereador Narciso Yague Guimarães\"\nà Escola Estadual de 1.° Grau de Vila Natal, em Mogi das\nCruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador Narciso Yague\nGuimarães\" a Escala Estadual de 1.º Grau de Vila Natal, em\nMogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAUlO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02213",
+   "short": "Lei 2213/1979",
+   "title": "Lei nº 2.213, de 13/12/1979 (Dá a denominação de \"Alexandrina Bassith\" à Escola Estadual de 1.° Grau do Jardim Ângela, em Embu.)",
+   "url": "https://www.al.sp.gov.br/norma/31826",
+   "first_law": "lei-1979-02213",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2213-13.12.1979.html",
+     "sha256": "240030c4e7bd610f64a6985735edcc86f7653fb038549be105d1f25ef1f1534c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.213, DE 13 DE DEZEMBRO DE DE 1979\nDá a\ndenominação de \"Alexandrina Bassith\" à Escola\nEstadual de 1.° Grau do Jardim Ângela, em Embu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Alexandrina Bassith\" a Escola Estadual de 1.° Grau do Jardim Ângela, em Embu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02214",
+   "short": "Lei 2214/1979",
+   "title": "Lei nº 2.214, de 13/12/1979 (Dá a denominação de «Prof.ª. Melânia Fortarel Barbosa» à Escola Estadual de 1.° Grau (Agrupada) do Bairro do Poste, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31828",
+   "first_law": "lei-1979-02214",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2214-13.12.1979.html",
+     "sha256": "1ba01fff128df9cd0ae8191250b635b225c5c3e4bf7b61e7157a78ab4f959179",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.214, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Prof.ª Melânia Fortarel\nBarbosa» à Escola Estadual de 1.° Grau (Agrupada) do\nBairro do Poste, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof.ª Melânia Fortarel Barbosa» a\nEscola Estadual de 1.° Grau (Agrupada) do Bairro do Poste, em\nJundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02215",
+   "short": "Lei 2215/1979",
+   "title": "Lei nº 2.215, de 13/12/1979 (Dá a denominação de «Prof. Luiz Biela de Souza» à Escola Estadual de 1.° Grau (Agrupada) do Bairro Castanho de Baixo, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31830",
+   "first_law": "lei-1979-02215",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2215-13.12.1979.html",
+     "sha256": "4671521b549b0eefb5814dc75e72e3e3d0b097d0800427400ea7a3e9435d3217",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.215, DE 13 DE DEZEMBRO DE 1979\nDá a denominação de\n«Prof. Luiz Biela de Souza» à Escola Estadual de 1.°\nGrau (Agrupada) do Bairro Castanho de Baixo, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof. Luiz Biela de Souza» a Escola Estadual\nde 1.° Grau (Agrupada) do Bairro Castanho de Baixo, em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível IX) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02216",
+   "short": "Lei 2216/1979",
+   "title": "Lei nº 2.216, de 13/12/1979 (Dá a denominação de «Prof. João Campestrini» à Escola Estadual de 1.° Grau do Jardim Munhoz, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/31832",
+   "first_law": "lei-1979-02216",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2216-13.12.1979.html",
+     "sha256": "66a1baf28533cd10b3f4faee66748f7373075ec0881accfcd37800ed644e3b6b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.216, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Prof. João\nCampestrini» a Escola Estadual de 1.° Grau do Jardim Munhoz,\nem Osasco\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof. João Campestrini» a Escola\nEstadual de 1.° Grau do Jardim Munhoz, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02217",
+   "short": "Lei 2217/1979",
+   "title": "Lei nº 2.217, de 13/12/1979 (Autoriza o Departamento de Estradas de Rodagem a alienar, por doação, ao Município de Alvares Machado, faixa de terra ali situada.)",
+   "url": "https://www.al.sp.gov.br/norma/31834",
+   "first_law": "lei-1979-02217",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2217-13.12.1979.html",
+     "sha256": "f0de2afa5b1e23c5a14b7909d0b707be75055be16ab161625cc5083acb095177",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.217, DE 13 DE DEZEMBRO DE 1979\nAutoriza\no Departamento de Estradas de Rodagem a alienar, por doação,\nao Município de Álvares Machado, faixa de terra ali\nsituada\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica o Departamento de Estradas de Rodagem autorizado a\nalienar, por doação, ao Município de Álvares\nMachado, faixa de terra com benfeitorias, destinada à\nutilização como via pública, caracterizada na\nplanta constante se fls. 51 do Processo n. 164.274-77 - DER, assim\ndescrita:\ninicia no ponto A (estaca 6); daí, segue até\no ponto E (estaca 38+17,80m), na extensão de 682,90m\n(seiscentos e oitenta e dois metros e noventa centímetros);\ndaí, deflete à direita até o ponto F, na extensão\nde 31m (trinta e um metros); daí, deflete novamente à\ndireita até o ponto J (estaca 6), na extensão de\n654,60m (seiscentos e cinquenta e quatro metros e sessenta\ncentímetros); daí, deflete novamente à direita\naté o ponto A inicial, na extensão de 30m (trinta\nmetros), encerrando a área total de 19.734m² (dezenove\nmil setecentos e trinta e quatro metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Da escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam a\nsua transferência a qualquer título, estipulando-se que,\nem caso de inadimplemento, será o contrato rescindido,\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nLeon Alexandr\nSecretário dos Transportes\nPublicada na\nAssessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\nLEI\nN. 2.217, DE 13 DE DEZEMBRO DE 1979\nAutoriza o\nDepartamento de Estradas de Rodagem a alienar, por doação,\nao Município de Álvares Machado, faixa de terra ali\nsituada\nRetificação\nArtigo 1.°\n- na 7.ª linha\nonde se lê:\n\" .. daí\ndeflete à...\"\nleia-se:\n\"... daí,\ndeflete à ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02218",
+   "short": "Lei 2218/1979",
+   "title": "Lei nº 2.218, de 13/12/1979 (Autoriza a Fazenda do Estado a ceder imóvel em comodato ao Município de Ribeirão Branco)",
+   "url": "https://www.al.sp.gov.br/norma/31836",
+   "first_law": "lei-1979-02218",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2218-13.12.1979.html",
+     "sha256": "7a17d95ef9cede97792573187dd0e930adbc2fd0c9fb23482e0ea806973e0513",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.218, DE 13 DE DEZEMBRO DE 1979\nAutoriza\na Fazenda do Estado a ceder imóvel em comodato ao Município\nde Ribeirão Branco\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a ceder, em comodato, pelo\nprazo de 5 (cinco) anos, ao Município de Ribeirão\nBranco, imóvel ali situado, compreendendo área de\n2.825m² (dois mil, oitocentos e vinte e cinco metros quadrados) e\nprédio com 533,59m² (quinhentos e trinta e três metros\nquadrados e cinquenta e nove decímetros quadrados) de\nconstrução, caracterizado em planta elaborada pela\nProcuradoria Geral do Estado e constante do Processo n. 55\n892-77-PGE, assim descrito e confrontado:\ncomeçam as\ndivisas no ponto A, na confluência das Ruas Coronel Estevam de\nSouza e Rua Benvindo Ubaldo Machado, seguindo pelo alinhamento e o\nmuro desta última, com o rumo de 31º44'NW e na distância\nde 60,10m (sessenta metros e dez centímetros), atingindo o\nponto B; daí, deflete à direita, com o rumo de 58º26'NE e\ndistância de 47m (quarenta e sete metros) atingindo o ponto C\nconfrontando de B a C, com terreno da Delegacia de Polícia e Cadeia\nPública; daí, deflete a direita, com o rumo de 31º44'SE\ne distância de 29,60m (vinte e nove metros e sessenta\ncentímetros) atingindo o ponto D, confrontando de C a D com a\npropriedade de Leonor Kuper Machado; daí, seguindo com o mesmo\nrumo de 31º44'SE e na distância de 30,50m (trinta metros e\ncinquenta centímetros), atinge o ponto E, situado na Avenida\nCoronel Estevam de Souza, confrontando do ponto D a E com a\npropriedade de Benedito Nogueira; daí, deflete à\ndireita e acompanha o alinhamento da Avenida Coronel Estevam de\nSouza, com o rumo de 58º26'SW e na distância de 47m\n(quarenta e sete metros) atingindo o ponto A inicial.\nParágrafo\núnico - O imóvel destina-se à instalação\nde ambulatório e clínica médica.\nArtigo\n2.º - Da escritura deverão constar cláusulas,\ntermos e condições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam a\nsua transferência, a qualquer título, estipulando-se\nque, em caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel objeto desta\nlei será restituído ao Estado, independentemente de\nindenização por quaisquer benfeitorias, ao término\ndo prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de\ndezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível\nII) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02219",
+   "short": "Lei 2219/1979",
+   "title": "Lei nº 2.219, de 13/12/1979 (Dá a denominação de \"Rodovia Péricles Bellini\" ao trecho da SP-485 que liga os Municípios de Cardoso, Votuporanga e Nhandeara.)",
+   "url": "https://www.al.sp.gov.br/norma/31838",
+   "first_law": "lei-1979-02219",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2219-13.12.1979.html",
+     "sha256": "c62095485a0f889c296e82f2306748a32fbe45ac3a5cd69278d1dee553c814f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.219, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Rodovia Péricles Bellini\" ao\ntrecho da SP-485 que liga os Municípios de Cardoso, Votuporanga\ne Nhandeara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Rodovia Péricles Bellini\" o trecho da SP-485 que\nliga os Municípios de Cardoso, Votuporanga e Nhandeara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02220",
+   "short": "Lei 2220/1979",
+   "title": "Lei nº 2.220, de 13/12/1979 (Dá a denominação de \"Prof.ª Eda Mantoanelli\" à Escola Estadual de 1.° e 2.° Graus de Vila Santa Maria, em São Caetano do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/31844",
+   "first_law": "lei-1979-02220",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2220-13.12.1979.html",
+     "sha256": "74452c4052cd7d7d63978b318687ef26e77b47bea022cef55da68abfe690b426",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.220, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Prof.ª Eda Mantoanelli\" à\nEscola Estadual de 1.° e 2.° Graus de Vila Santa Maria, em\nSão Caetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Eda\nMantoanelli\" a Escola Estadual de 1.° e 2.° Graus de Vila Santa\nMaria, em São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro da 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02221",
+   "short": "Lei 2221/1979",
+   "title": "Lei nº 2.221, de 13/12/1979 (Declara de utilidade pública a \"Associação William House de Otologia\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31846",
+   "first_law": "lei-1979-02221",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2221-13.12.1979.html",
+     "sha256": "b1b4f38a38b51e1e71c232aa42538ded53ca8f5a94959c3043aa5c1eacd60634",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.221, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade pública a \"Associação William House de Otologia\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação William House de Otologia\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAdib Domingos Jatene\nSecretário da Saúde\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02222",
+   "short": "Lei 2222/1979",
+   "title": "Lei nº 2.222, de 13/12/1979 (Dá a denominação de «Profa. Zeicy Apparecida Nogueira Baptista» à Escola Estadual de 1.° Grau do Jardim Helena, em Taboão da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/31848",
+   "first_law": "lei-1979-02222",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2222-13.12.1979.html",
+     "sha256": "99bdc6b44226f793ce2e9f336a0f1f78cda02e7a3e05d33e7577000907e07cf3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.222, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Prof.ª Zeicy Apparecida Nogueira\nBaptista» à Escola Estadual de 1.° Grau do Jardim\nHelena, em Taboão da Serra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof.ª Zeicy Apparecida Nogueira Baptista» a\nEscola Estadual de 1.° Grau do Jardim Helena, em Taboão da\nSerra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02223",
+   "short": "Lei 2223/1979",
+   "title": "Lei nº 2.223, de 13/12/1979 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Iacanga, com sede em Iacanga.)",
+   "url": "https://www.al.sp.gov.br/norma/31850",
+   "first_law": "lei-1979-02223",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2223-13.12.1979.html",
+     "sha256": "bbc8d496490ed26fbd02d9c9256b19a40d9f7e1d3b0eb639071ec2c56ec760ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.223, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Iacanga, com sede em Iacanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Associação de\nPais e Amigos dos Excepcionais de Iacanga, com sede em Iacanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02224",
+   "short": "Lei 2224/1979",
+   "title": "Lei nº 2.224, de 13/12/1979 (Declara de utilidade pública a \"Fundação Pio XII\", com sede em Barretos.)",
+   "url": "https://www.al.sp.gov.br/norma/31852",
+   "first_law": "lei-1979-02224",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2224-13.12.1979.html",
+     "sha256": "4f52582350e919fa401aa9e523d4cd7837dc14ef070d73b756ea11003b79f38b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.224, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade pública a \"Fundação Pio XII\", com sede em Barretos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a «Fundação Pio XII», com sede em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa. aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02225",
+   "short": "Lei 2225/1979",
+   "title": "Lei nº 2.225, de 13/12/1979 (Dá a denominação de \"Prof.ª Marilena Santana Correa Fernandes\" à Escola Estadual de 1.° e 2.° Graus do Distrito de Roteiro, em Mirandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/31854",
+   "first_law": "lei-1979-02225",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2225-13.12.1979.html",
+     "sha256": "845db8ae4a4607592d55d8e9ba3e9909e1a7f49704fb7d0adccdee55411e9663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.225, DE 13 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Prof.ª Marilena Santana Corrêa Fernandes\"\nà Escola Estadual de 1.° e 2.° Graus do Distrito de\nRoteiro, em Mirandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof.ª Marilena Santana Corrêa Fernandes\" a Escola\nEstadual de 1.° e 2.° Graus do Distrito de Roteiro, em\nMirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02226",
+   "short": "Lei 2226/1979",
+   "title": "Lei nº 2.226, de 13/12/1979 (Declara de utilidade pública a entidade \"Infância Feliz\", com sede em Tietê.)",
+   "url": "https://www.al.sp.gov.br/norma/31856",
+   "first_law": "lei-1979-02226",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2226-13.12.1979.html",
+     "sha256": "5dff0ae4c64bccd55d669ccc4e9f45a01768168ae4431044d39a32aa2ec18970",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.226, DE 13 DE DEZEMBRO DE 1979\nDeclara de utilidade pública a entidade \"Infância Feliz\", com sede em Tietê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a entidade \"Infância Feliz\", com sede em Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02227",
+   "short": "Lei 2227/1979",
+   "title": "Lei nº 2.227, de 18/12/1979 (Orça a Receita e fixa a Despesa do Orçamento-Programa para o exercício de 1980)",
+   "url": "https://www.al.sp.gov.br/norma/31858",
+   "first_law": "lei-1979-02227",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2227-18.12.1979.html",
+     "sha256": "d5ae9cafe7aa6e8ef1397977bc63197d87907d11d92f7362d158dd6756fab983",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.227, DE 18 DE DEZEMBRO DE 1979\nOrça a\nReceita e fixa a Despesa do Orçamento-Programa do Estado para\no Exercício de 1980\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa\ndecreta e eu promulgo a seguinte lei:\nArtigo\n1.º - O Orçamento-Programa\ndo Estado para o exercício de 1980, discriminado nos quadros\nde I a X, que integram esta lei e nos de XI a XXXII, que a\nacompanham, orça a receita e fixa a Despesa em valores iguais a\nCr$ 278.156.979.000,00 (duzentos e setenta e oito bilhões,\ncento e cinqüenta e seis milhões, novecentos e setenta e\nnove mil cruzeiros).\nParágrafo\núnico - Incluem-se, no total\nreferido neste artigo, os recursos próprios da Administração\nIndireta, exceto os dos Órgãos que não recebem\ntransferências do Tesouro.\nArtigo\n2.º - Arrecadar-se-á a\nReceita na conformidade da legislação em vigor e das\nespecificações dos quadros integrantes desta lei,\nobservada a seguinte classificação:\nArtigo\n3.º - A Despesa será\nrealizada de acordo com o seguinte desdobramento por Categorias\nEconômicas, Órgãos e Categorias de Programação:\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º -\nO Poder Executivo tomará as medidas necessárias para\najustar o fluxo dos dispêndios ao dos ingressos, a fim de\nmanter o equilíbrio orçamentário.\nArtigo\n5.º - No curso da execução\norçamentária, o Poder Executivo poderá realizar\noperações de crédito (vetado), respeitados os\nlimites da legislação em vigor.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º -\nFica o Poder Executivo autorizado a abrir, durante o exercício,\ncréditos suplementares até o limite de 5% (cinco por\ncento) da Receita Tributária, de conformidade com os Artigos\n7.º, inciso I e 43 da Lei Federal n. 4.320, de 17 de março\nde 1964.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º\n- No curso da execução orçamentária,\nfica, ainda, o Poder Executivo autorizado a abrir créditos\nsuplementares, categorias de programação e promover\nalocações, para as finalidades nos incisos I e II deste\nartigo, mediante a utilização dos recursos neles\nespecificados:\nI\n- para atender às \"Despesas Correntes (vetado)\",\nutilizando os recursos da categoria econômica 9.0.0.0,\nconsignados ao Órgão Reserva de Contingência, na\nprogramação: 99.99.999.2.001 - Reserva de\nContingência;\nII\n- para atender às \"Despesas Correntes e de Capital\",\nutilizando recursos consignados à \"Administração\nGeral do Estado\" nas programações: 03 -\nAdministração e Planejamento; 09 - Planejamento\nGovernamental; 040 - Planejamento e Orçamentação;\n1.001 - Projetos Estratégicos e 2.001 - Atividades\nEstratégicas (vetado).\n1.º - Vetado.\n2.º - Vetado.\nArtigo\n8.º - A programação\ndas Despesas de Capital, discriminadas nos quadros que integram esta\nlei, atualiza e recodifica a constante da Lei n. 1.876, de 8 de\ndezembro de 1978, que aprovou o Orçamento Plurianual de\nInvestimentos, para o triênio 1979/1981.\nArtigo\n9.º - No curso da execução\norçamentária e para fins de cumprimento do disposto no\n"
+      },
+      "art-0117": {
+       "label": "Artigo 117",
+       "kind": "article",
+       "text": "Artigo 117 da Constituição da República, poderá\no Poder Executivo realocar os recursos consignados para \"Sentenças\nJudiciárias\" nos elementos 3.1.9.1, 3.2.9.1, 4.2.9.1 e\n4.3.9.1, na Categoria de Programação 03 - Administração\ne Planejamento;09 - Planejamento Governamental; 042 - Ordenamento\nEconômico-Financeiro;. 2.001 - Serviços Gerais do\nEstado, à conta do Órgão 21 - Administração\nGeral do Estado, Unidade Orçamentaria 02 - Encargos Gerais do\nEstado.\nArtigo 10 -\nOs Orçamentos-Programas dos órgãos da\nAdministração Indireta discriminarão as despesas\nque correrão à conta de seus recursos próprios\ne de transferências e serão aprovados, por decreto,\nmediante prévia audiência da Secretaria da Fazenda e da\nSecretaria de Economia e Planejamento.\nArtigo\n11 - Está lei entrará em\nvigor em 1.º de janeiro de 1980.\nPalácio dos\nBandeirantes, 18 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nAffonso\nCelso Pastore\nSecretário da Fazenda\nEduardo Pereira de\nCarvalho\nSecretário da Agricultura e Abastecimento\nSílvio\nFernandes Lopes\nSecretário de Obras e do Meio Ambiente\nLeon\nAlexandr\nSecretário dos Transportes\nLuiz Ferreira Martins\nSecretário da Educação\nAdib Domingos Jatene\nSecretário da Saúde\nOctávio Gonzaga Junior\nSecretário da Segurança Pública\nAntonio\nSalim Curiati\nSecretário da Promoção\nSocial\nOtávio Celso da Silveira\nSecretário de\nEspotes e Turismo\nSebastião de Paula Coelho\nSecretário\nde Relações do Trabalho\nWadih Helu\nSecretário\nda Administração\nRubens Vaz da Costa\nSecretário\nde Economia e Planejamento\nWaldemar Lopes Ferraz\nSecretário\ndo Interior\nCalim Eid\nSecretário de Estado-Chefe da Casa\nCivil\nMário Trindade\nSecretário dos Negócios\nMetropolitanos\nAntonio Henrique Cunha Bueno\nSecretário\nExtraordinário da Cultura\nJosé Blota Júnior\nSecretário Extraordinário de Informação e\nComunicações\nOswaldo Palma\nSecretário da\nIndústria, Comércio, Ciência e\nTecnologia\nPublicada na Assessoria Técnico-Legislativa, aos\n18 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão\nNível II) - Subst.\nLEI N. 2.227, DE 18 DE DEZEMBRO DE 1979\nOrça\na Receita e fixa a Despesa do Orçamento-Programa do Estado\npara o exercício de 1980\nRetificação\nPublicada\nno (Suplemento) do D.O. de 19-12-79.\nArtigo\n1.º - na 1.ª linha\nonde\nse lê:\n\"... nos quadros de I\na X que integram esta lei nos de XI a XXXII que a\nacompanham, orça a...\"\nleia-se:\n\"... nos quadros de I a X que\nintegram esta lei nos de XI a XXXII que a acompanham, orça\na...\"\nArtigo 3.º -\n2.2.3 - Poder Executivo\nna 19.ª\nlinha\nonde se lê:\n\"Secretaria\nde Informação e Comunicação\"\nleia-se:\n\"Secretaria\nde Informação e Comunicações\"\nno\nartigo 5.º -\nonde se lê:\n\"... respeitados os limites da\nlegislação em vigor mites da legislação\nem vigor.\"\nleia-se:\nrespeitados os limites da legislação em vigor.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02230",
+   "short": "Lei 2230/1979",
+   "title": "Lei nº 2.230, de 20/12/1979 (Dá a denominação de \"José Salomé\" à Casa da Agricultura de Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/31869",
+   "first_law": "lei-1979-02230",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2230-20.12.1979.html",
+     "sha256": "53ceced4495e74ae69d08733fbfbda1cd6bb5cd11f13584b3603fc5f7e23f16e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.230, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de «José Salomé» à Casa da Agricultura de Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «José Salomé» a Casa da Agricultura de Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nEduardo Pereira de Carvalho\nSecretário da Agricultura e Abastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02231",
+   "short": "Lei 2231/1979",
+   "title": "Lei nº 2.231, de 20/12/1979 (Dá a denominação de Rodovia «Teófilo Joaquim Ribeiro» à via de acesso que liga a sede do Município de Paulo de Faria à Rodovia «Armando de Salles Oliveira».)",
+   "url": "https://www.al.sp.gov.br/norma/31871",
+   "first_law": "lei-1979-02231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2231-20.12.1979.html",
+     "sha256": "8d4581c7ff0109758a9a126245899818bb3a0ca13fe0d45846e2ac0f9164ed67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.231, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de Rodovia «Teófilo Joaquim\nRibeiro» à via de acesso que liga a sede do\nMunicípio de Paulo de Faria à Rodovia «Armando de\nSalles Oliveira»\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se Rodovia «Teófilo Joaquim Ribeiro» a via\nde acesso que liga a sede do Município de Paulo de Faria\nà Rodovia «Armando de Salles Oliveira».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02232",
+   "short": "Lei 2232/1979",
+   "title": "Lei nº 2.232, de 20/12/1979 (Dá a denominação de Rodovia \"Luiz de Queiroz\" ao trecho da SP-304 que liga o Município de Piracicaba à Via Anhanguera.)",
+   "url": "https://www.al.sp.gov.br/norma/31873",
+   "first_law": "lei-1979-02232",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2232-20.12.1979.html",
+     "sha256": "6ea113cdb43287f1e66190929a79325cb7e739fb0152feb65809ae8757a4c4f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.232, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Rodovia Luiz de\nQueiróz» ao trecho da SP-304 que liga o Município\nde Piracicaba à Via Anhanguera\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Rodovia Luiz de Queiróz» o trecho da\nSP-304, que liga o Município de Piracicaba à Via\nAnhanguera, numa extensão de 48 Km.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02233",
+   "short": "Lei 2233/1979",
+   "title": "Lei nº 2.233, de 20/12/1979 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais  de Indaiatuba - APAE, com sede em Indaiatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/31875",
+   "first_law": "lei-1979-02233",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2233-20.12.1979.html",
+     "sha256": "2709893e765ca310a6907182c085bf1c6886c9f8d513c033f0da29a729ebb344",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.233, DE 20 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Indaiatuba - APAE, com sede em Indaiatuba\nO GOVERNADOR, DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Associação de\nPais e Amigos dos Excepcionais de Indaiatuba - APAE, com sede em\nIndaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02234",
+   "short": "Lei 2234/1979",
+   "title": "Lei nº 2.234, de 20/12/1979 (Dá a denominação de \"Deputado Derville Allegretti\" à Escola Estadual de 1.° Grau do Jardim Santo Estevão, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/31877",
+   "first_law": "lei-1979-02234",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/original-lei-2234-20.12.1979.html",
+     "sha256": "4b5cfc71fe40fc5aa848f251e78e997fc2eb4dcc053f7b29f6126e5039e0f887",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.234, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de \"Deputado Derville Allegretti\" à Escola Estadual de 1.° Grau do Jardim Santo Estevão, em Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Deputado Derville Allegreti\" a Escola Estadual de 1º Grau do Jardim Santo Estevão, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02235",
+   "short": "Lei 2235/1979",
+   "title": "Lei nº 2.235, de 20/12/1979 (Dá a denominação de \"Aeroporto Estadual Muliterno\" ao Aeroporto Estadual de Dracena.)",
+   "url": "https://www.al.sp.gov.br/norma/31879",
+   "first_law": "lei-1979-02235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2235-20.12.1979.html",
+     "sha256": "7b60bcacadc1978a6928a05566b01eaa22e72b74b6e696c9f35ad491b4cfc603",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.235, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de \"Aeroporto Estadual Muliterno\" ao Aeroporto Estadual de Dracena\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Aeroporto Estadual Muliterno\" o Aeroporto Estadual de Dracena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02236",
+   "short": "Lei 2236/1979",
+   "title": "Lei nº 2.236, de 20/12/1979 (Dá a denominação de «Fortunato Petrini» à Rodovia SP-266 (Rodovia do Trigo), que liga os Municípios de Cândido Mota e Florínea)",
+   "url": "https://www.al.sp.gov.br/norma/31881",
+   "first_law": "lei-1979-02236",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2236-20.12.1979.html",
+     "sha256": "271675c3109a6ec9f569a456b6f9b2a5699f85f670273ef60bf6a6a16bf28560",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 2.236, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de \"Fortunato Petrini\" à Rodovia SP-226 (Rodovia do Trigo), que liga os Municípios de Cândido Mota a Florínia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Fortunato Petrini» a Rodovia SP-266 (Rodovia do Trigo), que liga os Municípios de Cândido Mota e Florínea.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr, Secretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979\nEsther Zinsly, Diretor (Divisão Nível II) Subst°\nRetificação - Poder Executivo, 09/01/1980, p.1\nLEI N. 2.236, DE 20 DE DEZEMBRO DE 1979\nRetificação\nLeia-se a Ementa como segue e não como constou da publicação:\nDá a denominação de «Fortunato Petrini» à Rodovia SP-266 (Rodovia do Trigo), que liga os Municípios de Cândido Mota e Florínea.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02237",
+   "short": "Lei 2237/1979",
+   "title": "Lei nº 2.237, de 20/12/1979 (Dá a denominação de «Profa. Zina de Castro Bicudo» à Escola Estadual de 1.° Grau de São Vicente, em São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/31883",
+   "first_law": "lei-1979-02237",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2237-20.12.1979.html",
+     "sha256": "17b658934b0605e2bdaf3ea5ec48694ad44785a6962441590ebac00ac21b9625",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.237, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de\n«Prof.ª Zina de Castro Bicudo» à Escola Estadual de\n1.° Grau de São Vicente, em São Vicente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof.ª Zina de Castro Bicudo» a Escola\nEstadual de 1.° Grau de São Vicente, em São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02238",
+   "short": "Lei 2238/1979",
+   "title": "Lei nº 2.238, de 20/12/1979 (Declara de utilidade pública o Centro Espírita «Pedro Lameira de Andrade», com sede em São Simão.)",
+   "url": "https://www.al.sp.gov.br/norma/31885",
+   "first_law": "lei-1979-02238",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2238-20.12.1979.html",
+     "sha256": "9522ed190249fd9dce280f22d38b052493d32fab11a7c13a29a795b5029416be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.238, DE 20 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública o Centro Espírita «Pedro Lameira de\nAndrade», com sede em São Simão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legisiativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarado de utilidade pública o Centro Espírita\n«Pedro Lameira de Andrade», com sede em São\nSimão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02239",
+   "short": "Lei 2239/1979",
+   "title": "Lei nº 2.239, de 20/12/1979 (Declara de utilidade pública a Associação dos Inativos do ABC, com sede em Santo André)",
+   "url": "https://www.al.sp.gov.br/norma/31887",
+   "first_law": "lei-1979-02239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2239-20.12.1979.html",
+     "sha256": "2d99f62b3b5c5a3aba3e78631fb55117417b50d8ad8957cad0c68b076da101b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.239, DE 20 DE DEZEMBRO DE 1979\nDeclara de utilidade pública a Associação dos Inativos do ABC, com sede em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação dos Inativos do ABC, com sede em Santo\nAndré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02240",
+   "short": "Lei 2240/1979",
+   "title": "Lei nº 2.240, de 20/12/1979 (Dá nova redação ao artigo 12 da <a target='_blank' class='anotacao-link' href='/norma/28755'>Lei n. 10.393, de 16 de dezembro de 1970</a>)",
+   "url": "https://www.al.sp.gov.br/norma/31894",
+   "first_law": "lei-1979-02240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2240-20.12.1979.html",
+     "sha256": "a93788e35d1af957758bff489bb85865e57ebd0104752d511d0d49c742909aa4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.240, DE 20 DE DEZEMBRO DE 1979\nDá nova redação ao Artigo 12 da Lei n. 10.393, de 16 de dezembro de 1970\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a segumte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a ter a seguinte redação o Artigo 12 da Lei n. 10.393, de 16 de dezembro de 1970:\n«Artigo 12 - Sempre que se alterar o salário mínimo\nregional, serão reajustados, na mesma proporção,\nos benefícios concedidos por esta lei.\nParágrafo único -\nA vigência do reajuste a que se refere o «caput»\ncoincidirá com a da alteração do salário\nmínimo.»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nWadih Helu\nSecretário da Administração\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02241",
+   "short": "Lei 2241/1979",
+   "title": "Lei nº 2.241, de 20/12/1979 (Dá a denominação de «Mirinha Tonello» à Escola Estadual de 1.° Grau (Agrupada) do Bairro Guaraú, em Salto.)",
+   "url": "https://www.al.sp.gov.br/norma/31896",
+   "first_law": "lei-1979-02241",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2241-20.12.1979.html",
+     "sha256": "c62577825978a77cd1680911184b317893a67fc6efdc332f810bb7f4262d054a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.241, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Mirinha Tonello» à\nEscola Estadual de 1.° Grau (Agrupada) do Bairro Guaraú, em\nSalto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Mirinha Tonello» a Escola Estadual de 1.°\nGrau (Agrupada) do Bairro Guaraú, em Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02242",
+   "short": "Lei 2242/1979",
+   "title": "Lei nº 2.242, de 20/12/1979 (Dá a denominação de \"Presidente Juscelino Kubitschek de Oliveira\" ao Aeroporto Internacional de Viracopos, no Município de Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/31898",
+   "first_law": "lei-1979-02242",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2242-20.12.1979.html",
+     "sha256": "f677114a0f083c4864a1b66400f3db3f959fefc4eaee00333966b83673f7d320",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.242, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Presidente Juscelino Kubitschek de\nOliveira» ao Aeroporto Internacional de Viracopos, no\nMunicípio de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legisiativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Presidente Juscelino Kubitschek de Oliveira» o\nAeroporto Internacional de Viracopos, no Município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02243",
+   "short": "Lei 2243/1979",
+   "title": "Lei nº 2.243, de 20/12/1979 (Dá a denominação de «Luiz Fiod» ao Centro de Saúde V de Buritizal.)",
+   "url": "https://www.al.sp.gov.br/norma/31900",
+   "first_law": "lei-1979-02243",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2243-20.12.1979.html",
+     "sha256": "bf3655d6d0473685f43fb609955ff39546b3a506a4e2f60a3cafb397b36d864a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.243, DE 20 DE DEZEMBRO DE 1979\nDá a denominação de «Luiz Fiod» ao Centro de Saúde V de Buritizal\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Luiz Fiod» o Centro de Saúde V de Buritizal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nAdib Domingos Jatene\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02244",
+   "short": "Lei 2244/1979",
+   "title": "Lei nº 2.244, de 20/12/1979 (Dá a denominação de «Prof. Oswaldo Januzzi» à Escola Estadual de 2.° Grau de Buritama, em Buritama)",
+   "url": "https://www.al.sp.gov.br/norma/31902",
+   "first_law": "lei-1979-02244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2244-20.12.1979.html",
+     "sha256": "f4bb4670b575a917a050248d38bd92e3b69210b12025fa9038c765d67f1da91d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.244, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Prof. Oswaldo Januzzi» à\nEscola Estadual de 2.° Grau de Buritama, em Buritama\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. Oswaldo Januzzi» a Escola Estadual de 2.° Grau de Buritama, em Buritama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02245",
+   "short": "Lei 2245/1979",
+   "title": "Lei nº 2.245, de 20/12/1979 (Dá a denominação de \"Conde Francisco Matarazzo Jr.\" à rodovia que liga a Via Anhanguera (SP-330) ao Município de Santa Rosa de Viterbo.)",
+   "url": "https://www.al.sp.gov.br/norma/31904",
+   "first_law": "lei-1979-02245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2245-20.12.1979.html",
+     "sha256": "4c970ac5ecd630ad997c1c077c42e0ffc4c1a0b191b033982f5a2c12e1c3e365",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.245, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Conde Francisco Matarazzo Junior\"\nà rodovia que liga a Via Anhanguera (SP-330) ao Município\nde Santa Rosa de Viterbo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Conde Francisco Matarazzo Junior\" a rodovia que liga a\nVia Anhanguera (SP-330) ao Município de Santa Rosa de Viterbo\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02246",
+   "short": "Lei 2246/1979",
+   "title": "Lei nº 2.246, de 20/12/1979 (Dá a denominação de \"Clarice Lispector\" à Escola Estadual de 1.° Grau Torres Tibagi, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/31906",
+   "first_law": "lei-1979-02246",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2246-20.12.1979.html",
+     "sha256": "a8010bc484ebc7bbb695409de63419fb094cdd621dd8ed4d72da393d5bae27ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.246, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de \"Clarice Lispector\" à Escola\nEstadual de 1.° Grau Torres Tibagi, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Clarice Lispector\" a Escola Estadual de 1.° Grau Torres Tibagi, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02247",
+   "short": "Lei 2247/1979",
+   "title": "Lei nº 2.247, de 20/12/1979 (Declara de utilidade pública a Sociedade União Feminina e Masculina dos Amigos do Bairro Jardim Maria Stela, com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31908",
+   "first_law": "lei-1979-02247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2247-20.12.1979.html",
+     "sha256": "0b452b2be8a198e84fe1150969f8cc35527dea145ace21ea31aba4fd5bb1168f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.247, DE 20 DE DEZEMBRO DE 1979\nDeclara de utilidade\npública a Sociedade União Feminina e Masculina dos Amigos\ndo Bairro Jardim Maria Stela, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nÉ declarada de utilidade pública a Sociedade União\nFeminina e Masculina dos Amigos do Bairro Jardim Maria Stela, com sede\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02248",
+   "short": "Lei 2248/1979",
+   "title": "Lei nº 2.248, de 20/12/1979 (Dá a denominação de \"Juiz Francisco Chiaradia Netto\" ao Forum da Comarca de São Bento do Sapucaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31910",
+   "first_law": "lei-1979-02248",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2248-20.12.1979.html",
+     "sha256": "f5607f9ab2895522f9d749a0fc079ee9d2dde201bdf91a4616ce024b1161fdd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.248, DE 20 DE DEZEMBRO DE 1979\nDá a\ndenominação de «Juiz Francisco Chiaradia\nNetto» ao Forum da Comarca de São Bento do Sapucaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Juiz Francisco Chiaradia Netto» o Forum da Comarca de São Bento do Sapucaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na tade sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02249",
+   "short": "Lei 2249/1979",
+   "title": "Lei nº 2.249, de 20/12/1979",
+   "url": "https://www.al.sp.gov.br/norma/31912",
+   "first_law": "lei-1979-02249",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2249-20.12.1979.html",
+     "sha256": "d976ac163b54b8efc6cf1ee0481918fea4f8c9e5c7d34be7b85540649cfcbc27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.249, DE 20 DE DEZEMBRO DE 1979\nAutoriza\na Fazenda do Estado a constituir servidão de passagem, em\nfavor da CESP - Companhia Energética de São Paulo,\nem\nimóvel situado no Município de Presidente Prudente\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a constituir, em favor da\nCESP - Companhia Energética de São Paulo, servidão\nde passagem para linha de transmissão de energia elétrica,\nem faixa de terra situada no Município de Presidente Prudente,\ncom área de 6.414m² (seis mil, quatrocentos e quatorze metros\nquadrados), sob a administração da Secretaria da\nEducação, caracterizada na Planta n.º 5.365 da\nProcuradoria Geral do Estado, assim descrita e confrontada:\ninicia-se no ponto «A», situado no Km 0,12165, do\neixo da linha de transmissão, sob a cerca de divisa entre as\npropriedades da CESP e do Colégio Técnico Agrícola\nde Presidente Prudente; deste ponto, segue pela cerca com rumo de\n45º10'SE, numa distância de 15,04m (quinze metros e quatro\ncentímetros), confrontando com a CESP, até encontrar o\nponto 1; deste ponto, deflete à direita e segue com rumo de\n40º50'SW, numa distância de 192,09m (cento e noventa e\ndois metros e nove centímetros), confrontando com terras\nocupadas pelo Colégio Técnico Agrícola até\no ponto 2; deste ponto, deflete à direita e segue com rumo de\n76º50'SW, numa distância de 51,04m (cinquenta e um metros\ne quatro centímetros), confrontando com terras ocupadas por\nquem de direito até o ponto 3; deste ponto, deflete à\ndireita e segue com rumo de 40º50'NE, numa distância de\n235,49m (duzentos e trinta e cinco metros e quarenta e nove\ncentímetros), confrontando com terras ocupadas pelo Colégio\nTécnico Agrícola até o ponto 4; deste ponto,\ndeflete à direita e segue com rumo de 45º10'SE, numa\ndistância de 15,04m (quinze metros e quatro centímetros),\nconfrontando com a CESP até encontrar o ponto «A»\ninicial. Localiza-se entre as progressivas km 0,12165 e km 0,33544 do\neixo da linha de transmissão Presidente Prudente-Capivara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data\nde sua publicação.\nPalácio dos Bandeirantes,\n20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos\nFerreira de Oliveira\nSecretário da Justiça\nSilvio\nFernandes Lopes\nSecretário de Obras e do Meio Ambiente\nLuiz\nFerreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de\ndezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível\nII) - Subst.\nLEI\nN. 2.249, DE 20 DE DEZEMBRO DE 1979\nAutoriza a\nFazenda do Estado a constituir servidão de passagem, em favor\nda CESP - Companhia Energética de São Paulo,\nem imóvel\nsituado no Município de Presidente Prudente\nRetificações\nArtigo 1.°\n- na 6.ª e 7.ª linha.................»\nonde\nse lê:\n«na Planta n.º 5.36 da ...................\nno eixo da linha ............. »\nleia-se:\n«na\nPlanta n.º 5.365 da ............... do eixo da\nlinha.................\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02250",
+   "short": "Lei 2250/1979",
+   "title": "Lei nº 2.250, de 20/12/1979 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Araras, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/31918",
+   "first_law": "lei-1979-02250",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/original-lei-2250-20.12.1979.html",
+     "sha256": "8f4fba4746ae76622710abeecdfcd022488f52b2d4bd308834a4f570fad52369",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.250, DE 20 DE DEZEMBRO DE 1979\nAutoriza a Fazenda do Estado a ceder, em comodato, ao Município de Araras, imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo de 10 (dez) anos, ao Município de Araras, imóvel com benfeitorias, situado nessa localidade, destinado à instalação de Posto de Atendimento Médico gratuito, caracterizado na Planta nº 4.161 da Procuradoria Geral do Estado, sendo que o terreno assim se descreve e confronta:\ninicia no ponto «0» (localizado no cruzamento dos alinhamentos da Avenida Governador Garcez com a Praça Manoela Lacerda de Vergueiro); daí, segue pelo alinhamento desta última por uma extensão de 17,30m (dezessete metros e trinta centímetro) onde atinge o ponto «1» nas divisas com propriedade de Luiz Leveghin; daí, deflete à direita e segue em linha reta confrontando com esta propriedade por uma extensão de 26,60m (vinte e seis metros e sessenta centímetros) onde atinge o ponto «2»; daí, deflete à direita e segue em linha reta confrontando com propriedade de Romeu Guidotti e outros por uma extensão de 15m (quinze metros) onde atinge o ponto «3» (localizado no alinhamento da Avenida Governador Garcez); daí, deflete à direita e segue pelo alinhamento desta por uma extensão de 18m (dezoito metros) onde atinge o ponto «0», início da presente descrição, encerrando este perímetro a área de 334,50m² (trezentos e trinta e quatro metros quadrados e cinquenta decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAdib Domingos Jatene\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\nLEI N. 2.250, DE 20 DE DEZEMBRO DE 1979\nAutoriza a Fazenda do Estado a ceder, em comodato, ao Município de Araras, imóvel situado nessa localidade\nRetificação\nArtigo 1º - na 10ª linha\nonde se lê:\n«Luiz Levegnin; daí, deflete à ......................................................»\nleia-se:\n«Luiz Leveghin; daí, deflete à ......................................................»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02251",
+   "short": "Lei 2251/1979",
+   "title": "Lei nº 2.251, de 20/12/1979",
+   "url": "https://www.al.sp.gov.br/norma/31920",
+   "first_law": "lei-1979-02251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2251-20.12.1979.html",
+     "sha256": "08ac8f91601c5136d72a29adfe794985396442832e8a99f7597b5be052555dff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.251, DE 20 DE DEZEMBRO DE 1979\nAltera disposições da Lei n. 1.518, de 28 de dezembro de 1977, que dispõe sobre a Taxa de Fiscalização e Serviços Diversos, e respectivas Tabelas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1º e 3º do artigo 24 da Constituição do Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passam a vigorar com a seguinte redação os dispositivos adiante enumerados na Lei n. 1.518, de 28 de dezembro de 1977, e respectivas Tabelas «A» e «C»;\nI - O inciso IX, do artigo 2º:\n«IX - os atos de interesse:\na) dos órgãos da administração pública direta da União dos Estados, do Distrito Federal e dos Municípios;\nb) das autarquias ou fundações criadas por lei deste Estado.»;\nII - O subitem 11.1, da Tabela «A»:\n«11.1 - pagamento do ICM ............ 200,00.»;\nIII - A Nota do subitem 16.2, da Tabela «A»:\n«Nota - Etetuada pelos órgãos competentes das Secretarias de Estado e Autarquias.»;\nIV - O item 6, da Tabela «C»:\n\"6. Vistoria e lacração a domicílio (mínimo de 10 veículos) por veículo - 530,00\";\nV - O item 21 da Tabela \"C\":\n\"21. Rubrica de livro para Auto-Escola:\na) livro contendo até 100 folhas - 170,00;\nb) livro contendo mais de 100 folhas, até 200 folhas - 350,00;\nc) livro contendo mais de 200 folhas - 710,00\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Ficam acrescentados às Tabelas anexas à Lei n. 1.518, de 28 de dezembro de 1977, os seguintes itens, subitens e Notas:\nI - À Tabela \"A\":\n\"13.3 - de obra de arte no Salão Paulista de Belas Artes - 100,00\nNota - Expedida pela Secretária de Cultura.\n14.4 - pericial\n14.4.1 - reprodução datilografada na forma \"verbo ad verbum\" com fotografia reprografada.\na) pela primeira página - 250,00\nb) por página que acrescer - 20,00\nNota - Expedida pela Secretaria da Segurança Pública.\n14.4.2 - segunda via em fotocópia ou similar, inclusive as fotografias:\na) pela primeira página - 40,00\nb) por página que acrescer - 20,00\nNota - Expedida pela Secretaria da Segurança Pública.\n18.6 - Expedição de credencial:\n18.6.1 - de Inspetor de Segurança em estabelecimento de crédito - 100,00\n18.6.2 - de Vigilante em estabelecimento de crédito - 50,00\n18.6.3 - de Vigilante - 30,00\nNota - Expedida pela Secretaria da Segurança Pública.\n18.7 - Inscrição para credenciamento;\n18.7.1 - de Coordenador de cursos de empresa de segurança - 250,00\n18.7.2 - de Instrutor de empresa de segurança - 250,00\nNota - Expedida pela Secretaria da Segurança Pública.\"\nII - à Tabela \"B\":\n\"13. Vistoria em estabelecimento de crédito para expedição de laudo - 470,00\nNota - Efetuada pela Secretaria da Segurança Pública.\n14. Alvará anual de funcionamento de empresa de segurança em estabelecimento de crédito - 1.000,00\nNota - Expedido pela Secretaria da Segurança Pública.\n15. Alvará anual de funcionamento para corpo de segurança próprio de empresa industrial, comercial, bem como de autarquia - 300,00\nNota - Expedido pela Secretaria da Segurança Pública.\n16 - Rubrica de livro Registro Geral de Hóspedes:\na) livro contendo até 100 folhas - 170,00 \"\nb) livro contendo mais de 100 folhas, até 200 folhas - 350,00\nc) livro contendo mais de 200 folhas - 710,00\nNota - Efetuada pela Secretaria da Segurança Pública.\"\nIII - à Tabela \"C\":\n\"24 - Alvará anual de credenciamento de médico ou de entidade para realização de exame de sanidade física mental - 5.000,00\n25 - Alvara anual de licença para funcionamento de Auto-Escola - 3.700,00\n26 - Alvará anual de credenciamento de psicologo ou de entidade para realização de exame psicotécnico - 5.000,00\n27 - Autorização para estrangeiro dirigir veículo (licença especial validade: seis meses) - 4.000,00\n28 - Autorização para uso de placa de experiência em veículo - 300,00\n29 - Autorização para uso de placa de fabricante em veículo - 500,00\n30 - Inscrição para cursos de habilitação: Diretores e Instrutores de Auto-Escola - 350.00\n31 - Laudo de vistoria - identificação de veículo - 300,00\n32 - Laudo de vistoria - alteração da estrutura de veículo - 500,00\n33 - Registro de Carteira Internacional de Habilitação - 1.000,00\"\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Ficam suprimidos os seguintes itens e Notas das Tabelas anexas à Lei n. 1.518, de 28 de dezembro de 1977:\nI - da Tabela \"A\":\na) a Nota 2ª, do item 14;\nb) o item 17 e sua Nota.\nII - da Tabela \"C\": os itens 5, 15 e 23.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Fica o Poder Executivo autorizado a reajustar o valor da multa mínima estabelecida no artigo 5º da Lei n. 1.518, de 28 de dezembro de 1977, bem como os valores constantes das Tabelas anexas à mesma lei, de acordo com a variação do valor das Obrigações do Tesouro Nacional - Tipo Reajustável, ocorrida a partir da vigência da mencionada lei até o mês de outubro de 1979.\n§ 1º - O reajuste de que trata este artigo será efetuado com redução de 50% (cinquenta por cento) em relação aos seguintes dispositivos:\n1. Tabela \"A\": itens 1, 4 e 5;\n2. Tabela \"C\": subitem 3.2 e item 13 - Categoria Profissional,\n§ 2º - No resultado do reajuste previsto neste artigo deverão ser desprezadas importâncias inferiores a Cr$ 10,00 (dez cruzeiros), exceto quanto ao subitem 15 b da Tabela \"A\", anexa a Lei n. 1.518, de 28 de dezembro de 1977.\n§ 3º - O disposto neste artigo não se aplica aos subitens 11.1, 13.3, 14.4, 18.6 e 18.7 e ao item 20, da Tabela \"A\"; aos itens 13, 14, 15 e 16, da Tabela \"B\"; e aos itens 6, 21 e 24 a 33, da Tabela \"C\", anexas à Lei n. 1.518, de 28 de dezembro de 1977.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Fica o Poder Executivo autorizado a reajustar anualmente o valor da multa mínima estabelecida no artigo 5º da Lei n. 1.518, de 28 de dezembro de 1977, bem como os valores constantes de suas Tabelas anexas, com as alterações introduzidas por esta lei ou por lei posteriores, de acordo com a variação do valor das Obrigações do Tesouro Nacional Tipo Reajustável.\n§ 1º - O reajuste de que trata este artigo será efetuado de acordo com a variação que ocorrer em períodos de 12 (doze) meses, contados a partir do mês de novembro de 1979.\n§ 2º - No resultado do reajuste previsto neste artigo deverão ser desprezadas importâncias inferiores a Cr$ 10,00 (dez cruzeiros), exceto quanto ao subitem 15.b da Tabela \"A\", anexa à Lei n. 1.518, de 28 de dezembro de 1977.\n§ 3º - O disposto neste artigo não se aplica ao item 20 da Tabela \"A\", anexa à Lei n. 1.518, de 28 de dezembro de 1977.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entrará em vigor na data de sua publicação, produzindo efeitos a partir de 1° de janeiro de 1980.\nPalácio dos Bandeirantes, 20 de dezembro de 1979.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

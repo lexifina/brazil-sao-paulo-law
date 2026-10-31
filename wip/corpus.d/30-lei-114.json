@@ -1,0 +1,2252 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1981-02878": {
+   "label": "Lei nº 2.878, de 04/06/1981",
+   "title": "Dá denominação de \"Dr. José da Cunha Júnior\" à EEPG de Pompéia, em Pompéia",
+   "kind": "law",
+   "enacted": "1981-06-04",
+   "published": "1981-06-05",
+   "url": "https://www.al.sp.gov.br/norma/34130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02879": {
+   "label": "Lei nº 2.879, de 09/06/1981",
+   "title": "Dá denominação de \"Profª Lydes Rachel Gutierres\" à EEPG do Jardim das Paineiras, em Diadema.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02880": {
+   "label": "Lei nº 2.880, de 09/06/1981",
+   "title": "Dá nova redação ao art. 1º da Lei nº 1032, de 09/08/76",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02881": {
+   "label": "Lei nº 2.881, de 09/06/1981",
+   "title": "Dá denominação de \"Prof. Antonio Cordeiro\" à EEPG do Parque Laranjeiras, em Sorocaba.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02882": {
+   "label": "Lei nº 2.882, de 09/06/1981",
+   "title": "Dá denominação de \"Engº Agron. Nilson Ramos Righi\" ao Posto de Sementes de Avaré, em Avaré.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02883": {
+   "label": "Lei nº 2.883, de 09/06/1981",
+   "title": "Dá denominação de \"Salvador Rufino de Oliveira\" à Rodovia SP-267, que liga Itaberaba ao Km. 328 da SP-259.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02884": {
+   "label": "Lei nº 2.884, de 09/06/1981",
+   "title": "Dá denominação de \"Prof. Nelson Stroili\" à EEPG da Vila São Jorge, em Rio Claro.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02885": {
+   "label": "Lei nº 2.885, de 09/06/1981",
+   "title": "Dá denominação de \"Prof. Rogério Levorin\" à EEPG do Jardim Rogério Levorin, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34216",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02886": {
+   "label": "Lei nº 2.886, de 09/06/1981",
+   "title": "Dá denominação de \"José Ramos Rodrigues\" ao viaduto do trevo de acesso a Araçatuba pela Rodovia Marechal Rondon e Av. Brasília.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34228",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02887": {
+   "label": "Lei nº 2.887, de 09/06/1981",
+   "title": "Dá denominação de \"Dr. Manoel Grandini Casquel\" à EEPG do Jardim do Estádio, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02888": {
+   "label": "Lei nº 2.888, de 09/06/1981",
+   "title": "Dá denominação de \"Prof. Rage Anderáos\" à EEPG de Nantes em Iepê.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02889": {
+   "label": "Lei nº 2.889, de 09/06/1981",
+   "title": "Dá denominação de \"Vereador Alay José Corrêa\" à EEPG do Bairro Boa Vista, em Registro.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34263",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02890": {
+   "label": "Lei nº 2.890, de 09/06/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Serviço Nacional de Aprendizagem Industrial - SENAI, Departamento Regional de São Paulo, imóvel situado no Município de Guarulhos",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34279",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02891": {
+   "label": "Lei nº 2.891, de 09/06/1981",
+   "title": "Dá denominação de \"João Guimarães\" à Rodovia que liga o Município de Salto de Pirapora à SP-83.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34291",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02892": {
+   "label": "Lei nº 2.892, de 09/06/1981",
+   "title": "Dá denominação de \"Desembargador Márcio Munhós\" ao Fórum da Comarca de Oswaldo Cruz.",
+   "kind": "law",
+   "enacted": "1981-06-09",
+   "published": "1981-06-10",
+   "url": "https://www.al.sp.gov.br/norma/34303",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02893": {
+   "label": "Lei nº 2.893, de 17/06/1981",
+   "title": "Dá denominação de \"Antonio Manoel Alves de Lima\" à EEPG do Parque Regina, no Subdistrito de Campo Limpo, na Capital.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34315",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02894": {
+   "label": "Lei nº 2.894, de 17/06/1981",
+   "title": "Dá denominação de \"Marechal Juarez Távora\" à EEPG do Bairro Santa Maria, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34327",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02895": {
+   "label": "Lei nº 2.895, de 17/06/1981",
+   "title": "Dá denominação de \"Prof. João Prado Margarido\" à EEPG de Vila São Luiz, Distrito de Itaim Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34339",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02896": {
+   "label": "Lei nº 2.896, de 17/06/1981",
+   "title": "Dá denominação de \"Vereador Valter da Silva Costa\" à EEPG do Rancho Grande, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02897": {
+   "label": "Lei nº 2.897, de 17/06/1981",
+   "title": "Dá denominação de \"Prof. Roberto Diniz\" à EEPG de Arealva, em Arealva.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34363",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02898": {
+   "label": "Lei nº 2.898, de 17/06/1981",
+   "title": "Dá denominação de \"Cândido Brasil Estrela\" à Rodovia que liga os Municípios de Macedônia e Mira Estrela.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02899": {
+   "label": "Lei nº 2.899, de 17/06/1981",
+   "title": "Dá denominação de \"Prof. Wilson Roberto Simonini\" à EEPG de Vila Conceição, Distrito de Guaianazes, na Capital.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34387",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02900": {
+   "label": "Lei nº 2.900, de 17/06/1981",
+   "title": "Declara de utilidade pública o Núcleo Assistencial \"Doce Lar da Criança\" com sede na Capital.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02901": {
+   "label": "Lei nº 2.901, de 17/06/1981",
+   "title": "Dá denominação de \"Poeta Angenor de Oliveira\" à EEPG do Bairro da Lagoa em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02902": {
+   "label": "Lei nº 2.902, de 17/06/1981",
+   "title": "Dá denominação de \"Prof. Ovídio Pires de Campos\" à EEPG do Bairro São Jorge, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02903": {
+   "label": "Lei nº 2.903, de 17/06/1981",
+   "title": "Dá denominação de \"Paulo Emílio Salles Gomes\" à EEPG do Jardim Irene, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02904": {
+   "label": "Lei nº 2.904, de 17/06/1981",
+   "title": "Dá denominação de \"Prof. Celestino Bourroul \" à EEPG da Vila Rica, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02905": {
+   "label": "Lei nº 2.905, de 17/06/1981",
+   "title": "Dá denominação de \"Dr. Vicente Zammite Mammana\" à EEPG de Vila Planalto, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02906": {
+   "label": "Lei nº 2.906, de 17/06/1981",
+   "title": "Dá denominação de \"Engº Agron. Linêo Brassolotto\" à Casa da Agricultura de Leme, em Leme.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34483",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02907": {
+   "label": "Lei nº 2.907, de 17/06/1981",
+   "title": "Dá denominação de \"Geraldo Marques\" à via de acesso que liga a Rodovia SP-461, ao Município de Álvares Florence.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02908": {
+   "label": "Lei nº 2.908, de 17/06/1981",
+   "title": "Dá denominação de \"Promotor Francisco Esmeraldo de Melo\" ao Fórum da Comarca de São Luiz do Paraitinga.",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02909": {
+   "label": "Lei nº 2.909, de 17/06/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Guarujá, imóvel situado no Distrito de Vicente de Carvalho",
+   "kind": "law",
+   "enacted": "1981-06-17",
+   "published": "1981-06-18",
+   "url": "https://www.al.sp.gov.br/norma/34519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02910": {
+   "label": "Lei nº 2.910, de 25/06/1981",
+   "title": "Dá denominação de \"Vereador Manoel Galvão de França\" ao trevo formado pelas Rodovias SP-225 e SP-255, no Município de Jaú.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02911": {
+   "label": "Lei nº 2.911, de 25/06/1981",
+   "title": "Dá denominação de \"Dr. Alfredo Bauer\" ao trevo formado pelas Rodovias SP-304 e SP-255, no Município de Jaú",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02912": {
+   "label": "Lei nº 2.912, de 25/06/1981",
+   "title": "Dá denominação de \"Dr. Otaviano Cardoso Filho\" à Rodovia SP-461 que liga os Municípios de Nhandeara a Turiúba.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02913": {
+   "label": "Lei nº 2.913, de 25/06/1981",
+   "title": "Dá denominação de \"Profª Célia Vasques Ferrari Duch\" à EEPG do Distrito de Taquari-Vaí, em Itapeva.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34571",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02914": {
+   "label": "Lei nº 2.914, de 25/06/1981",
+   "title": "Dá denominação de \"Prof. José Brancaglione\" à EEPG da Vila Suíça, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34583",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02915": {
+   "label": "Lei nº 2.915, de 25/06/1981",
+   "title": "Dá denominação de \"Geraldo Martins de Souza\" à Rodovia que liga os municípios de Piraju e Manduri.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34595",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02916": {
+   "label": "Lei nº 2.916, de 25/06/1981",
+   "title": "Dá denominação de \"Deputado Romeu de Campos Vergal\" à EEPG(A) do Bairro dos Francos, em Serra Negra.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02917": {
+   "label": "Lei nº 2.917, de 25/06/1981",
+   "title": "Dá denominação de \"Profª Ismênia Monteiro de Oliveira\" à EEPG do Jardim Maria Emilia, em Pindamonhangaba.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34619",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02918": {
+   "label": "Lei nº 2.918, de 25/06/1981",
+   "title": "Dá denominação de \"Dr. Nelson Alves Vianna\" à EEPSG de Tietê, em Tietê.",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34631",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02919": {
+   "label": "Lei nº 2.919, de 25/06/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Capela do Alto, gleba de terras ali situada",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34643",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02920": {
+   "label": "Lei nº 2.920, de 25/06/1981",
+   "title": "Reajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34659",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02921": {
+   "label": "Lei nº 2.921, de 25/06/1981",
+   "title": "Reajusta os valores das escalas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969 ",
+   "kind": "law",
+   "enacted": "1981-06-25",
+   "published": "1981-06-26",
+   "url": "https://www.al.sp.gov.br/norma/34671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02922": {
+   "label": "Lei nº 2.922, de 30/06/1981",
+   "title": "Dá denominação de \"Camilo Vanni\" ao posto de Sementes de Tatuí, em Tatuí.",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34683",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02923": {
+   "label": "Lei nº 2.923, de 30/06/1981",
+   "title": "Dá denominação de \"Profª Lucy Salinas Fernandes Gaion\" à EEPG da Vila Jardim Paulista em Ibitinga.",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34695",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02924": {
+   "label": "Lei nº 2.924, de 30/06/1981",
+   "title": "Dá denominação de \"Arlindo Bétio\" à EEPG do Jardim Casa Grande, em Diadema.",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02925": {
+   "label": "Lei nº 2.925, de 30/06/1981",
+   "title": "Dá denominação de \"Marina Saddi Haidir\" à EEPG de Nova Aliança, em Osasco.",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34719",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02926": {
+   "label": "Lei nº 2.926, de 30/06/1981",
+   "title": "Dá denominação de \"Prof.ª Ricarda Godoy Lopes\" à EEPG do Bairro do Benfica, em Piquete.",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34731",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02927": {
+   "label": "Lei nº 2.927, de 30/06/1981",
+   "title": "Dá nova redação ao art. 1º da <a target='_blank' class='anotacao-link' href='/norma/32870'>Lei nº 2629, de 18 de dezembro de 1980</a>",
+   "kind": "law",
+   "enacted": "1981-06-30",
+   "published": "1981-07-01",
+   "url": "https://www.al.sp.gov.br/norma/34743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1981-02878",
+   "short": "Lei 2878/1981",
+   "title": "Lei nº 2.878, de 04/06/1981 (Dá denominação de \"Dr. José da Cunha Júnior\" à EEPG de Pompéia, em Pompéia)",
+   "url": "https://www.al.sp.gov.br/norma/34130",
+   "first_law": "lei-1981-02878",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2878-04.06.1981.html",
+     "sha256": "a1182e37514154f033e06eeb6d6b953c0b518098d8fc67b3b7a1b1863a475588",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.878, DE 4 DE JUNHO DE 1981\nDá a\ndenominação de \"Dr. José da Cunha Junior\" à\nEscola Estadual de 1.° Grau de Pompéia, em Pompéia\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembéia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. José da Cunha\nJunior\" a Escola Estadual de 1.° Grau de Pompéia, em\nPompéia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02879",
+   "short": "Lei 2879/1981",
+   "title": "Lei nº 2.879, de 09/06/1981 (Dá denominação de \"Profª Lydes Rachel Gutierres\" à EEPG do Jardim das Paineiras, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/34142",
+   "first_law": "lei-1981-02879",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2879-09.06.1981.html",
+     "sha256": "22a1add54a82b76b3ac153c918b5c6ede035dc09b96ce6f724eab16a2b018f42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.879, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof.ª Lydes Rachel Gutierres\" a\nEscola Estadual de 1.° Grau do Jardim das Paineiras, em Diadema\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lydes Rachel\nGutierres\" a (vetado) Escola Estadual de 1.° Grau do Jardim das\nPaineiras, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02880",
+   "short": "Lei 2880/1981",
+   "title": "Lei nº 2.880, de 09/06/1981 (Dá nova redação ao art. 1º da Lei nº 1032, de 09/08/76)",
+   "url": "https://www.al.sp.gov.br/norma/34158",
+   "first_law": "lei-1981-02880",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2880-09.06.1981.html",
+     "sha256": "d0ecc63fc40b286db6effbed4a9f6ff216eff8e39f190cfe6c43000d96fb8e06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.880, DE 9 DE JUNHO DE 1981\nDá nova redação ao Artigo 1.° da Lei n. 1.032, de 9 de agosto de 1976\nO VICE-GOVERNADOR, EM EXERCICIO NO\nCARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber\nque a Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n. 1.032, de 9 de\nagosto de 1976, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se \"Prof.ª Beatriz do\nRosário Bassi Astorino\" a Escola Estadual de 1.° Grau de\nVila Heloisa, na Capital.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSE MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02881",
+   "short": "Lei 2881/1981",
+   "title": "Lei nº 2.881, de 09/06/1981 (Dá denominação de \"Prof. Antonio Cordeiro\" à EEPG do Parque Laranjeiras, em Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/34169",
+   "first_law": "lei-1981-02881",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2881-09.06.1981.html",
+     "sha256": "2b90b160cc0778fbd0b48fc2bb511be91eb7526c91769c8aa033524f881057f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.881, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Antonio Cordeiro\" à Escola Estadual\nde 1.° Grau do Parque Laranjeiras, em Sorocaba\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Antonio Cordeiro\"\na Escola Estadual de 1.° Grau do Parque Laranjeiras, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02882",
+   "short": "Lei 2882/1981",
+   "title": "Lei nº 2.882, de 09/06/1981 (Dá denominação de \"Engº Agron. Nilson Ramos Righi\" ao Posto de Sementes de Avaré, em Avaré.)",
+   "url": "https://www.al.sp.gov.br/norma/34181",
+   "first_law": "lei-1981-02882",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2882-09.06.1981.html",
+     "sha256": "8a721e43391193ab24d982a187f520adecbf5ae5d4e4a8ad392e7b76b02d2ba4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.882, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Eng.° Agron. Nilson Ramos Righi\" ao\nPosto de Sementes de Avaré, em Avaré\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng.° Agron. Nilson\nRamos Righi\" o Posto de Sementes de Avaré, em Avaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nGuilherme Afif Domingos\nSecretário de Agricultura e\nAbastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02883",
+   "short": "Lei 2883/1981",
+   "title": "Lei nº 2.883, de 09/06/1981 (Dá denominação de \"Salvador Rufino de Oliveira\" à Rodovia SP-267, que liga Itaberaba ao Km. 328 da SP-259.)",
+   "url": "https://www.al.sp.gov.br/norma/34193",
+   "first_law": "lei-1981-02883",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2883-09.06.1981.html",
+     "sha256": "2ad42c05c9f204dc0581196fe353b458453ccfaf746015c55e48a93d6a356b26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.883, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Salvador Rufino de Oliveira Netto\"\nà Rodovia SP-267, que liga Itaberá ao km 328 da SP-259\nO VICE-GOVERNADOR, EM\nEXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Salvador Rufino de Oliveira Netto\" a Rodovia SP-267, que liga Itaberá ao km 328 da SP-259.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nFábio de Barros Gomes\nRespondendo Pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02884",
+   "short": "Lei 2884/1981",
+   "title": "Lei nº 2.884, de 09/06/1981 (Dá denominação de \"Prof. Nelson Stroili\" à EEPG da Vila São Jorge, em Rio Claro.)",
+   "url": "https://www.al.sp.gov.br/norma/34204",
+   "first_law": "lei-1981-02884",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2884-09.06.1981.html",
+     "sha256": "d85fbb1091d1eed81be0cd213323e253e0beae7e27ce26fa1ad2d7953752a71d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.884, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Nelson Stroili\" à Escola\nEstadual de 1.° Grau da Vila São Jorge, em Rio Claro\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Nelson Stroili\" a Escola Estadual de 1.° Grau da Vila São Jorge, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Fica revogada a Lei n. 2.447, de 16 de setembro de 1980.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02885",
+   "short": "Lei 2885/1981",
+   "title": "Lei nº 2.885, de 09/06/1981 (Dá denominação de \"Prof. Rogério Levorin\" à EEPG do Jardim Rogério Levorin, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/34216",
+   "first_law": "lei-1981-02885",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2885-09.06.1981.html",
+     "sha256": "01d36825242d75c78b1e5edf146ac6dc31929bc5e4998b7f3ba9d25899f602f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.885, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Rogério Levorin\" à\nEscola Estadual de 1.° Grau do Jardim Rogério Levorin, em\nFrancisco Morato\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Rogério\nLevorin\" a Escola Estadual de 1.° Grau do Jardim Rogério\nLevorin, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretario da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02886",
+   "short": "Lei 2886/1981",
+   "title": "Lei nº 2.886, de 09/06/1981 (Dá denominação de \"José Ramos Rodrigues\" ao viaduto do trevo de acesso a Araçatuba pela Rodovia Marechal Rondon e Av. Brasília.)",
+   "url": "https://www.al.sp.gov.br/norma/34228",
+   "first_law": "lei-1981-02886",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2886-09.06.1981.html",
+     "sha256": "089916cffc9d70a8fb57b0150d0520f20fd31902f1a4684138282460548bd208",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.886, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"José Ramos Rodrigues\" ao viaduto\ndo trevo de acesso a Araçatuba pela Rodovia Marechal Rondon e\nAvenida Brasília\nO VICE-GOVERNADOR, EM\nEXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Ramos\nRodrigues\" o viaduto do trevo de acesso a Araçatuba pela Rodovia\nMarechal Rondon e Avenida Brasília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nFábio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02887",
+   "short": "Lei 2887/1981",
+   "title": "Lei nº 2.887, de 09/06/1981 (Dá denominação de \"Dr. Manoel Grandini Casquel\" à EEPG do Jardim do Estádio, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34240",
+   "first_law": "lei-1981-02887",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2887-09.06.1981.html",
+     "sha256": "2449f64b38298ebd9098df98eb9b20438f10ca459069a7fa6ac0d523bac9f5cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.887, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Dr. Manoel Grandini Casquel\" à Escola\nEstadual de 1.º Grau do Jardim do Estádio, em Santo André\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Manoel Grandini Casquel\" a Escola Estadual de 1.° Grau do Jardim do Estádio, em\nSanto André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02888",
+   "short": "Lei 2888/1981",
+   "title": "Lei nº 2.888, de 09/06/1981 (Dá denominação de \"Prof. Rage Anderáos\" à EEPG de Nantes em Iepê.)",
+   "url": "https://www.al.sp.gov.br/norma/34251",
+   "first_law": "lei-1981-02888",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2888-09.06.1981.html",
+     "sha256": "01ef7be290bc4d1a886bdc053434afc6a41d42b192976fd7b0aa6ece8919eacb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.888, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Rage Anderáos\" à\nEscola Estadual de 1.° Grau de Nantes, em Iepê\nO VICE-GOVERNADOR, EM\nEXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Rage Anderáos\" a Escola Estadual de 1.° Grau de Nantes, em Iepê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02889",
+   "short": "Lei 2889/1981",
+   "title": "Lei nº 2.889, de 09/06/1981 (Dá denominação de \"Vereador Alay José Corrêa\" à EEPG do Bairro Boa Vista, em Registro.)",
+   "url": "https://www.al.sp.gov.br/norma/34263",
+   "first_law": "lei-1981-02889",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2889-09.06.1981.html",
+     "sha256": "6d946d553d5b715e5fac4acb7e3ba1c8d894cab1e8f3caf7428d621b6397a109",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.889, DE 9 DE JUNHO DE 1981\nDá a\ndenominação de \"Vereador Alay José Corrêa\"\nà Escola Estadual de 1.º Grau do Bairro Boa Vista, em\nRegistro\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador Alay\nJosé Corrêa\" a Escola Estadual de 1.° Grau (vetado) do\nBairro Boa Vista, em Registro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02890",
+   "short": "Lei 2890/1981",
+   "title": "Lei nº 2.890, de 09/06/1981",
+   "url": "https://www.al.sp.gov.br/norma/34279",
+   "first_law": "lei-1981-02890",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2890-09.06.1981.html",
+     "sha256": "a332ba99bc119487536b0121842fa1735a2b2e6598298b1bc4045c691d056c17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.890, DE 9 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Serviço Nacional de\nAprendizagem Industrial - SENAI, Departamento Regional de São\nPaulo,\nimóvel situado no Município de Guarulhos\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\nalienar,\npor doação, ao Serviço Nacional de Aprendizagem\nIndustrial - SENAI, Departamento Regional de São Paulo,\nimóvel encerrando 15.000m² (quinze mil metros quadrados),\ncom\nárea construida de 6.360m² (seis mil, trezentos e sessenta\nmetros quadrados), situado no Município de Guarulhos, destinado\nà ampliação das instalações da\nEscola de\nAprendizagem Industrial «Engenheiro Hermenegildo Campos de\nAlmeida», assim descrito e confrontado:\nlocaliza-se de frente para a Avenida Três, onde mede 132,50m\n(cento e trinta e dois metros e cinquenta centímetros),\ndivisando, nos lados, onde mede 115m (cento e quinze metros),\nrespectivamente, com as Ruas Quatro e Três e nos fundos com a Rua\nSeis; quanto à construção, trata-se de edifício\ntipo Escolar projetado pelo F.E.C.E. (atual CONESP), com as seguintes\ncaracterísticas: fundações sobre estacas;\nestrutura de concreto armado, tendo sido empregados na\nconstrução cerca de 310m3 (trezentos e dez metros\ncúbicos); paredes de alvenaria cobertura com telhas onduladas de\nfibro-cimento sendo uma parte (oficinas) com estrutura de perfilados de\nalumínio, e o restante em peça de madeira; revestimento externo\nem pastilhas (2.450m²); forros com revestimento acústico\n(2.400m²); pisos de solos em tacos de peroba (1.300m²); pisos de\ncirculação e outros em ladrilhos cerâmicos\nvermelhos (2.300m²); escadas revestidas de granilite; paredes de\nsanitários e outras revestidas com barras de azulejos; janelas\ncom caixilhos de ferro; vidros planos a 3cm (três centimetros) e\nparedes de circulação pintadas com barra a óleo.\nÉ formado por vários blocos: Bloco A -\nAdministração e auditório, 3.230m² (três\nmil, duzentos e trinta metros quadrados); Bloco B - Oficina e anexos,\n1.880m² (um mil, oitocentos e oitenta metros quadrados) e Bloco C -\nGalpão-Refeitório e vestiários, 1.250m² (um mil,\nduzentos e cinquenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\nclaúsulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência, estipulando-se\nque, no caso de inadimplência será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\nLEI N. 2.890, DE 9 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Serviço Nacional de Aprendizagem Industrial -\nSENAI, Departamento Regional de São Paulo,\nimóvel situado no Municipio\nde Guarulhos\nRetificação\nArtigo 1.º - na 24.ª linha\nonde se lê:\n«... (três mil, duzentos e trinta metros quadrados), Bloco B - ...»\nleia-se:\n«... (três mil, duzentos e trinta metros quadrados); Bloco B - ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02891",
+   "short": "Lei 2891/1981",
+   "title": "Lei nº 2.891, de 09/06/1981 (Dá denominação de \"João Guimarães\" à Rodovia que liga o Município de Salto de Pirapora à SP-83.)",
+   "url": "https://www.al.sp.gov.br/norma/34291",
+   "first_law": "lei-1981-02891",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2891-09.06.1981.html",
+     "sha256": "4b52b27dab0216745a06b87d5204b3704cce893cea59de3f58a0b4079c66df4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.891, DE 9 DE JUNHO DE 1981\nDenomina \"João Guimarães\" a Rodovia que liga o\nMunicípio de Salto de Pirapora à SP-83\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João\nGuimarães\" a Rodovia que liga o Município de Salto de\nPirapora à SP-83.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nFábio de Barros Gomes\nRespondendo pelo Expediente da Secretaria\ndos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02892",
+   "short": "Lei 2892/1981",
+   "title": "Lei nº 2.892, de 09/06/1981 (Dá denominação de \"Desembargador Márcio Munhós\" ao Fórum da Comarca de Oswaldo Cruz.)",
+   "url": "https://www.al.sp.gov.br/norma/34303",
+   "first_law": "lei-1981-02892",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2892-09.06.1981.html",
+     "sha256": "6a528f51cab3e9d823785b1e4c17c4bf1663ec0f641ad20ce91b22b2b548f321",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.892, DE 9 DE JUNHO DE 1981\nDá a denominação de \"Desembargador Márcio\nMunhós\" ao Fórum da Comarca de Oswaldo Cruz\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO\nDE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Desembargador Márcio\nMunhós\" o Fórum da Comarca de Oswaldo Cruz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 9 de junho de 1981.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nPublicada na Assessoria Técnico-Legislativa, aos 9 de junho de\n1981.\nEsther Zinsly, Diretor (Divisao - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02893",
+   "short": "Lei 2893/1981",
+   "title": "Lei nº 2.893, de 17/06/1981 (Dá denominação de \"Antonio Manoel Alves de Lima\" à EEPG do Parque Regina, no Subdistrito de Campo Limpo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/34315",
+   "first_law": "lei-1981-02893",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2893-17.06.1981.html",
+     "sha256": "e5fe8d5427036637ac7d4e8b4f0c70ec88be5080da3724840365c093d240f737",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.893, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Antonio Manoel Alves de Lima\" à\nEscola Estadual de 1.° Grau do Parque Regina, no Subdistrito de\nCampo Limpo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Manoel Alves de\nLima\" a Escola Estadual de 1.° Grau do Parque Regina, no\nSubdistrito de Campo Limpo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02894",
+   "short": "Lei 2894/1981",
+   "title": "Lei nº 2.894, de 17/06/1981 (Dá denominação de \"Marechal Juarez Távora\" à EEPG do Bairro Santa Maria, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34327",
+   "first_law": "lei-1981-02894",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2894-17.06.1981.html",
+     "sha256": "96c5c569d02ef765178ae1bea633b7ba500ba403ef7ab930a381f79f07ff5e5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.894, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Marechal Juarez Távora\" à\nEscola Estadual de 1.° Grau do Bairro Santa Maria, em Santo\nAndré\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Marechal Juarez\nTávora\" a Escola Estadual de 1.° Grau do Bairro Santa Maria,\nem Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02895",
+   "short": "Lei 2895/1981",
+   "title": "Lei nº 2.895, de 17/06/1981 (Dá denominação de \"Prof. João Prado Margarido\" à EEPG de Vila São Luiz, Distrito de Itaim Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/34339",
+   "first_law": "lei-1981-02895",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2895-17.06.1981.html",
+     "sha256": "f4aee07954437a9ae8ad7c3741cf6313ca3648c8d6fd7d0c3670c742f46da2b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.895, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. João Prado Margarido\"\nà Escola Estadual de 1.° Grau de Vila São Luiz,\nDistrito de Itaim Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. João Prado\nMargarido\" a Escola Estadual de 1.° Grau de Vila São Luiz,\nDistrito de Itaim Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02896",
+   "short": "Lei 2896/1981",
+   "title": "Lei nº 2.896, de 17/06/1981 (Dá denominação de \"Vereador Valter da Silva Costa\" à EEPG do Rancho Grande, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/34351",
+   "first_law": "lei-1981-02896",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2896-17.06.1981.html",
+     "sha256": "32be37bd051b4ce116793eb9ee535c347ae714d34687b43047a39263c4f3325e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.896, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de\n\"Vereador Valter da Silva Costa\" à Escola Estadual de 1.° Grau do\nRancho Grande, em Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador Valter da\nSilva Costa\" a Escola Estadual de 1.° Grau do Rancho Grande, em\nItaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02897",
+   "short": "Lei 2897/1981",
+   "title": "Lei nº 2.897, de 17/06/1981 (Dá denominação de \"Prof. Roberto Diniz\" à EEPG de Arealva, em Arealva.)",
+   "url": "https://www.al.sp.gov.br/norma/34363",
+   "first_law": "lei-1981-02897",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2897-17.06.1981.html",
+     "sha256": "0e87e2754049c088edbe47a8583359a2368d04143f10aad88f06cf3d124c141f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.897, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Prof. Roberto Diniz» à\nEscola Estadual de 1.° Grau de Arealva, em Arealva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Roberto\nDiniz» a Escola Estadual de 1.° Grau de Arealva, em Arealva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02898",
+   "short": "Lei 2898/1981",
+   "title": "Lei nº 2.898, de 17/06/1981 (Dá denominação de \"Cândido Brasil Estrela\" à Rodovia que liga os Municípios de Macedônia e Mira Estrela.)",
+   "url": "https://www.al.sp.gov.br/norma/34375",
+   "first_law": "lei-1981-02898",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2898-17.06.1981.html",
+     "sha256": "9d8f15f36c96526a3b0b4faafacac43ba09d72d08e25792307de13cf066db801",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.898, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Cândido Brasil Estrela»\nà Rodovia que liga os Municípios de Macedônia e\nMira Estrela\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Cândido\nBrasil Estrela» a Rodovia que liga os Municípios de\nMacedônia e Mira Estrela.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nFábio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos\nTransportes\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02899",
+   "short": "Lei 2899/1981",
+   "title": "Lei nº 2.899, de 17/06/1981 (Dá denominação de \"Prof. Wilson Roberto Simonini\" à EEPG de Vila Conceição, Distrito de Guaianazes, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/34387",
+   "first_law": "lei-1981-02899",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2899-17.06.1981.html",
+     "sha256": "180772c12ede8771251175c1df8b2bc3a4ed53c75ee420098e692ca0931ec532",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.899, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Prof. Wilson Roberto\nSimonini» à Escola Estadual de 1.° Grau de Vila\nConceição, Distrito de Guaianazes, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Wilson\nRoberto Simonini» à Escola Estadual de 1.° Grau de Vila\nConceição, Distrito de Guaianazes, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02900",
+   "short": "Lei 2900/1981",
+   "title": "Lei nº 2.900, de 17/06/1981 (Declara de utilidade pública o Núcleo Assistencial \"Doce Lar da Criança\" com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/34411",
+   "first_law": "lei-1981-02900",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2900-17.06.1981.html",
+     "sha256": "350620c0a33fb978edf4694af940d6e055fe5780cd04f948b72035d2c2673575",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.900, DE 17 DE JUNHO DE 1981\nDeclara de utilidade pública o Núcleo Assistencial\n«Doce Lar da Criança», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarado de utilidade pública o Núcleo Assistencial\n«Doce Lar da Criança», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02901",
+   "short": "Lei 2901/1981",
+   "title": "Lei nº 2.901, de 17/06/1981 (Dá denominação de \"Poeta Angenor de Oliveira\" à EEPG do Bairro da Lagoa em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/34423",
+   "first_law": "lei-1981-02901",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2901-17.06.1981.html",
+     "sha256": "531cc56f5cee74603699a01d3323d46ef811c6991987deb271518b995cb42252",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.901, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Poeta Angenor de Oliveira\" à\nEscola Estadual de 1.º Grau do Bairro da Lagoa, em Itapecerica da\nSerra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Poeta Angenor de\nOliveira\" a Escola Estadual de 1.° Grau do Bairro da Lagoa, em\nItapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02902",
+   "short": "Lei 2902/1981",
+   "title": "Lei nº 2.902, de 17/06/1981 (Dá denominação de \"Prof. Ovídio Pires de Campos\" à EEPG do Bairro São Jorge, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34435",
+   "first_law": "lei-1981-02902",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2902-17.06.1981.html",
+     "sha256": "feeefe54ce00303cf8212de7ee19f8d2d6096a94eae56edc59f92feb996d6a1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.902, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Ovídio Pires de Campos\" à Escola\nEstadual de 1.º Grau do Bairro São Jorge, em Santo\nAndré\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof. Ovídio Pires de Campos\" a Escola Estadual de\n1.° Grau do Bairro de São Jorge, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 2.902, DE 17 DE JUNHO DE 1981\nLeia-se a Ementa como segue e não como foi publicada\nDá a denominação de \"Prof. Ovídio Pires de\nCampos\" à Escola Estadual de 1.º Grau do Bairro de São\nJorge, em Santo André\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02903",
+   "short": "Lei 2903/1981",
+   "title": "Lei nº 2.903, de 17/06/1981 (Dá denominação de \"Paulo Emílio Salles Gomes\" à EEPG do Jardim Irene, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34447",
+   "first_law": "lei-1981-02903",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2903-17.06.1981.html",
+     "sha256": "23431e90ea0a8af0269ee93c4443db0dcac933701579ab2eaff3174148a58674",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.903, DE 17 DE JUNHO DE 1981\nDá a denominação de \"Paulo Emílio Salles Gomes\" à Escola\nEstadual de 1.° Grau do Jardim Irene, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Paulo Emílio Salles\nGomes\" a Escola Estadual de 1.° Grau do Jardim Irene, em Santo\nAndré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretario da\nEducação\nPublicada na Assessoria Tecnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02904",
+   "short": "Lei 2904/1981",
+   "title": "Lei nº 2.904, de 17/06/1981 (Dá denominação de \"Prof. Celestino Bourroul \" à EEPG da Vila Rica, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34459",
+   "first_law": "lei-1981-02904",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2904-17.06.1981.html",
+     "sha256": "29215172146e20256fb3518d3f2091db100b09c9404c5c68d7602fa00279ceae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.904, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof. Celestino Bourroul\" à Escola\nEstadual de 1.° Grau da Vila Rica, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Celestino Bourroul\" a Escola Estadual de 1.° Grau da Vila Rica, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPubiicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 2.904, DE 17 DE JUNHO DE 1981\nLeia-se a Ementa como segue e não como foi publicada\nDá a denominação\nde \"Prof. Celestino Bourroul\" à Escola Estadual de 1.º Grau\nda Vila Rica, em Santo André\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02905",
+   "short": "Lei 2905/1981",
+   "title": "Lei nº 2.905, de 17/06/1981 (Dá denominação de \"Dr. Vicente Zammite Mammana\" à EEPG de Vila Planalto, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/34471",
+   "first_law": "lei-1981-02905",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2905-17.06.1981.html",
+     "sha256": "29b0600b7b20a7bda866d9d92f74d18c0184c85d4aae367baa891f3bd690cd76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.905, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Dr. Vicente Zammite Mammana»\nà Escola Estadual de 1.º Grau de Vila Planalto, em\nSão Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Vicente\nZammite Mammana» a Escola Estadual de 1.° Grau de Vila Planalto, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02906",
+   "short": "Lei 2906/1981",
+   "title": "Lei nº 2.906, de 17/06/1981 (Dá denominação de \"Engº Agron. Linêo Brassolotto\" à Casa da Agricultura de Leme, em Leme.)",
+   "url": "https://www.al.sp.gov.br/norma/34483",
+   "first_law": "lei-1981-02906",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2906-17.06.1981.html",
+     "sha256": "cc5b60616a2c5eb094a3bc071afddece9682ffd29e136f7f89fbe622a30df2ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.906, DE 17 DE JUNHO DE 1981\nDá a denominação de «Eng. Agron. Linêo\nBrassolotto» à Casa da Agricultura de Leme, em Leme\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Eng. Agron.\nLinêo Brassolotto» a Casa da Agricultura de Leme, em Leme.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nGuilherme Afif Domingos\nSecretário de Agricultura e\nAbastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02907",
+   "short": "Lei 2907/1981",
+   "title": "Lei nº 2.907, de 17/06/1981 (Dá denominação de \"Geraldo Marques\" à via de acesso que liga a Rodovia SP-461, ao Município de Álvares Florence.)",
+   "url": "https://www.al.sp.gov.br/norma/34495",
+   "first_law": "lei-1981-02907",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2907-17.06.1981.html",
+     "sha256": "26fba48c23addbc774e724a19dfc4585970a855150e6a814689f239f80412fba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.907, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Geraldo Marques» à via de\nacesso que liga a Rodovia SP-461 ao Município de Álvares Florence\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Geraldo\nMarques» a via de acesso que liga a Rodovia SP-461 ao\nMunicípio de Álvares Florence.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nFábio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos\nTransportes\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02908",
+   "short": "Lei 2908/1981",
+   "title": "Lei nº 2.908, de 17/06/1981 (Dá denominação de \"Promotor Francisco Esmeraldo de Melo\" ao Fórum da Comarca de São Luiz do Paraitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/34507",
+   "first_law": "lei-1981-02908",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2908-17.06.1981.html",
+     "sha256": "f2b65b5dcb96dd4bf049351f750005e30dcac4017e0ef169cd020a9e6b3e5715",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.908, DE 17 DE JUNHO DE 1981\nDá a\ndenominação de «Promotor Francisco Esmeraldo de\nMelo» ao Forum da Comarca de São Luiz do Paraitinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Promotor Francisco Esmeraldo de Melo» o Forum da Comarca de São Luiz do Paraitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de 1981.\nEsther Zinsly, Diretor (Divisão Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02909",
+   "short": "Lei 2909/1981",
+   "title": "Lei nº 2.909, de 17/06/1981 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Guarujá, imóvel situado no Distrito de Vicente de Carvalho)",
+   "url": "https://www.al.sp.gov.br/norma/34519",
+   "first_law": "lei-1981-02909",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2909-17.06.1981.html",
+     "sha256": "75e9fcad9f68b7fb9c93ce1fde8e6877595132bb68bdb40371084e7e7deebd67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.909, DE 17 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de\nGuarujá, imóvel situado no Distrito de Vicente de\nCarvalho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\nalienar,\npor\ndoação, ao Município de Guarujá, o\nimóvel denominado «Sítio Pae Cará»,\ncom 2.030.323,46 m² (dois milhões, trinta mil, trezentos e vinte\ne três\nmetros quadrados e quarenta e seis decímetros quadrados),\nsituado no\nDistrito de Vicente de Carvalho, nesse município, destinado à\nfinalidades sociais, constituído por três glebas,\ncaracterizado na\nPlanta n.º 5.910, da Procuradoria Geral do Estado assim descrito e\nconfrontado:\nI - GLEBA «A»\ninicia no ponto «A», situado na linha de divisa com o\nSítio Pae\nElesbão, hoje Parque Estuário, com o eixo da Avenida\nSantos Dumont,\ndesse ponto, segue em linha reta pelo eixo da mencionada avenida, na\ndistância aproximada de 85m (oitenta e cinco metros), até\nencontrar o\nponto «B», situado no limite da faixa da linha de\ntransmissão da antiga\nCompanhia Docas de Santos (CDS); desse ponto, segue em linha reta pelo\nlimite da mencionada faixa, na distância aproximada de 660m\n(seiscentos e sessenta metros), até alcançar o ponto\n«C», situado no\nlimite dos terrenos de marinha, confrontando com a faixa da linha de\ntransmissão da antiga Companhia Docas de Santos (CDS); desse\nponto,\nsegue pelo limite dos terrenos de marinha, demarcado conforme despacho\nde 26 de junho de 1946, no Processo n.º 900-46, do Serviço\ndo\nPatrimônio da União, Delegacia de São Paulo, na\ndistância aproximada de\n405m (quatrocentos e cinco metros), até encontrar o ponto\n«D»; desse\nponto, segue em linha reta, na distância aproximada de 125m\n(cento e\nvinte e cinco metros), até encontrar o ponto «E»,\nconfrontando com a\nárea designada pela letra «A», alienada por\ndoação à Fazenda Nacional,\nconforme Lei n. 255, de 17 de junho de 1974; desse ponto, segue\npelo\nlimite dos terrenos de marinha, na distância aproximada de 485m\n(quatrocentos e oitenta e cinco metros), até alcançar o\nponto «F»;\ndesse ponto, segue pela divisa dos Sítios\n«Pae-Cará» e «Pae Elesbão»\n(hoje Parque Estuário), na distância aproximada de 457m\n(quatrocentos\ne cinquenta e sete metros), até alcançar o ponto\n«A» inicial,\nencerrando a superfície aproximada de 200.949m² (duzentos mil,\nnovecentos e quarenta e nove metros quadrados).\nII - GLEBA «B»\ninicia no ponto «G», situado no limite da faixa da linha de\ntransmissão\nda antiga Companhia Docas de Santos (CDS) com o eixo da Avenida Santos\nDumont; desse ponto, segue em linha reta pelo mencionado eixo, na\ndistância aproximada de 1.424m (um mil, quatrocentos e vinte e\nquatro\nmetros), até alcançar o ponto «H»; desse\nponto, deflete à direita e\nsegue em linha reta, na distância aproximada de 11m (onze\nmetros), até\nencontrar o ponto «I», confrontando com o leito da Avenida\nSantos\nDumont; desse ponto, deflete à direita e segue em linha reta,\npelo\nalinhamento da Avenida Santos Dumont, na distância aproximada de\n31m\n(trinta e um metros), até encontrar o ponto «J»;\ndesse ponto, deflete à\nesquerda, e segue em linha reta, na distância aproximada de 465m\n(quatrocentos e sessenta e cinco metros), até encontrar o ponto\n«K»,\nconfrontando com a área designada pela letra «C»,\nalienada por doação à\nFazenda Nacional, conforme Lei n. 255, de 17 de junho de 1974;\ndesse\nponto, segue pelo limite dos terrenos de marinha, demarcado conforme\ndespacho de 26 de junho de 1946, no Processo n.º 900-46, do\nServiço do\nPatrimônio da União, Delegacia de São Paulo, na\ndistância aproximada de\n110m (cento e dez metros), até alcancar o ponto\n«L»; desse ponto,\nsegue em linha reta, na distância aproximada de 160m (cento e\nsessenta\nmetros), até alcançar o ponto «M»;\nconfrontando com a área designada\npela letra «B», alienada por doação à Fazenda\nNacional, conforme Lei\nn. 255, de 17 de junho de 1974; desse ponto, segue pelo limite dos\nterrenos de marinha, na distância aproximada de 565m (quinhentos\ne\nsessenta e cinco metros), até alcançar o ponto\n«N»; desse ponto, segue\nem linha reta pelo limite da faixa da linha de transmissão da\nantiga\nCompanhia Docas de Santos (CDS), na distância aproximada de 645m\n(seiscentos e quarenta e cinco metros), confrontando com a mencionada\nfaixa, até alcançar o ponto «G» inicial,\nencerrando a superfície\naproximada de 424.118.35m² (quatrocentos e vinte e quatro mil, cento e\ndezoito metros quadrados e trinta e cinco decímetros quadrados).\nIII - GLEBA \"C\"\ninicia no ponto \"G\", situado no limite da faixa da linha de\ntransmissão\nda antiga Companhia Docas de Santos (CDS), com o eixo da Avenida Santos\nDumont; desse ponto, segue em linha reta, confrontando com a faixa da\nlinha de transmissão da antiga Companhia Docas de Santos (CDS),\nna\ndistância aproximada de 140m (cento e quarenta metros),\naté encontrar o\nponto \"O\", situado na divisa das terras do Sitio \"Pae Elesbão\"\n(hoje\nParque Estuário); desse ponto, deflete à direita e segue em\nlinha reta, confrontando com o Sítio \"Pae Elesbão\" (hoje Parque\nEstuário), na\ndistância aproximada de 1.248m (um mil, duzentos e quarenta e\noito\nmetros), até encontrar o ponto \"P\", situado na margem esquerda\ndo Rio\nAcaraú; desse ponto, segue o mencionado rio pela sua margem\nesquerda,\nna distância aproximada de 1.420m (um mil, quatrocentos e vinte\nmetros), até encontrar o ponto \"Q\", situado na divisa do\nSítio\n\"Conceiçãozinha\" (hoje Jardim Monteiro da Cruz); desse\nponto, deixando\no mencionado rio e defletindo à direita, segue confrontando com terras\ndo Sítio \"Conceiçãozinha\" (hoje Jardim Monteiro da\nCruz), na distância\naproximada de 1.103m (um mil, cento e três metros), até\nencontrar o\nponto \"H\", situado no eixo da Avenida Santos Dumont; desse ponto,\ndeflete à direita e segue em linha reta pelo citado eixo na\ndistância\naproximada de 1.424m (um mil, quatrocentos e vinte e quatro metros),\naté encontrar o ponto \"G\" inicial, encerrando a\nsuperfície aproximada\nde 1.405.256,11m² (um milhão, quatrocentos e cinco mil, duzentos\ne\ncinquenta e seis metros quadrados e onze decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Não serão objeto da\nprovidência de que trata o\nartigo anterior as Glebas de n. I a XIV encravadas na área\na ser\ndoada, assim descritas e confrontadas:\nI - GLEBA I\ninicia no ponto \"A\", situado na intersecção dos\nalinhamentos da Rua\nParaná e Rua Guilherme Backeuser; desse ponto, segue em linha\nreta pelo\nalinhamento desta última rua na distância de 38,05m\n(trinta e oito\nmetros e cinco centímetros), até encontrar o ponto \"B\";\ndesse ponto,\ndeflete à direita e segue confrontando com terrenos de marinha,\naté\nencontrar o ponto \"E\"; daí, segue confrontando área a ser\ndoada à\nPrefeitura Municipal de Guarujá até encontrar o ponto\n\"C\", medindo\nentre os pontos \"B\" e \"C\" 110,23m (cento e dez metros e vinte e\ntrês\ncentímetros); do ponto \"C\", deflete à direita e segue pelo\nalinhamento\nda Rua Quarta, na distância de 38,05m (trinta e oito metros e\ncinco\ncentímetros), até encontrar o ponto 'D\"; desse ponto,\ndeflete à direita\ne segue pelo alinhamento da Rua Paraná, na distância de\n110,23m (cento\ne dez metros e vinte e três centímetros), até\nencontrar o ponto \"A\"\ninicial, encerrando a superfície de 4.194,25m² (quatro mil,\ncento e\nnoventa e quatro metros quadrados e vinte e cinco decímetros\nquadrados), sendo 2.553,74m² (dois mil, quinhentos e cinquenta e\ntrês\nmetros quadrados e setenta e quatro decímetros quadrados)\nconstituídos\nde terrenos de marinha e os restantes 1.640,51m² (um mil seiscentos e\nquarenta metros quadrados e cinquenta e um decímetros quadrados)\nconstituído de terreno alodial.\nA Gleba I acha-se configurada na Planta n.º 5.895, da Procuradoria\nGeral do Estado.\nII - GLEBA II\ninicia no ponto \"A\", situado a 3m (três metros) da\nintersecção dos\nalinhamentos da Rua Guilherme Guinle e Rua São Jorge; desse\nponto,\nsegue pelo alinhamento desta última rua, na distância de\n8,95m (oito\nmetros e noventa e cinco centímetros), até encontrar o\nponto \"B\"; desse\nponto, deflete à direita e segue confrontando com área a\nser doada à\nPrefeitura Municipal de Guarujá, na distância de 46,80m\n(quarenta e\nseis metros e oitenta centímetros), até encontrar o ponto\n\"C\", situado\nna curva de concordância de alinhamentos da Rua São\nJosé e da Avenida\nSanto Amaro; desse ponto, segue pela mencionada curva, na\ndistância de\n3,25m (três metros e vinte e cinco centímetros),\naté encontrar o ponto\n\"D\"; desse ponto, segue pelo alinhamento da Avenida Santo Amaro, na\ndistância de 14,20m (quatorze metros e vinte centímetros),\naté\nencontrar o ponto \"E\"; desse ponto, segue pela curva de\nconcordância de\nalinhamentos da Avenida Santo Amaro e Rua Guilherme Guinle, na\ndistância de 17,96m (dezessete metros e noventa e seis\ncentímetros),\naté encontrar o ponto \"F\"; desse ponto, segue pelo alinhamento\nda Rua\nGuilherme Guinle, na distância de 18,65m (dezoito metros e\nsessenta e\ncinco centímetros), até encontrar o ponto \"G\"; desse\nponto, segue pela\ncurva de concordância de alinhamento da Rua Guilherme Guinle e\nRua São\nJorge, na distância de 5,15m (cinco metros e quinze\ncentímetros), até\nencontrar o ponto \"A\" inicial, encerrando a superfície de\n675,33m²\n(seiscentos e setenta e cinco metros quadrados e trinta e três decímetros quadrados).\nA Gleba II acha-se configurada na Planta n.º 5.909, da\nProcuradoria Geral do Estado.\nIII - GLEBA III\ninicia no ponto \"A\", situado a 4m (quatro metros), da\nintersecção dos\nalinhamentos da Rua São José e Rua Operária; desse\nponto, segue pelo\nalinhamento desta última rua, na distância de 60m\n(sessenta metros),\naté encontrar o ponto \"B\"; desse ponto, segue pela curva de\nconcordância de alinhamento da Rua Operária e Rua\nRiachuelo, na\ndistância de 59,69m (cinquenta e nove metros e sessenta e nove\ncentímetros), até encontrar o ponto \"C\"; desse ponto,\nsegue pelo\nalinhamento da Rua Riachuelo, na distância de 25m (vinte e cinco\nmetros), até encontrar o ponto \"D\"; desse ponto, deflete\nà direita e\nsegue confrontando com área a ser doada à Prefeitura\nMunicipal de\nGuarujá, na distância de 102m (cento e dois metros),\naté alcançar o\nponto \"E\"; desse ponto, deflete à direita e segue pelo\nalinhamento da\nRua São José, na distância de 59m (cinquenta e nove\nmetros), até\nalcançar o ponto \"F\"; desse ponto, segue pela curva de\nconcordância de\nalinhamentos da Rua São José e Rua Operária, na\ndistância de 6,28m\n(seis metros e vinte e oito centímetros), até\nalcançar o ponto \"A\"\ninicial, encerrando a superfície de 6.112,10m² (seis mil, cento\ne doze\nmetros quadrados e dez decímetros quadrados).\nA Gleba III acha-se configurada na Planta n.º 5.894 da\nProcuradoria Geral do Estado.\nIV - GLEBA IV\ninicia no ponto «A», situado no alinhamento da Rua\nSão Jorge, junto a\nárea a ser doada à Prefeitura Municipal de Guarujá; segue\npelo\nalinhamento da Rua São Jorge, na distância de 19,17m\n(dezenove metros e\ndezessete centímetros), até encontrar o ponto\n«B»; desse ponto, segue\npela curva de concordância de alinhamentos da Rua São\nJorge e Avenida\nSantos Dumont, na distância de 16,60m (dezesseis metros e\nsessenta\ncentímetros), até encontrar o ponto «C»,\ndesse ponto, segue pelo\nalinhamento da Avenida Santos Dumont, na distância de 34,14m\n(trinta e\nquatro metros e quatorze centímetros), até\nalcançar o ponto «D»; desse\nponto, segue pela curva de concordância de alinhamentos da\nAvenida\nSantos Dumont e Rua São José, na distância de 8,66m\n(oito metros e\nsessenta e seis centímetros), até alcançar o ponto\n«E»; desse ponto,\nsegue pelo alinhamento da Rua São José, na\ndistância de 49,57m\n(quarenta e nove metros e cinquenta e sete centímetros),\naté alcançar o\nponto «F»; desse ponto, deflete à direita e segue\nconfrontando com área\na ser doada a Prefeitura Municipal de Guarujá, na\ndistância de 42m\n(quarenta e dois metros), até alcançar o ponto\n«A» inicial, encerrando\na superfície de 1.760m² (um mil, setecentos e sessenta metros\nquadrados).\nA Gleba IV acha-se configurada na Planta n.º 5.902 da Procuradoria\nGeral do Estado.\nV - GLEBA V\ninicia no ponto «A», situado no alinhamento da Rua\nIndependência,\ndistante 2,86m (dois metros e oitenta e seis centímetros) da\nintersecção dos alinhamentos da Avenida Guarujá e\nRua Independência;\nsegue pelo alinhamento desta última rua, na distância de\n50,13m\n(cinquenta metros e treze centímetros), até\nalcançar o ponto «B»;\ndesse ponto, segue pela curva de concordância de alinhamentos da\nRua\nIndependência e Avenida Santos Dumont, na distância de\n7,64m (sete\nmetros e sessenta e quatro centímetros) até encontrar o\nponto «C»;\ndesse ponto, segue pelo alinhamento da Avenida Santos Dumont, na\ndistância de 54,10m (cinquenta e quatro metros e dez\ncentímetros), até\nalcançar o ponto «D»; desse ponto, segue pela curva\nde concordância de\nalinhamentos da Avenida Santos Dumont e Avenida Guarujá na\ndistância de\n12,85m (doze metros e oitenta e cinco centímetros), até\nencontrar o\nponto «E»; desse ponto, segue pelo alinhamento da Avenida\nGuarujá, na\ndistância de 28,68m (vinte e oito metros e sessenta e oito\ncentímetros), até encontrar o ponto «F»;\ndesse ponto, segue pela curva\nde concordância de alinhamentos da Avenida Guarujá e Rua\nIndependência\nna distância de 6,38m (seis metros e trinta e oito\ncentímetros), até\nalcançar o ponto «A» inicial, encerrando a\nsuperfície de 1.276,72m² (um\nmil, duzentos e setenta e seis metros quadrados e setenta e dois\ndecímetros quadrados).\nA Gleba V acha-se configurada na Planta n.º 5.907 da Procuradoria\nGeral do Estado.\nVI - GLEBA VI\nInicia no ponto «A», situado no alinhamento da Avenida\nSantos Dumont,\ndistante 27,48m (vinte e sete metros e quarenta e oito\ncentímetros) da intersecção dos alinhamentos desta avenida e da Rua\nSão João; segue\npela curva de concordância de alinhamentos das citadas vias, na\ndistância de 32,13m (trinta e dois metros e treze\ncentímetros), até\nencontrar o ponto «B»; desse ponto, segue pelo alinhamento\nda Rua São\nJoão, na distância de 3,09m (três metros e nove\ncentímetros), até\nalcançar o ponto «C»; desse ponto, deflete à\ndireita e segue\nconfrontando com àrea a ser doada à Prefeitura Municipal\nde Guarujá, na\ndistância de 26,20m (vinte e seis metros e vinte\ncentímetros), até\nalcançar o ponto «D»; desse ponto, deflete à\ndireita e segue com a\nmesma confrontação, na distância de 21,20m (vinte e\num metros e vinte\ncentímetros), até alcançar o ponto\n«E»; desse ponto, deflete à direita\ne segue pelo alinhamento da Avenida Santos Dumont, na distância\nde\n14,86m (quatorze metros e oitenta e seis centímetros),\naté alcançar o\nponto «A» inicial, encerrando a superfície de\n644,44m² (seiscentos e\nquarenta e quatro metros quadrados e quarenta e quatro\ndecímetros\nquadrados).\nA Gleba VI acha-se configurada na Planta n.º 5.897 da Procuradoria\nGeral do Estado.\nVII - GLEBA VII\ninicia no ponto \"A\", situado a 4m (quatro metros) da\nintersecção dos\nalinhamentos da Rua São João e Rua 2 F; segue pela curva\nde\nconcordância de alinhamentos dessas ruas, na distância de\n6,28m (seis\nmetros e vinte e oito centimetros), até alcançar o ponto\n\"B\"; desse\nponto, segue pelo alinhamento da Rua 2 F, na distância de 56m\n(cinquenta e seis metros), até alcançar o ponto \"C\",\ndesse ponto,\ndeflete à direita e segue confrontando com a área a ser\ndoada à\nPrefeitura Municipal de Guarujá, na distância de 60m\n(sessenta metros),\naté alcançar o ponto \"D\"; desse ponto, deflete à\ndireita e segue pelo\nalinhamento da Rua São Miguel, na distância de 56m\n(cinquenta e seis\nmetros), até encontrar o ponto \"E\"; desse ponto, segue pela\ncurva de\nconcordância de alinhamentos da Rua São Miguel e Rua\nSão João, na\ndistância de 6,28m (seis metros e vinte e oito\ncentímetros), até\nalcançar o ponto \"F\"; desse ponto, segue pelo alinhamento da Rua\nSão\nJoão, na distância de 52m (cinquenta e dois metros),\naté alcançar o\nponto \"A\" inicial, encerrando a superfície de 3.593,12m²\n(três mil,\nquinhentos e noventa e três metros quadrados e doze\ndecímetros\nquadrados).\nA Gleba VII acha-se configurada na Planta n.º 5.901 da\nProcuradoria Geral do Estado.\nVIII - GLEBA VIII\ninicia no ponto \"A\", situado a 4m (quatro metros), da\nintersecção dos\nalinhamentos da Rua Eng.º Sílvio Fernandes Lopes e Rua Santa\nIsabel;\nsegue pela curva de concordância de alinhamentos das mencionadas\nruas,\nna distância de 6,28m (seis metros e vinte e oito\ncentímetros), até\nalcançar o ponto \"B\"; desse ponto, segue pelo alinhamento da Rua\nSanta\nIsabel, na distância de 71,50m (setenta e um metros e cinquenta\ncentímetros), até alcançar o ponto \"C\"; desse\nponto, deflete à direita\ne segue confrontando com área a ser doada à Prefeitura\nMunicipal de\nGuarujá, na distância de 83m (oitenta e três\nmetros), até alcançar o\nponto \"D\"; desse ponto, deflete à direita e segue com a mesma\nconfrontação, na distância de 75,50m (setenta e\ncinco metros e\ncinquenta centímetros) até alcançar o ponto \"E\";\ndesse ponto, deflete à\ndireita e segue pelo alinhamento da Rua Eng.º Silvio Fernandes Lopes,\nna distância de 79m (setenta e nove metros) até encontrar\no ponto \"A\"\ninicial, encerrando a área de 6.263,06m² (seis mil, duzentos e\nsessenta\ne três metros quadrados e seis decímetros quadrados).\nA Gleba VIII acha-se configurada na Planta n.º 5.906 da\nProcuradoria Geral do Estado.\nIX - GLEBA IX\ninicia no ponto \"A\", situado no alinhamento da Rua Eng.º Silvio\nFernandes Lopes, distante 4m (quatro metros) da\nintersecção dos\nalinhamentos desta rua com a Rua 4 C; segue pelo alinhamento da Rua\nEng.º Silvio Fernandes Lopes, na distância de 72m (setenta e dois\nmetros), até alcançar o ponto \"B\"; desse ponto, segue\npela curva de\nconcordância de alinhamentos da Rua Eng.º Silvio Fernandes Lopes\ne da\nRua 2 D, na distância de 6,28m (seis metros e vinte e oito\ncentímetros), até encontrar o ponto \"C\"; desse ponto,\nsegue pelo\nalinhamento da Rua 2 D, na distância de 142m (cento e quarenta e\ndois\nmetros), até encontrar o ponto \"D\"; desse ponto, segue pela\ncurva de\nconcordância de alinhamentos da Rua 2 D e da Rua São\nJorge, na\ndistância de 6,28m (seis metros e vinte e oito\ncentímetros), até\nencontrar o ponto \"E\"; desse ponto, segue pelo alinhamento da Rua\nSão\nJorge, na distância de 72m (setenta e dois metros), até\nencontrar o\nponto \"F\"; desse ponto, segue pela curva da concordância de\nalinhamentos da Rua São Jorge e da Rua 4 C, na distância\nde 6,28m (seis\nmetros e vinte e oito centimetros), até encontrar o ponto \"G\";\ndesse\nponto, segue pelo alinhamento da Rua 4 C, na distância de 142m\n(cento e\nquarenta e dois metros), até encontrar o ponto \"H\"; desse ponto\nsegue\npela curva de concordância de alinhamentos da Rua 4 C e da Rua\nEng.º\nSilvio Fernandes Lopes, na distância de 6,28m (seis metros e\nvinte e\noito centímetros), até encontrar o ponto \"A\" inicial,\nencerrando a\nsuperfície de 11.986,24m² (onze mil, novecentos e oitenta e seis\nmetros\nquadrados e vinte e quatro decímetros quadrados).\nA Gleba IX\nacha-se configurada na Planta n.º 5.908 da Procuradoria Geral do\nEstado.\nX - GLEBA X\ncomeça no ponto «A», situado a 4m (quatro metros) da\nintersecção dos\nalinhamentos da Rua 2 D e da Rua Eng.º Silvio Fernandes Lopes; segue\npelo alinhamento desta última rua, na distância de 33m\n(trinta e três\nmetros) até alcançar o ponto «B»; desse\nponto, segue pela curva de\nconcordância de alinhamentos da Rua Eng.º Silvio Fernandes Lopes e\nda\nRua Brigadeiro Eduardo Gomes, na distância de 6,28m (seis metros\ne\nvinte e oito centímetros), até encontrar o ponto\n«C»; desse ponto,\nsegue pelo alinhamento da Rua Brigadeiro Eduardo Gomes, na\ndistância de\n94,25m (noventa e quatro metros e vinte e cinco centímetros),\naté\nencontrar o ponto «D»; desse ponto segue pela curva de\nconcordância de\nalinhamentos da Rua Brigadeiro Eduardo Gomes e da Rua 1 E, na\ndistância\nde 6,28m (seis metros e vinte e oito centímetros), até\nencontrar o\nponto «E», desse ponto, segue pelo alinhamento da Rua 1 E,\nna distância\nde 33m (trinta e três metros), até encontrar o ponto\n«F»; desse ponto,\nsegue pela curva de concordância de alinhamentos da Rua 1 E e da\nRua 2\nD, na distância de 6,28m (seis metros e vinte e oito\ncentímetros), até\nencontrar o ponto «G»; desse ponto, segue pelo alinhamento\nda Rua 2 D,\nna distância de 94,25m (noventa e quatro metros e vinte e cinco\ncentímetros), até encontrar o ponto «H»;\ndesse ponto, segue pela curva\nde concordância de alinhamentos da Rua 2 D e Rua, Eng.º Silvio\nFernandes\nLopes, na distância de 6,28m (seis metros e vinte e oito\ncentímetros),\naté encontrar o ponto «A» inicial, encerrando a\nárea de 4.178,49m²\n(quatro mil,cento e setenta e oito metros quadrados e quarenta e nove\ndecímetros quadrados).\nA Gleba X acha-se configurada na Planta n.º 5.904 da Procuradoria\nGeral do Estado.\nXI - GLEBA XI\ncomeça no ponto «A», situado a 4m (quatro metros) da\nintersecção dos\nalinhamentos da Rua Santa Isabel e da Rua «G»; segue pelo\nalinhamento\ndesta última rua, na distância de 72m (setenta e dois\nmetros), até\nencontrar o ponto «B»; desse ponto, segue pela curva de\nconcordância de\nalinhamentos da Rua «G» e da Rua «B», na\ndistância de 6,28m (seis\nmetros e vinte e oito centímetros), até alcançar o\nponto «C»; desse\nponto, segue pelo alinhamento da Rua «B» na distância\nde 26m (vinte e\nseis metros), até encontrar o ponto «D»; desse\nponto, deflete à direita\ne segue confrontando com área destinada ao Colégio\nEstadual Prof.\nWalter Scheps, na distância de 80m (oitenta metros), até\nencontrar o\nponto «E»; desse ponto, deflete à direita e segue\npelo alinhamento da\nRua Santa Isabel, na distância de 26m (vinte e seis metros),\naté\nencontrar o ponto «F»; desse ponto, segue pela curva de\nconcordância de\nalinhamentos da Rua Santa Isabel e da Rua «G», na\ndistância de 6,28m\n(seis metros e vinte e oito centímetros), até encontrar o\nponto «A»\ninicial, encerrando a superfície de 2.393,12m² (dois mil,\ntrezentos e\nnoventa e três metros quadrados e doze decímetros\nquadrados).\nA Gleba XI acha-se configurada na Planta n.º 5 900 da Procuradoria\nGeral do Estado.\nXII - GLEBA XII\ninicia no ponto «A», situado a 4m (quatro metros) da\nintersecção dos\nalinhamentos da Rua Oliveira e da Rua Santa Isabel; segue pelo\nalinhamento desta última rua, na distância de 75,50m\n(setenta e cinco\nmetros e cinquenta centímetros), até encontrar o ponto\n«B»; desse\nponto, deflete à direita e segue confrontando com área\ndestinada à\nPolícia Militar, na distância de 80m (oitenta metros),\naté encontrar o\nponto «(C»; desse ponto, deflete à direita e segue pelo\nalinhamento da\nRua «B», na distância de 75,50m (setenta e cinco\nmetros e cinquenta\ncentímetros), até encontrar o ponto «D»;\ndesse ponto, segue pela curva\nde concordância de alinhamentos da Rua «B» e da Rua\nOliveira, na\ndistância de 6,28m (seis metros e vinte e oito\ncentímetros), até\nencontrar o ponto «E»; desse ponto, segue pelo alinhamento\nda Rua\nOliveira, na distância de 72m (setenta e dois metros), até\nencontrar o\nponto «F»; desse ponto, segue pela curva de\nconcordância de\nalinhamentos da Rua Oliveira e da Rua Santa Isabel, na distância\nde\n6,28m (seis metros e vinte e oito centímetros), até\nencontrar o ponto\n«A» inicial, encerrando a superfície de 6.353,12m²\n(seis mil, trezentos\ne cinquenta e três metros quadrados e doze decímetros\nQuadrados).\nA Gleba XII acha-se configurada na Planta n.º 5 897 da\nProcuradoria Geral do Estado.\nXIII - GLEBA XIII\ncomeça no ponto «A», situado no alinhamento da Rua\nOperário José Dias\nde Moura, distante 2,10m (dois metros e dez centímetros); segue\npelo\nalinhamento da mencionada rua, na distância de 26,01m (vinte e\nseis\nmetros e um centímetro), até alcançar o ponto\n«B»; desse ponto. segue\npela curva de concordância de alinhamentos da Rua Operário\nJosé Dias de\nMoura. e de uma rua sem denominação, na distância\nde 3,30m (três metros\ne trinta centímetros), até alcançar o ponto\n«C»; desse ponto, segue\npelo alinhamento da rua sem denominação, na\ndistância de 9,15m (nove\nmetros e quinze centímetros), até alcançar o ponto\n«D»; desse ponto\nsegue pela curva de concordância de alinhamentos da rua sem\ndenominação\ne da Rua São Paulo, na distância de 3,30m (três\nmetros e trinta\ncentímetros), até alcançar o ponto\n«E»; desse ponto, segue pelo\nalinhamento da Rua São Paulo, na distância de 26,01 (vinte\ne seis\nmetros e um centimetro), até alcançar o ponto\n«F»; desse ponto, segue\npela curva de concordância de alinhamentos da Rua São\nPaulo e da Rua\nOliveira, na distância de 3,30m (três metros e trinta\ncentimetros), até\nalcançar o ponto «G»; desse ponto, segue pelo\nalinhamento da Rua\nOliveira, na distância de 9,15m (nove metros e quinze\ncentímetros), até\nalcançar o ponto «H»; desse ponto, segue pela curva\nde concordância de\nalinhamentos da Rua Oliveira e da Rua Operário José Dias\nde Moura, na\ndistância de 3,30m (três metros e trinta\ncentímetros), até alcançar o\nponto «A» inicial, encerrando a superfície de\n390,74m² (trezentos e\nnoventa metros quadrados e setenta e quatro decímetros\nquadrados).\nA Gleba XIII acha-se configurada na Planta n.º 5905 da\nProcuradoria Geral do Estado.\nXIV - GLEBA XIV\ncomeça no ponto «A» situado no alinhamento da Rua\nOliveira, distante\n10m (dez metros) da intersecção dos alinhamentos desta\nrua e da Avenida\nAtlântica; segue pelo alinhamento da Rua Oliveira, na\ndistância de 20m\n(vinte metros), até alcançar o ponto «B»;\ndesse ponto deflete à direita\ne segue confrontando com área a ser doada à Prefeitura\nMunicipal de\nGuarujá, na distância de 21m (vinte e um metros),\naté alcançar o ponto\n«C»; desse ponto, deflete à direita e segue confrontando\ncom área a ser\ndoada à Prefeitura Municipal de Guarujá, na distância de\n30m (trinta\nmetros), até encontrar o ponto «D»; desse ponto,\ndeflete à direita e\nsegue pelo alinhamento da Avenida Atlântica, na distância\nde 11m (onze\nmetros), até alcangar o ponto «E»; desse ponto,\nsegue pela curva de\nconcordância de alinhamentos da Avenida Atlântica e da Rua\nOliveira, na\ndistância de 15,71m (quinze metros e setenta e um\ncentímetros), até\nalcançar o ponto «A» inicial, encerrando a\nárea de 608,54m² (seiscentos\ne oito metros quadrados e cinquenta e quatro decímetros\nquadrados).\nA Gleba XIV acha-se configurada na Planta n.º 5.903 da\nProcuradoria Geral do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A doação a que se refere esta\nlei fica\ncondicionada à consecução das finalidades sociais\nque fundamentaram a\nexpedição do Decreto n. 33.265, de 29 de julho de\n1958.\nParágrafo único -\nA escritura da doação aludida no presente\nartigo, deverá ser outorgada, no prazo máximo de 90\n(noventa) dias,\napós a publicação da lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Da\nescritura\ndeverão constar, além da condição a que\nalude o artigo anterior, cláusulas, termos e encargos que:\nI - assegurem o direito de compra dos lotes conferidos aos\nocupantes devidamente cadastrados, bem como o cumprimento das\nopções e\ncompromissos de venda e compra já formalizados, obedecidos os\ntermos,\nos prazos e as condições do Artigo 4.º do Decreto-lei\nn. 235, de 30 de\nabril de 1970;\nII - vinculem o produto das vendas desses lotes ao pagamento\ndas\nobras de urbanização e melhoria da infra-estrutura da\nárea;\nIII - disponham que o município donatário assuma\ntodas as obrigações concernentes à\nadministração e manutenção da área\ndoada.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - No caso de descumprimento das\ncláusulas, termos,\ncondições e encargos a que se referem os Artigos 3.º\ne 4.º, será o\ncontrato rescindido independentemente de indenização por\nbenfeitorias\nrealizadas.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - A critério do Poder Público, os\ndonatários que,\ncomprovadamente, tenham renda ínfima e que possam ser\nclassificados\ncomo carentes, receberão escritura de cessão de uso por\ntempo\nindeterminado, vitalícia, transmitida aos herdeiros\nlegítimos, até que\no ocupante cessionário ou seus sucessores tenham\ncondições de adquirir,\npor compra, o respectivo lote.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 17 de junho de\n1981.\nEsther Zinsiy Diretor (Divisão - Nível II).\nLEI N. 2.909, DE 17 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de\nGuarujá, imóvel situado no Distrito de Vicente de\nCarvalho\nRetificações\nArtigo 1.º -\nI - Gleba \"A\" na 20.ª linha\nonde se lê:\n\" ....... (quatrocentos e cinquenta e sete metros), até .........\"\nleia-se:\n\".........(quatrocentos e cinqüenta e sete metros), até .........\"\nArtigo 2.º -\nIII - Gleba III na 1.ª linha\nonde se lê:\n\".......... (quatro metros), da intersecção......... \"\nleia-se:\n\".......... (quatro metros) da intersecçãoL .........\"\nNa 5.º linha\nonde se lê:\n\"..........(cinquenta e nove metros.......), até .......\"\nleia-se:\n\"........(cinquenta e nove metros ..........), até ......\"\nNa 10.º linha\nOnde se lê: \"........... cento e dois metros), até ......\"\nleia-se:\n\"...... (cento e dois metros), até .....\"\nNa 12.º linha\nOnde se lê:\n\".........(cinquenta e nove metros), até .....\"\nleia-se:\n\"..... .(cinquenta e nove metros), até .......\nV - Gleba V na 4.ª linha\nonde se le:\n........... (cinquenta metros e.....), até .....\nleia-se:\n\"...... (cinquenta metros e .........), até .........\nNa 5.ª linha\nOnde se lê:\n\"....... (sete metros e sessenta ..........) até encontrar .......\"\nleia-se:\n\"............(sete metros e sessenta ....), até encontrar ........\"\nVII - Gleba VII na 5.ª linha\nonde se lê:\n\"........ (cinquenta e seis metros), até alcançar o ponto \"C\", desse .......\"\nleia-se:\n\"........... (cinquenta e seis metros), até alcançar o ponto \"C\"; desse .....\"\nVIII - Gleba VIII na 10.ª linha\nonde se le:\n\"...... (setenta e cinco metros e cinquenta .....) até alcançar ......\"\nleia-se:\n\".......(setenta e cinco metros e cinquenta......), até alcançar ......\"\nNa 12.ª linha\nonde se lê:\n\"........(setenta e nove metros) até alcançar .........\"\nleia-se:\n\".......... (setenta e nove metros), até alcançar .......\"\nIX- Gleba .IX na 20.ª linha\nonde se lê:\n\".......... superficie ae 11 986,24m² (onde mil, novecentos .........).\nleia-se:\n\"........ superficie de 11 986,24m² (onze mil, novecentos .......).\nXIII - Gleba XIII na 9.ª linha\nonde se lê:\n\"............. desse ponto segue pela..........\"\nleia-se:\n\".......... desse ponto, segue pela............. \"\nXIV - Gleba XIV na 4.ª linha\nonde se lê:\n\"............. desse ponto deflete à ..........\"\nleia-se:\n\".......... desse ponto, deflete à ...........\"\nLEI N. 2.909, DE 17 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de\nGuarujá, imóvel situado no Distrito de Vicente de\nCarvalho\nNa retificação do D.O. de 26-6-81, leia-se como segue e não como foi publicada.\nArtigo 2.º - VIII - Gleba VIII\nNa 12.ª linha\n\"... (setenta e nove metros), até encontrar ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02910",
+   "short": "Lei 2910/1981",
+   "title": "Lei nº 2.910, de 25/06/1981 (Dá denominação de \"Vereador Manoel Galvão de França\" ao trevo formado pelas Rodovias SP-225 e SP-255, no Município de Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/34535",
+   "first_law": "lei-1981-02910",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2910-25.06.1981.html",
+     "sha256": "538213590129fa0e2a3734f57d3bcefd2eb008e7b931cf106821e256d1929323",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.910, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de «Vereador Manoel Galvão de\nFranca», ao trevo formado pelas Rodovias SP-225 e SP-255, no\nMunicípio de Jaú\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Vereador Manoel\nGalvão de França» o trevo formado pelas Rodovias\nSP-225 e SP-255, no Município de Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02911",
+   "short": "Lei 2911/1981",
+   "title": "Lei nº 2.911, de 25/06/1981 (Dá denominação de \"Dr. Alfredo Bauer\" ao trevo formado pelas Rodovias SP-304 e SP-255, no Município de Jaú)",
+   "url": "https://www.al.sp.gov.br/norma/34547",
+   "first_law": "lei-1981-02911",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2911-25.06.1981.html",
+     "sha256": "71f3a4c9e6516c998fd57c526c74c673135e268a1c0f23eb32f10d8c589e935e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.911, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de «Dr. Alfredo Bauer» ao trevo\nformado pelas Rodovias SP-304 e SP-255, no Município de\nJaú\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Alfredo\nBauer» o trevo formado pelas Rodovias SP-304 e SP-255, no\nMunicípio de Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02912",
+   "short": "Lei 2912/1981",
+   "title": "Lei nº 2.912, de 25/06/1981 (Dá denominação de \"Dr. Otaviano Cardoso Filho\" à Rodovia SP-461 que liga os Municípios de Nhandeara a Turiúba.)",
+   "url": "https://www.al.sp.gov.br/norma/34559",
+   "first_law": "lei-1981-02912",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2912-25.06.1981.html",
+     "sha256": "bf0c2a8dcdea78d73868b13dcf4b7c9b44c701c1f69d475b437e0d3c5ffec5d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.912, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de «Dr. Otaviano Cardoso Filho»,\nà Rodovia SP-461 que liga os Municípios de Nhandeara e\nTuriúba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Otaviano\nCardoso Filho» a Rodovia SP-461 que liga os Municípios de\nNhandeara e Turiúba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02913",
+   "short": "Lei 2913/1981",
+   "title": "Lei nº 2.913, de 25/06/1981 (Dá denominação de \"Profª Célia Vasques Ferrari Duch\" à EEPG do Distrito de Taquari-Vaí, em Itapeva.)",
+   "url": "https://www.al.sp.gov.br/norma/34571",
+   "first_law": "lei-1981-02913",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2913-25.06.1981.html",
+     "sha256": "e9c5934e3feae75f67641a30b15cf440cdfbddab7056a0284aa2878ac6217ecd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.913, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de «Prof.ª Célia Vasques\nFerrari Duch» à Escola Estadual de 1.° Grau do\nDistrito de Taquari-Vaí, em Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Célia\nVasques Ferrari Duch» a Escola Estadual de 1.° Grau do\nDistrito de Taquari-Vaí, em Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02914",
+   "short": "Lei 2914/1981",
+   "title": "Lei nº 2.914, de 25/06/1981 (Dá denominação de \"Prof. José Brancaglione\" à EEPG da Vila Suíça, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/34583",
+   "first_law": "lei-1981-02914",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2914-25.06.1981.html",
+     "sha256": "2be9fb7581a4c4058f51faec5148ef86ca3c912a5c1a15a60dfa1cc2a33cb3fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.914, DE 25 DE JUNHO DE 1981\nDá a denominação de\n\"Prof. José Brancaglione\" à Escola Estadual de 1.°\nGrau da Vila Suiça, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof. José Brancaglione\" a Escola Estadual de\n1.° Grau da Vila Suiça, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02915",
+   "short": "Lei 2915/1981",
+   "title": "Lei nº 2.915, de 25/06/1981 (Dá denominação de \"Geraldo Martins de Souza\" à Rodovia que liga os municípios de Piraju e Manduri.)",
+   "url": "https://www.al.sp.gov.br/norma/34595",
+   "first_law": "lei-1981-02915",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2915-25.06.1981.html",
+     "sha256": "0637c166bcf8189ead4881158d9bc27b1bcc4a2e2ab54fc6191e7a4bdac6991d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.915, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de \"Geraldo Martins de Souza\" à\nRodovia que liga os Municípios de Piraju e Manduri\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Geraldo Martins de Souza\" a Rodovia que liga os Municípios de Piraju e Manduri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02916",
+   "short": "Lei 2916/1981",
+   "title": "Lei nº 2.916, de 25/06/1981 (Dá denominação de \"Deputado Romeu de Campos Vergal\" à EEPG(A) do Bairro dos Francos, em Serra Negra.)",
+   "url": "https://www.al.sp.gov.br/norma/34607",
+   "first_law": "lei-1981-02916",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2916-25.06.1981.html",
+     "sha256": "2777241b204a773ca684b5e8cb835bc75e6fa3c026590f07719a3d9f396b7701",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.916, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de \"Deputado Romeu da Campos Vergal\" à\nEscola Estadual de 1.° Grau (Agrupada) do Bairro dos Francos, em\nSerra Negra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Deputado Romeu de\nCampos\nVergal\", a Escola Estadual de 1.° Grau (Agrupada) do Bairro dos\nFrancos, em Serra Negra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 25\nde junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02917",
+   "short": "Lei 2917/1981",
+   "title": "Lei nº 2.917, de 25/06/1981 (Dá denominação de \"Profª Ismênia Monteiro de Oliveira\" à EEPG do Jardim Maria Emilia, em Pindamonhangaba.)",
+   "url": "https://www.al.sp.gov.br/norma/34619",
+   "first_law": "lei-1981-02917",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2917-25.06.1981.html",
+     "sha256": "7455ec3faea00f097363899d59f7eaf1d451e52870e35b4e906074aedbe868d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.917, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de \"Prof.ª Ismênia Monteiro de\nOliveira\" à Escola Estadual de 1.° Grau do Jardim Maria\nEmília, em Pindamonhangaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ismênia\nMonteiro de Oliveira\" a Escola Estadual de 1.° Grau do Jardim Maria\nEmília, em Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 2.917, DE 25 DE JUNHO DE 1981\nLeia-se a Ementa como segue e não como foi publicada\nDá a denominação\nde \"Prof.ª Ismênia Monteiro de Oliveira\" à Escola Estadual de\n1.° Grau do Jardim Maria Emília, em Pindamonhangaba\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02918",
+   "short": "Lei 2918/1981",
+   "title": "Lei nº 2.918, de 25/06/1981 (Dá denominação de \"Dr. Nelson Alves Vianna\" à EEPSG de Tietê, em Tietê.)",
+   "url": "https://www.al.sp.gov.br/norma/34631",
+   "first_law": "lei-1981-02918",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2918-25.06.1981.html",
+     "sha256": "4293aaa46573523a11a7a31c4e7883660e7bdbf65eb824b062fc69754cc46d1e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.918, DE 25 DE JUNHO DE 1981\nDá a\ndenominação de \"Dr. Nelson Alves Vianna\" à Escola\nEstadual de 1.° e 2.° Graus de Tietê, em Tietê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Nelson Alves Vianna\" a Escola Estadual de 1.° e 2.° Graus de Tietê, em Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02919",
+   "short": "Lei 2919/1981",
+   "title": "Lei nº 2.919, de 25/06/1981 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Capela do Alto, gleba de terras ali situada)",
+   "url": "https://www.al.sp.gov.br/norma/34643",
+   "first_law": "lei-1981-02919",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/original-lei-2919-25.06.1981.html",
+     "sha256": "8ff8ebb271f91118a58a17adfdb75359e18ec648ee08e1cd6e84b8bc259a5c1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.919, DE 25 DE JUNHO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao Município de Capela do Alto, gleba de terras ali situada\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Capela do Alto, a Gleba n.° 29, do 6.° Perímetro de Sorocaba, com a área de 479.200m² (quatrocentos e setenta e nove mil e duzentos metros quadrados), destinada à implantação de dependências municipais, caracterizada na Planta de fls. 41 do Processo n.° 38.220-72 da Procuradoria Geral do Estado, assim descrita e confrontada:\ninicia no marco 0 (zero), sito à margem da estrada São Paulo-Paraná, na cerca de divisa do Sr. Lindolfo Menk. Desse ponto, com o rumo de 30°56'NE e distância de 113,58m (cento e treze metros e cinquenta e oito centímetros), atinge o ponto 1; desse ponto, deflete à esquerda com o rumo de 27°44'NE e distância de 15,88m (quinze metros e oitenta e oito centímetros), atingindo o ponto 2; desse ponto, deflete à esquerda com o rumo de 15°42'NE e distância de 60,63m (sessenta metros e sessenta e três centímetros), atingindo o ponto 3; desse ponto, deflete à esquerda, com o rumo de 3°35'NE e distância de 112,59m (cento e doze metros e cinquenta e nove centímetros), atingindo o ponto 4; desse ponto, deflete à direita com o rumo de 12°01'NE e distância de 20,96m (vinte metros e noventa e seis centímetros), atingindo o ponto 5; desse ponto, deflete à esquerda com o rumo de 6°26'NW e distância de 35,71m (trinta e cinco metros e setenta e um centímetros), atingindo o ponto 6; desse ponto, deflete à esquerda com o rumo de 12°01'NW e distância de 56,69m (cinquenta e seis metros e sessenta e nove centímetros), atingindo o ponto 7; desse ponto, deflete à esquerda, com o rumo de 14°03'NW e distância de 28,45m (vinte e oito metros e quarenta e cinco centímetros), atingindo o ponto 8; desse ponto, deflete à esquerda, com o rumo de 25°12'NW e distância de 265,30m (duzentos e sessenta e cinco metros e trinta centímetros), atingindo o ponto 9, confrontando do ponto 0 até o ponto 8 mais 92m (noventa e dois metros) com Lindolfo Menk e com mais 173,20m (cento e setenta e três metros e vinte centímetros) com Ari Machado; desse ponto, deflete à direita com o rumo de 0°14'NW e distância de 97,66m (noventa e sete metros e sessenta e seis centímetros), atingindo o ponto 10; desse ponto, deflete à esquerda com o rumo de 10°17'NW, na distância de 104,35m (cento e quatro metros e trinta e cinco centímetros), atingindo o ponto 11; desse ponto, deflete à direita com o rumo de 6°54'NW e distância de 77,47m (setenta e sete metros e quarenta e sete centímetros), atingindo o ponto 12, confrontando do ponto 9 ao ponto 12 com Vicente Dias; desse ponto, deflete à esquerda com o rumo de 10°19'NW e distância de 131,18m (cento e trinta e um metros e dezoito centímetros), atingindo o ponto 13; desse ponto, deflete à esquerda com o rumo 22°51'NW e distância de 46,92m (quarenta e seis metros e noventa e dois centímetros), atingindo o ponto 14; desse ponto, deflete à esquerda com o rumo de 55°28'NW e distância de 19,24m (dezenove metros e vinte e quatro centímetros), atingindo o ponto 15; desse ponto, deflete à direita com o rumo de 34°06'NW e distância de 51,83m (cinquenta e um metros e oitenta e três centímetros), atingindo o ponto 16; desse ponto, deflete à esquerda com rumo de 50°39'NW e distância de 80,61m (oitenta metros e sessenta e um centímetros), atingindo o ponto 17; desse ponto, deflete à direita com o rumo de 49°37'NW e distância de 86,14m (oitenta e seis metros e quatorze centímetros), atingindo o ponto 18; desse ponto, deflete à direita com o rumo de 34°21'NW e distância de 28,35m (vinte e oito metros e trinta e cinco centímetros), atingindo o ponto 19; desse ponto, deflete à esquerda com o rumo de 47°15'NW e distância de 40,74m (quarenta metros e setenta e quatro centímetros), atingindo o ponto 20, confrontando do ponto 12 ao ponto 20 com Jorge Machado; desse ponto, deflete à esquerda com o rumo de 56°12'NW e distância de 271,38m (duzentos e setenta e um metros e trinta e oito centímetros), atingindo o ponto 21; desse ponto, deflete à direita com o rumo de 01°03'NW e distância de 394,54m (trezentos e noventa e quatro metros e cinquenta e quatro centímetros), atingindo o ponto 22; desse ponto deflete à esquerda, com o rumo de 57°06'NW e distância de 36,37m (trinta e seis metros e trinta e sete centímetros), atingindo o ponto 23, confrontando do ponto 20 ao ponto 23 com Antonio Lara; desse ponto, deflete à direita, com o rumo de 26°52'NE e distância de 66,64m (sessenta e seis metros e sessenta e quatro centímetros), atingindo o ponto 24, confrontando com Higino Lara; desse ponto deflete à direita com o rumo de 74°33'NE e distância de 175,70m (cento e setenta e cinco metros e setenta centímetros), atingindo o ponto 25; desse ponto, deflete à esquerda com o rumo de 60°34'NE e distância de 48,03m (quarenta e oito metros e três centímetros), atingindo o ponto 26, confrontando do ponto 24 até o ponto 26 com Juvenal Lara; desse ponto, deflete à esquerda com rumo de 45°08'NE e distância de 89,81m (oitenta e nove metros e oitenta e um centímetros), atingindo o ponto 27, confrontando com José Machado; desse ponto, deflete à direita, com o rumo de 74°36'SE e distância de 6,03m (seis metros e três centímetros), atingindo o ponto 28; desse ponto, deflete à direita com o rumo de 25°19'SE e distância de 148,33m (cento e quarenta e oito metros e trinta e três centímetros), atingindo o ponto 29; desse ponto, deflete à esquerda, com o rumo do 88°29'SE e distância de 36,63m (trinta e seis metros e sessenta e três centímetros), atingindo o ponto 30; desse ponto, deflete à direita com o rumo de 13°46'SE e distância de 170m (cento e setenta metros), atingindo o ponto 31; desse ponto, deflete à esquerda com o rumo de 17°56'SE, na distância de 161m (cento e sessenta e um metros), atingindo o ponto 32; desse ponto, deflete à esquerda com o rumo de 25°51'SE e distância de 218,96m (duzentos e dezoito metros e noventa e seis centímetros), atingindo o ponto 33, confrontando do ponto 27 até o ponto 33 com José Leonor Raposo; desse ponto, deflete à direita com o rumo de 10°34'SE e distância de 130,12m (cento e trinta metros e doze centímetros), atingindo o ponto 34; desse ponto, deflete à esquerda com rumo de 22°28'SE e distância de 57,03m (cinquenta e sete metros e três centímetros), atingindo o ponto 35; desse ponto, deflete à direita com o rumo de 5°19'SE e distância de 88,75m (oitenta e oito metros e setenta e cinco centímetros), atingindo o ponto 36; desse ponto, deflete à esquerda com o rumo de 20°29'SE e distância de 159,66m (cento e cinquenta e nove metros e sessenta e seis centímetros), atingindo o ponto 37: desse ponto, deflete à direita com o rumo de 10°29'SE e distância de 10m (dez metros), atingindo o ponto 38; desse ponto, deflete à direita com o rumo de 0°16'Se e distância de 11,10m (onze metros e dez centímetros), atingindo o ponto 39; desse ponto, deflete à direita com o rumo de 8°43'SW e distância de 171,22m (cento e setenta e um metros e vinte e dois centímetros), atingindo o ponto 40, confrontando do ponto 33 até o ponto 40 com Antonio Menk; desse ponto, deflete à direita, com o rumo de 7°30'SW e distância de 79,83m (setenta e nove metros e oitenta e três centímetros), atingindo o ponto 41; desse ponto, deflete à esquerda, com o rumo de 6°52'SE e distância de 462,87m (quatrocentos e sessenta e dois metros e oitenta e sete centímetros), atingindo o ponto 42; desse ponto deflete à direita com o rumo de 23°54'SW e distância de 312,46m (trezentos e doze metros e quarenta e seis centímetros), atingindo o ponto 43, confrontando do ponto 40 até o ponto 43 com Joaquim de Souza Carvalho; desse ponto, deflete à direita, com o rumo de 78°05'NW e distância de 20,87m (vinte metros e oitenta e sete centímetros), atingindo o marco 0, ponto inicial desta descrição, englobando a área de 479.200m² (quatrocentos e setenta e nove mil e duzentos metros quadrados) ou 47 Ha e 92a (quarenta e sete hectares e noventa e dois ares).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência, a qualquer título, estipulando-se que no caso de inadimplemento será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicado na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02920",
+   "short": "Lei 2920/1981",
+   "title": "Lei nº 2.920, de 25/06/1981 (Reajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão)",
+   "url": "https://www.al.sp.gov.br/norma/34659",
+   "first_law": "lei-1981-02920",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2920-25.06.1981.html",
+     "sha256": "27a2eab5ec7fbfb8c3c066ba34243d249d6d577515b61bf5408581423770cd01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.920, DE 25 DE JUNHO DE 1981\nReajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguite lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os valores das escalas de vencimentos e saláries fixados no artigo 1º da Lei n. 2.314, de 28 de março de 1980, ficam reajustados na seguinte conformidade:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O disposto nesta lei aplica-se aos inativos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Para atender às despesas decorrentes desta lei, fica o Poder Executivo autorizado a abrir créditos suplementares através:\nI - de redução parcial ou total das dotações específicas de Pessoal e Reflexos do Orçamento-Programa;\nII - de redução de recursos consignados a conta da Categoria de Programação 99.99.999.2.001 - Reserva de Contingência;\nIII - da utilização de recursos ate o limite de Cr$ 110.000.000,00 (cento e dez milhões de cruzeiros), nos termos do inciso I do artigo 7º e do artigo 43 da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação, retroagindo os seus efeitos a 1º de março de 1981.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nAbdo Antonio Hadade\nSecretário de Esportes e Turismo\nWadih Helu\nSecretário da Administração\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1961.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02921",
+   "short": "Lei 2921/1981",
+   "title": "Lei nº 2.921, de 25/06/1981",
+   "url": "https://www.al.sp.gov.br/norma/34671",
+   "first_law": "lei-1981-02921",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2921-25.06.1981.html",
+     "sha256": "9cc8c61db70b9e1c2d649d9eb694466754db1d915304da2b09c5157340d58921",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.921, DE 25 DE JUNHO DE 1981\nReajusta os valores das escalas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os valores das escalas de vencimentos e salários fixados no artigo 1º da Lei n. 2.315, de 28 de março de 1980, para os integrantes dos Quadros Especiais de que trata o artigo 13 do Decreto-lei de 18 de setembro de 1969, com a redação dada pela Lei de 10 de dezembro de 1970, ficam reajustados na seguinte conformidade:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O disposto nesta lei aplica-se aos inativos dos Quadros Especiais a que se refere o artigo anterior, inclusive aos que passaram à inatividade anteriormente à instituição desses Quadros.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Para atender às despesas decorrentes desta lei, fica o Poder Executivo autorizado a abrir créditos suplementares através:\nI - de redução parcial ou total das dotações específicas de Pessoal e Reflexos do Orçamento-Programa;\nII - de redução de recursos consignados à conta da Categoria de Programação 99.99.999.2.001 - Reserva de Contingência;\nIII - da utilização de recursos até o limite de Cr$ 2.000.000.000,00 (dois bilhões de cruzeiros), nos termos do inciso I do artigo 7º e do artigo 43 da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação, retroagindo os seus efeitos a 1º de março de 1981.\nPalácio dos Bandeirantes, 25 de junho de 1981.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nWadih Helú\nSecretário da Administração\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 2.921, DE 25 DE JUNHO DE 1981\nReajusta os valores das escalas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o artigo 13 do Decreto-lei de 18 de setembro de 1969\nRetificação\nII - demais servidores\nonde se lê:\n«Ref. XII Valor Mensal Cr$ 11.40,00»\nleia-se:\n«Ref. XII Valor Mensal Cr$ 11.403,00»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02922",
+   "short": "Lei 2922/1981",
+   "title": "Lei nº 2.922, de 30/06/1981 (Dá denominação de \"Camilo Vanni\" ao posto de Sementes de Tatuí, em Tatuí.)",
+   "url": "https://www.al.sp.gov.br/norma/34683",
+   "first_law": "lei-1981-02922",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2922-30.06.1981.html",
+     "sha256": "7a6636725b5fe9a6115b729e6616ab5ed37de6020ceb7ff410bda1add26796af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.922, DE 30 DE JUNHO DE 1981\nDá a denominação de \"Camilo Vanni\" ao Posto de Sementes de Tatuí, em Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Camilo Vanni\" o Posto de Sementes de Tatuí, em Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nGuilherme Afif Domingos\nSecretário de Agricultura e Abastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02923",
+   "short": "Lei 2923/1981",
+   "title": "Lei nº 2.923, de 30/06/1981 (Dá denominação de \"Profª Lucy Salinas Fernandes Gaion\" à EEPG da Vila Jardim Paulista em Ibitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/34695",
+   "first_law": "lei-1981-02923",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/original-lei-2923-30.06.1981.html",
+     "sha256": "c939e181e7e628df8aa34e7b3fffa356bd8c67b54e56ec09536fe47ea4a649a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.923, DE 30 DE JUNHO DE 1981\nDá denominação de \"Profª Lucy Salinas Fernandes Gaion\" à EEPG da Vila Jardim Paulista em Ibitinga.\nO GOVERNADOR DO ESTADO DE SAO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof.ª Lucy Salinas Fernandes Gaion\" a Escola Estadual de 1º Grau da Vila Jardim Paulista, em Ibitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 30 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02924",
+   "short": "Lei 2924/1981",
+   "title": "Lei nº 2.924, de 30/06/1981 (Dá denominação de \"Arlindo Bétio\" à EEPG do Jardim Casa Grande, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/34707",
+   "first_law": "lei-1981-02924",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2924-30.06.1981.html",
+     "sha256": "d1c7ea9625a65fef003ee9eb79c62eef03c3264659d004e99680e515dc1ba7b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.924, DE 30 DE JUNHO DE 1981\nDá a\ndenominação de \"Arlindo Bétio\" à Escola Estadual\nde 1.° Grau do Jardim Casa Grande, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Arlindo Bétio\" a Escola Estadual de 1.° Grau do Jardim Casa Grande, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02925",
+   "short": "Lei 2925/1981",
+   "title": "Lei nº 2.925, de 30/06/1981 (Dá denominação de \"Marina Saddi Haidir\" à EEPG de Nova Aliança, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/34719",
+   "first_law": "lei-1981-02925",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2925-30.06.1981.html",
+     "sha256": "cab37304eea18e9eec73b37400cd85b66099e091ae0ae6f78062cfb0897cbf71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.925, DE 30 DE JUNHO DE 1981\nDá a\ndenominação de \"Marina Saddi Haidar\" à Escola Estadual de\n1.° Grau de Nova Aliança, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Marina Saddi Haidar\" a Escola Estadual de 1.° Grau de Nova Aliança, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02926",
+   "short": "Lei 2926/1981",
+   "title": "Lei nº 2.926, de 30/06/1981 (Dá denominação de \"Prof.ª Ricarda Godoy Lopes\" à EEPG do Bairro do Benfica, em Piquete.)",
+   "url": "https://www.al.sp.gov.br/norma/34731",
+   "first_law": "lei-1981-02926",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2926-30.06.1981.html",
+     "sha256": "95cbf2413ef59f72c7839ad013c82176c72d92e09ebecd802a93b769325ffed4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.926, DE 30 DE JUNHO DE 1981\nDá a\ndenominação de «Prof.ª Ricarda Godoy\nLopes» à Escola Estadual de 1.º Grau do Bairro do\nBenfica, em Piquete\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof.ª Ricarda Godoy Lopes» a Escola\nEstadual de 1.° Grau do Bairro do Benfica, em Piquete.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará á em vigor na\ndata de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de\n1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02927",
+   "short": "Lei 2927/1981",
+   "title": "Lei nº 2.927, de 30/06/1981 (Dá nova redação ao art. 1º da <a target='_blank' class='anotacao-link' href='/norma/32870'>Lei nº 2629, de 18 de dezembro de 1980</a>)",
+   "url": "https://www.al.sp.gov.br/norma/34743",
+   "first_law": "lei-1981-02927",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2927-30.06.1981.html",
+     "sha256": "97a4a3407d5bb59b38ec6f962f2faa134e8a6ff3b0c00f16b879a9461445f006",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.927, DE 30 DE JUNHO DE 1981\nDá nova redação ao Artigo 1.º da Lei n. 2.629,\nde 18 de dezembro de 1980\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromuigo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n. 2.629, de 18\nde dezembro de 1980, passa a vigorar com a seguinte\nredação:\n«Artigo 1.° - Passa a denominar-se «Brazilia Tondi de\nLima» a 2.ª Escola Estadual de 1.° Grau da Vila\nSão José, em São Bernardo do Campo.»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de junho de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

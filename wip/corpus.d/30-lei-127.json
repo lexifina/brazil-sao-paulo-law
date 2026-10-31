@@ -1,0 +1,2327 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1982-03547": {
+   "label": "Lei nº 3.547, de 07/10/1982",
+   "title": "Declara de utilidade pública o \"Eden-Lar das Crianças\", com sede em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1982-10-07",
+   "published": "1982-10-08",
+   "url": "https://www.al.sp.gov.br/norma/37052",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03548": {
+   "label": "Lei nº 3.548, de 07/10/1982",
+   "title": "Institui o \"Dia do Cantor\", a ser comemorado, anualmente, em 27 de setembro.",
+   "kind": "law",
+   "enacted": "1982-10-07",
+   "published": "1982-10-08",
+   "url": "https://www.al.sp.gov.br/norma/37054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03549": {
+   "label": "Lei nº 3.549, de 07/10/1982",
+   "title": "Dá denominação de \"Dr. Jacob Casseb\" ao Centro de Saúde II, com sede em Agudos.",
+   "kind": "law",
+   "enacted": "1982-10-07",
+   "published": "1982-10-08",
+   "url": "https://www.al.sp.gov.br/norma/37056",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03550": {
+   "label": "Lei nº 3.550, de 07/10/1982",
+   "title": "Dá denominação de \"Prof. José Edson Moysés\" à EEPSG de Irapuru, em Irapuru",
+   "kind": "law",
+   "enacted": "1982-10-07",
+   "published": "1982-10-08",
+   "url": "https://www.al.sp.gov.br/norma/37063",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03551": {
+   "label": "Lei nº 3.551, de 07/10/1982",
+   "title": "Dá denominação de \"Prof. Cícero Antonio de Sá Ramalho\" à EEPG do Jardim Monte Belo, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1982-10-07",
+   "published": "1982-10-08",
+   "url": "https://www.al.sp.gov.br/norma/37065",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03552": {
+   "label": "Lei nº 3.552, de 20/10/1982",
+   "title": "Institui o \"Dia do Escrivão de Polícia \", a ser comemorado, anualmente, em 05 de novembro.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37067",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03553": {
+   "label": "Lei nº 3.553, de 20/10/1982",
+   "title": "Declara de utilidade pública o \"Centro Assistencial Cristo te Ama\", com sede em Campinas.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03554": {
+   "label": "Lei nº 3.554, de 20/10/1982",
+   "title": "Dá denominação de \"Tenente Celestino Américo\" ao trecho da Rodovia SP- 79, que liga Tapiraí a Juquiá.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03555": {
+   "label": "Lei nº 3.555, de 20/10/1982",
+   "title": "Dá denominação de \"Irmã Maria Nazarena Correa\" à EEPG do Conjunto São Judas Tadeu, em Salto.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03556": {
+   "label": "Lei nº 3.556, de 20/10/1982",
+   "title": "Dá denominação de \"Prof. Flamínio Fávero\" à Casa de Detenção, nesta Capital.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03557": {
+   "label": "Lei nº 3.557, de 20/10/1982",
+   "title": "Dá denominação de \"João Hermenegildo de Oliveira\" à Variante do Povoado de Guaripocaba, em Bragança Paulista.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03558": {
+   "label": "Lei nº 3.558, de 20/10/1982",
+   "title": "Dá denominação de \"Armando de Andrade\" à EEPG do Jardim Santa Cruz, em Taboão da Serra.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03559": {
+   "label": "Lei nº 3.559, de 20/10/1982",
+   "title": "Dá denominação de \"Prof. Octávio de Césare\" à EEPG Catiapoã, em São Vicente.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37081",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03560": {
+   "label": "Lei nº 3.560, de 20/10/1982",
+   "title": "Dá denominação de \"Dr. Paulo David Albuquerque\" ao Centro de Saúde II de Vila Nova Manchester, Distrito Sanitário de Penha de França, na Capital.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03561": {
+   "label": "Lei nº 3.561, de 20/10/1982",
+   "title": "Dá denominação de \"João Afonso de Souza Castellano\" ao trecho da Rodovia SP-66, que liga o Município de Suzano ao de Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37088",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03562": {
+   "label": "Lei nº 3.562, de 20/10/1982",
+   "title": "Dá denominação de \"Prefeito Domingos de Souza\" à EEPSG do Jardim dos Pássaros, em Guarujá.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37090",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03563": {
+   "label": "Lei nº 3.563, de 20/10/1982",
+   "title": "Dá denominação de \"Odulfo de Oliveira Guimarães\" à EEPSG de Viradouro, em Viradouro.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03564": {
+   "label": "Lei nº 3.564, de 20/10/1982",
+   "title": "Dá denominação de \"Prof. Alaor Xavier Junqueira\" à EEPG do Travessão, em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37093",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03565": {
+   "label": "Lei nº 3.565, de 20/10/1982",
+   "title": "Declara de utilidade pública a \"Associação Espírita Beneficente - Pátria do Evangelho\", com sede em Fernandópolis.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03566": {
+   "label": "Lei nº 3.566, de 20/10/1982",
+   "title": "Declara de utilidade pública o \"Grupo da Fraternidade Irmão Vicente\", com sede em Campinas.",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03567": {
+   "label": "Lei nº 3.567, de 20/10/1982",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, à Superintendência de Controle de Endemias - SUCEN, imóvel situado na cidade de Franca",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03568": {
+   "label": "Lei nº 3.568, de 20/10/1982",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Ribeirão Bonito, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1982-10-20",
+   "published": "1982-10-21",
+   "url": "https://www.al.sp.gov.br/norma/37101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03571": {
+   "label": "Lei nº 3.571, de 26/10/1982",
+   "title": "Reabre o prazo de opção a que se refere o artigo 5.º da <a target='_blank' class='anotacao-link' href='/norma/28805'>Lei n. 10.430, de 16 de dezembro de 1971</a>, que autoriza a transformação da Caixa Econômica do Estado de São Paulo na  empresa CEESP  e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1982-10-26",
+   "published": "1982-10-27",
+   "url": "https://www.al.sp.gov.br/norma/37110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03572": {
+   "label": "Lei nº 3.572, de 29/10/1982",
+   "title": "Declara de utilidade pública a Associação dos Funcionários da Assembléia Legislativa do Estado de São Paulo - AFALESP, com sede na Capital.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03573": {
+   "label": "Lei nº 3.573, de 29/10/1982",
+   "title": "Declara de utilidade pública a entidade \"Desafio Jovem do Vale\", com sede em Taubaté.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03574": {
+   "label": "Lei nº 3.574, de 29/10/1982",
+   "title": "Declara de utilidade pública a \"Associação Cristã Verdade e Luz\", com sede em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03575": {
+   "label": "Lei nº 3.575, de 29/10/1982",
+   "title": "Dá denominação de \"Maria Aparecida Machado Julianelli\" à EEPG  Vila Brasil, Subdistrito de Cangaíba, na Capital.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03576": {
+   "label": "Lei nº 3.576, de 29/10/1982",
+   "title": "Dá denominação de \"Profª Sylvia Ribeiro de Carvalho\" à EEPG do 4º Núcleo da COHAB, em Marília.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03577": {
+   "label": "Lei nº 3.577, de 29/10/1982",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Clube dos Subtenentes e Sargentos da Polícia Militar, faixa de terreno situada na Capital",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03578": {
+   "label": "Lei nº 3.578, de 29/10/1982",
+   "title": "Autoriza a Fazenda do Estado a contratar com o Município de Cândido Mota a concessão de uso de imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03579": {
+   "label": "Lei nº 3.579, de 29/10/1982",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Vista Alegre do Alto, terreno ali situado",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03580": {
+   "label": "Lei nº 3.580, de 29/10/1982",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Araraquara, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03581": {
+   "label": "Lei nº 3.581, de 29/10/1982",
+   "title": "Altera a redação do art. 1º, da <a target='_blank' class='anotacao-link' href='/norma/36271'>Lei nº 3256, de 30 de março de 1982</a>: Art. 1º - Dá denominação de \"Hisae Okamoto\" à EEPG(A) da Fazenda Chá Ribeira, em Registro.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03582": {
+   "label": "Lei nº 3.582, de 29/10/1982",
+   "title": "Declara de utilidade pública o \"Serviço Espírita de Proteção à Infância - SEPI\", com sede em Amparo.",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03583": {
+   "label": "Lei nº 3.583, de 29/10/1982",
+   "title": "Autoriza a Fazenda do Estado a contratar com o Ministério da Aeronáutica concessão de uso de áreas situadas no município de Presidente Prudente",
+   "kind": "law",
+   "enacted": "1982-10-29",
+   "published": "1982-10-30",
+   "url": "https://www.al.sp.gov.br/norma/37136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03584": {
+   "label": "Lei nº 3.584, de 11/11/1982",
+   "title": "Cria cargos necessários ao atendimento da Resolução n. 2, de 15 de dezembro de 1976, e da <a target='_blank' class='anotacao-link' href='/norma/36613'>Lei n. 3.396, de 16 de junho de 1982</a>, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1982-11-11",
+   "published": "1982-11-12",
+   "url": "https://www.al.sp.gov.br/norma/37138",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03585": {
+   "label": "Lei nº 3.585, de 18/11/1982",
+   "title": "Declara de utilidade pública a \"Associação Brasileira dos Cirtescienses\", com sede em Itaporanga.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37140",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03586": {
+   "label": "Lei nº 3.586, de 18/11/1982",
+   "title": "Declara de utilidade pública o \"Instituto São Rafael\", com sede em Taubaté.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03587": {
+   "label": "Lei nº 3.587, de 18/11/1982",
+   "title": "Declara de utilidade pública o \"Clube da Velha Guarda\", com sede em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03588": {
+   "label": "Lei nº 3.588, de 18/11/1982",
+   "title": "Dá denominação de \"Prof. Raimundo Pereira do Nascimento\" à EEPG  do Bairro do Potim, em Guaratinguetá.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37146",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03589": {
+   "label": "Lei nº 3.589, de 18/11/1982",
+   "title": "Dá denominação de \"Eduardo Parra\" ao Posto Fiscal da Secretaria da Fazenda do Estado, em Registro.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37148",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03590": {
+   "label": "Lei nº 3.590, de 18/11/1982",
+   "title": "Declara de utilidade pública a \"Fraternidade Espírita Ramatís de São Paulo\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03591": {
+   "label": "Lei nº 3.591, de 18/11/1982",
+   "title": "Dá denominação de \"Jornalista Mário Joaquim Filla\" à EEPG(A)  da Usina Ipiranga,  em Descalvado.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37156",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03592": {
+   "label": "Lei nº 3.592, de 18/11/1982",
+   "title": "Dá denominação de \"Hugo Carotini\" à EEPG  do Jardim Tomé, em Embu.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03593": {
+   "label": "Lei nº 3.593, de 18/11/1982",
+   "title": "Dá denominação de \"João de Melo Macedo\" à EEPG  de Vila Marques, em Diadema.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03594": {
+   "label": "Lei nº 3.594, de 18/11/1982",
+   "title": "Dá denominação de \"Profª Cleusa Marilene Vieira de Mello\" à EEPG(A)  do Bairro do Aterro, em Moji Mirim.",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03595": {
+   "label": "Lei nº 3.595, de 18/11/1982",
+   "title": "Dá nova redação ao artigo 1º da <a target='_blank' class='anotacao-link' href='/norma/31893'>Lei nº 224, de 23 de dezembro de 1948</a>",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03596": {
+   "label": "Lei nº 3.596, de 18/11/1982",
+   "title": "Dá a denominação de \"Francisco Piergentile\" à Escola Estadual de 1.° e 2.° Graus de Rosana, em Teodoro Sampaio",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03597": {
+   "label": "Lei nº 3.597, de 18/11/1982",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Clube Atlético Mirandópolis, imóvel situado na cidade de Mirandópolis\r\n",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03598": {
+   "label": "Lei nº 3.598, de 18/11/1982",
+   "title": "Autoriza a Fazenda do Estado a alienar, por venda, imóvel situado no Município de Porto Feliz",
+   "kind": "law",
+   "enacted": "1982-11-18",
+   "published": "1982-11-19",
+   "url": "https://www.al.sp.gov.br/norma/37170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1982-03547",
+   "short": "Lei 3547/1982",
+   "title": "Lei nº 3.547, de 07/10/1982 (Declara de utilidade pública o \"Eden-Lar das Crianças\", com sede em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/37052",
+   "first_law": "lei-1982-03547",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3547-07.10.1982.html",
+     "sha256": "b1a1426f6ebd4b5072938f0ab51c19b46f1be857310c2b68ba82ef695d314aec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.547, DE 7 DE OUTUBRO DE 1982\nDeclara de utilidade pública o \"Eden-Lar das Crianças\", com sede em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no \"Eden-Lar das Crianças\", com sede em São José dos\nCampos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03548",
+   "short": "Lei 3548/1982",
+   "title": "Lei nº 3.548, de 07/10/1982 (Institui o \"Dia do Cantor\", a ser comemorado, anualmente, em 27 de setembro.)",
+   "url": "https://www.al.sp.gov.br/norma/37054",
+   "first_law": "lei-1982-03548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3548-07.10.1982.html",
+     "sha256": "e2cf51c1b6c750b039c762d6ea95d5ce991e78a8be2d73dcb885dcec6bf6f74e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.548, DE 7 DE OUTUBRO DE 1982\nInstitui o \"Dia do Cantor\", a ser comemorado, anualmente, em 27 de setembro\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o \"Dia do Cantor\", a ser comemorado, anualmente, em 27 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1982.\nJOSÉ MARIA MARIN\nJoão Carlos Gandra da Silva Martins\nSecretário Extraordinário da Cultura\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03549",
+   "short": "Lei 3549/1982",
+   "title": "Lei nº 3.549, de 07/10/1982 (Dá denominação de \"Dr. Jacob Casseb\" ao Centro de Saúde II, com sede em Agudos.)",
+   "url": "https://www.al.sp.gov.br/norma/37056",
+   "first_law": "lei-1982-03549",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3549-07.10.1982.html",
+     "sha256": "6f64b5c7698361ee269efb80c4de979aa7b0c74e7c7331dc53f2977a32c75b75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.549, DE 7 DE OUTUBRO DE 1982\nDá a denominação de \"Dr. Jacob Casseb\" ao Centro de Saúde II, com sede em Agudos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Jacob Casseb\" o Centro de Saúde II, com sede em Agudos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1982.\nJOSÉ MARIA MARIN\nDenir Zamariolli\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03550",
+   "short": "Lei 3550/1982",
+   "title": "Lei nº 3.550, de 07/10/1982 (Dá denominação de \"Prof. José Edson Moysés\" à EEPSG de Irapuru, em Irapuru)",
+   "url": "https://www.al.sp.gov.br/norma/37063",
+   "first_law": "lei-1982-03550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3550-07.10.1982.html",
+     "sha256": "72eac257661d7fc1cdeb00bba5efc4af627d1e32c66d59edf019e69f8cd5f1d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.550, DE 7 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof. José Edson Moysés\"\nà Escola Estadual de 1.° e 2.° Graus de Irapuru, em\nIrapuru\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Edson\nMoysés\" a Escola Estadual de 1.º e 2.º Graus de Irapuru,\nem Irapuru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03551",
+   "short": "Lei 3551/1982",
+   "title": "Lei nº 3.551, de 07/10/1982 (Dá denominação de \"Prof. Cícero Antonio de Sá Ramalho\" à EEPG do Jardim Monte Belo, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/37065",
+   "first_law": "lei-1982-03551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3551-07.10.1982.html",
+     "sha256": "8d6f5617c428c787e73ebf549a833133d60479811fc7647cad253e578648885a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.551, DE 7 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof. Cícero Antonio de Sá\nRamalho\" à Escola Estadual de 1.° Grau do Jardim Monte Belo,\nem Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Cícero\nAntonio de Sá Ramalho\" a Escola Estadual de 1.° Grau do\nJardim Monte Belo, em Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03552",
+   "short": "Lei 3552/1982",
+   "title": "Lei nº 3.552, de 20/10/1982 (Institui o \"Dia do Escrivão de Polícia \", a ser comemorado, anualmente, em 05 de novembro.)",
+   "url": "https://www.al.sp.gov.br/norma/37067",
+   "first_law": "lei-1982-03552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3552-20.10.1982.html",
+     "sha256": "59fb4d5ad21bc49ec46c75c382b54f7613c15b58e7f6895090e624df6394c584",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.552, DE 20 DE OUTUBRO DE 1982\nInstitui o \"Dia do Escrivão de Policia\", a ser comemorado, anualmente, em 5 de novembro\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o \"Dia do Escrivão de Policia\", a ser comemorado, anualmente, em 5 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nOctávio Gonzaga Júnior\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03553",
+   "short": "Lei 3553/1982",
+   "title": "Lei nº 3.553, de 20/10/1982 (Declara de utilidade pública o \"Centro Assistencial Cristo te Ama\", com sede em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/37069",
+   "first_law": "lei-1982-03553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3553-20.10.1982.html",
+     "sha256": "a4b9c60288de782621194510ad6981fc457af2b11fd5391bb3a75f07d6e4e93d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.553, DE 20 DE OUTUBRO DE 1982\nDeclara de utilidade pública o \"Centro Assistencial Cristo te Ama \", com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Centro Assistencial Cristo te Ama\", com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nivel II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03554",
+   "short": "Lei 3554/1982",
+   "title": "Lei nº 3.554, de 20/10/1982 (Dá denominação de \"Tenente Celestino Américo\" ao trecho da Rodovia SP- 79, que liga Tapiraí a Juquiá.)",
+   "url": "https://www.al.sp.gov.br/norma/37071",
+   "first_law": "lei-1982-03554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3554-20.10.1982.html",
+     "sha256": "aa5fbdf72de9b4dd553124f63717bf2044dc6dac1270efa8db2e4986307bf46c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.554, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Tenente Celestino Américo\" ao\ntrecho da Rodovia SP-79, que liga Tapiraí a Juquiá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Tenente Celestino Américo\" o trecho da Rodovia SP-79, que liga Tapiraí a Juquiá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão-Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03555",
+   "short": "Lei 3555/1982",
+   "title": "Lei nº 3.555, de 20/10/1982 (Dá denominação de \"Irmã Maria Nazarena Correa\" à EEPG do Conjunto São Judas Tadeu, em Salto.)",
+   "url": "https://www.al.sp.gov.br/norma/37073",
+   "first_law": "lei-1982-03555",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3555-20.10.1982.html",
+     "sha256": "5d2e8f248038558f370c73f9310e5610e4403f487594703b8e05948f45704491",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.555, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Irmã Maria Nazarena Corrêa\"\nà Escola Estadual de 1.° Grau do Conjunto São Judas\nTadeu,\nem Salto\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Irmã Maria\nNazarena Corrêa\" a Escola Estadual de 1.º Grau do Conjunto\nSão Judas Tadeu, em Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão-Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03556",
+   "short": "Lei 3556/1982",
+   "title": "Lei nº 3.556, de 20/10/1982 (Dá denominação de \"Prof. Flamínio Fávero\" à Casa de Detenção, nesta Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37075",
+   "first_law": "lei-1982-03556",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3556-20.10.1982.html",
+     "sha256": "c52aed9fe61df7888ed72dc3564a6ac64a8a8afe904a0d7d3cd056047ca18511",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.556, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof. Flamínio Fávero\"\nà Casa de Detenção, nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Flamínio Fávero\" a Casa de Detenção, nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nOctávio Gonzaga Júnior\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão-Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03557",
+   "short": "Lei 3557/1982",
+   "title": "Lei nº 3.557, de 20/10/1982 (Dá denominação de \"João Hermenegildo de Oliveira\" à Variante do Povoado de Guaripocaba, em Bragança Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/37077",
+   "first_law": "lei-1982-03557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3557-20.10.1982.html",
+     "sha256": "08157b817568d0727720d30e5f54b74f9a1878e02cbc63c916c931c2de55a6a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.557, DE 20 DE OUTUBRO DE 1982\nDá a denominação de \"João Hermenegildo de Oliveira\" à Variante do Povoado de Guaripocaba, em Bragança Paulista\nO GOVERNADOR dO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Hermenegildo de Oliveira\", a Variante do Povoado Guaripocaba, em Bragança Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03558",
+   "short": "Lei 3558/1982",
+   "title": "Lei nº 3.558, de 20/10/1982 (Dá denominação de \"Armando de Andrade\" à EEPG do Jardim Santa Cruz, em Taboão da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/37079",
+   "first_law": "lei-1982-03558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3558-20.10.1982.html",
+     "sha256": "222fb87ebade31b51af077157ebe44505c4f6d4666b11760f0e905473e289385",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.558, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Armando de Andrade\" à Escola\nEstadual de 1.º Grau do Jardim Santa Cruz, em Taboão da\nSerra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Armando de Andrade\" a Escola Estadual de 1.º Grau do Jardim Santa Cruz, em Taboão da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão-Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03559",
+   "short": "Lei 3559/1982",
+   "title": "Lei nº 3.559, de 20/10/1982 (Dá denominação de \"Prof. Octávio de Césare\" à EEPG Catiapoã, em São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/37081",
+   "first_law": "lei-1982-03559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3559-20.10.1982.html",
+     "sha256": "35907fd6fd87c822b656bbb793c9d18cce7e9c6b33193f06de298831894cf616",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.559, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof. Octávio de Césare\" à\nEscola Estadual de 1.° Grau Catiapoã, em São Vicente\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Octávio de\nCésare\" a Escola Estadual de 1.° Grau Catiapoã, em\nSão Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nivel II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03560",
+   "short": "Lei 3560/1982",
+   "title": "Lei nº 3.560, de 20/10/1982 (Dá denominação de \"Dr. Paulo David Albuquerque\" ao Centro de Saúde II de Vila Nova Manchester, Distrito Sanitário de Penha de França, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37086",
+   "first_law": "lei-1982-03560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3560-20.10.1982.html",
+     "sha256": "89f9bf588c90085358a8f184b000f59eb394fee3a0966608ce15598029fa152e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.560, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Dr. Paulo David Albuquerque\" ao Centro de\nSaúde II de Vila Nova Manchester, Distrito Sanitário de\nPenha de França, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Paulo David\nAlbuquerque\" o Centro de Saúde II de Vila Nova Manchester,\nDistrito Sanitário de Penha de Franca, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nDenir Zamariolli\nSecretário da Saúde\nPublicado na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03561",
+   "short": "Lei 3561/1982",
+   "title": "Lei nº 3.561, de 20/10/1982 (Dá denominação de \"João Afonso de Souza Castellano\" ao trecho da Rodovia SP-66, que liga o Município de Suzano ao de Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/37088",
+   "first_law": "lei-1982-03561",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3561-20.10.1982.html",
+     "sha256": "299cda6abcfb6e6403634bc7582bb68d999b50558a65af023ccd748ac1759793",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.561, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"João Afonso de Souza Castellano\"\nao trecho da Rodovia SP-66, que liga o Município de Suzano ao de\nItaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Afonso de\nSouza Castellano\" o trecho da Rodovia SP-66, que liga o\nMunicípio de Suzano ao de Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicado na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03562",
+   "short": "Lei 3562/1982",
+   "title": "Lei nº 3.562, de 20/10/1982 (Dá denominação de \"Prefeito Domingos de Souza\" à EEPSG do Jardim dos Pássaros, em Guarujá.)",
+   "url": "https://www.al.sp.gov.br/norma/37090",
+   "first_law": "lei-1982-03562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3562-20.10.1982.html",
+     "sha256": "15f5f5f78c8ccc64a0d63b9956ddbe4315a88411d4605bfb91bf9daee30c8590",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.562, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prefeito Domingos de Souza\" à\nEscola Estadual de 1.º e 2.º Graus do Jardim dos\nPássaros, em Guarujá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Domingos de\nSouza\" a Escola Estadual de 1.º e 2.° Graus do Jardim dos\nPássaros, em Guarujá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03563",
+   "short": "Lei 3563/1982",
+   "title": "Lei nº 3.563, de 20/10/1982 (Dá denominação de \"Odulfo de Oliveira Guimarães\" à EEPSG de Viradouro, em Viradouro.)",
+   "url": "https://www.al.sp.gov.br/norma/37091",
+   "first_law": "lei-1982-03563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3563-20.10.1982.html",
+     "sha256": "6c7c05c1ad7580767d61c0384137a355973cc52188051798c5c027746761b02c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.563, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Odulfo de Oliveira Guimarães\"\nà Escola Estadual 1.º e 2.º Graus de Viradouro, em\nViradouro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Odulfo de Oliveira\nGuimarães\" a Escola Estadual de 1.º e 2.º Graus de\nViradouro, em Viradouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03564",
+   "short": "Lei 3564/1982",
+   "title": "Lei nº 3.564, de 20/10/1982 (Dá denominação de \"Prof. Alaor Xavier Junqueira\" à EEPG do Travessão, em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/37093",
+   "first_law": "lei-1982-03564",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3564-20.10.1982.html",
+     "sha256": "7dd46a99c0792eebf48100eea44286818c8df521365c9f86d4ec3eaa4940ef85",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.564, DE 20 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof. Alaor Xavier Junqueira\" à\nEscola Estadual de 1.° Grau do Travessão, em Caraguatatuba\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Alaor Xavier Junqueira\" a Escola Estadual de 1.° Grau do Travessão, em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03565",
+   "short": "Lei 3565/1982",
+   "title": "Lei nº 3.565, de 20/10/1982 (Declara de utilidade pública a \"Associação Espírita Beneficente - Pátria do Evangelho\", com sede em Fernandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/37095",
+   "first_law": "lei-1982-03565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3565-20.10.1982.html",
+     "sha256": "bb35390a90a2bfa5575a1a95dd11b13627526a6ec1cada0b675768e671b30260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.565, DE 20 DE OUTUBRO DE 1982\nDeclara de utilidade\npública a Associação Espírita Beneficente\n\"Pátria do Evangelho\", com sede em Fernandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação Espírita Beneficente \"Pátria\ndo Evangelho\", com sede em Fernandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03566",
+   "short": "Lei 3566/1982",
+   "title": "Lei nº 3.566, de 20/10/1982 (Declara de utilidade pública o \"Grupo da Fraternidade Irmão Vicente\", com sede em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/37097",
+   "first_law": "lei-1982-03566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3566-20.10.1982.html",
+     "sha256": "b94ce32915228a3bfe961867942a106ed646971d54171aac26395c8c38fc80ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.566, DE 20 DE OUTUBRO DE 1982\nDeclara de utilidade pública o \"Grupo da Fraternidade Irmão Vicente\", com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Grupo da Fraternidade Irmão Vicente\", com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03567",
+   "short": "Lei 3567/1982",
+   "title": "Lei nº 3.567, de 20/10/1982 (Autoriza a Fazenda do Estado a alienar, por doação, à Superintendência de Controle de Endemias - SUCEN, imóvel situado na cidade de Franca)",
+   "url": "https://www.al.sp.gov.br/norma/37099",
+   "first_law": "lei-1982-03567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3567-20.10.1982.html",
+     "sha256": "6c3ff676acffd3b8ce8b570d5be4e0da41d986cf7a118d5c6221d9fb787910a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.567, DE 20 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação, à Superintendência de\nControle de Endemias - SUCEN, imóvel situado na cidade de Franca\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, à Superintendência de Controle\nde Endemias - SUCEN, imóvel com benfeitorias, situado na cidade\nde Franca, destinado à instalação de suas\ndependências, caracterizado na planta constante do processo\nn.° 70.538/79 - PPI, sendo que o terreno assim se descreve e\nconfronta:\nInicia no ponto \"A\", situado na interseção dos\nalinhamentos prediais do prolongamento da Rua José\nBonifácio com a Rua Gonçalves Dias, daí, segue o\nalinhamento predial desta última, confrontando com a mesma, na\ndistância de 11,73m (onze metros e setenta e três\ncentímetros), até encontrar o ponto \"B\"; deste, deflete\nà direita e segue o muro de divisa, frontando com o lote n.°\n15 - Homero Barbosa Sandoval, na distância de 28,47m (vinte e\noito metros e quarenta e sete centimetros), até encontrar o\nponto \"C\"; deste, deflete à direita e segue o muro de divisa,\nconfrontando com o lote n.° 17 - Mariana Sandoval, na\ndistância de 13,52m (treze metros e cinquenta e dois\ncentimetros), até encontrar o ponto \"D\"; deste, deflete à\ndireita e segue o alinhamento predial do prolongamento da Rua\nJosé Bonifácio, confrontando com a mesma, na\ndistância de 28,47m (vinte e oito metros e quarenta e sete\ncentimetros) até encontrar o ponto inicial \"A\", perfazendo esses\nalinhamentos e distâncias a superficie de 359,29m² (trezentos e\ncinquenta e nove metros quadrados e vinte e nove decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar clausulas,\ntermos e condições que assegurem a efetiva\nutilização do imóvel para o fim a que se destina e\nque impeçam a sua transferência a qualquer titulo,\nestipulando-se que, em caso de inadimplemento, será o contrato\nrescindido independentemente de indenização por\nbenfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDenir Zamariolli\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\nLEI N. 3.567, DE 20 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação, á Superintendência de\nControle de Endemias - SUCEN imóvel situado na cidade de Franca\nRetificação\nArtigo 1.° - na 5.ª linha\nonde se lê:\n\"Inicia no ponto \"A\",....\"\nleia-se:\n\"inicia no ponto \"A\",.... \"\nNa 9.ª linha\nonde se lê:\n\"... confrontando com o lote n.° 15 -.... \"\nleia-se'\n\".... confrontando com o Lote n.° 15 -... \"\nNa 11.ª linha\nonde se lê:\n\"... confrontando com o lote n.° 17 -... \"\nleia-se:\n\"... confrontando com o Lote n.° 17 -... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03568",
+   "short": "Lei 3568/1982",
+   "title": "Lei nº 3.568, de 20/10/1982 (Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Ribeirão Bonito, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/37101",
+   "first_law": "lei-1982-03568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3568-20.10.1982.html",
+     "sha256": "b4088da35f703569c8919cf17574f51df5d20a1d9f39163904decf93ec440f9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.568, DE 20 DE OUTUBRO DE 1982\nAutoriza o Departamento de\nEstradas de Rodagem a alienar, por doação, ao\nMunicípio de Ribeirão Bonito, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem -\nDER autorizado a alienar, por doação, ao Município\nde Ribeirão Bonito, área integrante do acesso da sua sede\nà Rodovia SP-215, com superfície de 18.800m²\n(dezoito mil\ne oitocentos metros quadrados), destinada à obras de\nurbanização, assim descrita e confrontada, consoante\nDesenho n.° 631/CAT-4, constante dos autos n.° DER-167081/78:\ninicia no ponto (A), situado na cerca de divisa com Demerval Gomes\nBeato, na altura da estaca 33+4,30 ou km 0+150m do acesso à SP-215,\ncruza perpendicularmente o citado acesso, na distância de 50m\n(cinquenta metros), fazendo divisa com o DER, até atingir o ponto (B),\nonde deflete à esquerda e segue a cerca divisória existente no\nsentido SP-215-Cidade, na distância de 384m (trezentos e oitenta\ne quatro metros), fazendo divisa com Demerval Gomes Beato até atingir o\nponto (C), onde defletindo à esquerda cruza parcialmente o acesso\nreferido na distância de 26,50m (vinte e seis metros e cinquenta\ncentímetros), fazendo divisa com o DER, até atingir o ponto (D), onde\ndeflete à esquerda e cruzando aquele acesso faz divisa com o DER na\ndistância de 36m (trinta e seis metros), até atingir o\nponto (E), onde, defletindo à esquerda, segue a cerca divisória\nexistente no sentido Cidade/SP-215, na distância de 368m\n(trezentos e sessenta e oito metros), fazendo divisa com Demerval Gomes\nBeato até atingir o ponto inicial (A).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverá constar\ncláusula que assegure a utilização do\nimóvel como via pública, estipulando-se que, em caso de\ninadimplemento, será o contrato rescindido independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03571",
+   "short": "Lei 3571/1982",
+   "title": "Lei nº 3.571, de 26/10/1982",
+   "url": "https://www.al.sp.gov.br/norma/37110",
+   "first_law": "lei-1982-03571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3571-26.10.1982.html",
+     "sha256": "125684992cbec510a5dbab5aed64044603f189aedf77b746e5834d5810becd20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.571, DE 26 DE OUTUBRO DE 1982\nReabre o prazo de opção a que se refere o artigo 5.º da Lei n. 10.430, de 16 de dezembro de 1971, que autoriza a transformação da Caixa Econômica do Estado de São Paulo na empresa CEESP e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica reaberto por 60 (sessenta) dias contados da data da publicação desta lei, para os atuais integrantes do Quadro Especial da Secretaria da Fazenda instituído pelo artigo 7º da Lei n. 10.430, de 16 de dezembro de 1971, o prazo de opção a que se refere o artigo 5º dessa lei.\n§ 1º - Relativamente aos licenciados para tratamento de saúde e aos que estiverem respondendo a processo administrativo disciplinar, o prazo previsto neste artigo será contado do término da licença ou da decisão do processo administrativo.\n§ 2º - Aos que optarem nos termos deste artigo ficam asseguradas, a partir da data da opção, as vantagens conferidas aqueles que optaram com fundamento no artigo 5º da Lei n. 10.430, de 16 de dezembro de 1971.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Passa a vigorar com a seguinte redação o \"caput\" do artigo 8º da Lei n. 10.430, de 16 de dezembro de 1971:\n\"Artigo 8º - Poderão ser colocados à disposição da Caixa Economica do Estado de São Paulo S.A. os integrantes do Quadro Especial de que trata o artigo anterior, que forem considerados necessarios às suas atividades.\"\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Fica acrescentado ao artigo 8º da Lei n. 10.430, de 16 de dezembro de 1971, o seguinte parágrafo:\n\"§ 3º - Observado o disposto no parágrafo anterior, incumbem à Secretaria da Fazenda a instauração e a realização de processos administrativos disciplinares que envolvam integrantes do Quadro Especial a que se refere o artigo 7º, colocados à disposição da Caixa Econômica do Estado de São Paulo S.A.\"\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas resultantes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento vigente, suplementadas, se necessário,\nnos termos do artigo 43 e seus §§ da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de outubro de 1982.\nJOSE MARIA MARIN\nAffonso Celso Pastore\nSecretario da Fazenda\nManoel Gonçalves Ferreira Filho\nSecretario da Administração\nHygino Antonio Baptiston\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 26 de outubro de 1982.\nEsther Zinsiy, Diretor Divisão (Nível II).\nLEI N. 3.571, DE 26 DE OUTUBRO DE 1982\nReabre o prazo de opção a que se refere o artigo 5º da Lei n. 10.430, de 16 de dezembro de 1971, e dá providências correlatas\nRetificações\nArtigo 3º - ...\nonde se lê:\n§ 3º - Observado o disposto... da Caixa Econômica do Estado de São Paulo S.A.\"\nleia-se:\n\"§ 3º - Observado o disposto ... da Caixa Econômica do Estado de São Paulo S.A.\"\nonde se lê:\nPublicado na Assessoria Técnico-Legislativa, aos 26 de outubro de 1982\nleia-se:\nPublicada na Assessoria Técnico-Legislativa, aos 26 de outubro de 1982\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03572",
+   "short": "Lei 3572/1982",
+   "title": "Lei nº 3.572, de 29/10/1982 (Declara de utilidade pública a Associação dos Funcionários da Assembléia Legislativa do Estado de São Paulo - AFALESP, com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37112",
+   "first_law": "lei-1982-03572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3572-29.10.1982.html",
+     "sha256": "454546184413942dbcbb789a16711744923981660ddb7604b4efce82e83cf548",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.572, DE 29 DE OUTUBRO DE 1982\nDeclara de utilidade\npública a Associação dos Funcionários da\nAssembléia Legislativa do Estado de São Paulo - AFALESP\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, JANUÁRIO MANTELLI NETO, na\nqualidade de seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.º - É declarada de utilidade pública a\nAssociação dos Funcionários da Assembléia\nLegislativa do Estado de São Paulo - AFALESP, com sede na\nCapital.\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 29 de outubro de 1982.\na) JANUÁRIO MANTELLI NETO, Presidente\nPublicada na Secretaria da\nAssembléia Legislativa do Estado de São Paulo, aos 29 de\noutubro de 1982.\na) Sérgio Costa, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03573",
+   "short": "Lei 3573/1982",
+   "title": "Lei nº 3.573, de 29/10/1982 (Declara de utilidade pública a entidade \"Desafio Jovem do Vale\", com sede em Taubaté.)",
+   "url": "https://www.al.sp.gov.br/norma/37114",
+   "first_law": "lei-1982-03573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3573-29.10.1982.html",
+     "sha256": "b286ea3471ee7add989cafd57fec060f1e17dce4d058f7b81e0ce08d82412b54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.573, DE 29 DE OUTUBRO DE 1982\nDeclara de utilidade pública a entidade \"Desafio Jovem do Vale\", com sede em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a entidade \"Desafio Jovem do Vale\", com sede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03574",
+   "short": "Lei 3574/1982",
+   "title": "Lei nº 3.574, de 29/10/1982 (Declara de utilidade pública a \"Associação Cristã Verdade e Luz\", com sede em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/37116",
+   "first_law": "lei-1982-03574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3574-29.10.1982.html",
+     "sha256": "d2ee72184a9803a282ace175e806c4427ec3c32075c72474b0a04e7a1a47b612",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.574, DE 29 DE OUTUBRO DE 1982\nDeclara de utilidade\npública a \"Associação Cristã Verdade e\nLuz\", com sede em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Associação Cristã Verdade e Luz\", com sede em\nSão Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPúblicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03575",
+   "short": "Lei 3575/1982",
+   "title": "Lei nº 3.575, de 29/10/1982 (Dá denominação de \"Maria Aparecida Machado Julianelli\" à EEPG  Vila Brasil, Subdistrito de Cangaíba, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37118",
+   "first_law": "lei-1982-03575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3575-29.10.1982.html",
+     "sha256": "47d603855894da75a0a9e7c53e94cdb11c90da261573fbe1915d0c871785ea64",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.575, DE 29 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Maria Aparecida Machado Julianelli\"\nà Escola Estadual de 1.° Grau Vila Brasil, Subdistrito de\nCangaíba, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Maria Aparecida Machado\nJulianelli\" a Escola Estadual de 1.° Grau Vila Brasil, Subdistrito\nde Cangaíba, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03576",
+   "short": "Lei 3576/1982",
+   "title": "Lei nº 3.576, de 29/10/1982 (Dá denominação de \"Profª Sylvia Ribeiro de Carvalho\" à EEPG do 4º Núcleo da COHAB, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/37120",
+   "first_law": "lei-1982-03576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3576-29.10.1982.html",
+     "sha256": "24062aef5a6d62772ff81328d8a289b4836a04b7d94289314f1be5cbc58bd719",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.576, DE 29 DE OUTUBRO DE 1982\nDá a\ndenominação de \"Prof.ª Sylvia Ribeiro de Carvalho\"\nà Escola Estadual de 1.º Grau do 4.° Núcleo da\nCOHAB, em Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Sylvia\nRibeiro de Carvalho\" a Escola Estadual de 1.° Grau do 4.°\nNúcleo da COHAB, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPubiicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03577",
+   "short": "Lei 3577/1982",
+   "title": "Lei nº 3.577, de 29/10/1982 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Clube dos Subtenentes e Sargentos da Polícia Militar, faixa de terreno situada na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/37122",
+   "first_law": "lei-1982-03577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3577-29.10.1982.html",
+     "sha256": "354abcb184e3215454c92075267c06df8f060eef8fe217140146eb1dbc1796ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.577, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nceder, em comodato, ao Clube dos Subtenentes e Sargentos da PolÍcia\nMilitar, faixa de terreno situada na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a ceder, em\ncomodato, pelo prazo de 30 (trinta) anos, ao Clube dos Subtenentes e\nSargentos da Policia Militar, faixa de terreno situada na Capital,\ndestinada à ampliação do prédio da sede\nsocial da agremiação, caracterizada na Planta n.°\n5.991 (Processo n.° 80.393/81-PPI) da Procuradoria Geral do Estado,\nassim descrita e confrontada:\ninicia no ponto \"A\", situado a 1,10m (hum metro e dez centimetros) da\nextremidade da parede do salão de festas existente no edificio\nlocalizado à Avenida Cruzeiro do Sul, n.º 248; desse ponto, segue\nperpendicularmente, na distância de 11,80m (onze metros e oitenta\ncentimetros) até encontrar o ponto \"B\"; desse ponto, deflete\nà direita em ângulo reto, e segue, na distância de\n25,10m (vinte e cinco metros e dez centimetros) até encontrar o\nponto \"C\"; desse ponto, deflete à direita, e segue, na\ndistância de 11,93m (onze metros e noventa e três\ncentimetros) até encontrar o ponto \"D\"; desse ponto, deflete\nà direita, acompanhando a parede do salão de festas\nexistente, na distância de 26,90m (vinte e seis metros e noventa\ncentimetros) até encontrar o ponto \"A\" inicial, encerrando a\nárea de 306,80m² (trezentos e seis metros quadrados e oitenta\ndecimetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência a qualquer\ntitulo, estipulando-se que, em caso de inadimplemento será o\ncontrato rescindido independentemente de indenização por\nbenfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ao término do prazo a que se refere o\nArtigo 1.º, o imóvel objeto desta lei será restituido ao\nEstado, independentemente de indenização por quaisquer\nbenfeitorias.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSE MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nOctávio Gonzaga Júnior\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.577, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nceder, em comodato, ao Clube dos Subtenentes e Sargentos da Policia\nMilitar, faixa de terreno situada na Capital\nRetificações\nArtigo 3.° - na 1.ª linha\nonde se lê:\n\"... refere o Artigo 19, o imóvel...\"\nleia-se:\n\"... refere o Artigo 1.°, o imóvel...\"\nNa 2.ª linha\nonde se lê:\n\"... de indenização pr quaisquer...\"\nleia-se:\n\"...de indenização por quaisquer...\"\nLEI N. 3.577, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nceder, em comodato, ao Clube dos Subtenentes e Sargentos da\nPolícia Militar, faixa de terreno situada na Capital\nRetificação\nArtigo 1.º - na 7.ª linha\nonde se lê:\n\" ....localizado à Avenida Cruzeiro do Sul, 248;.... \"\nleia-se:\n\" localizado a Avenida Cruzeiro do Sul n.° 248;.... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03578",
+   "short": "Lei 3578/1982",
+   "title": "Lei nº 3.578, de 29/10/1982 (Autoriza a Fazenda do Estado a contratar com o Município de Cândido Mota a concessão de uso de imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/37124",
+   "first_law": "lei-1982-03578",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/original-lei-3578-29.10.1982.html",
+     "sha256": "b1a0764f73bf76ed2f3780886e48a8083273abe192ff550ddc56ae3e8ece5dbe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.578, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a contratar com o Município de Cândido Mota a concessão de uso de imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a contratar, nos termos do artigo 7º do Decreto-lei federal n. 271, de 28 de fevereiro de 1967, com o Municipio de Cândido Mota, gratuitamente, pelo prazo de 20 (vinte) anos, a concessão de uso de imóvel, localizado nessa localidade, destinado à instalação de praça de esportes, caracterizado na Planta nº 0089 B2, da Procuradoria Geral do Estado, assim descrito e confrontado:\nInicia no ponto A, situado a 8,5m (oito metros e cinco decimetros) do eixo da via férrea em normal, ao km 585+240m (duzentos e quarenta metros) e segue por 116m (cento e dezesseis metros) no rumo 51°25'SW, confinando com quem de direito até o ponto B; daí deflete à direita e segue por 37,6m (trinta e sete metros e seis decímetros), rumo 56°40'NW até o ponto C, onde deflete à esquerda e segue rumo 33°20'SW por 9m (nove metros) até o ponto D, confinando de B a D com Conceição Lopes; daí deflete à direita e segue rumo 56°40'NW por 74m (setenta e quatro metros) até o ponto E, confinando com Augusto Perret, Lazaro B. Costa e outros, Sodario Lopes e Luiz Antonuci; daí deflete à esquerda e segue rumo 33°20'SW por 30m (trinta metros) até o ponto F, confinando com Luiz Antonuci; daí deflete à direita e segue rumo 56°40'NW no alinhamento da Rua São Paulo por 12,50m (doze metros e cinquenta centimetros) até o ponto G; daí deflete à direita e segue rumo 46°40'NE por 31m (trinta e um metros) até o ponto H; daí deflete à direita e segue rumo 60°15'NE por 86,90m (oitenta e seis metros e noventa centimetros) até o ponto I; daí deflete à direita e segue rumo 56°40'SE por 9m (nove metros) até o ponto J; daí deflete à esquerda e segue rumo 33°20'NE por 40m (quarenta metros) até o ponto K, confinando sempre com José Dias da Silva; daí deflete à direita e segue pela cerca da FEPASA e com esta confinando rumo 56°40'SE por 97,50m (noventa e sete metros e cinquenta centimetros) em paralela à via férrea e desta afastada 8,50m (oito metros e cinqüenta centimetros) até o ponto A, encerrando a superfície de 11.104m² (onze mil, cento e quatro metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência, a qualquer titulo, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O imóvel a que se refere esta lei será restituido ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.578, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a contratar com o Município de Cândido Mota a concessão de uso de imóvel situado nessa localidade\nRetificações\nArtigo 1º - na 2ª linha\nonde se lê:\n\"... do Decreto-lei Federal n....\"\nleia-se:\n\"... do Decreto-lei federal n. ...\"\nNa 16.ª linha\nonde se lê:\n\"... por 12,50m (doze metros e cinquenta centimetros) te o ponto...\"\nleia-se:\n\"... por 12,50m (doze metros e cinquenta centímetros) até o ponto...\"\nLEI N. 3.578, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a contratar com o Município de Cândido Mota a concessão de uso de imóvel situado nessa localidade\nRetificações\nArtigo 1º - na 6ª linha\nonde se lê:\n\"Inicia no ponto......... \"\nleia-se:\n\"inicia no ponto......... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03579",
+   "short": "Lei 3579/1982",
+   "title": "Lei nº 3.579, de 29/10/1982 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Vista Alegre do Alto, terreno ali situado)",
+   "url": "https://www.al.sp.gov.br/norma/37126",
+   "first_law": "lei-1982-03579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3579-29.10.1982.html",
+     "sha256": "060dc371fe2f847a750938b95965ada50646c5315f9c177cbbcc7869e8b4f96a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.579, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de Vista Alegre\ndo Alto, terreno ali situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Município de Vista Alegre do Alto,\nterreno situado no centro desta cidade, com área de\n16.003,63m², caracterizado na Planta n.° 246 da Procuradoria\nGeral do Estado, assim descrito e confrontado:\ninicia no ponto \"O\", situado no alinhamento predial da Av. Milton H.\nYaekashi; daí segue o alinhamento predial da Av. 8 de Fevereiro,\nconfrontando com a Av. Milton H. Yaekashi, Próprio Estadual\n(Centro de Saúde) e Outros, Av. Armando Salles de Oliveira,\nAntonio Freitas de Jesus e Outros, Rua Luiz Bassoli, Cassio Antonio\nAidar e Outros e Av. Dr. Luis Zacharias de Lima, na distância de\n483,95m (quatrocentos e oitenta e três metros e noventa e cinco\ncentímetros), até encontrar o ponto \"1\", deste, deflete\nà direita e segue em linha reta, confrontando com Sílvio\nFiorani e filhos, na distância de 20m (vinte metros), até\nencontrar o ponto \"2\"; deste, deflete à direita e segue o\nalinhamento predial da Av. 8 de Fevereiro, confrontando com a Av. Dr.\nLuis Zacharias de Lima, Irmãos Galo Ltda. e Outros, Rua Luiz\nBassoli e Cassio Antonio Aidar e Outros, na distância de 218m\n(duzentos e dezoito metros), até encontrar o ponto \"3\"; deste,\ndeflete à esquerda e segue o alinhamento predial da Av. Armando\nSalles de Oliveira, confrontando com Guerino Veltrini e Outros, na\ndistância de 47m (quarenta e sete metros), até encontrar o\nponto \"4\", deste, deflete à direita e segue o alinhamento\npredial da Rua Manoel Marques, com ela confrontando, na distância\nde 37,90m (trinta e sete metros e noventa centímetros),\naté encontrar o ponto \"A\"; deste, deflete à direita e\nsegue em linha reta, confrontando com Próprio Estadual, doado à\nTELESP, na distância de 34,64m (trinta e quatro metros e sessenta\ne quatro centímetros), até encontrar o ponto \"F\"; deste,\ndeflete à esquerda e segue em linha reta, confrontando com\nPróprio Estadual, doado à TELESP, na distância de 35,64m\n(trinta e cinco metros e sessenta e quatro centímetros),\naté encontrar o ponto \"E\"; deste, deflete à esquerda e segue em\nlinha reta, confrontando com Próprio Estadual, doado à\nTELESP, na distância de 7,09m (sete metros e nove\ncentímetros), até encontrar o ponto \"D\"; deste, deflete\nà direita e segue em linha reta, confrontando com Próprio\nEstadual, doado à TELESP, na distância de 2,03m (dois metros e\ntrês centiímetros), até encontrar o ponto \"C\"; deste,\ndeflete à esquerda e segue em linha reta, confrontando com\nPróprio Estadual, doado à TELESP, na distância de 27,45m\n(vinte e sete metros e quarenta e cinco centímetros), até\nencontrar o ponto \"B\"; deste, deflete à direita e segue o alinhamento\npredial da Rua Manoel Marques, com ela confrontando, na distância\nde 86,33m (oitenta e seis metros e trinta e três\ncentímetros), até encontrar o ponto \"5\"; deste, deflete\nà direta e segue em linha reta, confrontando com Luiz C. Peres e\nOsório Amado, na distância de 47m (quarenta e sete\nmetros), até encontrar o ponto \"6\"; deste, deflete à esquerda e\nsegue o alinhamento predial da Av. 8 de Fevereiro, confrontando com\nOsório Amado e Outros, na distância de 103,95m (cento e\ntrês metros e noventa e cinco centímetros), até\nencontrar o ponto \"7\"; deste, deflete à direita e segue o alinhamento\npredial da Av. Milton H. Yaekashi, confrontando com Próprio\nEstadual, na distância de 20m (vinte metros), até encontar\no ponto inicial \"0\"; perfazendo esses alinhamentos e distâncias a\nsuperficie de 16.003,63m² (dezesseis mil e três metros quadrados\ne sessenta e três decímetros quadrados).\nParágrafo único -\nO terreno a que se refere este artigo destina-se a\nregularização do domínio das vias públicas\nabertas no local e a instalação de órgãos\nmunicipais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura\ndeverão constar cláusulas, termos e\ncondições que assegurem a efetiva\nutilização do imóvel para os fins a que se destina\ne que impeçam sua transferência, a qualquer título,\nestipulando-se que, no caso de inadimplemento, será o contrato\nrescindido independentemente de indenização por\nbenfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPubiicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.579, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de Vista Alegre\ndo Alto, terreno a ali situado\nRetificações\nArtigo 1.° - na 7.ª linha\nondese lê:\n\"... Antonio Freitas de Jesus e outros, Rua Luiz...\"\nleia-se.\n\"... Antonio Freitas de Jesus e Outros, Rua Luiz...\"\nLEI N. 3.579, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação , ao Município de Vista Alegre\ndo Alto, terreno ali situado\nRetificação\nArtigo 1.º - na 32.ª linha\nonde se lê:\n\".... de 86,33m (oitenta e seis metros e trinta e três centímtros), até...\"\nleia-se:\n\"... de 86,33m (oitenta e seis metros e trinta e três centímetros), até...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03580",
+   "short": "Lei 3580/1982",
+   "title": "Lei nº 3.580, de 29/10/1982 (Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Araraquara, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/37130",
+   "first_law": "lei-1982-03580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3580-29.10.1982.html",
+     "sha256": "4ab33c34417a0d7f439f66c571c792e6ec846c366b45379b685d29a373597069",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.580, DE 29 DE OUTUBRO DE 1982\nAutoriza o Departamento de\nEstradas de Rodagem - DER a alienar, por doação, ao\nMunicípio de Araraquara, imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem -\nDER autoriza a alienar, por doação, ao Municipio de\nAraraquara, imóvel com benfeitorias, situado nessa localidade ,\ndestinado ao alargamento de via pública, caracterizado no\nDesenho n.° 651/80-CAT-4 constando do Processo n.°\n145.648/DER/1976 - 47.° Provisório, sendo que o terreno\nassim se descreve e confronta:\ninicia no ponto (0), situado na divisa da Rua Castro Alves com a\nAvenida Presidente Vargas, lado direito da citada rua no sentido\nbairro-cidade; desse ponto segue na distância de 12,87m (doze\nmetros e oitenta e sete centímetros) confrontando com a Avenida\nPresidente Vargas, no sentido cidade-bairro até atingir o ponto\n(1) onde deflete à direita e segue na distância de 246,34m\n(duzentos e quarenta e seis metros e trinta e quatro\ncentímetros), confrontando com terreno da sede Regional do\nDepartamento de Estradas de Rodagem até atingir o ponto (2) onde\ndeflete à direita e segue na distância de 12,50m (doze metros e\ncinquenta centimetros), confrontando com o Sr. João Jardim\nOrnellas Junior até atingir o ponto (3), onde defletindo\nà direita segue na distância de 246,34m (duzentos e\nquarenta e seis metros e trinta e quatro centímetros),\nconfrontando com a Rua Castro Alves até o ponto inicial (0),\nencerrando a área de 3.123,59m² (três mil, cento e vinte e\ntrês metros quadrados e cinqiienta e nove decímetros\nquadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento\nserá o contrato rescindido independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\nLEI N. 3.580, DE 29 DE OUTUBRO DE 1982\nAutoriza o Departamento de\nEstradas de Rodagem - DER a alienar, por doação. ao\nMunicipio de Araraquara. imóvel situado nessa localidade\nRetificações\nArtigo- na 1.ª linha\nonde se lê:\n\"... DER autoriza a aliena, por ...\"\nleia-se.\n\"... DER autorizado a alienar, por ...\"\nNa 4.ª linha\nonde se lê.\n\"... no Desenho n.° 651/80-CAT-4 constante do...\"\nleia-se:\n\"...no Desenho n.° 651/80-CAT-4constando do...\"\nLEI N. 3.580, DE 29 DE OUTUBRO DE 1982\nAutoriza o Departamento de\nEstradas de Rodagem - DER a alienar, por doação, ao\nMunicípio de Araraquara, imóvel situado nessa localidade.\nRetificação do D.O. de 11-11-82\nArtigo 1.º - na 4.ª linha\nleia-se como segue e não como constou\n\"... no Desenho n.° 651/80- CAT-4 constante do...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03581",
+   "short": "Lei 3581/1982",
+   "title": "Lei nº 3.581, de 29/10/1982",
+   "url": "https://www.al.sp.gov.br/norma/37132",
+   "first_law": "lei-1982-03581",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3581-29.10.1982.html",
+     "sha256": "eb1902d132385c56ed1d296fac3a0b07f6a0b62ce52acb64db6ebd3812e3e5c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.581, DE 29 DE OUTUBRO DE 1982\nAltera a redação do Artigo 1.°, da Lei n. 3.256, de 30 de março de 1982\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n. 3.256, de 30 de março de 1982, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Hisae Okamoto\" a Escola\nEstadual de 1.° Grau (Agrupada) da Fazenda Chá Ribeira, em\nRegistro\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03582",
+   "short": "Lei 3582/1982",
+   "title": "Lei nº 3.582, de 29/10/1982 (Declara de utilidade pública o \"Serviço Espírita de Proteção à Infância - SEPI\", com sede em Amparo.)",
+   "url": "https://www.al.sp.gov.br/norma/37134",
+   "first_law": "lei-1982-03582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3582-29.10.1982.html",
+     "sha256": "595cc72baab477ab354f746889d25d220d636b2f63ad8e42a238e6ffe55c4e3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.582, DE 29 DE OUTUBRO DE 1982\nDeclara de utilidade\npública o \"Serviço Espírita de Proteção à\nInfância - SEPI\", com sede em Amparo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o\n\"Serviço Espírita de Proteção à Infância -\nSEPI\", com sede em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03583",
+   "short": "Lei 3583/1982",
+   "title": "Lei nº 3.583, de 29/10/1982 (Autoriza a Fazenda do Estado a contratar com o Ministério da Aeronáutica concessão de uso de áreas situadas no município de Presidente Prudente)",
+   "url": "https://www.al.sp.gov.br/norma/37136",
+   "first_law": "lei-1982-03583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3583-29.10.1982.html",
+     "sha256": "208739ce195f8a31ede5a3583966e6427e069b2c71d2365b84c55a46bf71cf4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.583, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\ncontratar com o Ministério da Aeronáutica\nconcesssão de uso de áreas situadas no Município de\nPresidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e em promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\ncontratar, nos termos do Artigo 7.º do Decreto-lei federal n. 271, de\n28 de fevereiro de 1967, com o Ministério da Aeronáutica,\nDiretoria de Eletrônica e Proteção ao Voô,\nComando Geral de Apoio, gratuitamente, pelo prazo de 20 (vinte) anos, a\nconcessão de uso de áreas situadas no Municipio de\nPresidente Prudente, sob administração da Secretaria da\nEducação, caracterizadas na Planta de desenho n.° 156\nda Procuradoria Regional de Presidente Prudente da Procuradoria Geral\ndo Estado, assim descritas e confrontadas:\nÁrea interna:\ninicia-se no ponto \"1\"; deste ponto, percorrem-se 79,95m (setenta e\nnove metros e noventa e cinco centímentros) até\nencontrar-se o\nponto \"2\"; deste ponto, deflete-se à direita e percorrem-se\n92,65m (noventa e dois metros e sessenta e cinco centimetros)\naté encontrar-se o ponto \"3\"; deste ponto, percorrem-se 18m\n(dezoito metros) até encontrar-se o ponto \"4\"; deste ponto,\ndeflete-se à esquerda e percorrem-se 2,85m (dois metros e\noitenta e cinco\ncentimetros) até encontrar-se o ponto \"5\"; deste ponto,\ndeflete-se à direita e percorrem-se 12m (doze metros) até\nencontrar-se o ponto \"6\"; deste ponto, deflete-se à direita e\npercorrem-se 16,10m (dezesseis metros e dez centimentros) até\nencontrar-se o ponto \"7\"; deste ponto, deflete-se à direita e\npercorrem-se 3m (três metros) até encontrar-se o ponto\n\"8\"; deste ponto, deflete-se à esquerda e percorrem-se 67,25m\n(sesssenta e sete metros e vinte e cinco centimetros) até\nencontrar-se o ponto \"9\"; deste ponto, deflete-se à direita e\npercorrem-se 33,90m (trinta e três metros e noventa centimentros)\naté encontrar-se o ponto \"10\"; deste ponto, percorrem-se 85,40m\n(oitenta e cinco metros e quarenta centimetros) até encontrar-se\no ponto \"1\", inicial, confrontando a área, em toda\nextensão, com terreno remanescente da Escola Estadual de 2.°\nGrau de Presidente Prudente (Agricola), e perfazendo uma superficie de\n9643,90m² (nove mil, seiscentos e quarenta e três metros\nquadrados e noventa decimetros quadrados).\nÁrea externa:\nconstituida de 5 (cinco) retângulos e 1 (um) trapézio que\nservem de sustentação para os fios mais altos da torre de\naltura igual a 72m (setenta e dois metros), cujas áreas totalizam\n57,19m² (cinquenta e sete metros quadrados de dezenove decímetros\nquadrados) e complementam a superficie total de 9.701,09m² (nove mil,\nsetecentos e um metros quadrados e nove decimentros quadrados).\nParágrafo único - Essas áreas serão\nutilizadas para a instalação de equipamentos destinados\nao auxilio à navegação aérea, na\ncomplementação de pousos e decolagem no Aeroporto de\nPresidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura\ndeverão constar cláusulas, termos e\ncondições que assegurem a efetiva\nutilização das áreas discriminadas para os fins a\nque se destinam e que impeçam sua transferência, a\nqualquer título, estipulando-se que, em caso de inadimplemento,\nserá o contrato rescindido, independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - As áreas a que se refere esta lei\nserão restituidas ao Estado, independentemente de\nindenização por quaisquer benfeitorias, ao término\ndo prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de outubro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de outubro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.583, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\ncontratar com o Ministério da Aeronáutica\nconcessão de uso de áreas situadas no Municipio de\nPresidente Prudente\nRetificação\nArtigo 1.º - ... .\nArea externa\nonde se lê:\n\"... a 72m (setenta e dois metros), ujas áreas...\"\nleia-se:\n\"... a 72m (setenta e dois metros), cujas áreas...\"\nLEI N. 3.583, DE 29 DE OUTUBRO DE 1982\nAutoriza a Fazenda do Estado a\ncontratar com o Ministério da Aeronáutica\nconcessão de uso de áreas situadas no Municipio de\nPresidente Prudente\nRetificação\nArtigo 1.º -\n'Parágrafo único - na 2.ª linha\nonde se lê:\n\"........... de poucos e decolagem no........... \"\nleia-se:\n\"................. de pousos e decolagens no.......... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03584",
+   "short": "Lei 3584/1982",
+   "title": "Lei nº 3.584, de 11/11/1982",
+   "url": "https://www.al.sp.gov.br/norma/37138",
+   "first_law": "lei-1982-03584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3584-11.11.1982.html",
+     "sha256": "c71a6d7d80089e901c3d1745ef540075faaa0ac08cc868e9d40085ef3949e2e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.584, DE 11 DE NOVEMBRO DE 1982\nCria cargos necessários ao\natendimento da Resolução n. 2, de 15 de dezembro de\n1976, e da Lei n. 3.396, de 16 de junho de 1982, e dá\nprovidências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados:\nI - 15 (quinze) cargos de Juiz de Direito, classificados em\nprimeira entrância, referência II, destinados às\nComarcas de Cananéia, Pedreira e Teodoro Sampaio e aos Foros\nDistritais de Aguaí, Cerquilho, Cordeirópolis,\nGuará, Guararema, Morro Agudo, Peruíbe, Piquete,\nPotirendaba, Serrana, Colina e São Miguel Arcanjo;\nII - 44 (quarenta e quatro) cargos de Juiz de Direito,\nclassificados em segunda entrância, referência III,\ndestinados às 1.ª e 2.ª Varas da Comarca de Praia\nGrande, aos Foros Distritais de Arujá, Cajamar, Campo Limpo\nPaulista, Cosmópolis, Itapevi, Vinhedo e Votorantim, à\n1.ª e à 2.ª Varas dos Foros Distritais de Carapicuíba,\nEmbu, Ferraz de Vasconcelos, Itaquaquecetuba e Vicente de Carvalho,\nà 2.ª Vara do Foro Distrital de Taboão da Serra e\nà 2.ª Vara das Comarcas de Adamantina, Araras, Biriguí,\nCaraguatatuba, Cruzeiro, Franco da Rocha, Garça, Ibiúna,\nIndaiatuba, Itapeva, Jaboticabal, Jales, Mairiporã, Mirassol,\nMogi-Guaçu, Moji-Mirim, Pindamonhangaba, Presidente Venceslau,\nRegistro, Ribeirão Pires, Sertãozinho, Sumaré,\nTatuí e Votuporanga;\nIII - 20 (vinte) cargos de Juiz de Direito, classificados em\nterceira entrância, referência IV, destinados à\n3.ª Vara das Comarcas de Assis, Bragança Paulista,\nCubatão, Itanhaém, Itu, Jacareí, Limeira, Lins,\nOurinhos, Poá, Suzano, Tupã, Botucatu, Itapetininga e\nJaú, à 2.ª e a 3.ª Varas das Comarcas de\nAtibaia e Itapecerica da Serra e à 4.ª Vara da Comarca de\nMauá;\nIV - 50 (cinquenta) cargos de Juiz de Direito, classificados em\nterceira entrância, referência IV, destinados à\n2.ª Vara Criminal das Comarcas de Americana, Araçatuba,\nAraraquara, Marília, Piracicaba, Presidente Prudente, Rio Claro\ne Taubaté, à 3.ª Vara Criminal da Comarca de\nJundiaí, à 5.ª Vara-Cível e à 3.ª\nVara\nCriminal da Comarca de Sorocaba, à 6.ª e a 7.ª Varas\nCiveis, à 3.ª e a 4.ª Varas Criminais e à Vara\ndo Júri, Execuções Criminais e de Menores da\nComarca de Ribeirão Preto, à 5.ª e à 6.ª\nVaras Civeis, à 3.ª Vara Criminal e à Vara do\nJúri,\nExecuções Criminais e de Menores da Comarca de São\nBernardo do Campo, à 2.ª e à 3.ª Varas\nCriminais, à Vara do Júri, Execuções\nCriminais e de Menores e à 5.ª Vara Cível da Comarca\nde\nSão José dos Campos, à Vara do Júri,\nExecuções Criminais e de Menores, à 5.ª,\nà 6.ª e à 7.ª Varas Civeis da Comarca de\nOsasco, à Vara do Júri e Execuções\nCriminais da\nComarca de Campinas, à 2.ª Vara Criminal e à\n3.ª Vara Cível das Comarcas de Diadema e Franca, à\n2.ª\nVara Criminal e à 4.ª Vara Cível das Comarcas de\nBauru e\nMoji das Cruzes, à 2.° e à 3.° Varas Criminais e\nà 4.° Vara Cível da Comarca de São Vicente,\nà\n2.ª e à 3.ª Varas Criminais e à 5.ª Vara\nCível da Comarca de São José do Rio Preto,\nà\n3.ª Vara Criminal e à 4.ª Vara Cível da Comarca\nde\nSão Caetano do Sul, à 3.ª Vara Cível da\nComarca de\nSão Carlos, à 1.ª e á 2.ª Varas de\nAcidentes do Trabalho da Comarca de Santos, à 7.ª e\nà 8.ª Varas Civeis da Comarca de Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - São criados, nas Comarcas de Cananéia, Pedreira e Teodoro Sampaio:\nI - 1 (um) Ofício Judicial, para os serviços pertinentes, com o seguinte quadro funcional:\na) 1 (um) Diretor (Serviço - Nível I), que serão o responsável pela serventia;\nb) 4 (quatro) Escreventes;\nc) 1 (um) Fiel.\nII - 1 (um) Ofício de Registro de Imóveis, Titulos e\nDocumentos, não oficializado, para os serviços\npertinentes.\n§ 1.º - O\nserviço de Tabelionato, nas Comarcas, continuará a ser\natribuido às serventias dos Registros Civis das Pessoas\nNaturais.\n§ 2.º - Cada uma das comarcas a que se refere este artigo terá 3 (três) Oficiais de Justiça.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - São criados na Comarca de Praia Grande:\nI - o 1.º e o 2.° Ofícios de Justiça,\nrespectivamente para as 1.ª e 2.ª Varas, para os\nserviços pertinentes, salvo o de distribuição;\nII - o Ofício de Registro de Imóveis, Titulos e\nDocumentos, não oficializado, para os serviços\npertinentes.\n§ 1.º - O\nserviço de tabelionato continuará a ser atribuido\nàs serventias do Registro Civil das Pessoas Naturais, cabendo,\ntambém, à da sede da Comarca, o serviço de\ndistribuição.\n§ 2.º - O quadro funcional de cada um dos oficios referidos no inciso I é o seguinte:\n1 - 1 (um) Diretor (Serviço-Nível II), que será o responsável pela serventia;\n2 - 2 (dois) Chefes de Seção (Administração Geral);\n3 - 8 (oito) Escreventes;\n4 - 1 (um) Fiel.\n§ 3.º - A Comarca terá 5 (cinco) Oficiais de Justiça para cada Vara.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Enquanto\nnão forem instalados os Ofícios de Registro de Imóveis,\nTitulos e Documentos criados por esta lei, os respectivos\nserviços continuarão a ser prestados pelas atuais\nserventias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - São criados os Ofícios Judiciais\ndestinados aos Foros Distritais de Aguaí, Cerquilho, Cordeiropolis,\nGuará, Guararema, Morro Agudo, Peruíbe, Piquete, Potirendaba,\nSerrana, Colina e São Miguel Arcanjo, classificados em primeira\nentrância, com o seguinte quadro funcional:\nI - 1 (um) Diretor (Serviço-Nível I), que será responsável pela serventia;\nII - 4 (quatro) Escreventes;\nIII -1 (um) Fiel.\nParágrafo único - Cada um dos referidos Foros Distritais terá 3 (três) Oficiais de Justiça.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - São\ncriados os Ofícios Judiciais destinados aos Foros Distritais de\nArujá, Cajamar, Campo Limpo Paulista, Cosmópolis,\nItapevi, Vinhedo e Votorantim, classificados em segunda\nentrância, com o seguinte quadro funcional:\nI - 1 (um) Diretor (Serviço-Nível II), que será o responsável pela serventia;\nII - 2 (dois) Chefes de Seção (Administração Geral);\nIII - 6 (seis) Escreventes;\nIV - 1 (um) Fiel.\nParágrafo único - Cada um dos Foros Distritais de que trata este artigo terá 3 (três) Oficiais de Justiça.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Para os\nForos Distritais de Carapicuíba, Embu, Ferraz de Vasconcelos,\nItaquaquecetuba e Vicente de Carvalho, classificados em segunda\nentrância, são criados o 1.º e 2.º Ofícios\nJudiciais, destinados à 1.ª e 2.ª Varas, para os\nserviços pertinentes, salvo o de distribuição, que\ncaberá à serventia do Registro Civil das Pessoas Naturais\nda sede do Foro Distrital.\n§ 1.º - O quadro funcional de cada um dos Ofícios de Justiça a que alude este artigo do seguinte:\n1 - 1 (um) Diretor (Serviço-Nível II), que será o responsável pela serventia;\n2 - 2 (dois) Chefes de Seção (Administração Geral);\n3 - 8 (oito) Escreventes;\n4 - 1 (um) Fiel.\n§ 2.º - Cada uma das Varas dos Foros Distritais de que trata este artigo terá 4 (quatro) Oficiais de Justiça.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - É\ncriado o 2.° Ofício Judicial destinado à 2.ª Vara do Foro\nDistrital de Taboão da Serra, passando o atual a denominar-se\n1.° Ofício Judicial, a serviço da 1.ª Vara.\n§ 1.º - Os\nOfícios Judiciais a que alude este artigo prestarão os\nserviços pertinentes, cabendo, porém, o de\ndistribuição à serventia do Registro Civil das\nPessoas Naturais da sede do Foro Distrital.\n§ 2.º - O 2.º Ofício Judicial terá o seguinte quadro funcional:\n1 - 1 (um) Diretor (Serviço-Nível II), que será o responsável pela serventia;\n2 - 2 (dois) Chefes de Seção (Administração Geral);\n3 - 8 (oito) Escreventes;\n4 -1 (um) Fiel.\n§ 3.º - A 2.º Vara terá 4 (quatro) Oficiais de Justiça.\n§ 4.º - O quadro\nfuncional do 1.º Ofício Judicial e o de Oficiais de\nJustiça\nda 1.ª Vara passarão a ser iguais aos destinados ao 2.°\nOfício e ao de Oficiais de Justiça da 2.ª Vara,\nrespectivamnete, procedendo-se oportunamente aos remanejamentos\nnecessários.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Nas Comarcas\nde Adamantina, Araras, Biriguí, Caraguatatuba, Cruzeiro, Franco da\nRocha, Garça, Ibiúna, Indaiatuba, Itapeva, Jaboticabal, Jales,\nMairiporã, Mirassol, Mogi-Guaçu, Moji-Mirim,\nPindamonhangaba, Presidente Venceslau, Registro, Ribeirão Pires,\nSertãozinho, Sumaré, Tatuí, e Votuporanga o 2.°\nOfício servirá à 2.ª Vara, passando o atual a\ndenominar-se\n1.° Ofício e a destinar-se à 1.ª Vara.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10. - São criados:\nI - o 3.º Ofício para a 3.ª Vara das Comarcas de Assis,\nBragança Paulista, Cubatão, Itanhaém, Itu, Jacareí,\nLimeira, Lins, Ourinhos, Poá, Suzano, Tupã, Botucatu,\nItapetininga e Jaú;\nII - o 2.° e o 3.° Ofícios, respectivamente para a\n2.ª e a 3.ª Varas das Comarcas de Atibaia e Itapecerica da\nSerra;\nIII - o 4.° Ofício para a 4.ª Vara da Comarca de Mauá;\nIV - o 2.º Ofício Criminal para a 2.° Vara Criminal das\nComarcas de Americana, Araçatuba, Araraquara, Marília,\nPiracicaba, Presidente Prudente, Rio Claro e Taubaté, passando\ncada uma das serventias criminais atuais a denominar-se 1.°\nOfício Criminal e a destinar-se à 1.º Vara Criminal;\nV - o 3.° Ofício Criminal, para a 3.ª Vara Criminal das Comarcas de Jundiai e Sorocaba;\nVI - o 3.º e 4.º Ofícios Criminais, o Ofício do\nJúri, Execuções Criminais e Menores, o 6.° e o\n7.° Ofícios na Comarca de Ribeirão Preto, respectivamente\npara a 3.ª e a 4.ª Varas Criminais, a Vara do Júri,\nExecuções Criminais e Menores e a 6.ª e 7.ª\nVaras Civeis;\nVII - o 3.° Ofício Criminal, o Ofício do\nJúri,\nExecuções Criminais e Menores, o 5.° e o 6.º\nOfícios Civeis na Comarca de São Bernardo do Campo,\nrespectivamente para a 3.ª Vara Criminal, a Vara do Juri,\nExecuções Criminais e Menores, a 5.ª e a 6.ª\nVaras Civeis;\nVIII - o 2.º e o 3.° Ofícios Criminais, o\nOfício do\nJúri, Execuções Criminais e Menores e o 5.º\nOfício Civel, na Comarca de São José dos Campos,\nrespectivamente para a 2.ª e a 3.ª Varas Criminais, à Vara do\nJúri, Execuções Criminais e Menores e à 5.ª\nVara Cível;\nIX - o Ofício do Juri, Execuções Criminais\ne Menores e o 5.°, 6.° e 7.° Ofícios Civeis, na Comarca de\nOsasco, respectivamente para a Vara do Júri,\nExecuções Criminais e Menores e para as 5.ª,\n6.ª e 7.ª Varas Civeis;\nX - o Ofício de Menores, para a Vara de Menores da\nComarca de Campinas, passando a serventia da Vara do Juri e\nExecuções Criminais e denominar-se Ofício do Juri\ne Execuções Criminais;\nXI - o 2.° Ofício Criminal e o 3.° Ofício\nCível nas Comarcas de Diadema e Franca, respectivamente para a 2.ª\nVara Criminal e a 3.ª Vara Civel, passando a atual serventia\ncriminal a denominar-se 1.° Ofício Criminal, a\nserviço da 1.ª Vara Criminal;\nXII - o 2.° Ofício Criminal e o 4.° Ofício\nCível nas Comarca de Bauru e Mogi das Cruzes, respectivamente para a\n2.ª Vara Criminal e a 4.ª Vara Civel, passando a atual\nserventia criminal a denominar-se 1.° Ofício Criminal, a\nserviço da 1.ª Vara Criminal;\nXIII - o 2.° e o 3.° Ofícios Criminais e o\n4.° Ofício Civel, na Comarca de São Vicente,\nrespectivamente para as 2.ª e 3.ª Varas Criminais e 4.ª\nVara Civel, passando a atual serventia criminal a denominar-se 1.°\nOfício Criminal, a serviço da 1.ª Vara Criminal;\nXIV - o 2.° e o 3.° Ofícios Criminais e o 5.°\nOfício Cível, na Comarca de São José do Rio\nPreto, respectivamente para as 2.ª e 3.ª Varas Criminais e\n5.ª Vara Civel, passando a atual serventia criminal a denominar-se\n1.° Ofício Criminal a serviço da 1.ª Vara\nCriminal;\nXV - o 5.° Ofício Cível da Comarca de Sorocaba, para a 5.ª Vara Civel;\nXVI - o 3.° Ofício Criminal e o 4.° Ofício\nCível, para a 3.ª Vara Criminal e a 4.ª Vara Cível da\nComarca de São Caetano do Sul;\nXVII - o 3.° Ofício Cível, para a 3.ª Vara Cível da Comarca de São Carlos;\nXVIII - o 1.° e o 2.° Ofícios de Acidentes do\nTrabalho, para a 1.ª e a 2.ª Varas de Acidentes do Trabalho\nna Comarca de Santos;\nXIX - o 7.° e o 8.° Ofícios Civeis na Comarca de Santo André, para as 7.ª e 8.ª Varas Civeis.\n§ 1.º - Os Ofícios Judiciais terão o seguinte quadro funcional:\n1 - 1 (um) Diretor (Serviço-Nível III), que será o responsável pela serventia;\n2 - 3 (três) Chefes de Seção (Administração Geral);\n3 - 9 (nove) Escreventes;\n4 -1 (um) Fiel.\n§ 2.º - Cada uma das Varas dos citados Ofícios Judiciais terá 5 (cinco) Oficiais de Justiça.\n§ 3.º - O quadro\nfuncional dos demais Ofícios Judiciais das Comarcas a que se refere\neste artigo e o dos respectivos Oficiais de Justiça passam a ser\niguais aos destinados aos novos Ofícios e Varas, procedendo-se\noportunamente aos remanejamentos necessários.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Ficam criados no\nSubquadro de Cargos Públicos do Quadro da Justiça, para\natender à estrutura dos ofícios judiciais de que trata\nesta lei, os seguintes cargos:\nI - na Tabela I:\na) 15 (quinze) cargos de Diretor (Serviço-Nível\nI), com referências inicial e final 1 e 16, da Escala de\nVencimentos 4, fixadas a amplitude da classe em A-I e a velocidade\nevolutiva em VE-1;\nb) 20 (vinte) cargos de Diretor (Serviço-Nível\nII), com referências inicial e final 3 e 18, da Escala de\nVencimentos 4, fixadas a amplitude da classe em A-I e a velocidade\nevolutiva em VE-1;\nc) 71 (setenta e um) cargos de Diretor\n(Serviço-Nível III), com referências inicial e\nfinal 4 e 19, da Escala de Vencimentos 4, fixadas a amplitude da classe\nem A-I e a velocidade evolutiva em VE-1 ;\nII - na Tabela II:\na) 251 (duzentos e cinquenta e um) cargos de Chefe de\nSeção (Administração Geral) , com\nreferências inicial e final 11 a 30, da Escala de Vencimentos 2,\nfixadas a amplitude da classe em A-III e a velocidade evolutiva em\nVE-3;\nIII - na Tabela III:\na) 850 (oitocentos e cinquenta) cargos de Escrevente, referência 8, da Escala de Vencimentos 2;\nb) 520 (quinhentos e vinte) cargos de Oficial de Justiça, referência 8, da Escala de Vencimentos 2;\nc) 108 (cento e oito) cargos de Fiel, referência 6, da Escala de Vencimentos 1.\n§ 1.º - Os cargos de\nque trata o inciso I serão exercidos em Jornada Completa de\nTrabalho, prevista no inciso I do Artigo 70 da Lei Complementar\nn. 180, de 12 de maio de 1978.\n§ 2.º - Os atuais\ncargos de Diretor de Divisão dos Ofícios Judiciais das Comarcas\nde segunda e terceira entrância ficarão transformados, na\nvacância, em cargos de Diretor de Serviço-Nível II\ne III, respectivamente.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - As serventias\nnão-oficializadas serão providas com observância\ndos Artigos 207 e 208 da Constituição da\nRepública, sem prejuízo de oportuna\noficialização da parte judicial, quando for o caso.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - O Tribunal de Justiça estabelecerá as\nprioridades para a implantação das novas unidades\njudiciais, e, ainda, para a utilização dos\ncréditos orçamentários e especiais\nnecessários.\nParágrafo único - Serão instaladas prioritariamente as Comarcas de Cananéia, Pedreira, Teodoro Sampaio e Praia Grande.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Enquanto não forem\ncriados os cargos destinados a representantes do Ministério\nPúblico, este oficiará nas novas unidades\njudiciárias que forem instaladas mediante\ndesignação, por ato da autoridade competente.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Para atender às despesas resultantes da\naplicação desta lei, no corrente exercício, fica o\nPoder Executivo autorizado a abrir créditos suplementares\naté o limite de Cr$ 150.000.000,00 (cento e cinqüenta\nmilhões de cruzeiros).\nParágrafo único -\nOs créditos suplementares de que trata o artigo, serão\ncobertos na forma prevista pelo Artigo 43 da Lei federal n. 4.320,\nde 17 de março de 1964.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAffonso Celso Pastore\nSecretário da Fazenda\nHygino Antonio Baptiston\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 11 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.584, DE 11 DE NOVEMBRO DE 1982\nCria cargos necessários ao\natendimento da Resolução n. 2, de 15 de dezembro de\n1976, e da Lei n. 3.396, de 16 de junho de 1982, e dá\nprovidências correlatas\nRetificações\nArtigo 10.º - ...\nX - na 2.ª linha\nonde se lê:\n\"... Execuções Criminais e denominar-se...\"\nleia-se:\n\"... Execuções Criminais a denominar-se...\"\nXII - ...\nonde se lê:\n\"... nas Comarca de Bauru e Mogi das Cruzes,...\"\nleia-se:\n\"... nas Comarca de Bauru e Moji das Cruzes,...\"\nLEI N. 3.584, DE 11 DE NOVEMBRO DE 1982\nCria cargos necessários ao\natendimento da Resolução n. 2, de 15 de dezembro de\n1976, e da Lei n. 3.396, de 16 de junho de 1982, e dá\nprovidências correlatas\nRetificações\nArtigo 7.º - na 3.ª linha\nonde se lê:\n\".... são criados o 1.º e 2.º Ofícios Judiciais, destinados à 1.ª e 2.ª Varas \"\nleia-se:\n\" são criados o 1.º e o 2.º Ofícios Judiciais, destinados à 1.ª e 2.ª Varas \"\nonde se lê:\nArtigo 10.° - São criados:\nleia-se:\nArtigo 10 - São criados:\nXII - na 1.ª linha\nonde se lê:\n\"....nas Comarca de Bauru e Mogi das Cruzes,...\"\nleia-se:\n\"....nas Comarcas de Bauru e Mogi das Cruzes, \"\nXVIII - na 2.ª linha\nonde se lê:\n\".... de Acidente do Trabalho na Comarca de Santos;\"\nleia-se:\n\"... de Acidente do Trabalho da Comarca de Santos;\"\nIII -na Tabela III:\nonde se lê:\n\" cargos de Escreventes, \"\nleia-se:\n\" cargos de Escrevente, \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03585",
+   "short": "Lei 3585/1982",
+   "title": "Lei nº 3.585, de 18/11/1982 (Declara de utilidade pública a \"Associação Brasileira dos Cirtescienses\", com sede em Itaporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/37140",
+   "first_law": "lei-1982-03585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3585-18.11.1982.html",
+     "sha256": "67ca2c87659859404a077017e8c1e39cafb00c1acf954e4d4d9b12b74c89ee03",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.585, DE 18 DE NOVEMBRO DE 1982\nDeclara de utilidade pública a \"Associação Brasileira dos Cistercienses\", com sede em Itaporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Associação Brasileira dos Cistercienses\", com sede em\nItaporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03586",
+   "short": "Lei 3586/1982",
+   "title": "Lei nº 3.586, de 18/11/1982 (Declara de utilidade pública o \"Instituto São Rafael\", com sede em Taubaté.)",
+   "url": "https://www.al.sp.gov.br/norma/37142",
+   "first_law": "lei-1982-03586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3586-18.11.1982.html",
+     "sha256": "7fb9975aa94aeefa6955c00c3ab4048182aa029e9d54511b0cf99931f2bb6a22",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.586, DE 18 DE NOVEMBRO DE 1982\nDeclara de utilidade pública o \"Instituto São Rafael\", com sede em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Instituto São Rafael\", com sede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão-Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03587",
+   "short": "Lei 3587/1982",
+   "title": "Lei nº 3.587, de 18/11/1982 (Declara de utilidade pública o \"Clube da Velha Guarda\", com sede em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/37144",
+   "first_law": "lei-1982-03587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3587-18.11.1982.html",
+     "sha256": "35436335e3190c348d6f2242cd7a00c5d54dc282f7327d2d0f39759ec15b98ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.587, DE 18 DE NOVEMBRO DE 1982\nDeclara de utilidade pública o \"Clube da Velha Guarda\", com sede em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Clube da Velha Guarda\", com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03588",
+   "short": "Lei 3588/1982",
+   "title": "Lei nº 3.588, de 18/11/1982 (Dá denominação de \"Prof. Raimundo Pereira do Nascimento\" à EEPG  do Bairro do Potim, em Guaratinguetá.)",
+   "url": "https://www.al.sp.gov.br/norma/37146",
+   "first_law": "lei-1982-03588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3588-18.11.1982.html",
+     "sha256": "094554fa10ca8cd58cfdfc1bbc6845e0b6478d21beb2b63398097855ee0f66c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.588, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"Prof. Raimundo Pereira do Nascimento\"\nà Escola Estadual de 1.° Grau do Bairro do Potim, em\nGuaratinguetá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Raimundo Pereira do\nNascimento\" a Escola Estadual de 1.º Grau do Bairro do Potim, em\nGuaratinguetá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03589",
+   "short": "Lei 3589/1982",
+   "title": "Lei nº 3.589, de 18/11/1982 (Dá denominação de \"Eduardo Parra\" ao Posto Fiscal da Secretaria da Fazenda do Estado, em Registro.)",
+   "url": "https://www.al.sp.gov.br/norma/37148",
+   "first_law": "lei-1982-03589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3589-18.11.1982.html",
+     "sha256": "38f2569d94e8c6fd9474e3848d9de79ea852f1532d886c491c511f172333a8ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.589, DE 18 DE NOVEMBRO DE 1982\nDá a denominação de \"Eduardo Parra \" ao Posto Fiscal da Secretaria da Fazenda do Estado, em Registro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eduardo Parra\" o Posto Fiscal da Secretaria da Fazenda do Estado, em Registro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nAffonso Celso Pastore\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03590",
+   "short": "Lei 3590/1982",
+   "title": "Lei nº 3.590, de 18/11/1982 (Declara de utilidade pública a \"Fraternidade Espírita Ramatís de São Paulo\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37154",
+   "first_law": "lei-1982-03590",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3590-18.11.1982.html",
+     "sha256": "30b8d3d1d165931a6bee6387c9c4df08785b6c44283513d2f6b6430a49aeba06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.590, DE 18 DE NOVEMBRO DE 1982\nDeclara de utilidade pública a \"Fraternidade Espírita Ramatís de São Paulo\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a \"Fraternidade Espírita\nRamatís de São Paulo\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03591",
+   "short": "Lei 3591/1982",
+   "title": "Lei nº 3.591, de 18/11/1982 (Dá denominação de \"Jornalista Mário Joaquim Filla\" à EEPG(A)  da Usina Ipiranga,  em Descalvado.)",
+   "url": "https://www.al.sp.gov.br/norma/37156",
+   "first_law": "lei-1982-03591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3591-18.11.1982.html",
+     "sha256": "dd1dc93e632679900bbf752cb4cc27d189cb9e11362231a2df5962b897482e30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.591, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"Jornalista Mário Joaquim Filla\" à\nEscola Estadual de 1.° Grau (Agrupada) da Usina Ipiranga, em\nDescalvado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jornalista Mário Joaquim\nFilla\" a Escola Estadual de 1.° Grau (Agrupada) da Usina Ipiranga,\nem Descalvado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03592",
+   "short": "Lei 3592/1982",
+   "title": "Lei nº 3.592, de 18/11/1982 (Dá denominação de \"Hugo Carotini\" à EEPG  do Jardim Tomé, em Embu.)",
+   "url": "https://www.al.sp.gov.br/norma/37158",
+   "first_law": "lei-1982-03592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3592-18.11.1982.html",
+     "sha256": "1eeb44271eedb3b10d4b051adf86b62f631ca823f3c9e658d7801bb601f3b4f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.592, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"Hugo Carotini\" à Escola Estadual\nde 1.° Grau do Jardim Tomé, em Embu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Hugo Carotini\" a Escola Estadual de 1.° Grau do Jardim Tomé, em Embu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03593",
+   "short": "Lei 3593/1982",
+   "title": "Lei nº 3.593, de 18/11/1982 (Dá denominação de \"João de Melo Macedo\" à EEPG  de Vila Marques, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/37160",
+   "first_law": "lei-1982-03593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3593-18.11.1982.html",
+     "sha256": "cb56ed530b4743923f3a465bd79e45098f42dd945d328fe1b47bbb160313082f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.593, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"João de Melo Macedo\" à Escola\nEstadual de 1.° Grau de Vila Marques, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João de Melo Macedo\" a Escola Estadual de 1.° Grau de Vila Marques, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03594",
+   "short": "Lei 3594/1982",
+   "title": "Lei nº 3.594, de 18/11/1982 (Dá denominação de \"Profª Cleusa Marilene Vieira de Mello\" à EEPG(A)  do Bairro do Aterro, em Moji Mirim.)",
+   "url": "https://www.al.sp.gov.br/norma/37162",
+   "first_law": "lei-1982-03594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3594-18.11.1982.html",
+     "sha256": "0244e62d680ebf4f7ebef9d3abe8d549e1a9199c985bde4415335e65bb5780cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.594, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"Prof.ª Cleusa Marilene Vieira de Mello\" à\nEscola Estadual de 1.º Grau (Agrupada) do Bairro do Aterrado, em\nMoji Mirim\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Cleusa Marilene\nVieira de Mello\" a Escola Estadual de 1.° Grau (Agrupada) do Bairro\ndo Aterrado, em Moji Mirim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03595",
+   "short": "Lei 3595/1982",
+   "title": "Lei nº 3.595, de 18/11/1982 (Dá nova redação ao artigo 1º da <a target='_blank' class='anotacao-link' href='/norma/31893'>Lei nº 224, de 23 de dezembro de 1948</a>)",
+   "url": "https://www.al.sp.gov.br/norma/37164",
+   "first_law": "lei-1982-03595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3595-18.11.1982.html",
+     "sha256": "47621abc2dc36aa272778ef783039b5a94b95b2f15cbfee3630ebb104661e54b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.595, DE 18 DE NOVEMBRO DE 1982\nDá nova redação ao artigo 1º da Lei nº 224, de 23 de dezembro de 1948\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.° da Lei n. 224, de 23 de dezembro de 1948, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Fica declarado de utilidade pública o \"Lar Anália Franco\", com sede em Jundiaí.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nDured Fauaz\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03596",
+   "short": "Lei 3596/1982",
+   "title": "Lei nº 3.596, de 18/11/1982 (Dá a denominação de \"Francisco Piergentile\" à Escola Estadual de 1.° e 2.° Graus de Rosana, em Teodoro Sampaio)",
+   "url": "https://www.al.sp.gov.br/norma/37166",
+   "first_law": "lei-1982-03596",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3596-18.11.1982.html",
+     "sha256": "abdc598349987d48b8321532ecb7395b1feab8e0628b60e983652c81f681acfa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.596, DE 18 DE NOVEMBRO DE 1982\nDá a\ndenominação de \"Francisco Piergentile\" à Escola Estadual\nde 1.° e 2.° Graus de Rosana, em Teodoro Sampaio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Francisco Piergentile\" a Escola Estadual de 1.º e 2.° Graus de Rosana, em Teodoro Sampaio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03597",
+   "short": "Lei 3597/1982",
+   "title": "Lei nº 3.597, de 18/11/1982 (Autoriza a Fazenda do Estado a alienar, por doação, ao Clube Atlético Mirandópolis, imóvel situado na cidade de Mirandópolis\r\n)",
+   "url": "https://www.al.sp.gov.br/norma/37168",
+   "first_law": "lei-1982-03597",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3597-18.11.1982.html",
+     "sha256": "4394fc90dd512ad8b2b3f882af536fdac015b21b08e6a23e8a51b1a7b231e637",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.597, DE 18 DE NOVEMBRO DE 1982\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Clube Atlético\nMirandópolis, imóvel situado na cidade de\nMirandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Clube Atletico Mirandópolis,\nimóvel situado na cidade de Mirandópolis, com 6.400m²\n(seis mil e quatrocentos metros quadrados), abrigando\ninstalações para práticas esportivas, com\nárea construídas de 3.144,40m² (três mil, cento e\nquarenta e quatro metros quadrados e quarenta decimetros quadrados),\ndestinado à sede social e esportiva, sendo o terreno assim descrito e\nconfrontado, conforme Planta de n.° 210 da Procuradoria Geral do\nEstado:\ninicia no ponto \"A\", situado na interseção dos\nalinhamentos prediais das Ruas Senador Rodolfo Miranda e Ana Luiza da\nConceição, junto ao portão de entrada do Clube\nAtlético; desse ponto, segue em linha reta pelo alinhamento predial da\nRua Senador Rodolfo Miranda na distância de 80m (oitenta metros)\naté encontrar o ponto \"B\"; daí, deflete à direita e segue\nem linha reta pelo alinhamento predial da Rua Bahia na distância\nde 80m (oitenta metros) até encontrar o ponto \"C\"; daí, deflete\nà direita e segue em linha reta pelo alinhamento predial da Rua\nD. Pedro I na distância de 80m (oitenta metros) até encontrar o\nponto \"D\"; daí, deflete à direita e segue em linha reta pelo alinhamento\npredial da Rua Ana Luiza da Conceição na distância\nde 80m (oitenta metros) até encontrar o ponto \"A\", inicial.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverá constar:\nI - cláusula que assegure a efetiva utilização do\nimóvel para o fim a que se destina e que impeça sua\ntransferência a qualquer titulo, estipulando-se que, em caso de\ninadimplemento, será o contrato rescindido, independentemente de\nindenização por benfeitorias realizadas;\nII - cláusula pela qual o donatário se obrigue a\nressarcir a Fazenda do Estado do produto de condenação\nque esta possa sofrer em eventual demanda judicial decorrente da\nalienação autorizada por esta lei, sob pena de\nreversão do imóvel.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSÉ MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPubiicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03598",
+   "short": "Lei 3598/1982",
+   "title": "Lei nº 3.598, de 18/11/1982 (Autoriza a Fazenda do Estado a alienar, por venda, imóvel situado no Município de Porto Feliz)",
+   "url": "https://www.al.sp.gov.br/norma/37170",
+   "first_law": "lei-1982-03598",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3598-18.11.1982.html",
+     "sha256": "580ea16041a17a310258827c2da599a2d3c6040941dfc5f75dc9671bb0dc8411",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.598, DE 18 DE NOVEMBRO DE 1982\nAutoriza a Fazenda do Estado a alienar, por venda, imóvel situado no Município de Porto Feliz\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor venda, mediante concorrência e por preço não inferior\nao da avaliação, faixa de terreno do extinto ramal\nferroviário da antiga Estrada de Ferro Sorocabana, ligando Porto\nFeliz a Boituva, situada no Municipio de Porto Feliz, caracterizada na\nplanta de fls. 106 do Processo n.° 54.125/74-PPI, assim descrita e\nconfrontada:\nInicia no ponto I, intersecção da cerca da\nfaixa da E.F.S. com a cerca de divisa de Jacques Jacob Benaim com\nOctavio Pilon e Irmãos. Desse ponto, com o rumo de 20°45'NE\ne a distância de 24m (vinte e quatro metros) atinge o ponto II,\ncerca da faixa da E.F.S. e divisa com herdeiros de Paulo Almeida Leite;\ndesse ponto, descrevendo parte da curva à esquerda, atinge o\nponto III\n(P.T.) numa distância de 42m (quarenta e dois metros); desse\nponto, com o rumo de 63°30'NE e a distância de 52m\n(cinquenta e dois metros) atinge o ponto IV (P.C.); desse ponto,\ndescreve uma curva à direita e com o desenvolvimento de 105,30m\n(cento\ne cinco metros e trinta centímetros) atinge o ponto V (P.T.);\ndesse\nponto, com o rumo de 81°06'SE e a distância de 3 m\n(três metros) atinge o ponto VI, confrontando do ponto II ao VI\ncom herdeiros de Paulo Almeida Leite; desse ponto, segue em reta com o\nrumo de 81°06'SE e numa distância de 219,20m (duzentos e\ndezenove metros e vinte centímetros) atinge o ponto VII (P.C.);\ndesse\nponto, desenvolve uma curva à direita até o ponto VIII\n(P.T.),\nnuma distância de 50,04m (cinquenta metros e quatro\ncentímetros); desse ponto, com o rumo de 57°50'SE e numa\ndistância de 99,94m (noventa e nove metros e noventa e quatro\ncentímetros) atinge o ponto IX (P.C.); desse ponto,\ndesenvolvendo uma\ncurva à esquerda, atinge o ponto X (P.T.) numa distância\nde 55,59m (cinquenta e cinco metros e cinquenta e nove\ncentímetros);\ndesse\nponto, com o rumo de 82°38'SE e a distância de 91,67m\n(noventa e um metros e sessenta e sete centímetros) atinge o\nponto XI;\ndesse ponto, deflete à esquerda com o rumo de 11°00'NE e na\ndistância de 20m (vinte metros) atinge o ponto XII; desse ponto,\ndeflete à direita com o rumo de 82°38'SE e na\ndistância de 39m (trinta e nove metros) atinge o ponto XIII;\ndesse ponto, deflete à direita com o rumo de 6°00'SE e na\ndistância de 21m (vinte e um metros) atinge o ponto XIV; desse\nponto, deflete à esquerda com o rumo de 82°38'SE e na\ndistância de 229m (duzentos e vinte e nove metros) atinge o\nponto XV (P.C.); desse ponto, desenvolvendo uma curva à\ndireita, atinge o ponto XVI (P.T.) numa distância de 148,35m\n(cento e quarenta e oito metros e trinta e cinco centímetros);\ndesse\nponto, com o rumo de 47°38'SE e a distância de 152,26m m\n(cento e cinquenta e dois metros e vinte e seis centímetros)\natinge o\nponto XVII (P.C.); desse ponto, desenvolvendo uma curva à\nesquerda, atinge o ponto XVIII (P.T.) numa distância de 86,17m\n(oitenta e seis metros e dezessete centímetros); desse ponto,\ncom o\nrumo de 79°51'SE e a distância de 89,60m (oitenta e nove\nmetros e sessenta centímetros) atinge o ponto XIX (P.C.); desse\nponto,\ndesenvolvendo parte de uma curva à direita, atinge o ponto XX\nnuma distância de 88,50m (oitenta e oito metros e cinquenta\ncentímetros), ponto de divisa com Pedro Bonini e confrontando do\nponto VI ao ponto XX com terras de Jacques Jacob Benaim. Do ponto XX,\ndeflete à direita e com o rumo de 35°00'SW e a\ndistância de 10m (dez metros) atinge o ponto XXI; desse ponto\ndeflete à direita com o rumo de 44°00'SW e na\ndistância de 10m (dez metros) atinge o ponto XXII, confrontando\nde XX a XXII com Pedro Bonini; do ponto XXII, desenvolvendo parte de\numa curva à esquerda atinge o ponto XXIII (P.T.) numa\ndistância de 78m (setenta e oito metros); desse ponto, com o\nrumo de 79°51 'NW e a distância de 89,60m (oitenta e nove\nmetros e sessenta centímetros) atinge o ponto XXIV (P.C); desse\nponto,\ndesenvolvendo uma curva à direita, atinge o ponto XXV (P.T.)\nnuma\ndistância de 97,67m (noventa e sete metros e sessenta e sete\ncentímetros); desse ponto, com o rumo de 47°38'NW e a\ndistância de 152,26m (cento e cinquenta e dois metros e vinte e\nseis centímetros) atinge o ponto XXVI (P.C.); desse ponto,\ndesenvolvendo uma curva à esquerda, atinge o ponto XXVII (P.T.)\nnuma distância de 135,99m (cento e trinta e cinco metros e\nnoventa e nove centímetros); desse ponto, com o rumo de\n82°38'NW e\na distancia de 360,67m (trezentos e sessenta metros e sessenta e sete\ncentímetros) atinge o ponto XXVIII (P.C.); desse ponto,\ndesenvolvendo\numa curva à direita atinge o ponto XXIX (P.T.) numa\ndistância de 64,14m (sessenta e quatro metros e quatorze\ncentímetros); desse ponto, com o rumo de 57°50'NW e a\ndistância de 99,94m (noventa e nove metros e noventa e quatro\ncentímetros) atinge o ponto XXX (P.C.); desse ponto,\ndesenvolvendo uma\ncurva à esquerda, atinge o ponto XXXI (P.T.) numa\ndistância de 41,83m (quarenta e um metros e oitenta e três\ncentímetros); desse ponto, com o rumo de 81°06'NW e a\ndistância de 221,69m (duzentos e vinte e um metros e sessenta e\nnove centímetros) atinge o ponto XXXII (P.C.); desse ponto,\ndesenvovendo uma curva à esquerda, atinge o ponto XXXIII (P.T.)\nnuma distância de 94,80m (noventa e quatro metros e oitenta\ncentímetros); desse ponto, com o rumo de 63°30'S W e a\ndistância de 52m (cinquenta e dois metros) atinge o ponto XXXIV\n(P.C.); desse ponto, desenvolvendo parte de uma curva à direita,\natinge o ponto I numa distância de 60m (sessenta metros),\ninício\nda presente descrição e confrontando do ponto XXII ao\nponto I, inicial, com terras de Jacques Jacob Benaim, encerrando a\nárea de 31.841,50m² (trinta e um mil, oitocentos e\nquarenta e um metros quadrados e cinquenta decimetros quadrados).\nParágrafo único -\nO valor do imóvel, constante do respectivo laudo de\navaliação, será atualizado, até a abertura\nda licitação, mediante aplicação dos\ncoeficientes adotados para a atualização do valor das\nObrigações Reajustáveis do Tesouro Nacional.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1982.\nJOSE MARIA MARIN\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

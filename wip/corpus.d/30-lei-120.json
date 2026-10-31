@@ -1,0 +1,2290 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1981-03187": {
+   "label": "Lei nº 3.187, de 16/12/1981",
+   "title": "Dá denominação de \"Padre Gregório Huberto Beule\" à EEPG de Santa Lúcia, em Santa Lúcia.",
+   "kind": "law",
+   "enacted": "1981-12-16",
+   "published": "1981-12-17",
+   "url": "https://www.al.sp.gov.br/norma/36097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03188": {
+   "label": "Lei nº 3.188, de 16/12/1981",
+   "title": "Dá denominação de \"Waldomiro Lojúdice\" à EEPG de Magda, em Magda.",
+   "kind": "law",
+   "enacted": "1981-12-16",
+   "published": "1981-12-17",
+   "url": "https://www.al.sp.gov.br/norma/36099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03189": {
+   "label": "Lei nº 3.189, de 16/12/1981",
+   "title": "Dá denominação de \"Prof. Constante Luciano Clemente Houlmont\" à EEPG de Vila Melo, em São Vicente.",
+   "kind": "law",
+   "enacted": "1981-12-16",
+   "published": "1981-12-17",
+   "url": "https://www.al.sp.gov.br/norma/36101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03190": {
+   "label": "Lei nº 3.190, de 16/12/1981",
+   "title": "Dá denominação de \"Prof. Orlando Éllero\" à EEPG do Portão Vermelho, em Cotia.",
+   "kind": "law",
+   "enacted": "1981-12-16",
+   "published": "1981-12-17",
+   "url": "https://www.al.sp.gov.br/norma/36108",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03191": {
+   "label": "Lei nº 3.191, de 21/12/1981",
+   "title": "Dá denominação de \"José Corona\" à Via de Acesso que liga a Rodovia SP-326 ao Município de Guariba.",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03192": {
+   "label": "Lei nº 3.192, de 21/12/1981",
+   "title": "Dá denominação de \"Prof. Henrique Zollner Netto\" à EEPG de Assis, em Assis.",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03193": {
+   "label": "Lei nº 3.193, de 21/12/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao município de Santos, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03194": {
+   "label": "Lei nº 3.194, de 21/12/1981",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Sud Menucci, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03195": {
+   "label": "Lei nº 3.195, de 21/12/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Pitangueiras, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03196": {
+   "label": "Lei nº 3.196, de 21/12/1981",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, a Estrada de Ferro Sorocabana Futebol Clube, imóvel situado na cidade de Sorocaba",
+   "kind": "law",
+   "enacted": "1981-12-21",
+   "published": "1981-12-22",
+   "url": "https://www.al.sp.gov.br/norma/36120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03197": {
+   "label": "Lei nº 3.197, de 23/12/1981",
+   "title": "Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Itararé\", com sede em Itararé.",
+   "kind": "law",
+   "enacted": "1981-12-23",
+   "published": "1981-12-24",
+   "url": "https://www.al.sp.gov.br/norma/36122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03198": {
+   "label": "Lei nº 3.198, de 23/12/1981",
+   "title": "Altera o Quadro Territorial-Administrativo do Estado",
+   "kind": "law",
+   "enacted": "1981-12-23",
+   "published": "1981-12-24",
+   "url": "https://www.al.sp.gov.br/norma/36124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03200": {
+   "label": "Lei nº 3.200, de 23/12/1981",
+   "title": "Dá denominação de \"Profª Maria Gemma de Souza Oliveira\" à EEPG da Barra Velha, em Ilhabela.",
+   "kind": "law",
+   "enacted": "1981-12-23",
+   "published": "1981-12-24",
+   "url": "https://www.al.sp.gov.br/norma/36139",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03201": {
+   "label": "Lei nº 3.201, de 23/12/1981",
+   "title": "Dispõe sobre a parcela, pertencente aos municípios, do produto da arrecadação do Imposto de Circulação de Mercadorias",
+   "kind": "law",
+   "enacted": "1981-12-23",
+   "published": "1981-12-24",
+   "url": "https://www.al.sp.gov.br/norma/36141",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-03202": {
+   "label": "Lei nº 3.202, de 23/12/1981",
+   "title": "Altera dispositivos da <a target='_blank' class='anotacao-link' href='/norma/28665'>Lei n. 10.319, de 16 de dezembro de 1968</a>, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1981-12-23",
+   "published": "1981-12-24",
+   "url": "https://www.al.sp.gov.br/norma/36143",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03203": {
+   "label": "Lei nº 3.203, de 05/01/1982",
+   "title": "Declara de utilidade pública a \"Associação dos Amigos de São José\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03204": {
+   "label": "Lei nº 3.204, de 05/01/1982",
+   "title": "Declara de utilidade pública o \"Lar dos Velhinhos São Vicente de Paulo\", com sede em Santa Fé do Sul.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36147",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03205": {
+   "label": "Lei nº 3.205, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Ana Fausta de Moraes\" à EEPG do Jardim Aeroporto, em Guaratinguetá.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36149",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03206": {
+   "label": "Lei nº 3.206, de 05/01/1982",
+   "title": "Declara de utilidade pública o \"Centro de Reabilitação Bezerra de Menezes\", com sede em Araras.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03207": {
+   "label": "Lei nº 3.207, de 05/01/1982",
+   "title": "Declara de utilidade pública a \"Casa da Criança Irmã Crucifixa\", com sede em Bebedouro.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36153",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03208": {
+   "label": "Lei nº 3.208, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. Júlio de Paula Moraes\" ao trecho da Rodovia SP-103, que liga o município de Jambeiro à SP-99.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03209": {
+   "label": "Lei nº 3.209, de 05/01/1982",
+   "title": "Declara de utilidade pública a \"Igreja Evangélica Assembléia de Deus\", com sede em Votuporanga.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03210": {
+   "label": "Lei nº 3.210, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Maria Lourdes Oliveira Iha\" à EEPG de Pilar do Sul, em Pilar do Sul.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03211": {
+   "label": "Lei nº 3.211, de 05/01/1982",
+   "title": "Dá denominação de \"Angelo Cavalheiro\" à Rodovia SP-271, que liga o município de Serrana ao de Cravinhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03212": {
+   "label": "Lei nº 3.212, de 05/01/1982",
+   "title": "Dá denominação de \"Major Antonio Dinalli\" à via de acesso que liga Promissão à Rodovia BR-153.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03213": {
+   "label": "Lei nº 3.213, de 05/01/1982",
+   "title": "Dá denominação de \"Tufi Madi\" à Casa de Agricultura de  Mirassol, em Mirassol.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03214": {
+   "label": "Lei nº 3.214, de 05/01/1982",
+   "title": "Dá denominação de \"Dr. Avelino Gomes da Silva\" ao Centro de Saúde I, com sede em Registro.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36172",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03215": {
+   "label": "Lei nº 3.215, de 05/01/1982",
+   "title": "Declara de utilidade pública o \"Instituto Espírita Reencarnação\", com sede em Osasco.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36174",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03216": {
+   "label": "Lei nº 3.216, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. Alfredo Rolim de Moura\" à Rodovia SP-88, que começa na Via Presidente Dutra e termina na SP-99 (Estrada dos Tamoios)",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36176",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03217": {
+   "label": "Lei nº 3.217, de 05/01/1982",
+   "title": "Dá denominação de \"Dr. Antonio Feliciano\" ao Fórum da Comarca de São Vicente.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03218": {
+   "label": "Lei nº 3.218, de 05/01/1982",
+   "title": "Dá denominação de \"Raul Forchero Casasco\" à Rodovia SP-419 que começa no km 486 da SP-300 (Penápolis) e termina em Luiziânia.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03219": {
+   "label": "Lei nº 3.219, de 05/01/1982",
+   "title": "Dá denominação de \"José Bueno de Miranda\" à via de acesso que liga o município de Pedra Bela à Rodovia SP-8.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03220": {
+   "label": "Lei nº 3.220, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Aparecida Lopes Ramos\" à EEPG de Oriente, em Oriente.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36188",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03221": {
+   "label": "Lei nº 3.221, de 05/01/1982",
+   "title": "Declara de utilidade pública o \"Oratório Domingos Sávio\", com sede em Piquete.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03222": {
+   "label": "Lei nº 3.222, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Nelly Bahdur Cano\" à EEPG do Conjunto Habitacional Bandeirante, em Monte Alto.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36192",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03223": {
+   "label": "Lei nº 3.223, de 05/01/1982",
+   "title": "Altera a redação do nome do município de Xavantes para Chavantes",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03224": {
+   "label": "Lei nº 3.224, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. João Vicente Ferreira\" à EEPG da Vila Nova Bremen, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03225": {
+   "label": "Lei nº 3.225, de 05/01/1982",
+   "title": "Declara de utilidade pública a \"Associação das Irmãs Franciscanas de Cravinhos\", com sede em Cravinhos",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03227": {
+   "label": "Lei nº 3.227, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. Cid Augusto Guelli\" à EEPG do Bairro Itaim, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03228": {
+   "label": "Lei nº 3.228, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Maria Aparecida de Souza Campos\" à EEPG de Guarapiranga, em Ribeirão Bonito.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03229": {
+   "label": "Lei nº 3.229, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. José Sylvio Cimino\" à EEPG do Jardim Santa Emília, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03230": {
+   "label": "Lei nº 3.230, de 05/01/1982",
+   "title": "Dá denominação de \"Professora Josepha de Sant'Anna Neves\" à EEPG do Bairro Topolândia, em São Sebastião",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/46886",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03231": {
+   "label": "Lei nº 3.231, de 05/01/1982",
+   "title": "Declara de utilidade pública o \"Conselho de Entidades Assistenciais de Franca - CEAF\", com sede em Franca.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03232": {
+   "label": "Lei nº 3.232, de 05/01/1982",
+   "title": "Dá denominação de \"Prof. Flávio Xavier Arantes\"  à EEPG do Jardim Santa Rita, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36215",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03233": {
+   "label": "Lei nº 3.233, de 05/01/1982",
+   "title": "Dá denominação de \"Profª. Ilia Zilda Innocenti Blanco\" à EEPG do Bairro das Lavras, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03234": {
+   "label": "Lei nº 3.234, de 05/01/1982",
+   "title": "Dá denominação de \"Tokuzo Terazaki\"  à EEPG da Fazenda Casa Branca, em Suzano.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03235": {
+   "label": "Lei nº 3.235, de 05/01/1982",
+   "title": "Declara de utilidade pública a \"Assistência Beneficente Canaã\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1982-01-05",
+   "published": "1982-01-06",
+   "url": "https://www.al.sp.gov.br/norma/36221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03236": {
+   "label": "Lei nº 3.236, de 24/03/1982",
+   "title": "Declara de utilidade pública o \"Serviço de Obras Sociais de Boituva\", com sede em Boituva.",
+   "kind": "law",
+   "enacted": "1982-03-24",
+   "published": "1982-03-25",
+   "url": "https://www.al.sp.gov.br/norma/36223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03237": {
+   "label": "Lei nº 3.237, de 24/03/1982",
+   "title": "Declara de utilidade pública o \"Lar Escola Redenção\", com sede em Araraquara.",
+   "kind": "law",
+   "enacted": "1982-03-24",
+   "published": "1982-03-25",
+   "url": "https://www.al.sp.gov.br/norma/36225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1982-03238": {
+   "label": "Lei nº 3.238, de 24/03/1982",
+   "title": "Dá denominação de \"Prof. Norival Mendes\" à EEPG de Monte Alto, em Monte Alto.",
+   "kind": "law",
+   "enacted": "1982-03-24",
+   "published": "1982-03-25",
+   "url": "https://www.al.sp.gov.br/norma/36227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1981-03187",
+   "short": "Lei 3187/1981",
+   "title": "Lei nº 3.187, de 16/12/1981 (Dá denominação de \"Padre Gregório Huberto Beule\" à EEPG de Santa Lúcia, em Santa Lúcia.)",
+   "url": "https://www.al.sp.gov.br/norma/36097",
+   "first_law": "lei-1981-03187",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3187-16.12.1981.html",
+     "sha256": "12d7b73c27387d6acb245aef0e46c6c257dd3b46d4c1c6c9c720ca33a55e7c99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.187, DE 16 DE DEZEMBRO DE 1981\nDá a denominação de \"Pe. Gregório Huberto\nBeule\" à Escola Estadual de 1.° Grau de Santa Lúcia,\nem Santa Lúcia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pe. Gregório\nHuberto Beule\" a Escola Estadual de 1.° Grau de Santa Lúcia,\nem Santa Lúcia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPubiicada na Assessoria Técnico-Legislativa, aos 16 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisao - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03188",
+   "short": "Lei 3188/1981",
+   "title": "Lei nº 3.188, de 16/12/1981 (Dá denominação de \"Waldomiro Lojúdice\" à EEPG de Magda, em Magda.)",
+   "url": "https://www.al.sp.gov.br/norma/36099",
+   "first_law": "lei-1981-03188",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3188-16.12.1981.html",
+     "sha256": "b40aa22946e7f06275d0266c3f2ed1058f18b6bc2c7b5ed8baf5eedb33c8d986",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.188, DE 16 DE DEZEMBRO DE 1981\nDá a denominação de \"Waldomiro Lojúdice\" à\nEscola Estadual de 1.º Grau de Magda, em Magda\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Waldomiro Lojúdice\" a\nEscola Estadual de 1.° Grau de Magda, em Magda.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03189",
+   "short": "Lei 3189/1981",
+   "title": "Lei nº 3.189, de 16/12/1981 (Dá denominação de \"Prof. Constante Luciano Clemente Houlmont\" à EEPG de Vila Melo, em São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/36101",
+   "first_law": "lei-1981-03189",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3189-16.12.1981.html",
+     "sha256": "4203cffa795496e9a400352baf12fe9d938a6b82b6b78fdb9e0ff79323970c73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.189, DE 16 DE DEZEMBRO DE 1981\nDá a denominação de \"Prof. Constante Luciano\nClemente Houlmont\" à Escola Estadual de 1.º Grau de Vila\nMelo, em São Vicente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Constante Luciano\nClemente Houlmont\" a Escola Estadual de 1.° Grau de Vila Melo, em\nSão Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03190",
+   "short": "Lei 3190/1981",
+   "title": "Lei nº 3.190, de 16/12/1981 (Dá denominação de \"Prof. Orlando Éllero\" à EEPG do Portão Vermelho, em Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/36108",
+   "first_law": "lei-1981-03190",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3190-16.12.1981.html",
+     "sha256": "6dad5a40d9cf68d9186c62d66c13b04d09ca4c693fa41d0bc7162959646d4b71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.190, DE 16 DE DEZEMBRO DE 1981\nDá a denominação de \"Prof. Orlando Éllero\"\nà Escola Estadual de 1.° Grau do Portão Vermelho, em\nCotia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Orlando\nÉllero\" a Escola Estadual de 1.° Grau do Portão\nVermelho, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03191",
+   "short": "Lei 3191/1981",
+   "title": "Lei nº 3.191, de 21/12/1981 (Dá denominação de \"José Corona\" à Via de Acesso que liga a Rodovia SP-326 ao Município de Guariba.)",
+   "url": "https://www.al.sp.gov.br/norma/36110",
+   "first_law": "lei-1981-03191",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3191-21.12.1981.html",
+     "sha256": "fc54fb8ba129da47c5f19a51c9df6281c209a35df96b3174efd36d9056041dd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.191, DE 21 DE DEZEMBRO DE 1981\nDá a denominação de «José\nCorona» à via de acesso que liga a rodovia SP-326 ao\nMunicípio de Guariba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «José\nCorona» a via de acesso que liga a rodovia SP-326 ao\nMunicípio de Guariba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro\nde 1981.\nEsther Zinsiy, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03192",
+   "short": "Lei 3192/1981",
+   "title": "Lei nº 3.192, de 21/12/1981 (Dá denominação de \"Prof. Henrique Zollner Netto\" à EEPG de Assis, em Assis.)",
+   "url": "https://www.al.sp.gov.br/norma/36112",
+   "first_law": "lei-1981-03192",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3192-21.12.1981.html",
+     "sha256": "607bf2e61307705d0148cb95b4e12705a746089f8ee807a11b8690e53d89f563",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.192, DE 21 DE DEZEMBRO DE 1981\nDá a denominação de «Prof. Henrique Zollner\nNetto» à Escola Estadual de 1.° Grau de Assis, em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Henrique\nZollner Netto» a Escola Estadual de 1.° Grau de Assis, em\nAssis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03193",
+   "short": "Lei 3193/1981",
+   "title": "Lei nº 3.193, de 21/12/1981 (Autoriza a Fazenda do Estado a alienar, por doação, ao município de Santos, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/36114",
+   "first_law": "lei-1981-03193",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3193-21.12.1981.html",
+     "sha256": "6c18a3462050d191b46f3a83310d094295e59d8a4ec10bcf18861853ed0bdfe7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.193, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao\nMunicípio de Santos, imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\nalienar, por\ndoação, ao Município de Santos, área\nocupada pelos leitos das Ruas Dona\nLuiza Macuco e Silva Jardim, caracterizada na Planta n.° 5.108 da\nProcuradoria Geral do Estado, assim descrita e caracterizada:\nInicia no ponto A, situado no cruzamento da Avenida Conselheiro Nebias\ncom a Rua Dona Luiza Macuco; deste ponto, segue confrontando com os\nprédios de n.°s 124, 122, 120, 118, 116, 112, 110, 108, 106,\n104, 102,\n100, 98, 96, 94, 92, 90, 88, 86, 82, 80, Rua Campos Mello, prédio de n. 72, 70, 68, 66, 64, 62, 60, 58,\n56,\n54, 52, 48, 46, 44, 42, e o de n.º 40, prédio ocupado\npelo Centro\nde Saúde, na distância de 253,58m (duzentos e cinquenta e\ntrês metros\ne cinquenta e oito centímentros), até encontrar o ponto\nB; deste ponto,\ndeflete à esquerda e seguem confrontando com a área\nocupada pelo Centro\nde Saúde, na distância de 5m (cinco metros), até\nencontrar o ponto o\nponto C; deste ponto, deflete à esquerda e segue confrontando\ncom a\nárea ocupada pelo Centro de Saúde e a área ocupada\npelo Instituto\nAdolfo Lutz, na distância de 84,64m (oitenta e quatro metros, e\nsessenta e quatro centímetros), até encontrar o ponto D;\ndeste ponto\ndeflete à direita e segue na direção do\nalinhametno da Rua\nAntenos da Rocha Leite, confrotando com a mesma na distância de\n21m\n(vinte e um metros), até encontrar o ponto E; deste ponto,\ndeflete à\ndireita e segue confrotando com a área ocupada pela\nAssociação dos Bananicultores do Estado de São\nPaulo, na distância de\n4,24m (quatro metros e vinte e quatro centímetros)\naté encontrar\no ponto F; deste ponto, deflete à esquerda e segue confrotando\ncom a\nreferida Associação e a área ocupada pela\nDelegacia Regional do\nLitoral Sub Frota - DERIN na distância de 82m (oitenta e\ndois\nmetros), até encontrar o ponto G; deste ponto, deflete à\nesquerda e\nsegue confrotando com a àrea ocupada pela mencionada Delegacia na\ndistância 4,24m (quatro metros e vinte e quatro\ncentímetros), até\nencontrar o ponto H; deste ponto, deflete à esquerda e\nsegue\nconfrontando ainda com área ocupada pela Delegacia Regional\ndo\nLitoral, na distância de 118,70m (cento e dezoito metros e\nsetenta\ncentímetros), até encontrar o ponto I ; deste ponto,\ndeflete à direita\ne segue confrontando com terreno de marinha, na\ndistância de\n12,50m ( doze metros e cinquenta centímetros ), até\nencontrar o ponto\nJ, situado a 1m (um metro) , de distância do lado esquerdo\ndo\nalinhamento da Rua Dona Luiza Macuco; deste ponto deflete\nà\ndireita e segue afastado 1m (um metro), do lado esquerdo do\nalinhamento da Rua Dona Luiza Macuco, cruzando as Ruas Silva Jardim e\nCampos Mello, na distância de 378,62m (trezentos e setenta e\noito\nmetros e sessenta e dois centímetros ), até encontrar o\nponto K ,\nsituado no alinhamento da Avenida Conselheiro Nébias; deste\nponto,\ndeflete à direita e segue em direção ao\nalinhamento dessa\navenida, na distância de 12m (doze metros), até encontrar\no ponto A,\ninicial, encerrando a área de 6.133,48m² (seis mil, cento\ne\ntrinta e três metros quadrados e quarenta e oito\ndecímetros\nquadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Da escritura deverão constar cláusulas, termos e\ncondições que\nassegurem a efetiva utilização do imóvel para o\nfim a que se destina e\nque impeçam a sua transferência, a qualquer titulo,\nestipulando-se que, em caso de inadimplemento, será o contrato\nrescindindo independentemento, de indenização por\nbenfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei\nentrará em vigor na data de sua publicação.\nPálacio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de\nOliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativo, aos 21 de dezembro\nde 1981.\nEsther Zinsly, diretor (Divisão - Nível II).\nLEI N. 3.193, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao\nMunicípio de Santos, imóvel situado nessa localidade\nRetificação\nArtigo 1.° - na 11.ª linha\nonde se lê:\n«... 88,86 82,80, ...»\nleia-se:\n«... 88,86,82,80, ...»\nNa 25.ª linha\nonde se lê:\n«... até encontrar o ponto D; dste ponto ...»\nleia-se:\n«... até encontrar o ponto D; deste ponto ...»\nNa 33.ª linha\nonde se lê:\n«... até encontrar o ponto F, deste ponto, deflete\nleia-se:\n«... até encontrar o ponto F; deste ponto, deflete\nNa 35.ª linha\nonde se lê:\n«... ocupada pela Delegacia Regional do Litoral Sub Frota\nleia-se:\n«... ocupada pela Delegacia Regional do Litoral-Sub Frota\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03194",
+   "short": "Lei 3194/1981",
+   "title": "Lei nº 3.194, de 21/12/1981 (Autoriza o Departamento de Estradas de Rodagem - DER a alienar, por doação, ao Município de Sud Menucci, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/36116",
+   "first_law": "lei-1981-03194",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3194-21.12.1981.html",
+     "sha256": "a38a2ccdaf30d0a21d24b894d2eb057b5d73dac7d61a458dcaa79304840cbc8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.194, DE 21 DE DEZEMBRO DE 1981\nAutoriza o Departamento de Estradas de Rodagem a alienar, por\ndoação, ao Município de Sud Menucci, imóvel\nsituado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem\nautorizado a alienar, por doação, ao Município de\nSud Menucci, imóvel situado nessa localidade,\nconstituído por faixa de terreno ocupada pelo acesso da Rodovia\nSP-310, destinado à utilização como via\npública e caracterizado no Desenho n.° 27.996, do DER, assim\ndescrito e confrontado:\ninicia no ponto \"A\", situado do lado esquerdo da faixa no sentido Sud\nMenucci à SP-310, na esquina da rua Alberto Whately; daí segue\nem curva circular à esquerda, acompanhando o eixo da faixa até o\nponto \"B\", na distância de 142m (cento e quarenta e dois metros);\ndaí segue em linha reta até o ponto \"C\", na\ndistância de 179m (cento e setenta e nove metros); daí\ndeflete à direita num ângulo de 112°47', até o ponto\n\"D\", situado do lado direito da faixa no sentido Sud Menucci à SP-310,\nna distância de 32m (trinta e dois metros); daí deflete à\ndireita num angulo de 67°13', seguindo em linha reta até o\nponto \"E\", na distância de 165m (cento e sessenta e cinco\nmetros), daí segue em curva circular acompanhando o eixo da\nfaixa até o ponto \"F\", na distância de 149m (cento e\nquarenta e nove metros); daí deflete à direita num ângulo de 90°\naté o ponto inicial \"A\" na distância de 30m (trinta\nmetros), encerrando 9.540m² (nove mil, quinhentos e quarenta\nmetros quadrados), com as seguintes confrortações:\ndo ponto \"A ao ponto \"C\" com José Paulino Gonçalves;\ndo ponto \"C ao ponto \"D\" com D.E.R.;\ndo ponto \"D' ao ponto \"F\" com José Antonio Lisboa e\ndo ponto \"F\" ao ponto \"A\" com a rua Alberto Whately.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento\nserá o contrato rescindido independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03195",
+   "short": "Lei 3195/1981",
+   "title": "Lei nº 3.195, de 21/12/1981 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Pitangueiras, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/36118",
+   "first_law": "lei-1981-03195",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3195-21.12.1981.html",
+     "sha256": "ed5d46f9e9c1fb7dba806ea46ff598cd09dc45bfd0796b6d79989655a0d5c4d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.195, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao\nMunicípio de Pitangueiras, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\nalienar, por doação, ao Município de Pitangueiras,\nimóvel com benfeitorias nele situado, destinado à\ninstalação da Câmara Municipal e do Serviço\nAutônomo de Água e Esgoto, caracterizado na Planta n.°\n262, da Procuradoria Geral do Estado, assim descrito e confrontado:\ninicia no ponto \"A\", situado na intersecção dos\nalinhamentos prediais das Ruas Dr. Euclides Zanine Caldas e Espinto\nSanto; desse ponto, segue o alinhamento predial da Rua Espírito\nSanto, confrontando com a mesma, na distância de 44m (quarenta e\nquatro metros), até encontrar o ponto \"B\"; desse ponto, deflete\nà direita e segue o muro de divisa, confrontando com terreno de\npropriedade de José Felício ou sucessores, na\ndistância de 31,55m (trinta e um metros e cinquenta e cinco\ncentímetros), até encontrar o ponto \"C\"; desse ponto\ndeflete à direita e segue o muro de divisa, confrontando com\nterreno de propriedade de Carlos Maggio ou sucessores, na\ndistância de 44m (quarenta e quatro metros), até atingir o\nponto \"D\"; desse ponto, deflete à direita e segue o alinhamento\npredial da Rua Dr. Euclides Zanine Caldas, confrontando com a mesma, na\ndistância de 31,75m (trinta e um metros e setenta e cinco\ncentímetros), até encontrar o ponto inicial \"A\",\nencerrando uma área de 1392,60m² (hum mil, trezentos e noventa e\ndois metros quadrados e sessenta decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência, a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento,\nserá o contrato rescindido, independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de\nOliveira\nSecretário da Justiça\nOctávio Gonzaga Júnior, Secretário da\nSegurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03196",
+   "short": "Lei 3196/1981",
+   "title": "Lei nº 3.196, de 21/12/1981 (Autoriza a Fazenda do Estado a alienar, por doação, a Estrada de Ferro Sorocabana Futebol Clube, imóvel situado na cidade de Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/36120",
+   "first_law": "lei-1981-03196",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3196-21.12.1981.html",
+     "sha256": "54ff1418123c4341fd1e68af5fc1151733b19bebc4e5e27e79d4827e980b2f31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.196, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao\nEstrada de Ferro Sorocabana Futebol Clube, imóvel situado na\ncidade de Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\nalienar, por doação, ao Estrada de Ferro Sorocabana\nFutebol Clube, com sede em Sorocaba, terreno situado nessa cidade a rua\nAparecida n.° 176, destinado à instalação de\npraça de esportes, caracterizado na planta integrante do\nProcesso n.° 65.171-79PGE, assim descrito e confrontado:\ncomeça no ponto 1, canto de divisa com o fundo das casas de\nn.°s 220 e 232 da Rua Aparecida; desse ponto segue com o rumo de\n69°22'SE e na distância de 44,15m (quarenta e quatro metros e\nquinze centímetros) atinge o ponto 2; desse ponto, deflete\nà direita com o rumo de 67º28'SE e na distância de\n22m (vinte e dois metros) atinge o ponto 3; desse ponto, deflete\nà direita com o rumo de 66º04'SE e na distância de\n24,59m (vinte e quatro metros e cinquenta e nove centímetros),\natinge o ponto 4; desse ponto, deflete à direita com o rumo de\n61°12'SE e na distância de 12,64m (doze metros e sessenta e\nquatro centímetros) atinge o ponto 5; desse ponto, deflete\nà direita com o rumo de 57°12'SE e na distância de\n4,25m (quatro metros e vinte e cinco centímetros) atinge o ponto\n8; desse ponto, deflete à direita com o rumo de 55°37'SE e\nna distância de 11,21m (onze metros e vinte e um\ncentímetros) atinge o ponto 7; desse ponto, deflete à\ndireita com o rumo 52°00'SE e na distância de 9m (nove\nmetros) atinge o ponto 8; desse ponto, deflete à direita com o\nrumo de 47º41'SE e na distância de 53,27m (cinquenta e\ntrês metros e vinte e sete centímetros) atinge o ponto 9;\ndesse ponto, deflete à direita com o rumo de 40°19'SE e na\ndistância de 20,87m (vinte metros e oitenta e sete\ncentímetros) atinge o ponto 10; desse ponto, deflete à\ndireita com o rumo de 34°16'SE e na distância de 35,61m\n(trinta e cinco metros e sessenta e um centímetros) atinge o\nponto 11; desse ponto, deflete à direita com o rumo de\n33°41'SE e na distância de 40,65m (quarenta metros e sessenta\ne cinco centímetros) atinge o ponto 12, confrontando do ponto 1\nao 12 com os fundos das casas de n.°s 232 da Rua Aparecida; 78 - 92\n104 - 114 - 126 - 140 - 152 - 164 - 176 - 196 - 200 - 214 - 226 - 238 -\n248 - 262 - 274 - 286 - 296 - 310 e 322 da Alameda Kenworthy; desse\nponto, deflete à direita com o rumo de 40°47'SW e na\ndistância de 16,82m (dezesseis metros e oitenta e dois\ncentímetros) atinge o ponto 13; desse ponto, deflete à\ndireita com o rumo de 73°03'NW e na distância de 47,60m\n(quarenta e sete metros e sessenta centímetros) atinge o ponto\n14; desse ponto, deflete à direita com o rumo de 60°53'NW e\nna distancia de 63,28m (sessenta e três metros e vinte e oito\ncentímetros) atinge o ponto 15; desse ponto, deflete à\nesquerda com o rumo de 64°48'NW e na distância de 134,92m\n(cento e trinta e quatro metros e noventa e dois centímetros)\natinge o ponto 16; desse ponto, deflete à direita com o rumo de\n25°16'NE e na distância de 2,18m (dois metros e dezoito\ncentímetros) atinge o ponto 17; desse ponto, deflete à\nesquerda com o rumo de 38°00'NW e na distância de 23,25m\n(vinte e três metros e vinte e cinco centímetros) atinge o\nponto 18; confrontando do ponto 12 ao 18 com a FEPASA; desse ponto,\ndeflete à direita com o rumo de 58°28'NE e na\ndistância de 20,95m (vinte metros e noventa e cinco\ncentímetros) atinge o ponto 19; desse ponto, deflete à\nesquerda com o rumo de 21°12'NE e na distância de 6,50m (seis\nmetros e cinquenta centímetros) atinge o ponto 20, confrontando\ndo ponto 18 ao 20 com o fundo das casas n.°s 152 - 154 - 162 - 164\ne 172; desse ponto, deflete à esquerda com o rumo de\n43°00'NW e na distância de 48m (quarenta e oito metros)\natinge o ponto 21 confrontando com a casa de n.° 172; desse ponto,\ndeflete à direita e segue pelo alinhamento da Rua Aparecida com\no rumo de 47°00'NE e na distância de 7m (sete metros) atinge\no ponto 22; divisa com a casa n.° 180; desse ponto, deflete\nà direita pela divisa da casa 180 e com o rumo de 43°00'SE e\na distância de 45,20m (quarenta e cinco metros e vinte\ncentímetros) atinge o ponto 23; desse ponto, deflete à\nesquerda com o rumo de 21°12'NE e na distância de 38,20m\n(trinta e oito metros e vinte centímetros) atinge o ponto 1,\ninicial, confrontando do ponto 23 ao 1 com os fundos das casas da Rua\nAparecida de n.°s 180 - 190 - 192 - 200 e 220, e englobando uma\nárea de 18,543m² (dezoito mil, quinhentos e quarenta e\ntrês metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento,\nserá o contrato rescindido, independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de\nOliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.196, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a alienar, por doação, ao\nEstrada de Ferro Sorocabana Futebol Clube, imóvel situado na\ncidade de Sorocaba\nRetificação\nArtigo 1.º - na 54.ª linna\nonde se lê:\n«... na distância de 38.20m (trinta e oito ...) atinge\nleia-se:\n«... na distância de 38,20m (trinta e oito ...) atinge\nLEI N. 3.196, DE 21 DE DEZEMBRO DE 1981\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Estrada de Ferro Sorocabana\nFutebol Clube, imóvel situado na cidade de Sorocaba\nRetificação do D.O. de 13-01-82\nLeia-se a Ementa como segue e não como foi publicada\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03197",
+   "short": "Lei 3197/1981",
+   "title": "Lei nº 3.197, de 23/12/1981 (Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Itararé\", com sede em Itararé.)",
+   "url": "https://www.al.sp.gov.br/norma/36122",
+   "first_law": "lei-1981-03197",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3197-23.12.1981.html",
+     "sha256": "48ed1972eafff54844fe7ee18275d84c9ac75606f80cb21d9c552cddb8f45e66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.197, DE 23 DE DEZEMBRO DE 1981\nDeclara de utilidade pública a Associação de Pais\ne Amigos dos Excepcionais de Itararé, com sede em Itararé\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Itararé, com sede em Itararé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nPublicada na Assessoria\nTécnico-Legislativa, aos 23 de dezembro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03198",
+   "short": "Lei 3198/1981",
+   "title": "Lei nº 3.198, de 23/12/1981 (Altera o Quadro Territorial-Administrativo do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/36124",
+   "first_law": "lei-1981-03198",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3198-23.12.1981.html",
+     "sha256": "98a198c4186ae5ff2388a9abe286d342377b0d6616fbe925d564606b43e52a3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.198, DE 23 DE DEZEMBRO DE 1981\nAltera o Quadro Territorial-Administrativo do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Quadro Territorial-Administrativo do Estado,\nestabelecido pela Lei n. 8.050, de 31 de dezembro de 1963,\nrepromulgada pela Assembléia Legislativa como Lei n. 8.092, de 28 de\nfevereiro de 1964, fica alterado na conformidade do disposto na\npresente lei.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - São criados os seguintes distritos:\nI - o Distrito de Bela Vista\nSão-Carlense com sede no Bairro de Bela Vista e com território\npertencente ao Município de São Carlos, tendo as seguintes divisas:\na) com o Distrito de São Carlos:\ncomeça no ribeirão Cã-Cã, na foz do córrego da Fazenda Rancho Alegre;\nsobe por este até sua cabeceira oriental, no divisor entre o rio\nMonjolinho e o ribeirão Cã-Cã; segue por este divisor em demanda da\ncabeceira setentrional do córrego Mineirinho, pelo qual desce até sua\nfoz, no rio Monjolinho; desce por este até seu cruzamento com o\nprolongamento do eixo da Avenida Henrique Gregori; segue por este\nprolongamento e pelo eixo da referida avenida até seu entroncamento com\no eixo da Avenida Grécia; deflete à esquerda e segue pelo eixo desta\navenida até seu entroncamento com o eixo da Rua Coronel Leopoldo Prado;\ndeflete à esquerda e continua pelo eixo desta rua até o entroncamento\ncom o eixo da Rua dos Ferroviários; deflete à direita e continua pelo\neixo desta rua até encontrar o eixo da Rua João Lourenço Rodrigues;\ndeflete à esquerda e segue pelo eixo desta rua até encontrar a linha da\nFEPASA - Ferrovia Paulista S.A. (antiga Companhia Paulista de Estradas\nde Ferro); deflete à direita, seguindo pela referida linha, até cruzar\no galho ocidental do córrego das Antas; sobe por este galho até sua\ncabeceira sudocidental no divisor Laranja Azeda-Santa Maria e Água\nFria: segue por este divisor em demanda da cabeceira sudoriental do\ncórrego da Água Fria, pelo qual desce até sua foz, no rio Monjolinho;\ndesce por este rio até sua foz, no ribeirão Cã-Cã;\nb) com o Município de Ibaté:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Município de São Carlos com o de Ibaté;\nII - O Distrito de\nBiritiba-Ussu, com sede no bairro de igual nome e com território do\nMunicípio de Mogi das Cruzes, tendo as seguintes divisas:\na) com o Distrito de Mogi das Cruzes:\ncomeça no rio Biritiba-Mirim, na foz de um córrego que contraverte com\no ribeirão da Estiva; sobe por este córrego até sua cabeceira, no\ndivisor Biritiba-Mirim-Jundiaí; alcança, na contravertente, a cabeceira\noriental do ribeirão da Estiva, pelo qual desce até a foz da água da\nFazenda do Chá;\nb) com o Distrito de Taiaçupeba:\ncomeça no ribeirão da Estiva, na foz da água da Fazenda do Chá; sobe\npor esta até sua cabeceira meridional, no divisor Estiva-Grande; segue\npor este divisor em demanda da cabeceira ocidental da água dos Pintos;\ndesce por esta até o rio Grande e por este até sua foz, no rio Jundiaí;\nsobe por este até a foz do rio Jundiaizinho e por este acima até sua\ncabeceira sudocidental, no divisor Jundiaí-Itatinga; caminha por este\ndivisor em demanda da cabeceira setentrional do rio Claro, pelo qual\ndesce até sua foz, no rio Itatinga;\nc) com os Municípios de Biritiba-Mirim e Santos:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Mogi das Cruzes com os outros\nMunicípos referidos nesta alínea;\nIII - o Distrito de Boa Vista\ndos Andradas, com sede no bairro de igual nome e com território\npertencente ao Município de Álvares Florence, tendo as seguintes\ndivisas:\na) com o Distrito de Álvares Florence:\ncomeça no córrego Guariroba, na foz do córrego Lúcio, pelo qual sobe\naté sua cabeceira mais ocidental, no divisor Guariroba-Tomases;\nalcança, na contravertente, a cabeceira oriental do córrego da Fazenda\nVotuporanga, pelo qual desce até sua foz, no ribeirão Tomasão ou\nTomases; continua pelo contraforte fronteiro até alcancar o divisor\nTomasão-Bonito; segue por este divisor em demanda da cabeceira\nsudoriental do córrego Terra Preta, pelo qual desce até a foz da água\ndo Jacu; sobe por esta até sua cabeceira nororiental, no divisor\nBonito-Três Lagoas; alcança, na contravertente, a cabeceira\nsudocidental do córrego Três Lagoas, pelo qual desce até a foz da água\nda Venda; sobe per esta até sua cabeceira nororiental, no espigão\nMarinheiro-Tomases;\nb) com os Municipios de Cardoso e Américo de Campos:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Municipio de Álvares Florence com os outros\nMunicípios referidos nesta alínea;\nIV - o Distrito de Boa Vista\nPaulista, com sede no conjunto formado pelos Bairros SESC e Boa Vista e\ncom território pertencente ao Municipio de Suzano, tendo estas divisas:\na) com o Distrito de Suzano:\ncomeça no rio Tiete, na foz do córrego da Capela; desce\npor este até a foz do ribeirão Guaió;\nb) com os Municipios de Poá, Itaquaquecetuba e Mogi das Cruzes:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Suzano com os outros Municipios\nreferidos nesta alinea;\nV - o Distrito de Cezar de\nSouza, com sede no bairro de igual nome e com território pertencente ao\nMunicipio de Mogi das Cruzes, tendo as seguintes divisas:\na) com o Distrito de Mogi das Cruzes:\ncomeça na confluência do rio Biritiba Mirim com o rio Tietê; desce por\neste até a foz do ribeirão Botujuru; sobe por este até cruzar com a\nreta que tem origem na cabeceira mais ocidental do ribeirão Guararema,\nno espigão Tietê-Paraiba, e vai a cabeceira mais meridional do ribeirão\nLambari ou da Divisa, na serra do Itapeti;\nb) com o Distrito de Sabaúna:\ncomeça no ribeirão Botujuru, no ponto onde cruza a reta que, partindo\nda cabeceira mais meridional do ribeirão Lambari ou da Divisa, na serra\ndo Itapeti, vai à cabeceira mais ocidental do ribeirão Guararema, no\nespigão Tietê-Paraiba; segue pela citada reta até a cabeceira mais\nocidental do ribeirão Guararema; dai, segue pelo espigão-mestre\nTietê-Paraiba até encontrar a cabeceira do córrego Lindeiro;\nc) com o Municipio de Biritiba Mirim:\nprevalece a divisa descrita pela\nLei n. 8.092, de 28 de fevereiro de 1964, no tocante ao Municipio de\nMogi das Cruzes com o de Biritiba Mirim;\nVI - o Distrito de Cidade\nKemel, com sede no bairro de igual nome e com território pertencente ao\nMunicipio de Poá, tendo as seguintes divisas:\na) com o Distrito de Poá:\ncomeça no ribeirão Três Pontes, no ponto de cruzamento com o\nprolongamento do eixo da Avenida Três Pontes; segue por este\nprolongamento e pelo eixo da citada avenida até cruzar com o eixo da\nAvenida Desembargador Castro de Carvalho, pelo qual segue até cruzar\ncom o eixo da Rua Pio XII; segue pelo eixo desta até a cabeceira do\ncórrego Washington Luis Pereira de Sousa, pelo qual desce até cruzar\ncom a reta da divisa Poá-Itaquaquecetuba;\nb) com os Municipios de Ferraz de Vasconcelos e Itaquaquecetuba:\nprevalecem as divisas descritas pela Lei n. 8.092. de 28 de fevereiro\nde 1964, no tocante ao Municipio de Poá com os outros Municipios\nreferidos nesta alinea;\nVII - o Distrito de Estiva\nGerbi. com sede no Bairro da Estiva e com território pertencente ao\nMunicipio de Moji-Guaçu, tendo as seguintes divisas\na) com o Distrito de Moji-Guaçu:\ncomeça na confluência dos córregos São João ou Campo Redondo e Jangada,\nformadores do ribeirão dos Anhumas; desce por este até a foz do córrego\ndo Sitio Santa Terezinha; deste ponto vai, em reta, à foz do córrego do\nPantanal ou do Engenho Velho, no córrego da Onça ou do Ipê; dai, segue\npor nova reta, de rumo Oeste, até o eixo da Rodovia SP-340; segue pelo\neixo desta rodovia até cruzar com o córrego Itaqui, pelo qual sobe até\nsua cabeceira nororiental no divisor Pedras-Oriçanga; segue por este\ndivisor em demanda da cabeceira mais ocidental do córrego do Pilão\nd'Água, pelo qual desce até sua foz, no rio Oriçanga; sobe por este até\nencontrar a divisa entre os Municipios de Moji-Guaçu e Espirito Santo\ndo Pinhal (antes denominado Pinhal);\nb) com o Municipio de Espirito Santo do Pinhal:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Municipio de Moji-Guaçu com o de Espirito Santo do\nPinhal\nVIII - o Distrito de Euclides\nda Cunha Paulista, com sede no Bairro de Euclides da Cunha e com\nterritório pertencente ao Municipio de Teodoro Sampaio, tendo as\nseguintes divisas:\na) com o Distrito de Rosana:\ncomeça no rio Paranapanema, na foz do ribeirão Grande ou Jacu, sobe por\neste até sua cabeceira nororiental, no espigão-mestre\nParaná-Paranapanema; continua por este espigão em demanda da cabeceira\nsetentrional do ribeirão da Anta:\nb) com o Distrito de Teodoro Sampaio:\ncomeça no espigão-mestre Paraná-Paranapanema, na cabeceira setentrional\ndo ribeirão da Anta; segue por aquele espigão, que deixa, à direita o\nribeirão Água Branca ou Pernambi e, a esquerda, o ribeirão Laranja\nAzeda e o córrego Cristal, em demanda da cabeceira norocidental do\nribeirão do Engano, pelo qual desce até sua foz, no rio Paranapanema;\nc) com o Estado do Paraná:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Municipio de Teodoro Sampaio com o Estado do\nParaná;\nIX - O Distrito de Jardim\nPresidente Dutra, com sede no bairro de igual nome e com território\npertencente ao Município de Guarulhos. tendo as seguintes divisas:\na) com o Distrito de Guarulhos:\ncomeça na divisa Guarulhos-Arujá, no ponto onde cruza a Rodovia\nPresidente Dutra; deste ponto segue pelo canteiro central da mesma\nrodovia, no sentido Rio de Janeiro-São Paulo, até encontrar o córrego\ndo Aterrado; desce por este até encontrar a Estrada de Guarulhos-Bom\nSucesso; segue pelo eixo desta no sentido de Bom Sucesso, até encontrar\na Rua 51 do Loteamento Jardim Presidente Dutra: segue pelo eixo desta\nRua 51 e pelo seu prolongamento até encontrar o rio Baquirivu-Guaçu;\nsobe por este até a foz do ribeirão das Lavras, pelo qual sobe até a\nfoz do córrego do Entulho; sobe por este até a cabeceira do seu galho\nmais setentrional e daí, em reta de rumo norte, até encontrar a divisa\nentre os Municípios de Guarulhos e Mairiporã;\nb) com os Municipios de Nazaré Paulista, Santa Isabel e Arujá:\nprevalecem as divisas descritas pela Lei n. 8.092 de 28 de fevereiro\nde 1964, no tocante ao Município de Guarulhos com os outros Municípios\nreferidos nesta alínea;\nX - O Distrito de Mailasqui, com sede no\nbairro de igual nome e com território pertencente ao Município de São\nRoque, tendo as seguintes divisas:\na) com o Distrito de Canguera:\ncomeça no ribeirão da Vargem Grande, na foz do ribeirão do Caetê; sobe\npor este até a foz do córrego de Maria Luiza; sobe por este até sua\ncabeceira, no divisor que deixa à esquerda, as águas do córrego do\nCarmo e as do ribeirão Ponte Lavrada; segue por este divisor até seu\nentroncamento com o espigão Sorocaba-Putribu; segue por este espigão\naté seu entroncamento com o contraforte da margem direita do córrego\nSanta Helena;\nb) com o Distrito de São Roque:\ncomeça no espigão Sorocaba-Putribu, no ponto de entroncamento com o\ncontraforte da margem direita do córrego Santa Helena; prossegue por\neste contraforte em demanda da cabeceira mais meridional do córrego\nFronteiro; desce por este até sua foz no rio Putribu de Baixo, pelo\nqual desce até a foz do córrego da Ferrovia; continua pelo contraforte\nfronteiro, transpondo o divisor da margem esquerda do córrego Capela,\nem demanda da cabeceira da água Pequena, pela qual desce até sua foz,\nno córrego Capela; procura a foz da água da Adega, pela qual sobe até\nsua cabeceira mais setentrional, no contraforte da margem direita do\ncórrego Capela; continua por este contraforte e pelo divisor entre as\náguas do rio Putribu de Baixo e as do ribeirão Santo Antonio até\nentroncar com o contraforte da margem direita do córrego da Divisa;\nc) com o Distrito de São João Novo:\ncomeça no divisor entre as águas do rio Putribu de Baixo e as do\nribeirão Santo Antonio, no ponto de entroncamento com o contraforte da\nmargem direita do córrego da Divisa, dai segue pelo divisor entre as\náguas do rio Putribu de Baixo, à direita, e as do ribeirão do Colégio,\nrio São João ou Barueri e ribeirão da Vargem Grande, à esquerda; segue\npor este divisor até o contraforte da margem esquerda do córrego\nLindeiro; segue por este contraforte em demanda da foz do córrego\nLindeiro, no ribeirão da Vargem Grande:\nXI - o Distrito de Martim\nFrancisco, com sede no bairro de igual nome e com território\npertencente ao Município de Moji-Minm, tendo as seguintes divisas:\na) com o Distrito de Moji-Mirim:\ncomeça na foz do córrego da Fazenda do Mato Alto, na foz do rio\nPirapitingui, pelo qual sobe até a foz do córrego da Granja Círculo\n«B»; sobe por este até sua cabeceira setentrional, no divisor entre as\náguas dos córregos Capão Grosso e Guatimazinho; continua por este\ndivisor até a cabeceira norocidental do córrego do Lavapés, pelo qual\ndesce até sua foz, no córrego Guatimazinho; sobe por este até a foz do\ncórrego do Portão Queimado, pelo qual sobe até a foz do seu afluente da\nmargem direita, que contraverte com o córrrego da Fazenda Calunga; sobe\npelo referido afluente até sua cabeceira, no divisor entre o rio\nMoji-Mirim e o córrego Guatimazmho; segue por este divisor em demanda\nda cabeceira do córrego da Fazenda Calunga, pelo qual desce até sua\nfoz, no rio Moji-Mirim;\nb) com os Municípios de Itapira e Santo Antonio de Posse:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Moji-Mirim com os outros Municípios\nreferidos nesta alínea;\nXII - o Distrito de Martinho\nPrado Júnior, com sede no bairro de igual nome e com território\npertencente ao Município de Moji-Guaçu, tendo as seguintes divisas:\na) com o Distrito de Moji-Guaçu:\ncomeça no rio Moji-Guaçu, na foz do córrego do Pacu; sobe por este e\npelo córrego Barreiro até a foz do córrego do Amador; segue pelo\ncontraforte fronteiro, que deixa, à esquerda, o córrego do Amador e, à\ndireita, o córrego do Barreiro, até entroncar com o contraforte que\ndeixa, à esquerda, o córrego do Vieira e, à direita, o córrego do\nBarreiro; segue por este contraforte e pelo divisor entre os rios\nMoji-Guaçu e Capetinga, contornando as cabeceiras do córrego do\nBarreiro até alcançar a cabeceira do córrego da Água Branca; desce por\neste até o rio Capetinga pelo qual desce até a foz do córrego da\nCruzinha;\nb) com os Municípios de Conchal, Araras e Leme:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Moji-Guaçu com os outros Municípios\nreferidos nesta alínea;\nXIII - o Distrito de Nossa\nSenhora do Remédio, com sede na povoação de Nossa Senhora dos Remédios\ne com território pertencente ao Município de Salesópolis, tendo as\nseguintes divisas:\na) com o Distrito de Salesópolis:\ncomeça no divisor Monos-Putim, na cabeceira setentrional do córrego\nLagoinha, pelo qual desce até o rio Paraitinga; desce por este até a\nfoz do ribeirão da Pedra, pelo qual sobe até a junção de seus galhos\noriental e meridional; sobe pelo galho meridional até sua cabeceira, no\ndivisor Paraitinga-Tietê; prossegue por este divisor até a cabeceira\nsetentrional do córrego Alfa; desce por este e pelo eixo do braço\nrepresado até encontrar o eixo da represa Ponte Nova; continua por este\neixo até encontrar o eixo do braço represado do rio Claro;\nb) com os Municípios de Guararema, Santa Branca e Biritiba Mirim:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Município de Salesópolis com os outros Municípios\nreferidos nesta alínea;\nXIV - o Distrito de Nova\nAlexandria, com sede no bairro denominado Patrimônio de Alexandria e\ncom território pertencente ao Município de Cândido Mota, tendo as\nseguintes divisas:\na) com o Distrito de Cândido Mota:\ncomeça na foz do córrego do Matão, no córrego do Pavão, pelo qual desce\naté sua foz, no ribeirão Pirapitinga; desce por este até sua foz no rio\ndo Pari;\nb) com os Municípios de Assis, Platina e Palmital:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Cândido Mota com os outros\nMunicípios referidos nesta alínea;\nXV - o Distrito de Palmeiras\nde São Paulo, com sede no Bairro das Palmeiras e com território do\nMunicípio de Suzano, tendo as seguintes divisas:\na) com o Distrito de Suzano:\ncomeça na foz do córrego Mestre Leandro, no rio\nTaiaçupeba-Mirim; desce por este até sua foz, no no\nTaiaçupeba;\nb) com os Municípios de Moji das Cruzes, Santo André, Rio Grande da Serra e Ribeirão Pires:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Suzano com os outros Municípios\nreferidos nesta alínea;\nXVI - o Distrito de Parque\nMeia Lua, com sede no bairro de igual nome e com território pertencente\nao Município de Jacareí, tendo as seguintes divisas:\na) com o Distrito de Jacareí:\ncomeça na divisa Jacareí-São José dos Campos, no ponto em que esta é\ncortada pela Rodovia Presidente Dutra; segue pelo eixo do canteiro\ncentral desta rodovia até a ponte sobre o rio Paraíba; desce por este\naté a foz do rio Comprido;\nb) com o Município de São José dos Campos:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Município de Jacareí com o de São José dos Campos;\nXVII - o Distrito de\nPolvilho, com sede no bairro de igual nome e com território pertencente\nao Município de Cajamar, tendo as seguintes dvisas:\na) com o Distrito de Cajamar:\ncomeça no ponto em que a reta, de rumo norte, da divisa Cajamar-São\nPaulo corta o rio Juqueri; desce por este até a foz do rio Jaguari;\nb) com os Municípios de Caieiras, São Paulo e Santana de Parnaiba:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Cajamar com os outros Municípios\nreferidos nesta alínea;\nXVIII - o Distrito de Potim,\ncom sede no bairro de igual nome e com território pertencente ao\nMunicípio de Guaratinguetá, tendo as seguintes divisas:\na) com o Distrito de Guaratinguetá:\ncomeça na foz do córrego Água dos Neves, no rio Paraíba, pelo qual sobe\naté a ponte da Estrada do Feitor; segue pelo eixo desta estrada até seu\nentroncamento com o eixo da Estrada da Vista Alegre; segue pelo eixo\ndesta até a ponte sobre o ribeirão dos Buenos ou dos Moreiras, pelo\nqual sobe até a foz do ribeirão dos Guarulhos;\nb) com os Municípios de Aparecida, Roseira e Pindamonhangaba:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de feveveiro\nde 1964, no tocante ao Município de Guaratinguetá com os outros\nMunicípios referidos nesta alínea;\nXIX - o Distrito de Prudêncio\ne Moraes, com sede no bairro de igual nome e com território pertencente\nao Município de General Salgado, tendo as seguintes divisas:\na) com o Distrito de São João de Iracema:\ncomeça no rio São José dos Dourados, na foz do córrego do Jacu; segue\npelo contraforte da margem esquerda do córrego do Jacu até o divisor\nentre as águas do rio São José dos Dourados e as do ribeirão Talhado;\ntranspõe este divisor em demanda da cabeceira setentrional do córrego\nBorboleta, pelo qual desce até sua foz, no ribeirão Talhado; sobe por\neste até a foz do córrego da Fazenda Santo Antonio;\nb) com o Distrito de General Salgado:\ncomeça no ribeirão Talhado, na foz do córrego da Fazenda Santo Antônio;\nsobe por este até sua cabeceira mais meridional, no divisor\nTalhado-Buritir, pelo qual segue em demanda da cabeceira nororiental do\ncórrego da Divisa; desce por este até sua foz, no ribeirão Buritis;\ndesce por este até a foz do córrego Distrital, pelo qual sobe até sua\ncabeceira sudocidental, no divisor entre as águas do ribeirão Buritis e\nas do córrego da Barraca; segue por este divisor até seu entroncamento\ncom o contraforte que leva à foz do córrego Acampamento, no córrego da\nBarraca; segue por este contraforte em demanda da citada foz;\nc) com os Municípios de Jales e Auriflama:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1.964, no tocante ao Município de General Salgado com os outros\nMunicípios referidos nesta alínea;\nXX - o Distrito de Santa\nMargarida Paulista, com sede no Bairro Santa Margarida e com território\npertencente ao Município de Ferraz de Vasconcelos, tendo as seguintes\ndivisas:\na) com o Distrito de Ferraz de Vasconcelos:\ncomeça no eixo da Rua Belvedere, onde esta é cortada pela divisa\nintermunicipal Ferraz de Vasconcelos-Poá; segue pelo eixo desta rua até\nseu entroncamento com o eixo da Rua Manoel de Abreu, pelo qual continua\naté seu entroncamento com o eixo da Rua Dezenove; segue pelo eixo desta\naté seu entroncamento com o eixo da ex-Rua 21, atual Rua Raul Guerra;\nsegue pelo eixo desta até encontrar o galho sudoriental do córrego\nItaim, pelo qual desce até a foz do córrego do Paulo Erfut ou São João;\nb) com os Municípios de São Paulo e Poá:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Ferraz de Vasconcelos com os outros\nMunicípios referidos nesta alínea;\nXXI - o Distrito de Santa Rita do\nRibeira, com sede no Bairro de Santa Rita de Cássia e com território\npertencente ao Município de Miracatu, tendo as seguintes divisas: a) com o Distrito de Miracatu:\ncomeça no rio Juquiá, na foz do córrego dos Micos, pelo qual sobe até\nsua cabeceira meridional, no espigão Juquiá-São Lourencinho; seque por\neste espigão até a cabeceira setentrional do córrego da Boca Para Cima;\nb) com o Distrito de Pedro Barros:\ncomeça no espigão Juquiá-São Lourencinho, na cabeceira setentrional do\ncórrego da Boca Para Cima; desce por este córrego até sua foz, no rio\nSão Lourencinho; desce por este até a foz do córrego Praia do Almoço,\npelo qual sobe até sua cabeceira nororiental, no divisor Itariri-São\nLourencinho; continua por este divisor até a cabeceira sudoriental do\ncórrego Capuavinha, no referido divisor;\nc) com os Municípios de Ibiúna, Juquitiba e Pedro de Toledo:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Miracatu com os outros Municípios\nreferidos nesta alínea;\nXXII - o Distrito de Santo\nAntonio do Paranapanema, com sede no bairro denominado Patrimônio de\nSanto Antonio do Paranapanema e com território pertencente ao Município\nde Cândido Mota, tendo as seguintes divisas:\na) com o Distrito de Frutal do Campo:\ncomeça no rio Paranapanema, na foz do ribeirão da\nQueixada, pelo qual sobe até a foz do córrego\nBarreirinho;\nb) com o Distrito de Cândido Mota:\ncomeça no ribeirão da Queixada, na foz do córrego Barreirinho; sobe por\neste até sua cabeceira, no divisor Queixada-Barranco Vermelho; segue\npor este divisor até a cabeceira do córrego Barranquinho, pelo qual\ndesce até sua foz no córrego do Barranco Vermelho; daí, vai, em reta, à\ncabeceira da água do Bacião no divisor Macuco-Barranco Vermelho; desce\npela água do Bacião até sua foz, no ribeirão do Macuco e por este até\nsua foz, no rio Paranapanema;\nc) com o Estado do Paraná:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Município de Cândido Mota com o Estado do\nParaná;\nXXIII - o Distrito de Santo\nAntonio Paulista, com sede no Bairro de Santo Antonio e com território\npertencente ao Município de Ferraz de Vasconcelos, tendo as seguintes\ndivisas:\na) com o Distrito de Ferraz de Vasconcelos:\ncomeça no ponto onde o prolongamento do eixo da Rua 3, da Vila Yolanda,\ncorta a divisa Ferraz de Vasconcelos-São Paulo; segue pelo eixo da Rua\n3 até entroncar com o eixo da Estrada Municipal, pelo qual segue até o\neixo da Rua Caramuru; segue pelo eixo desta até a confluência do eixo\nda Avenida Santos Dumont com o eixo da Rua Caetano Rubio; segue pelo\neixo desta rua até encontrar a linha da Rede Ferroviária Federal S.A.\n(antiga Estrada de Ferro Central do Brasil), pela qual segue até\nencontrar a divisa Ferraz de Vasconcelos-São Paulo;\nb) com o Município de São Paulo:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Município de Ferraz de Vasconcelos com o de São\nPaulo;\nXXIV - o Distrito de Três\nPontes, com sede no bairro de igual nome e com território pertencente\nao Município de Amparo, tendo as seguintes divisas:\na) com o Distrito de Amparo:\ncomeça no rio Camanducaia, na foz do córrego do Sitio\nSão João; sobe por\neste até sua cabeceira norocidental, no divisor que deixa,\nà direita, as águas do rio Camanducaia e, à\nesquerda, as águas do córrego dos Pereira; segue por este\ndivisor até encontrar a cabeceira sudoriental do\ncórrego do Sítio Taguari pelo qual desce até sua\nfoz no rio Camanducaia;\ndesce por este até a foz da água da Colonia de\nFérias; sobe por esta\naté sua cabeceira mais setentrional;\nb) com o Município de Monte Alegre do Sul:\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Município de Amparo com o de Monte Alegre do Sul;\nXXV - O Distrito de\nTujuguaba, com sede no bairro de igual nome e com território\npertencente ao Município de Conchal, tendo as seguintes divisas:\na) com Distrito de Conchal: começa na Foz do Ribeirão do\nPântano, no ribeirão do Cerrado desce por este até sua foz, no ribeirão\ndo Ferraz, pelo qual sobe até a foz do ribeirão do Leme ou da Água\nBranca; continua pelo contraforte fronteiro até cruzar com o divisor e\npelo contraforte da margem esquerda do córrego do Capãozinho até a foz\ndeste córrego, no ribeirão Ponte Baixa ou do Capão da Fenda;\nb) com os Municipios de de Araras, Moji-Mirim e Artur Nogueira:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Municipio de Conchal com os outros Municípios\nreferidos nesta alínea;\nXXVI - o Distrito de Venda\nBranca, com sede no bairro de igual nome e com território pertencente\nao Município de Casa Branca, tendo as seguintes divisas:\na) com o Distrito de Lagoa Branca:\ncomeça no rio Jaguari-Mirim,\nna foz do córrego do Sitio da Cachoeirinha; sobe por este até sua\ncabeceira setentrional, no divisor entre as águas dos córregos do Sítio\nda Cachoeirinha e as do córrego da Cachoeirinha; transpõe este divisor\ne alcança, na contravertente, a cabeceira meridional do córrego da\nCachoeirinha, pelo qual desce até sua foz, no ribeirão da Cachoeirinha;\nsobe por este até a foz do córrego da Fazenda da Cachoeirinha; sobe por\neste até sua cabeceira norocidental, no espigão Cachoeira-Cocais; segue\npor este espigão e pelo contraforte que finda na foz do córrego da\nFazenda do Campo do Meio, no ribeirão dos Cocais, até a referida foz;\nb) com o Distrito de Casa Branca:\ncomeça na foz do córrego da Fazenda do Campo do Meio, no ribeirão dos\nCocais; desce por este até sua foz, no córrego do Lourenção;\nc) com os Municipios de Santa Cruz das Palmeiras e de Aguaí:\nprevalecem as divisas descritas pela Lei n. 8.092, de 28 de fevereiro\nde 1964, no tocante ao Muncipio de Casa Branca com os outros Municipios\nreferidos nesta alinea; XXVII - o Distrito de Vila\nNery, com sede no bairro de igual nome e com território pertencente ao\nMunicipio de São Carlos, tendo as seguintes divisas:\na) com o Distrito de São Carlos:\ncomeça no rio do Quilombo, na foz do córrego do Pirão; sobe por este\ncórrego até sua cabeceira meridional, no divisor Quilombo-Negros;\ntranspõe este divisor e alcança, na contravertente, a cabeceira\nsetentrional do córrego do Malheiro, pelo qual desce até sua foz, no\nribeirão dos Negros; desce por este até a foz do córrego da Cachoeira,\npelo qual sobe até a foz do corrego da Colônia; sobe por este até sua\ncabeceira ocidental, no divisor Cachoeira-Monjolinho caminha por este\ndivisor e pelo contraforte da margem direita do córrego do Gregório, em\ndemanda da cabeceira nororiental do córrego do Serigote ou da\nInvernada, pelo qual desce até encontrar o prolongamento do eixo da Rua\nPastor Cyrus Basset Dawsey; segue por este prolongamento até o eixo da\nreferida rua, pelo qual continua até encontrar o eixo da Rua Irmã Maria\nSão Felix; deflete à direita e prossegue pelo eixo desta última rua até\nencontrar o eixo da Rua 13 de Maio, pelo qual segue até entroncar com o\neixo da Rua Conde do Pinhal; deflete à direita e segue pelo eixo desta\núltima rua até o eixo da Rua Germano Fehr; deflete à direita e\nprossegue pelo eixo da Rua Germano Fehr até o eixo da Rua Josué Marques\nMartins; deflete à esquerda e segue pelo eixo desta rua até entroncar\ncom o eixo da Rua Monteiro Lobato; deflete à direita e segue pelo eixo\ndesta rua e pelo seu prolongamento, além do córrego do Tijuco Preto,\naté encontrar o eixo da Rua Dr. Walter de Camargo Schutzer; deflete à\ndireita e segue pelo eixo desta última rua até o eixo da Avenida\nCapitão Luiz Brandão; deflete à esquerda e prossegue pelo eixo da\nAvenida Capitão Luiz Brandão até o trevo da Rodovia Washington Luis;\ndeflete à esquerda e prossegue pelo eixo desta rodovia, no sentido São\nPaulo-Araraquara, até atingir o ponto que dista 300m (trezentos metros)\ndo referido trevo; prossegue em linha reta até atingir a cabeceira\nsudoriental do córrego do Country Clube, pelo qual desce até sua foz,\nno rio Monjolinho; sobe por este até a foz do córrego da Matinha, pelo\nqual sobe até sua cabeceira nororiental, no divisor entre as águas do\ncórrego do Lobo e rio Chibarro, à direita, e as do rio Monjolinho, à\nesquerda;\nb) com o Distrito de Água Vermelha:\ncomeça na cabeceira nororiental do córrego da Matinha, no divisor entre\nas águas do córrego do Lobo e no Chibarro, à direita, e as do rio\nMonjolinho, à esquerda; transpõe este divisor e alcança, na\ncontravertente, a cabeceira sudocidental do córrego dos Melos, pelo\nqual desce até sua foz, no ribeirão dos Negros; daí, segue, em reta,\naté a foz do córrego do Espraiado, no rio do Quilombo;\nc) com o Municipio de Descalvado;\nprevalece a divisa descrita pela Lei n. 8.092, de 28 de fevereiro de\n1964, no tocante ao Municipio de São Carlos com o de Descalvado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Em decorrência da criação do Distrito de\nBiritiba-Ussu, no Município de Mogi das Cruzes, de que tratam o inciso\nII e suas alíneas do artigo anterior, a divisa entre os Distritos de\nMogi das Cruzes e Taiaçupeba, do mesmo Município, passa a ter esta\ndescrição:\ncomeça no ribeirão da Estiva, na foz da água da\nFazenda do Chá; desce pelo ribeirão da Estiva até\nsua foz, no rio Jundiaí.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Em decorrência da criação do Distrito de Cezar de\nSouza, no Município de Mogi das Cruzes, de que tratam o inciso V e suas\nalíneas do Artigo 2.º, a divisa entre os Distritos de Sabaúna e Mogi\ndas Cruzes, do mesmo Município, passa a ter a seguinte descrição:\ncomeça no ribeirão Botujuru, no ponto onde corta a reta que, partindo\nda cabeceira mais ocidental do ribeirão Guararema, no espigão\nTietê-Paraiba, vai à cabeceira mais meridional do ribeirão Lambari ou da\nDivisa; segue pela referida reta até aquela cabeceira, na serra do\nItapeti; desce pelo ribeirão Lambari ou da Divisa até a foz do córrego\ndo Morro do Feital.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Em decorrência da criação do Distrito de Euclides\nda Cunha Paulista no Município de Teodoro Sampaio, de que tratam o\ninciso VIII e suas alíneas do Artigo 2.º, a divisa entre os Distritos\nde Teodoro Sampaio e de Rosana, do mesmo Municipio, passa a ter a\nseguinte descrição:\ncomeça na cabeceira setentrional do ribeirão da Anta no espigão-mestre\nParaná-Paranapanema; segue por este espigão e pelo contraforte entre as\náguas do córrego do Inseto, à esquerda, e as do ribeirão Laranjeira, à\ndireita, em demanda da cabeceira sudoriental do córrego Guaná; desce\npor este até sua foz, no rio Paraná.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Em decorrência da criação do Distrito de Mailasqui,\nno Municipio de São Roque, de que tratam o inciso X e suas alineas do\nArtigo 2.º, as divisas entre os Distritos de Canguera e São Roque e\nentre os Distritos de São João Novo e São Roque, todos do mesmo\nMunicípio, passam a ter as seguintes descrições:\nI - entre os Distritos de Canguera e São Roque:\ncomeça no espigão Sorocaba-Putribu, no ponto de cruzamento com o\ndivisor Ponte Lavrada-Cocosa; segue por este espigão até seu\nentroncamento com o contraforte da margem direita do córrego Santa\nHelena;\nII - entre os Distritos de São João Novo e São Roque:\ncomeça no ribeirão Santo Antonio, na foz do córrego Ibaté; sobe pelo\nribeirão Santo Antonio até a foz do córrego da Divisa; segue pelo\ncontraforte fronteiro até entroncar com o divisor entre as águas do\nrio Putribu de Baixo e as do ribeirão Santo Antonio.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Em decorrência da criação do Distrito de Prudêncio\nde Moraes, no Município de General Salgado, de que tratam o inciso XIX\ne suas alineas do Artigo 2.º, a divisa entre os Distritos de General\nSalgado e São João Novo, do mesmo Município, passa a ter a seguinte\ndescrição:\ncomeça no ribeirão Talhado, na foz do córrego da\nFazenda Santo Antonio; sobe pelo ribeirão Talhado até a\nfoz do córrego Colt.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Em decorrência da criação do Distrito de Santa Rita\ndo Ribeira, no Município de Miracatu, de que tratam o inciso XX e suas\nalíneas do Artigo 2.º, a divisa entre os Distritos de Miracatu e Pedro\nBarros, do mesmo Município, passa a ter a seguinte descrição:\ncomeça na cabeceira setentrional do córrego Boca Para Cima, no espigão\nJuquiá-São Lourencinho; segue por este espigão até o divisor entre as\náguas do rio São Lourencinho, à esquerda, e as do rio Faú, à direita;\ncaminha por este divisor até a cabeceira do ribeirão Tacange; desce por\neste até o rio São Lourenço, pelo qual sobe até a foz do ribeirão dos\nMorais; sobe por este e por seu galho da direita até sua cabeceira\nmeridional, no divisor Morais-Peixe.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Em decorrência da criação do Distrito de Santo\nAntonio do Paranapanema, no Municipio de Cândido Mota, de que tratam o\ninciso XXII e suas alíneas do Artigo 2.º, a divisa entre os Distritos\nde Cândido Mota e Frutal do Campo, do mesmo Município, passa a ter a\nseguinte descrição:\ncomeça no divisor Aldeia-Queixada, na cabeceira do córrego do Sapo,\npelo qual desce até sua foz, no ribeirão da Queixada; desce por este\naté a foz do córrego Barreirinho.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Em decorrência da criação do Distrito de Venda\nBranca, no Município de Casa Branca, de que tratam o inciso XXVI e suas\nalíneas do Artigo 2.º, a divisa entre os Distritos de Casa Branca e\nLagoa Branca do mesmo Município, passa a ter a seguinte descrição:\ncomeça no alto da Boa Vista, na cabeceira mais ocidental do córrego\nEstiva; vai, daí, pelo contraforte da margem direita do córrego Boa\nVista, à foz deste córrego, no rio Verdinho; segue desta foz, por uma\nreta, em demanda do marco do km 156 (quilômetro cento e cinquenta e\nseis) da linha tronco da FEPASA - Ferrovia Paulista S.A. (antiga\nCompanhia Mogiana de Estradas de Ferro), marco este que fica a 1.350m\n(mil trezentos e cinquenta metros) a sudoeste da estação de Cocais;\ndeste ponto segue, em reta, até a cabeceira do ribeirão dos Cocais e\npor este desce até a foz do córrego da Fazenda do Campo do Meio.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Em decorrência da criação do Distrito de Vila Nery\nno Município de São Carlos, de que tratam o inciso XXVII e suas alíneas\ndo Artigo 2.º, a divisa entre os Distritos de São Carlos e Água\nVermelha, do mesmo Município, passa a ter a seguinte descrição:\ncomeça na cabeceira nororiental do córrego da Matinha, no divisor entre\nas águas do córrego do Lobo e rio Chibarro, à direita, e as do rio\nMonjolinho, à esquerda; segue por este divisor em demanda da cabeceira\nmais meridional do córrego do Galdino, pelo qual desce até sua foz, no\nrio Chibarro\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Em decorrência de convênio para a permuta de áreas\nterritoriais, regularmente estabelecido entre os Municípios de\nAmericana e de Nova Odessa, as suas divisas passam a ter estas\ndescrições:\nI - divisa do Município de Americana com o Município de Nova Odessa:\ncomeça na foz do córrego da Fazenda Foguete, no rio\nAtibaia, pelo qual\ndesce até a foz do córrego da Fazenda Santo Ângelo;\nsobe por este até\nsua cabeceira, no ponto onde é cortada pela Rodovia Anhanguera;\nsegue\npelo eixo desta, numa distância de 320m (trezentos e vinte\nmetros), no\nsentido Capital-Interior, até encontrar a reta, de rumo Norte,\nque tem\norigem no ponto em que a estrada que dá acesso ao viaduto da\nRodovia\nAnhanguera deflete à esquerda, junto à Rodovia\nAnhanguera; segue por\nesta reta até a referida estrada; segue por esta estrada\naté a via de\nacesso Nova Odessa-Rodovia Anhanguera, pela qual segue até o\nponto em\nque tem origem a estrada da Fazenda Vale Rico; daí, segue pelo\ncontraforte que deixa, à esquerda, os ribeirões do Lopes\ne Quilombo e, à direita, o córrego da Fazenda Santa\nAngélica, até encontrar o\nprolongamento da divisa do Loteamento Jardim Alvorada; segue por este\nprolongamento até a referida divisa; segue por esta divisa e por\nseu\nnovo prolongamento até o ribeirão Quilombo, pelo qual\ndesce até a foz\ndo córrego do Recanto; sobe pelo córrego do Recanto\naté a foz do\ncórrego que corre ao Sul da linha da FEPASA - Ferrovia Paulista\nS.A.\n(antiga Companhia Paulista de Estradas de Ferro); sobe por este\ncórrego\naté o ponto onde é cortado pela reta que vai da\nextremidade\nsetentrional da lagoa do Roberto Mack Fadden ao km 83 (quilômetro\noitenta e três) da FEPASA - Ferrovia Paulista S.A. (antiga\nCompanhia\nPaulista de Estradas de Ferro);\nII - divisa do Município de Nova Odessa com o Município de Americana:\ncomeça no córrego que corre ao Sul da linha da FEPASA - Ferrovia\nPaulista S. A. (antiga Companhia Paulista de Estradas de Ferro), no\nponto onde é cortada pela reta que, da ponta mais setentrional da lagoa\ndo Roberto Mack Fadden, vai ao km 83 (quilômetro oitenta e três) da\nlinha da FEPASA - Ferrovia Paulista S.A. (antiga Companhia Paulista de\nEstradas de Ferro); desce pelo referido córrego até sua foz, no córrego\ndo Recanto, pelo qual desce até sua foz, no ribeirão do Quilombo; sobe\npor este até encontrar o prolongamento da divisa do Loteamento Jardim\nAlvorada; daí, segue, em rumo nordeste, pelo referido prolongamento até\nencontrar a divisa do Loteamento Jardim Alvorada; segue por esta divisa\ne pelo seu novo prolongamento até encontrar a linha da cumeada do\ncontraforte que deixa, à esquerda, o córrego da Fazenda Santa Angélica\ne, à direita, os ribeirões do Quilombo e do Lopes; segue pelo referido\ncontraforte até encontrar o eixo da via de acesso Nova Odessa-Rodovia\nAnhanguera, no ponto onde tem origem a estrada que dá acesso à Fazenda\nVale Rico; segue pelo eixo da via de acesso Nova Odessa-Rodovia\nAnhanguera até encontrar a estrada que dá acesso ao viaduto da Rodovia\nAnhanguera; segue por essa estrada até o ponto em que a mesma deflete à\nesquerda, junto à Rodovia Anhanguera; daí, segue, em reta, rumo norte,\naté alcançar o eixo da Rodovia Anhanguera, pelo qual segue, numa\ndistância de 320m (trezentos e vinte metros), no sentido\nInterior-Capital, até a cabeceira ocidental do galho ocidental do\ncórrego da Fazenda Santo Ângelo, pelo qual desce até sua foz, no rio\nAtibaia; sobe por este rio até a foz do córrego da Fazenda Foguete.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - É criado o Município de Vargem Grande Paulista, com\nSede na Vila de Vargem Grande e com território do Distrito de Raposo\nTavares, do Município e Comarca de Cotia, a ser instalado em 1983,\ntendo as seguintes divisas:\na) com Município de Cotia:\ncomeça no divisor entre as águas dos ribeirões Sapiatá, ao Norte, e\nPires, ao Sul, na cabeceira norocidental do córrego Aterrado; desce por\neste córrego até sua confluência com o córrego Tijuco Preto, pelo qual\nsobe até sua cabeceira mais meridional, no divisor da margem direita do\nribeirão Pires; segue por este divisor e pelo divisor entre as águas do\nribeirão da Vargem Grande e as do rio Cotia até entroncar com o divisor\nentre as águas dos ribeirões dos Pereiras e as do Laje; segue por este\ndivisor até a cabeceira mais oriental do primeiro afluente da margem\ndireita do ribeirão dos Pereiras, à montante da estrada de rodagem que\nliga Caucaia do Alto a Cotia; desce pelo citado afluente até sua foz,\nno ribeirão dos Pereiras, pelo qual desce até sua foz, no ribeirão da\nVargem Grande;\nb) com o Município de São Roque:\ncomeça no ribeirão da Vargem Grande, na foz do\nribeirão dos Pereiras; sobe por aquele ribeirão\naté a foz do córrego Lindeiro;\nc) com o Município de Itapevi:\ncomeça no ribeirão da Vargem Grande, na foz do córrego Lindeiro; segue\npelo contraforte fronteiro e pelo divisor da margem direita do córrego\nVermelho até cruzar com o divisor entre as águas do ribeirão Vargem\nGrande, a Oeste, e rio Cotia, a Leste; continua por este divisor e pelo\ndivisor entre as águas dos ribeirões Sapiatá, ao Norte, e Pires, ao\nSul, até a cabeceira norocidental do córrego Aterrado, onde tiveram\ninício estas divisas.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Em cumprimento ao disposto no § 4.º do Artigo 2.º\ndo Decreto-lei federal n. 1.216, de 9 de maio de 1972, fica\ndeterminado que ao Município de Vargem Grande Paulista, criado pelo\nartigo anterior, será atribuída 1/4 (uma quarta) parte do índice\npercentual aplicável para entrega da parcela, pertencente ao Município\nde Cotia, do produto da arrecadação do Imposto de Circulação de\nMercadorias.\nParágrafo único - Essa proporção será mantida até que o Estado\npossa determinar o índice percentual do Município de Vargem Grande\nPaulista, na forma do citado Decreto-lei federal n. 1.216, de 9 de\nmaio de 1972.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Esta lei entrará em vigor na data de sua publicação,\nentrará em vigor na data de sua publicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 23 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nArthur Alves Pinto\nSecretário do Interior\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.198, DE 23 DE DEZEMBRO DE\n1981\nAltera o Quadro Territorial Administrativo do Estado\nRetificações\nArtigo 1.° - na 2.ª linha\nonde se lê:\n\"... estabelecido pela Lei n.° .050, de ...\"\nleia-se:\n\"... estabelecido pela Lei nº 8.050, de\nArtigo 2.° - ...\nI\na) na 12ª linha\nonde se lê:\n\"... deflete à esquerda continua pelo eixo ...\"\nleia-se:\n\"... deflete à esquerda e continua pelo eixo ...\"\nNa 21ª linha\nonde se lê:\n\"... sua cabeceira sudocidental no divisor ...\"\nleia-se:\n\"... sua cabeceira sudocidental, no divisor ...\"\nII -...\na) na 1.ª linha\nonde se lê:\ncom o Distrito de Mogi das Cruzes:\nleia-se:\ncom o Distrito de Moji das Cruzes:\nNa 2.ª linha\nonde se lê:\ncomeça no rio Biritiba-Mirim, na foz ...\"\nleia-se:\ncomeça no rio Biritiba Mirim, na foz ...\"\nc) na 1.ª linha\nonde se lê:\ncom os Municípios de Biritiba-Mirim e Santos:\nleia-se:\ncom os Municípios de Biritiba Mirim e Santos:\nN.a 4.ª linha\nonde se lê:\n\"... no tocante ao Município de Mogi das Cruzes com ...\"\nleia-se:\n\"... no tocante ao Município de Moji das Cruzes com ...\"\nIX -\nonde se lê:\n\"IX - O Distrito de Jardim Presidente ...\"\nleia-se:\n\"IX - o Distrito de Jardim Presidente ...\"\nX - onde se lê:\n\"X - O Distrito de Mailasqui, com ...\"\nleia-se:\n\"X - o Distrito de Mailasqui, com ...\"\nArtigo 7.° - na 1.ª linha\nonde se lê:\n\" .. do Distrito de Prudêncio de Moraes, no ...\nleia-se:\n\".. do Distrito de Prudêncio e Moraes, no ...\"\nArtigo 11 - na 8.ª linha\nonde se lê:\n\"... até sua foz, no rio Chibarro\"\nleia-se:\n\"... até sua foz, no rio Chibarro.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03200",
+   "short": "Lei 3200/1981",
+   "title": "Lei nº 3.200, de 23/12/1981 (Dá denominação de \"Profª Maria Gemma de Souza Oliveira\" à EEPG da Barra Velha, em Ilhabela.)",
+   "url": "https://www.al.sp.gov.br/norma/36139",
+   "first_law": "lei-1981-03200",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3200-23.12.1981.html",
+     "sha256": "931165b57d5cb6beff858ae5ff312023f9efedf8bbd6ec73f4cb8a3e43598f1e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.200, DE 23 DE\nDEZEMBRO DE 1981\nDá a denominação de «Prof.ª Maria Gemma de\nSouza Oliveira» à Escola Estadual de 1.º Grau da\nBarra Velha, em Ilhabela\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Passa-a denominar-se «Prof.ª Maria Gemma de\nSouza Oliveira» a Escola Estadual de 1.º Grau (vetado) da\nBarra Velha, em Ilhabela.\nArtigo\n2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 23\nde dezembro de 1981.\nPAULO SALIM MALUF\nLuis Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 23 de dezembro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 3.200, DE 23 DE DEZEMBRO DE 1981\nDá a\ndenominação de \"Prof.ª Maria Gemma de Souza\nOliveira\" à Escola Estadual de 1.° Grau da Barra Velha, em Ilhabela\nRetificação\nNa 1.° linha\nonde se lê:\n\"Faço saber que a Assembléia ...\"\nleia-se:\n\"Faço saber que a Assembleia ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03201",
+   "short": "Lei 3201/1981",
+   "title": "Lei nº 3.201, de 23/12/1981 (Dispõe sobre a parcela, pertencente aos municípios, do produto da arrecadação do Imposto de Circulação de Mercadorias)",
+   "url": "https://www.al.sp.gov.br/norma/36141",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1981-03201"
+   ],
+   "versions": [
+    {
+     "from": "2025-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3201-23.12.1981.html",
+     "sha256": "bb397a008afa4d2cd65ea6238ee0104f76c9629ec4cd97a983b90a7d98896865",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.201, DE 23 DE DEZEMBRO DE 1981\nDispõe sobre a parcela, pertencente aos municípios, do produto da arrecadação do Imposto de Circulação de Mercadorias\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os índices de participação dos municípios no produto de arrecadação do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação serão apurados, anualmente, na forma e prazo estabelecidos pelas Secretaria da Fazenda para aplicação no exercício seguinte, com observância dos seguintes critérios: (NR)\nI - 74% (setenta e quatro por cento), com base na relação percentual entre o valor adicionado em cada município e o valor total do Estado nos dois exercícios anteriores ao da apuração; (NR)\nII - os seguintes percentuais, obtidos com base na relação percentual entre a população de cada município e a população total do Estado, de acordo com o último recenseamento geral, realizado pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE: (NR)\na) 3% (três por cento) referente ao ano-base 2023 (valores apurados em 2024 e repassados em 2025); (NR)\nb) 2% (dois por cento) referente ao ano-base 2024 (valores apurados em 2025 e repassados em 2026); (NR)\nc) 1% (um por cento) referente ao ano-base 2025 (valores apurados em 2026 e repassados em 2027); (NR)\nd) este critério não será mais aplicado a partir do ano-base 2026 (valores apurados em 2027 e repassados em 2028); (NR)\nIII - 5% (cinco por cento), com base no percentual entre o valor da receita tributária própria de cada município e a soma da receita tributária própria de todos os municípios paulistas; (NR)\nIV - 3% (três por cento), com base no percentual entre a área cultivada de cada município, no ano anterior ao da apuração, e a área cultivada total do estado, levantadas pela Secretaria de Agricultura e Abastecimento; (NR)\nV - 0,5% (zero vírgula cinco por cento), com base no percentual entre a área total, no Estado, dos reservatórios de água destinados à geração de energia elétrica e dos reservatórios de água de interesse regional com função de abastecimento humano, e a área desses reservatórios no município, existentes no exercício anterior, levantadas pela Secretaria de Infraestrutura e Meio Ambiente; (NR)\nVI - 1% (um por cento), em função de espaços territoriais especialmente protegidos existentes em cada município e no Estado, observado o disposto nos §§ 4° e 5° deste artigo; (NR)\nVII - 2% (dois por cento), com base no resultado da divisão do valor correspondente a esse percentual pelo número de municípios do Estado existentes em 31 de dezembro do ano anterior ao da apuração. (NR)\nVIII - 1% (um por cento), em função de espaços territoriais cobertos por vegetação nativa, em áreas situadas fora de unidades de conservação de proteção integral criadas pelo Estado de São Paulo, que correspondam, no exercício anterior, ao mínimo de 30% (trinta por cento) da área total do município, ou em áreas situadas em Áreas de Proteção e Recuperação de Mananciais instituídas por legislação estadual, ou áreas situadas dentro de Área de Proteção Ambiental - APA, independentemente do seu tamanho, excluídas duplicidades de incidência, conforme levantamento efetuado pela Secretaria de Meio Ambiente, Infraestrutura e Logística, observado o disposto nos §§ 6° e 7° deste artigo; (NR)\nIX - 0,5% (zero vírgula cinco por cento), em função da existência de Plano de Gestão de Resíduos Sólidos e do enquadramento em índices de desempenho de aproveitamento e destinação de resíduos sólidos, observado o disposto no § 8° deste artigo. (NR)\nX - os seguintes percentuais, obtidos com base na Participação no Rateio da Cota-Parte da Educação - PRE, levantada pela Secretaria da Educação: (NR)\na) 10% (dez por cento) referente ao ano-base 2023 (valores apurados em 2024 e repassados em 2025); (NR)\nb) 11% (onze por cento) referente ao ano-base 2024 (valores apurados em 2025 e repassados em 2026); (NR)\nc) 12% (doze por cento) referente ao ano-base 2025 (valores apurados em 2026 e repassados em 2027); (NR)\nd) 13% (treze por cento) referente ao ano-base 2026 (valores apurados em 2027 e repassados em 2028); (NR)\n§ 1° - Para os efeitos desta lei, considera-se receita tributária própria a contabilizada no exercício anterior ao da apuração, proveniente exclusivamente dos impostos previstos na Constituição da República. (NR)\n§ 2° - Para os efeitos do inciso VI a área total considerada como espaço territorial especialmente protegido em cada município será a soma das áreas correspondentes às diferentes unidades de conservação presentes no município, ponderadas pelos seguintes pesos: (NR)\nI - Estações Ecológicas - Peso 1,0 (um); (NR)\nII - Reservas Biológicas - Peso 1,0 (um); (NR)\nIII - Parques Estaduais - peso 0,8 (oito décimos); (NR)\nIV - Zonas de Vida Silvestre em Áreas de Proteção Ambiental (ZVS em APA's) - peso 0,5 (cinco décimos); (NR)\nV - Reservas Florestais - peso 0,2 (dois décimos); (NR)\nVI - Áreas de Proteção Ambiental (APA's) - peso 0,1 (um décimo); (NR)\nVII - Áreas Naturais Tombadas - peso 0,1 (um décimo). (NR)\nVIII - Reservas de Desenvolvimento Sustentável - peso 0,2 (dois décimos); (NR)\nIX - Reservas Extrativistas - peso 0,2 (dois décimos). (NR)\n§ 3.° - A Secretaria da Fazenda publicará os índices previstos no incisos II e VII até o dia 30 de junho de cada ano. (NR)\n§ 4° - Para os efeitos do inciso VI deste artigo, serão considerados como espaços territoriais especialmente protegidos aqueles enquadrados nas categorias integrantes do Sistema Nacional de Unidades de Conservação - SNUC e instituídos pelo Estado, utilizados com base nos seguintes critérios e pesos: (NR)\n1. percentual da área de espaços territoriais especialmente protegidos existentes no Município em relação à área municipal total - ponderação 0,30; (NR)\n2. percentual da área de espaços territoriais especialmente protegidos existentes no Município em relação à área total de espaços territoriais especialmente protegidos no Estado - ponderação 0,70. (NR)\n§ 5° - Para os fins do item 2 do § 4° deste artigo, serão consideradas as tipologias de espaços territoriais especialmente protegidos, de acordo com os seguintes pesos: (NR)\n1. Estação Ecológica - Peso 1,0 (um); (NR)\n2. Reserva Biológica - Peso 1,0 (um); (NR)\n3. Parque Estadual - Peso 0,9 (nove décimos); (NR)\n4. Monumento Natural - Peso 0,5 (cinco décimos); (NR)\n5. Refúgio de Vida Silvestre - Peso 0,5 (cinco décimos); (NR)\n6. Área de Proteção Ambiental - Peso 0,1 (um décimo); (NR)\n7. Área de Relevante Interesse Ecológico - Peso 0,1 (um décimo); (NR)\n8. Floresta Estadual - Peso 0,2 (dois décimos); (NR)\n9. Reserva de Desenvolvimento Sustentável - Peso 0,3 (três décimos); (NR)\n10. Reserva Extrativista - Peso 0,3 (três décimos); (NR)\n11. Reserva de Fauna - Peso 0,1 (um décimo); (NR)\n12. Reserva Particular do Patrimônio Natural - Peso 0,1 (um décimo). (NR)\n§ 6° - Para os efeitos do inciso VIII deste artigo, considera- se cobertura vegetal nativa as formações florestais e campestres com ocorrência no território paulista, mapeadas pelo Inventário Florestal do Estado de São Paulo, apresentado anualmente no Relatório de Qualidade Ambiental da Secretaria de Infraestrutura e Meio Ambiente, nos termos do artigo 4°, inciso VIII, da Lei n° 9.509, de 20 de março de 1997. (NR)\n§ 7° - Para os efeitos do inciso VIII deste artigo: (NR)\n1. serão consideradas as seguintes tipologias de vegetação nativa: (NR)\na) Floresta Ombrófila Densa (estágio médio e avançado); (NR)\nb) Floresta Ombrófila Mista (estágio médio e avançado); (NR)\nc) Floresta Ombrófila Densa de Terras Baixas; (NR)\nd) Floresta Estacional Semidecidual (estágio médio e avançado); (NR)\ne) Floresta Estacional Decidual; (NR)\nf) Formação Pioneira com Influência Fluvial; (NR)\ng) Formação Pioneira com Influência Fluviomarinha; (NR)\nh) Savana Arborizada; (NR)\ni) Savana Florestada; (NR)\nj) Savana Gramíneo-lenhosa; (NR)\nk) Refúgio Ecológico. (NR)\n2. serão considerados os seguintes parâmetros técnicos para mapeamento da cobertura vegetal nativa: (NR)\na) mapeamento realizado a partir de imagens orbitais, de resolução espacial de 0,5 metro; (NR)\nb) cálculo do perímetro e da área dos remanescentes de cobertura vegetal nativa mapeados utilizando a escala de visualização de 1:5.000, com a área mínima mapeada de 0,1 hectare (1.000 m2); (NR)\nc) avaliação da acurácia do mapeamento realizada com o índice Kappa mínimo de 0,80. (NR)\n§ 8° - A aplicação do inciso IX deste artigo observará as seguintes disposições: (NR)\n1. considera-se Plano de Gestão de Resíduos Sólidos o documento elaborado de acordo com o disposto na Lei federal n° 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, e na Lei n° 12.300, de 16 de março de 2006, que institui a Política Estadual de Resíduos Sólidos, podendo ser de âmbito municipal ou intermunicipal; (NR)\n2. os índices de desempenho de aproveitamento e destinação de resíduos sólidos serão ponderados considerando: (NR)\na) existência de coleta seletiva de resíduos sólidos, apurada pelo Índice de Qualidade de Gestão de Resíduos Sólidos (IQG), que compõe o Relatório de Qualidade Ambiental da Secretaria de Infraestrutura e Meio Ambiente, nos termos do artigo 4°, inciso VIII, da Lei n° 9.509, de 20 de março de 1997, atestada anualmente pela Secretaria de Infraestrutura e Meio Ambiente; (NR)\nb) participação do município em consórcio ou arranjo intermunicipal para gestão de resíduos sólidos, apurada pelo Índice de Qualidade de Gestão de Resíduos Sólidos (IQG), que compõe o Relatório de Qualidade Ambiental da Secretaria de Infraestrutura e Meio Ambiente, nos termos do artigo 4°, inciso VIII, da Lei n° 9.509, de 20 de março de 1997, atestada anualmente pela Secretaria de Infraestrutura e Meio Ambiente; (NR)\n- Alínea \"b\" acrescentada pela Lei n° 17.348, de 12/03/2021, com efeitos para cálculo do índice de participação dos Municípios a partir do ano-base subsequente ao de sua publicação.\nc) disposição final de resíduos sólidos encaminhada a aterro sanitário adequado, conforme disposto na legislação específica, distribuídos de acordo com normas operacionais orientadas para o impedimento de dano ou risco à saúde e à segurança públicas, minimizando impactos sobre o meio ambiente, aplicando-se ao cálculo da distribuição do recurso destinado aos municípios percentual específico a esta disposição, de até 30% (trinta por cento), baseado no Índice de Qualidade de Aterro de Resíduos (IQR), que compõe o Relatório de Qualidade Ambiental da Secretaria de Infraestrutura e Meio Ambiente, nos temos do artigo 4°, inciso VIII, da Lei n° 9.509, de 20 de março de 1997, apurado anualmente pela Companhia Ambiental do Estado de São Paulo- CETESB; (NR)\nd) população total do município. (NR)\n§ 9° - A Secretaria da Fazenda e Planejamento publicará os índices previstos nos incisos I a X deste artigo até o dia 30 de junho de cada ano. (NR)\n§ 10 - A Participação no Rateio da Cota-Parte da Educação - PRE, referida no inciso X deste artigo, é o indicador composto pelo Índice de Qualidade da Educação Municipal - IQEM, a que se refere o artigo 2°-A desta lei, e pelo número de matrículas dos estudantes de todos os anos iniciais do ensino fundamental da rede municipal, conforme metodologia e fórmula de cálculo previstas no Anexo I desta lei. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Os municípios devem declarar, na forma e prazos estabelecidos pela Secretaria da Fazenda, o valor da respectiva receita tributária própria, a que se refere o § 1° do artigo anterior.\nParágrafo único - Para todos os efeitos desta lei, considerar-se-á inexistente a receita tributária própria que não for declarada no prazo a que alude este artigo.\n"
+      },
+      "art-0002-a": {
+       "label": "Artigo 2°-A",
+       "kind": "article",
+       "text": "Artigo 2°-A - Fica criado o Índice de Qualidade da Educação Municipal - IQEM, calculado com base nas seguintes variáveis dos alunos dos anos iniciais do ensino fundamental da rede municipal de ensino: (NR)\nI - taxas de participação nas provas de avaliação; (NR)\nII - evolução da equidade de aprendizagem na alfabetização (2° ano do ensino fundamental) e nos anos iniciais (5° ano do ensino fundamental) dos alunos de cada município nas provas de avaliação; (NR)\nIII - taxas de aprovação; (NR)\nIV - percentual de alunos matriculados em ensino de tempo integral por município; (NR)\nV - fator socioeconômico calculado com base no Indicador de Nível Socioeconômico - INSE. (NR)\n§ 1° - O IQEM será calculado pela Secretaria da Educação, de acordo com a metodologia e fórmula de cálculo estabelecida no Anexo I desta lei. (NR)\n§ 2° - Caberá à Secretaria da Educação a elaboração e aplicação das provas de avaliação previstas no inciso I deste artigo, diretamente ou por meio de instituição contratada, cuja oferta deverá ocorrer de forma gratuita às redes municipais de ensino. (NR)\n§ 3° - Ao Município cujas unidades escolares e alunos não realizarem as provas de avaliação previstas no inciso I deste artigo, por ações ou omissões de responsabilidade municipal, ou que a taxa de participação dos alunos for inferior a 80%, será atribuída a menor nota registrada dentre todos os municípios avaliados. (NR)\n§ 4° - Caso as provas de avaliação não sejam realizadas ou não haja dados disponíveis para o cálculo do IQEM por motivos alheios a ações ou omissões de responsabilidade municipal, a Participação no Rateio da Cota-Parte da Educação - PRE, a que se refere o inciso X do artigo 1° desta lei, será igual à do ano anterior. (NR)\n§ 5° - O Poder Executivo deverá propor a ampliação do escopo do IQEM, incorporando avaliação de desempenho dos anos finais do ensino fundamental da rede pública municipal, em até 10 (dez) anos da publicação desta lei. (NR).\n§ 6° - As metas do Índice de Desenvolvimento da Educação do Estado de São Paulo - IDESP (2° ano e 5° ano) e do Percentual de Alunos em Tempo Integral - PATI a serem atingidas por cada município estão descritas, respectivamente, nas tabelas dos Anexos II e III desta lei. (NR).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Os critérios de entrega da parcela municipal do Imposto de Circulação de Mercadorias, estabelecidos por esta lei, serão aplicados (vetado) no exercício de 1982.\nParágrafo único - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Esta lei entrará em vigor em 1° de janeiro de 1982, revogado o artigo 98 da Lei n. 440, de 24 de setembro de 1974.\nPalácio dos Bandeirantes, 23 de dezembro de 1981.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\nANEXO I\nCálculo da Participação no Rateio da Cota-Parte da Educação (PRE) e do Índice de Qualidade da Educação Municipal (IQEM), a que se refere o inciso X do artigo 1° e § 1° do artigo 2°-A desta lei.\n1. Cálculo da Participação da Cota-Parte da Educação (PRE)\nA PRE tem por objetivo apurar o índice de participação de cada município no que concerne ao critério educacional da quota-parte municipal do ICMS, com base no IQEM de cada município e no número de matrículas nos anos iniciais do ensino fundamental da rede municipal.\nSão características da PRE:\ni. correlação com a população escolar, a quantidade de alunos dos municípios;\nii. previsão de incentivos para reduzir o abandono escolar; e\niii. atribuição de maiores recursos a municípios com mais alunos em situação vulnerável na rede municipal.\nA PRE é calculada pela seguinte fórmula:\nOnde:\nPREit é a participação no rateio da cota-parte da educação do município i no ano t;\nIQEMit é o índice de qualidade da educação na rede municipal do município i no ano t;\nNMit é o número de matrículas dos estudantes de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t;\né o somatório dos produtos dos índices de qualidade da educação e número de matrículas da rede municipal de todos os municípios no ano t.\n2. Cálculo do Índice de Qualidade da Educação Municipal (IQEM)\nO IQEM, conforme Resolução Seduc-SP n° 74/2008, que trata do Programa Qualidade da Escola, alterada por meio da Resolução Seduc-SP n° 98/2024, tem por objetivo mensurar a qualidade da educação na rede municipal, levando em consideração o desempenho (equidade) dos alunos dos 2° e 5° anos do Ensino Fundamental, o percentual de Escolas de Tempo Integral e o Fator Socioeconômico de cada município, aferindo uma nota final para cada um deles, que varia de 0 a 10.\nSão características do IQEM:\ni. comparabilidade da qualidade educacional dos municípios, independentemente do seu porte;\nii. avaliação da alfabetização e matemática ao final do 2° ano do ensino fundamental e avaliação das competências de língua portuguesa e matemática ao final do 5° ano do ensino fundamental;\niii. consideração das taxas de reprovação e de abandono dos alunos dos anos iniciais do ensino fundamental, através da taxa de aprovação quem compõe o Índice de Desenvolvimento da Educação do Estado de São Paulo (IDESP); e\niv. aplicação anual do Sistema de Avaliação do Rendimento Escolar do Estado de São Paulo SARESP em todas as redes municipais.\nO IQEM é calculado pela seguinte fórmula:\nOnde:\nIQEMit é o índice de qualidade da educação na rede municipal do município i no ano t;\nIQAit é o índice de qualidade da alfabetização na rede municipal do município i no ano t;\nIQIit é o índice de qualidade dos anos iniciais na rede municipal do município i no ano t;\nPATIit é o percentual de estudantes matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t; e\nISEit é o índice socioeconômico dos estudantes de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t.\n2.1. Cálculo do Índice de Qualidade da Alfabetização (IQA)\nO IQA representa o percentual de alcance da meta (Anexo II) do Índice da Qualidade da Alfabetização. Este índice é mensurado com base no Índice de Desenvolvimento da Educação do Estado de São Paulo (IDESP), obtido através da avaliação do 2° ano do ensino fundamental da rede municipal, realizada pelo SARESP, no ano t, considerando o município i. Para o cálculo do percentual de alcance, será considerada apenas uma casa decimal para os índices do IDESP.\nO IQA é calculado pela seguinte fórmula:\nOnde:\nIQAit é o índice de qualidade da alfabetização na rede municipal do município i no ano t;\nID2it é o IDESP dos estudantes do 2° ano do Ensino Fundamental da rede municipal do município i no ano t; e\nMeta2it é a meta projetada do IDESP para o 2° ano do Ensino Fundamental para o município i no ano t, conforme tabela de metas previstas no Anexo II. Utiliza-se o IDESP do 2° ano do Ensino Fundamental da rede municipal do município i do ano anterior (t-1) com arredondamento para 1 casa decimal.\nNos municípios onde a avaliação (SARESP) do 2° ano do Ensino Fundamental no ano de cálculo (t) e/ou no ano anterior (t-1) não for aplicada por ação ou omissão de responsabilidade municipal, ou não alcançarem a participação mínima de 80%, será atribuída a menor nota registrada dentre todos os municípios avaliados, conforme estabelecido no artigo 2° § 4° desta lei\n2.2. Cálculo do Índice de Qualidade dos Anos Iniciais (IQI)\nO IQI representa o percentual de alcance da meta (Anexo II) do Índice da Qualidade dos Anos Iniciais. Este índice é mensurado com base no IDESP, obtido através da avaliação do 5° ano do Ensino Fundamental da rede municipal, realizada pelo SARESP, no ano t, considerando o município i. Para o cálculo do percentual de alcance, será considerada apenas uma casa decimal para os índices do IDESP.\nO IQI é calculado pela seguinte fórmula:\nOnde:\nIQIit é o índice de qualidade dos anos iniciais na rede municipal do município i no ano t;\nID5it é o IDESP dos estudantes do 5° ano do Ensino Fundamental da rede municipal do município i no ano t; e\nMeta5it é a meta projetada do IDESP 5° Ano do Ensino Fundamental para o município i no ano t, conforme tabela de metas previstas no Anexo II. Utiliza-se IDESP do 5° ano do Ensino Fundamental da rede municipal do município i do ano anterior (t-1) com arredondamento para 1 casa decimal.\nNos municípios onde a avaliação (SARESP) do 5° ano do ensino fundamental no ano de cálculo (t) e/ou no ano anterior (t-1) não for aplicada por ação ou omissão de responsabilidade municipal, ou não alcançarem a participação mínima de 80%, será atribuída a menor nota registrada dentre todos os municípios avaliados, conforme estabelecido no artigo 2° §4° desta lei\n2.3. Cálculo de obtenção do IATI\nO IATIit representa o percentual de atingimento da meta (Anexo III) do Índice de Alunos em Tempo Integral. Este índice é mensurado com base no percentual de alunos matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal. Para o cálculo do percentual de alcance, será considerada apenas uma casa decimal para os índices do PATI.\nO IATI é calculado pela seguinte fórmula:\nOnde:\nIATIit é o índice de estudantes matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t;\nPATIit é o percentual de estudantes matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t; e\nMeta_PATIit é a meta projetada do percentual de alunos matriculados em ensino integral do município i no ano t, conforme tabela de metas previstas no Anexo III. Utiliza-se PATI do município i do ano anterior (t-1) com arredondamento para 0 casa decimal.\n2.3.1. Cálculo de obtenção do PATI\nO PATIit é o percentual de estudantes matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal, expresso pela seguinte fórmula:\nOnde:\nPATIit é o percentual de estudantes matriculados em ensino de tempo integral de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t;\nATIit é o número de matrículas em ensino de tempo integral dos estudantes de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t; e\nNMit é o número de matrículas dos estudantes de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t.\n2.4. Cálculo de obtenção do ISE\nO ISEit é o índice socioeconômico dos estudantes da rede municipal, expresso pela seguinte fórmula:\nOnde:\nISEit é o índice socioeconômico dos estudantes da rede municipal do município i no ano t; e\nINSEit é o Indicador de Nível Socioeconômico, obtido através do Questionário Contextual do Censo Escolar dos Anos Iniciais, dos alunos de todos os anos iniciais do ensino fundamental da rede municipal do município i no ano t.\nANEXO II\nTabela de metas de atingimento do IDESP:\nIDESP | Projeção\nResultado Arredondado do Ano anterior | Meta com arredondamento | Crescimento\n0 | 4,00 | 4,00\n0,1 | 4,00 | 3,9\n0,2 | 4,00 | 3,8\n0,3 | 4,00 | 3,7\n0,4 | 4,00 | 3,6\n0,5 | 4,00 | 3,5\n0,6 | 4,00 | 3,4\n0,7 | 4,00 | 3,3\n0,8 | 4,00 | 3,2\n0,9 | 4,00 | 3,1\n1 | 4,00 | 3\n1,1 | 4,00 | 2,9\n1,2 | 4,00 | 2,8\n1,3 | 4,00 | 2,7\n1,4 | 4,00 | 2,6\n1,5 | 4,00 | 2,5\n1,6 | 4,00 | 2,4\n1,7 | 4,00 | 2,3\n1,8 | 4,00 | 2,2\n1,9 | 4,00 | 2,1\n2 | 4,00 | 2\n2,1 | 4,00 | 1,9\n2,2 | 4,00 | 1,8\n2,3 | 4,00 | 1,7\n2,4 | 4,00 | 1,6\n2,5 | 4,00 | 1,5\n2,6 | 4,00 | 1,4\n2,7 | 4,00 | 1,3\n2,8 | 4,00 | 1,2\n2,9 | 4,00 | 1,1\n3 | 4,00 | 1\n3,1 | 4,00 | 0,9\n3,2 | 4,00 | 0,8\n3,3 | 4,00 | 0,7\n3,4 | 4,02 | 0,62\n3,5 | 4,1 | 0,6\n3,6 | 4,18 | 0,58\n3,7 | 4,27 | 0,57\n3,8 | 4,35 | 0,55\n3,9 | 4,43 | 0,53\n4 | 4,52 | 0,52\n4,1 | 4,6 | 0,5\n4,2 | 4,68 | 0,48\n4,3 | 4,77 | 0,47\n4,4 | 4,85 | 0,45\n4,5 | 4,93 | 0,43\n4,6 | 5,02 | 0,42\n4,7 | 5,1 | 0,4\n4,8 | 5,18 | 0,38\n4,9 | 5,27 | 0,37\n5 | 5,35 | 0,35\n5,1 | 5,43 | 0,33\n5,2 | 5,52 | 0,32\n5,3 | 5,6 | 0,3\n5,4 | 5,68 | 0,28\n5,5 | 5,77 | 0,27\n5,6 | 5,85 | 0,25\n5,7 | 5,93 | 0,23\n5,8 | 6,02 | 0,22\n5,9 | 6,1 | 0,2\n6 | 6,18 | 0,18\n6,1 | 6,27 | 0,17\n6,2 | 6,35 | 0,15\n6,3 | 6,43 | 0,13\n6,4 | 6,52 | 0,12\n6,5 | 6,6 | 0,1\n6,6 | 6,68 | 0,08\n6,7 | 6,77 | 0,07\n6,8 | 6,85 | 0,05\n6,9 | 6,93 | 0,03\n7 | 7\n7,1 | 7\n7,2 | 7\n7,3 | 7\n7,4 | 7\n7,5 | 7\n7,6 | 7\n7,7 | 7\n7,8 | 7\n7,9 | 7\n8 | 7\n8,1 | 7\n8,2 | 7\n8,3 | 7\n8,4 | 7\n8,5 | 7\n8,6 | 7\n8,7 | 7\n8,8 | 7\n8,9 | 7\n9 | 7\n9,1 | 7\n9,2 | 7\n9,3 | 7\n9,4 | 7\n9,5 | 7\n9,6 | 7\n9,7 | 7\n9,8 | 7\n9,9 | 7\n10 | 7\nANEXO III\nTabela de metas de atingimento do PATI:\n% Aluno em Tempo Integral | Projeção\nResultado Arredondado do Ano anterior | Meta com arredondamento | Crescimento\n0% | 20,0% | 20,0%\n1% | 20,0% | 19,0%\n2% | 20,0% | 18,0%\n3% | 20,0% | 17,0%\n4% | 20,0% | 16,0%\n5% | 20,0% | 15,0%\n6% | 20,0% | 14,0%\n7% | 20,0% | 13,0%\n8% | 20,0% | 12,0%\n9% | 20,0% | 11,0%\n10% | 20,2% | 10,2%\n11% | 21,0% | 10,0%\n12% | 21,8% | 9,8%\n13% | 22,7% | 9,7%\n14% | 23,5% | 9,5%\n15% | 24,3% | 9,3%\n16% | 25,2% | 9,2%\n17% | 26,0% | 9,0%\n18% | 26,8% | 8,8%\n19% | 27,7% | 8,7%\n20% | 28,5% | 8,5%\n21% | 29,3% | 8,3%\n22% | 30,2% | 8,2%\n23% | 31,0% | 8,0%\n24% | 31,8% | 7,8%\n25% | 32,7% | 7,7%\n26% | 33,5% | 7,5%\n27% | 34,3% | 7,3%\n28% | 35,2% | 7,2%\n29% | 36,0% | 7,0%\n30% | 36,8% | 6,8%\n31% | 37,7% | 6,7%\n32% | 38,5% | 6,5%\n33% | 39,3% | 6,3%\n34% | 40,2% | 6,2%\n35% | 41,0% | 6,0%\n36% | 41,8% | 5,8%\n37% | 42,7% | 5,7%\n38% | 43,5% | 5,5%\n39% | 44,3% | 5,3%\n40% | 45,2% | 5,2%\n41% | 46,0% | 5,0%\n42% | 46,8% | 4,8%\n43% | 47,7% | 4,7%\n44% | 48,5% | 4,5%\n45% | 49,3% | 4,3%\n46% | 50,2% | 4,2%\n47% | 51,0% | 4,0%\n48% | 51,8% | 3,8%\n49% | 52,7% | 3,7%\n50% | 53,5% | 3,5%\n51% | 54,3% | 3,3%\n52% | 55,2% | 3,2%\n53% | 56,0% | 3,0%\n54% | 56,8% | 2,8%\n55% | 57,7% | 2,7%\n56% | 58,5% | 2,5%\n57% | 59,3% | 2,3%\n58% | 60,2% | 2,2%\n59% | 61,0% | 2,0%\n60% | 61,8% | 1,8%\n61% | 62,7% | 1,7%\n62% | 63,5% | 1,5%\n63% | 64,3% | 1,3%\n64% | 65,2% | 1,2%\n65% | 66,0% | 1,0%\n66% | 66,8% | 0,8%\n67% | 67,7% | 0,7%\n68% | 68,5% | 0,5%\n69% | 69,3% | 0,3%\n70% | 70,0%\n71% | 70,0%\n72% | 70,0%\n73% | 70,0%\n74% | 70,0%\n75% | 70,0%\n76% | 70,0%\n77% | 70,0%\n78% | 70,0%\n79% | 70,0%\n80% | 70,0%\n81% | 70,0%\n82% | 70,0%\n83% | 70,0%\n84% | 70,0%\n85% | 70,0%\n86% | 70,0%\n87% | 70,0%\n88% | 70,0%\n89% | 70,0%\n90% | 70,0%\n91% | 70,0%\n92% | 70,0%\n93% | 70,0%\n94% | 70,0%\n95% | 70,0%\n96% | 70,0%\n97% | 70,0%\n98% | 70,0%\n99% | 70,0%\n100% | 70,0%\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 3.201, de 23/12/1981) was altered 15 time(s) by the dates the portal cites, the latest on 2025-12-23."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-03202",
+   "short": "Lei 3202/1981",
+   "title": "Lei nº 3.202, de 23/12/1981 (Altera dispositivos da <a target='_blank' class='anotacao-link' href='/norma/28665'>Lei n. 10.319, de 16 de dezembro de 1968</a>, e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/36143",
+   "first_law": "lei-1981-03202",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-3202-23.12.1981.html",
+     "sha256": "77541fd320efab0680ed96218ede9abd8d19b9a2303269ecd70983be45bfaea8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.202, DE 23 DE DEZEMBRO DE 1981\nAltera dispositivos da Lei n. 10.319, de 16 de dezembro de 1968, e\nda providências correlatas\n0 GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passam a vigorar com a seguinte\nredação os Artigos 70, 73, ora acrescidos de\nparágrafo único, e 75 da Lei n. 10.319, de 16 de\ndezembro de 1968:\n\"Artigo 70 - As decisões do Tribunal que importem em sustar a\ndespesa ou argiiir, perante a Assembléia, qualquer\nirregularidade, na forma do inciso II do Artigo 26, embora não\nse incluam entre as de natureza junsdicional, serão\nrecorríveis, observadas as prescrições\nestabelecidas nesta lei.\n§ 1.º - O\nacórdãqo, em decorrência das decisões\nreferidas, ressalvadas as de natureza interlocutória, porque\nindependentes daquela formalidade, deverá ser lavrado e\nencaminhado à publicação, no prazo de 10 (dez) dias\núteis, contados da sessão de julgamento.\n§ 2.º - O prazo de\nrecurso para a hipótese estabelecida neste artigo será de\n10 (dez) dias úteis (vetado).\n"
+      },
+      "art-0073": {
+       "label": "Artigo 73",
+       "kind": "article",
+       "text": "Artigo 73 - As\ninfrações às disposições desta lei, das\nLeis n. 10.320, de 16 de dezembro de 1968, e 89, de 27 de\ndezembro de 1972, do Decreto-lei Complementar n. 9, de 31 de\ndezembro de 1969, das Leis Federais n. 4.320, de 17 de\nmarço de 1964, e 6.223, de 14 de julho de 1975, bem como das\nnormas que, sucedendo-as, forem editadas posteriormente dispondo sobre as mesmas matérias, e ainda daquelas contidas nas\nInstruções baixadas pelo Tribunal e alusivas ao mesmo\nassunto, sujeitarão seus autores à multa de, no máximo,\n20 (vinte) vezes o valor-referência a que se refere o Artigo\n2.°, paragráfo único, da Lei Federal n. 6.205,\nde 29 de abril de 1975, fixada segundo a gravidade da falta.\nParagrafo único - A\naplicação da multa não exclui a\nsanção disciplinar cabível na espécie, nem\na reparação do dano, se for o caso.\n"
+      },
+      "art-0075": {
+       "label": "Artigo 75",
+       "kind": "article",
+       "text": "Artigo 75 - São\nadmissíveis os seguintes recursos:\nI - agravo; e\nII - embargos.\"\nArtigo 2.º - Vetado.\n\"§ 4.° - Vetado.\"\nArtigo 3.º - Compete a qualquer Conselheiro, ao proferir o\nvoto na Câmara, solicitar o pronunciamento prévio do\nTribunal acerca da interpretação do direito quando:\nI - verificar que, a seu respeito, ocorre divergência;\nII - no julgamento recorrido a interpretação for\ndiversa da que lhe haja dado outra Câmara.\nParágrafo único -\nA parte poderá, ao arrazoar o recurso ou em\npetição avulsa, requerer, fundamentadamente que o\njulgamento obedeça ao disposto neste artigo.\nArtigo 4.º - Compete ao\nTribunal de Contas estabelecer, no seu Regimento Interno, as normas\nprocedimentais concernentes à uniformização da\njurisprudência de que cuida o artigo anterior.\nArtigo 5.º - Os recursos de revista interpostos na\nvigência dos dispositivos revogados pelo Artigo 6.° desta\nlei, serão julgados na forma estabelecida para a medida prevista\nnos Artigos 3.° e 4.°.\nArtigo 6.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário, em especial os Artigos 94, 95 e 96 da Lei n.\n10.319, de 16 de dezembro de 1968.\nPalácio dos Bandeirantes, 23 de dezembro de 1981.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de\nOliveira\nSecretário da Justiça\nAffonso Celso Pastore\nSecretário da Fazenda\nGuilherme Afif Domingos\nSecretário de Agricultura e\nAbastecimento\nWalter Coronado Antunes\nSecretário de Obras e do Meio Ambiente\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nLuiz Ferreira Martins\nSecretário da Educação\nAdib Domingos Jatene\nSecretário da Saúde\nOctávio Gonzaga Júnior\nSecretário da\nSegurança Pública\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nAbdo Antonio Hadade\nSecretário de Esportes e Turismo\nSebastião de Paula Coelho\nSecretário de\nRelações do Trabalho.\nWadih Helú\nSecretário da Administração\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nArthur Alves Pinto\nSecretário do Interior\nCalim Eid\nSecretário de Estado-Chefe da Casa Civil\nSilvio Fernandes Lopes\nSecretário dos Negócios\nMetropolitanos\nAntonio Henrique Cunha Bueno\nSecretário Extraordinário\nda Cultura\nJosé Olavo Diniz\nSecretário Extraordinário de\nInformação e Comunicações\nOsvaldo Palma\nSecretário da Indústria, Comércio,\nCiência e Tecnologia\nFausto Auromir Lopes Rocha\nSecretário Extraordinário de\nDesburocratização\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro\nde 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03203",
+   "short": "Lei 3203/1982",
+   "title": "Lei nº 3.203, de 05/01/1982 (Declara de utilidade pública a \"Associação dos Amigos de São José\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36145",
+   "first_law": "lei-1982-03203",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3203-05.01.1982.html",
+     "sha256": "9f3e95146e4481b2bf1953a79e25a24d06c80e485b574378448eb4d81dfd68be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.203, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade\npública a «Associação dos Amigos de\nSão José», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\n«Associação dos Amigos de São\nJosé», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretario da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03204",
+   "short": "Lei 3204/1982",
+   "title": "Lei nº 3.204, de 05/01/1982 (Declara de utilidade pública o \"Lar dos Velhinhos São Vicente de Paulo\", com sede em Santa Fé do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/36147",
+   "first_law": "lei-1982-03204",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3204-05.01.1982.html",
+     "sha256": "e99259778d8661ce0c21894bfc37130ca342757d5cac79073a1e189e281c216a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.204, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade\npública o «Lar dos Velhinhos São Vicente de\nPaulo», com sede em Santa Fé do Sul\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarado de utilidade pública o\n«Lar dos Velhinhos São Vicente de Paulo», com sede\nem Santa Fé do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03205",
+   "short": "Lei 3205/1982",
+   "title": "Lei nº 3.205, de 05/01/1982 (Dá denominação de \"Profª. Ana Fausta de Moraes\" à EEPG do Jardim Aeroporto, em Guaratinguetá.)",
+   "url": "https://www.al.sp.gov.br/norma/36149",
+   "first_law": "lei-1982-03205",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3205-05.01.1982.html",
+     "sha256": "ae98e88baffdfbbee08bd0eaa13da18a7e8e3dda2138cb729175da2c91ae85ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.205, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de «Prof.ª Ana Fausta de\nMoraes» à Escola Estadual de 1.° Grau do Jardim Aeroporto, em\nGuaratinguetá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Ana\nFausta de Moraes» a Escola Estadual de 1.º Grau do Jardim\nAeroporto, em Guaratinguetá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03206",
+   "short": "Lei 3206/1982",
+   "title": "Lei nº 3.206, de 05/01/1982 (Declara de utilidade pública o \"Centro de Reabilitação Bezerra de Menezes\", com sede em Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/36151",
+   "first_law": "lei-1982-03206",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3206-05.01.1982.html",
+     "sha256": "3185b916fb9f2a4cbbdec1a5bdb6ba35ee9dc0d4525a9734cf1791b5fba6ff39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.206, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública o «Centro de Reabilitação Bezerra de Menezes», com sede em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o\n«Centro de Reabilitação Bezerra de Menezes»,\ncom sede em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03207",
+   "short": "Lei 3207/1982",
+   "title": "Lei nº 3.207, de 05/01/1982 (Declara de utilidade pública a \"Casa da Criança Irmã Crucifixa\", com sede em Bebedouro.)",
+   "url": "https://www.al.sp.gov.br/norma/36153",
+   "first_law": "lei-1982-03207",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3207-05.01.1982.html",
+     "sha256": "6b152f8f74948fbf82b1e26791967e20a96f626ee1f016336940f28505164334",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.207, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública a Casa da Criança \"Irmã Crucifixa\", com sede em Bebedouro\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa da Criança \"Irmã Crucifixa\", com sede em Bebedouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982,\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly - Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03208",
+   "short": "Lei 3208/1982",
+   "title": "Lei nº 3.208, de 05/01/1982 (Dá denominação de \"Prof. Júlio de Paula Moraes\" ao trecho da Rodovia SP-103, que liga o município de Jambeiro à SP-99.)",
+   "url": "https://www.al.sp.gov.br/norma/36155",
+   "first_law": "lei-1982-03208",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3208-05.01.1982.html",
+     "sha256": "4486fddd203bb0bf895770126119e7836abe561410d696e475eeb5fa70e124ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.208, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof. Júlio de Paula Moraes\" ao\ntrecho da Rodovia SP-103, que liga o Município de Jambeiro\nà SP-99\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Júlio de\nPaula Moraes\" o trecho da Rodovia SP-103, que liga o Município\nde Jambeiro à SP-99.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly - Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03209",
+   "short": "Lei 3209/1982",
+   "title": "Lei nº 3.209, de 05/01/1982 (Declara de utilidade pública a \"Igreja Evangélica Assembléia de Deus\", com sede em Votuporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/36157",
+   "first_law": "lei-1982-03209",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3209-05.01.1982.html",
+     "sha256": "330c7740d4153f350a7a3135fc4599e416a833f981f294e48755986b6b7d6c96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.209, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública a Igreja Evangélica Assembléia de Deus, com sede em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Igreja Evangélica Assembléia de Deus, com sede em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly - Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03210",
+   "short": "Lei 3210/1982",
+   "title": "Lei nº 3.210, de 05/01/1982 (Dá denominação de \"Profª. Maria Lourdes Oliveira Iha\" à EEPG de Pilar do Sul, em Pilar do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/36164",
+   "first_law": "lei-1982-03210",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3210-05.01.1982.html",
+     "sha256": "339f818fe9986f31d170d51d224c9a1e7aa627d014a152997344e6eebd8453a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.210, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof.ª Maria de Lourdes Oliveira Iha\" à\nEscola Estadual de 1.º Grau de Pilar do Sul, em Pilar do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria de Lourdes\nOliveira Iha\" a Escola Estadual de 1.º Grau de Pilar do Sul, em\nPilar do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly - Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03211",
+   "short": "Lei 3211/1982",
+   "title": "Lei nº 3.211, de 05/01/1982 (Dá denominação de \"Angelo Cavalheiro\" à Rodovia SP-271, que liga o município de Serrana ao de Cravinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36166",
+   "first_law": "lei-1982-03211",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3211-05.01.1982.html",
+     "sha256": "c14c902480455d1a98d11bae4af215dc379588338963cd510c43666ddc61d87a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.211, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de «Angelo Cavalheiro» à\nRodovia SP-271, que liga o Município de Serrana ao de Cravinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Angelo\nCavalheiro» a Rodovia SP-271, que liga o Município de\nSerrana ao de Cravinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03212",
+   "short": "Lei 3212/1982",
+   "title": "Lei nº 3.212, de 05/01/1982 (Dá denominação de \"Major Antonio Dinalli\" à via de acesso que liga Promissão à Rodovia BR-153.)",
+   "url": "https://www.al.sp.gov.br/norma/36168",
+   "first_law": "lei-1982-03212",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3212-05.01.1982.html",
+     "sha256": "f6e501023dcaea67b962844b0f2ab2634c74ec976eda8a0d6de6318d61e8cb58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.212, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de «Major Antonio Dinalli»\nà via de acesso que liga Promissão à Rodovia\nBR-153\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Major Antonio Dinalli» a via de acesso que liga Promissão à Rodovia BR-153.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03213",
+   "short": "Lei 3213/1982",
+   "title": "Lei nº 3.213, de 05/01/1982 (Dá denominação de \"Tufi Madi\" à Casa de Agricultura de  Mirassol, em Mirassol.)",
+   "url": "https://www.al.sp.gov.br/norma/36170",
+   "first_law": "lei-1982-03213",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3213-05.01.1982.html",
+     "sha256": "1fc65deb71d9f4eec9525265f1cdfc4bf253f41f6a514bd912049c118d722f7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.213, DE 5 DE JANEIRO DE 1982\nDá a denominação de «Tufi Madi» à Casa da Agricultura de Mirassol, em Mirassol\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Tufi Madi» a Casa da Agricultura de Mirassol, em Mirassol.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nGuilherme Afif Domingos\nSecretário de Agricultura e Abastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03214",
+   "short": "Lei 3214/1982",
+   "title": "Lei nº 3.214, de 05/01/1982 (Dá denominação de \"Dr. Avelino Gomes da Silva\" ao Centro de Saúde I, com sede em Registro.)",
+   "url": "https://www.al.sp.gov.br/norma/36172",
+   "first_law": "lei-1982-03214",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3214-05.01.1982.html",
+     "sha256": "32f04f0b0e78a156e6d367a4672c46bfa29cd2f3cbe4e4c6a3898b984d6470a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.214, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de «Dr. Avelino Gomes da Silva»\nao Centro de Saúde I, com sede em Registro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Avelino Gomes da Silva» o Centro de Saúde I, com sede em Registro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nAdib Domingos Jatene\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de\n1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03215",
+   "short": "Lei 3215/1982",
+   "title": "Lei nº 3.215, de 05/01/1982 (Declara de utilidade pública o \"Instituto Espírita Reencarnação\", com sede em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/36174",
+   "first_law": "lei-1982-03215",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3215-05.01.1982.html",
+     "sha256": "8f3f61636af5f2f7fe6e3bc4b955bb21b30cb9200e4484655a7de3b1fb1d689d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.215, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública o «Instituto Espírita Reencarnação», com sede em Osasco\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no «Instituto Espírita Reencarnação»,\ncom sede em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03216",
+   "short": "Lei 3216/1982",
+   "title": "Lei nº 3.216, de 05/01/1982 (Dá denominação de \"Prof. Alfredo Rolim de Moura\" à Rodovia SP-88, que começa na Via Presidente Dutra e termina na SP-99 (Estrada dos Tamoios))",
+   "url": "https://www.al.sp.gov.br/norma/36176",
+   "first_law": "lei-1982-03216",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/original-lei-3216-05.01.1982.html",
+     "sha256": "77d200a9ebde0e4769f218453f7e65bece2e5a17a717ac5a9d76b7a570bc9fcf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.216, DE 05 DE JANEIRO DE 1982\nDá denominação de \"Prof. Alfredo Rolim de Moura\" à Rodovia SP-88, que começa na Via Presidente Dutra e termina na SP-99 (Estrada dos Tamoios)\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se «Prof. Alfredo Rolim de Moura» a Rodovia SP-88 que começa na Via Presidente Dutra e termina na SP-99 (Estrada dos Tamoios).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03217",
+   "short": "Lei 3217/1982",
+   "title": "Lei nº 3.217, de 05/01/1982 (Dá denominação de \"Dr. Antonio Feliciano\" ao Fórum da Comarca de São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/36178",
+   "first_law": "lei-1982-03217",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3217-05.01.1982.html",
+     "sha256": "6cee84902299a0973eb5e275aaf865a5bea315a350e2c73f437108976de31a6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.217, DE 5 DE JANEIRO DE 1982\nDá a denominação de «Dr. Antonio Feliciano» ao Fórum da Comarca de São Vicente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Antonio Feliciano» o Fórum da Comarca de São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03218",
+   "short": "Lei 3218/1982",
+   "title": "Lei nº 3.218, de 05/01/1982 (Dá denominação de \"Raul Forchero Casasco\" à Rodovia SP-419 que começa no km 486 da SP-300 (Penápolis) e termina em Luiziânia.)",
+   "url": "https://www.al.sp.gov.br/norma/36180",
+   "first_law": "lei-1982-03218",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3218-05.01.1982.html",
+     "sha256": "cb8eeb066bc5a6c1e9f3a9ff59d56317ff9a8d89235859396308388cb42ff66f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.218, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de «Raul Forchero Casasco»\nà Rodovia SP-419 que começa no Km 486 da SP-300\n(Penápolis) e termina em Luiziânia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Raul Forchero\nCasasco» a Rodovia SP-419 que começa no Km 486 da SP-300\n(Penápolis) e termina em Luiziânia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03219",
+   "short": "Lei 3219/1982",
+   "title": "Lei nº 3.219, de 05/01/1982 (Dá denominação de \"José Bueno de Miranda\" à via de acesso que liga o município de Pedra Bela à Rodovia SP-8.)",
+   "url": "https://www.al.sp.gov.br/norma/36182",
+   "first_law": "lei-1982-03219",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3219-05.01.1982.html",
+     "sha256": "0ee619a64ff567c488010d5fc05456e6a3ce33144e0d63b7c4a1c4a51079c8b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.219, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"José Bueno de Miranda\" à\nvia de acesso que liga o Município de Pedra Bela à Rodovia SP-8\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Bueno de\nMiranda\" a via de acesso que liga o Município de Pedra Bela\nà Rodovia SP-8.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03220",
+   "short": "Lei 3220/1982",
+   "title": "Lei nº 3.220, de 05/01/1982 (Dá denominação de \"Profª. Aparecida Lopes Ramos\" à EEPG de Oriente, em Oriente.)",
+   "url": "https://www.al.sp.gov.br/norma/36188",
+   "first_law": "lei-1982-03220",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3220-05.01.1982.html",
+     "sha256": "ce0096eed6b88cdefe2ac22b395f069c48672512d78519046e74de598eec56e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.220, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof.ª Aparecida Lopes Ramos\" à\nEscola Estadual de 1.° Grau de Oriente, em Oriente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Aparecida Lopes Ramos\" a Escola Estadual de 1.º Grau de Oriente, em Oriente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, - Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03221",
+   "short": "Lei 3221/1982",
+   "title": "Lei nº 3.221, de 05/01/1982 (Declara de utilidade pública o \"Oratório Domingos Sávio\", com sede em Piquete.)",
+   "url": "https://www.al.sp.gov.br/norma/36190",
+   "first_law": "lei-1982-03221",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3221-05.01.1982.html",
+     "sha256": "b7def9f64b36a3f294244dcc5c1de28691b8dbc7ff5d72080b18fca7211bb264",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.221, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública o \"Oratório Domingos Sávio\", com sede em Piquete\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Oratório Domingos Sávio\", com sede em Piquete.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de Janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03222",
+   "short": "Lei 3222/1982",
+   "title": "Lei nº 3.222, de 05/01/1982 (Dá denominação de \"Profª. Nelly Bahdur Cano\" à EEPG do Conjunto Habitacional Bandeirante, em Monte Alto.)",
+   "url": "https://www.al.sp.gov.br/norma/36192",
+   "first_law": "lei-1982-03222",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3222-05.01.1982.html",
+     "sha256": "11b9bf47b5976815ecb6e497c040d91a0803876394046d7374da8c2582772ceb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.222, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof.ª Nelly Bahdur Cano\" a Escola\nEstadual de 1.º Grau do Conjunto Habitacional Bandeirante, em\nMonte Alto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Nelly Bahdur Cano\"\na Escola Estadual de 1.º Grau do Conjunto Habitacional Bandeirante,\nem Monte Alto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor, na data de sua publicação.\nPalácio dos bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03223",
+   "short": "Lei 3223/1982",
+   "title": "Lei nº 3.223, de 05/01/1982 (Altera a redação do nome do município de Xavantes para Chavantes)",
+   "url": "https://www.al.sp.gov.br/norma/36194",
+   "first_law": "lei-1982-03223",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3223-05.01.1982.html",
+     "sha256": "01f5c3a92161dec0fc85c77f263bdcd40405e9be5725d9738d29d94e1dee3334",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.223, DE 5 DE JANEIRO DE 1982\nAltera a redação do nome do Município de Xavantes para Chavantes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - A redação do nome da cidade de\nXavantes, dada pela Lei n. 8.092, de 20 de fevereiro de 1964,\nfica restabelecida na forma da Lei n. 1.885, de 4 de dezembro de\n1922, que criou o Município, atribuindo-lhe a\ndenominação de Chavantes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAffonso Celso Pastore\nSecretário da Fazenda\nGuilherme Afif Domingos\nSecretário de Agricultura e Abastecimento\nWalter Coronado Antunes\nSecretário de Obras e do Meio Ambiente Ambiente\nFabio de Barros Gomes\nRespondendo pelo Expediente da Secretaria dos Transportes\nLuiz Ferreira Martins\nSecretário da Educação\nAdib Domingos Jatene\nSecretário da Saúde\nOctávio Gonzaga Junior\nSecretário da Segurança Pública\nAntonio Salim Curiati\nSecretário da Promoção Social\nAbdo Antonio Hadade\nSecretário de Esportes e Turismo\nSebastião de Paula Coelho\nSecretário de Relações do Trabalho\nWadih Helú\nSecretário da Administração\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nArthur Alves Pinto\nSecretário do Interior\nCalim Eid\nSecretário de Estado-Chefe da Casa Civil\nSilvio Fernandes Lopes\nSecretário dos Negócios Metropolitanos\nAntonio Henrique Cunha Bueno\nSecretário Extraordinário da Cultura\nJosé Olavo Diniz\nSecretário Extraordinário de Informação e Comunicações\nOsvaldo Palma\nSecretário da Indústria, Comércio, Ciência e Tecnologia\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\nLEI N. 3.223, DE 5 DE JANEIRO DE 1982\nAltera a redação do nome do Município de Xavantes para Chavantes.\nRetificação\nLeia-se como segue e nao como foi publicada no D.O. de 6-1-82\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira, Secretario da Justiça\nAffonso Celso Pastore, Secretário da Fazenda\nGuilherme Afif Domingos, Secretário de Agricultura e Abastecimento\nWalter Coronado Antunes, Secretário de Obras e do Meio Ambiente\nFabio de Barros Gomes, Respondendo pelo Expediente da Secretaria dos Transportes\nLuiz Ferreira Martins, Secretário da Educação\nAdib Domingos Jatene, Secretário da Saúde\nOctavio Gonzaga Junior, Secretário da Segurança Pública\nAntonio Salim Curiati, Secretário da Promoção Social\nAbdo Antonio Hadade, Secretário de Esportes e Turismo\nSebastião de Paula Coelho, Secretário de Relações do Trabalho\nJamil Chuery, Respondendo pelo Expediente da Secretaria da Administração.\nRubens Vaz da Costa, Secretário de Economia e Planejamento\nArthur Alves Pinto, Secretário do Interior\nCalim Eid, Secretário de Estado-Chefe da Casa Civil\nSilvio Fernandes Lopes, Secretário dos Negócios Metropolitanos\nAntonio Henrique Cunha Bueno, Secretário Extraordinário da Cultura\nJosé Olavo Diniz, Secretário Extraordinário de Informação e Comunicações\nOsvaldo Palma, Secretário da Indústria, Comercio, Ciência e Tecnologia\nMasao Wada, Respondendo pelo Expediente da Secretaria de Desburocratização\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03224",
+   "short": "Lei 3224/1982",
+   "title": "Lei nº 3.224, de 05/01/1982 (Dá denominação de \"Prof. João Vicente Ferreira\" à EEPG da Vila Nova Bremen, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36196",
+   "first_law": "lei-1982-03224",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3224-05.01.1982.html",
+     "sha256": "cc7ea86363409076e5a006d5e3674c18f343c26f6c6a0cdf261514e8b4de0b49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.224, DE 5 DE JANEIRO DE 1982\nDá a denominação de \"Prof. João Vicente\nFerreira\" à Escola Estadual de 1.º Grau da Vila Nova\nBremen, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se \"Prof. João Vicente Ferreira\" a\nEscola Estadual de 1.º Grau da Vila Nova Bremen, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 5 de janeiro\nde 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03225",
+   "short": "Lei 3225/1982",
+   "title": "Lei nº 3.225, de 05/01/1982 (Declara de utilidade pública a \"Associação das Irmãs Franciscanas de Cravinhos\", com sede em Cravinhos)",
+   "url": "https://www.al.sp.gov.br/norma/36198",
+   "first_law": "lei-1982-03225",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3225-05.01.1982.html",
+     "sha256": "c741939ab7417e233fe7916b8859d8309a83dcae81d94e0400533116912c8cfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.225, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade\npública a Associação das Irmãs Franciscanas\nde Cravinhos, com sede em Cravinhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação das Irmãs Franciscanas de Cravinhos,\ncom sede em Cravinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor -(Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03227",
+   "short": "Lei 3227/1982",
+   "title": "Lei nº 3.227, de 05/01/1982 (Dá denominação de \"Prof. Cid Augusto Guelli\" à EEPG do Bairro Itaim, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36202",
+   "first_law": "lei-1982-03227",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3227-05.01.1982.html",
+     "sha256": "4d57dc84cf2a61b07c1715b8cd5072ae7480377e0091516fb7e5343b506e4660",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.227, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof. Cid Augusto Guelli\" à Escola\nEstadual de 1.º Grau do Bairro Itaim, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Cid Augusto Guelli\" a Escola Estadual de 1.º Grau do Bairro Itaim, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03228",
+   "short": "Lei 3228/1982",
+   "title": "Lei nº 3.228, de 05/01/1982 (Dá denominação de \"Profª. Maria Aparecida de Souza Campos\" à EEPG de Guarapiranga, em Ribeirão Bonito.)",
+   "url": "https://www.al.sp.gov.br/norma/36204",
+   "first_law": "lei-1982-03228",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3228-05.01.1982.html",
+     "sha256": "09fc602e4d97d075e9f620cc1dfe82f89486c8289114c7d443c86d6fe8fd1a72",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.228, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof.ª Maria Aparecida de Souza\nCampos\" à Escola Estadual de 1.° Grau de Guarapiranga, em\nRibeirão Bonito\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria\nAparecida de Souza Campos\" a Escola Estadual de 1.º Grau de\nGuarapiranga, em Ribeirão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03229",
+   "short": "Lei 3229/1982",
+   "title": "Lei nº 3.229, de 05/01/1982 (Dá denominação de \"Prof. José Sylvio Cimino\" à EEPG do Jardim Santa Emília, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36206",
+   "first_law": "lei-1982-03229",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3229-05.01.1982.html",
+     "sha256": "15222dbb226bbac0e2c58b477742d55bf949092d0e5243894946ca5a44f6e98f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.229, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof. José Sylvio Cimino\",\nà Escola Estadual de 1.º Grau do Jardim Santa\nEmília, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof José Sylvio\nCimino\" a Escola Estadual de 1.º Grau do Jardim Santa\nEmília, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03230",
+   "short": "Lei 3230/1982",
+   "title": "Lei nº 3.230, de 05/01/1982 (Dá denominação de \"Professora Josepha de Sant'Anna Neves\" à EEPG do Bairro Topolândia, em São Sebastião)",
+   "url": "https://www.al.sp.gov.br/norma/46886",
+   "first_law": "lei-1982-03230",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/original-lei-3230-05.01.1982.html",
+     "sha256": "74fea9a3c5e9e9dee168b94f5c21eca10188f9d8c7bc4eede05d145846680b27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.230, DE 05 DE JANEIRO DE 1982\nDá denominação de \"Professora Josepha de Sant'Anna Neves\" à EEPG do Bairro Topolândia, em São Sebastião\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof.ª Josepha de Sant'Anna Neves» a Escola Estadual de 1º Grau do Bairro Topolândia, em São Sebastião.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03231",
+   "short": "Lei 3231/1982",
+   "title": "Lei nº 3.231, de 05/01/1982 (Declara de utilidade pública o \"Conselho de Entidades Assistenciais de Franca - CEAF\", com sede em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/36213",
+   "first_law": "lei-1982-03231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3231-05.01.1982.html",
+     "sha256": "a91ad63b0e12c3e0a90fdbfebcdd9f05277dd95876e69c96ea5c13ca98f6e7eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.231, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade pública o Conselho das Entidades Assistenciais de Franca - CEAF, com sede em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Conselho das Entidades Assistenciais de Franca - CEAF, com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntônio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03232",
+   "short": "Lei 3232/1982",
+   "title": "Lei nº 3.232, de 05/01/1982 (Dá denominação de \"Prof. Flávio Xavier Arantes\"  à EEPG do Jardim Santa Rita, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36215",
+   "first_law": "lei-1982-03232",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3232-05.01.1982.html",
+     "sha256": "3899ad559c5a8497692a4c7bac0b6647b66596750d3f355418b077eef7091767",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.232, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof. Flávio Xavier Arantes\" à\nEscola Estadual de 1.º Grau do Jardim Santa Rita, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Flávio Xavier\nArantes\" a Escola Estadual de 1.º Grau do Jardim Santa Rita, em\nGuarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03233",
+   "short": "Lei 3233/1982",
+   "title": "Lei nº 3.233, de 05/01/1982 (Dá denominação de \"Profª. Ilia Zilda Innocenti Blanco\" à EEPG do Bairro das Lavras, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/36217",
+   "first_law": "lei-1982-03233",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3233-05.01.1982.html",
+     "sha256": "c2bfe7b56de4b9919287ea27180bf1135922f2286345320655efdfc45ccf806d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.233, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Prof.ª Ilia Zilda Innocenti Blanco\"\nà Escola Estadual de 1.º Grau do Bairro das Lavras, em\nGuarulhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ilia Zilda\nInnocenti Blanco\" a Escola Estadual de 1.º Grau do Bairro das\nLavras, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de\n1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03234",
+   "short": "Lei 3234/1982",
+   "title": "Lei nº 3.234, de 05/01/1982 (Dá denominação de \"Tokuzo Terazaki\"  à EEPG da Fazenda Casa Branca, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/36219",
+   "first_law": "lei-1982-03234",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3234-05.01.1982.html",
+     "sha256": "77202576e9aa1ef10ad81385f1c81b77c957358ab7aaa7e3b9bc1bfda2da99b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.234, DE 5 DE JANEIRO DE 1982\nDá a\ndenominação de \"Tokuzo Terazaki\" à Escola Estadual\nde 1.º Grau da Fazenda Casa Branca, em Suzano\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Tokuzo Terazaki\" a Escola Estadual de 1.º Grau da Fazenda Casa Branca, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03235",
+   "short": "Lei 3235/1982",
+   "title": "Lei nº 3.235, de 05/01/1982 (Declara de utilidade pública a \"Assistência Beneficente Canaã\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36221",
+   "first_law": "lei-1982-03235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3235-05.01.1982.html",
+     "sha256": "696bc28e78dfe04be72079d687161ddc49eed552acc5eb4d860a6d2c27a30477",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.235, DE 5 DE JANEIRO DE 1982\nDeclara de utilidade a \"Assistência Beneficente Canaã\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Assistência Beneficente Canaã\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de janeiro de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03236",
+   "short": "Lei 3236/1982",
+   "title": "Lei nº 3.236, de 24/03/1982 (Declara de utilidade pública o \"Serviço de Obras Sociais de Boituva\", com sede em Boituva.)",
+   "url": "https://www.al.sp.gov.br/norma/36223",
+   "first_law": "lei-1982-03236",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-03-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3236-24.03.1982.html",
+     "sha256": "5fad8b4ae24cfdcf73b9dd27d259f83a8942a3d5b7c4aecc840a4860bca9d939",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.236, DE 24 DE MARÇO DE 1982\nDeclara de utilidade pública o Serviço de Obras Sociais de Boituva, com sede em Boituva\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Serviço de Obras Sociais de Boituva, com sede em Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de março de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPubiicada na Assessoria Técnico-Legislativa, aos 24 de março de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03237",
+   "short": "Lei 3237/1982",
+   "title": "Lei nº 3.237, de 24/03/1982 (Declara de utilidade pública o \"Lar Escola Redenção\", com sede em Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/36225",
+   "first_law": "lei-1982-03237",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-03-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3237-24.03.1982.html",
+     "sha256": "37a10de660b8bfdc62e73fbc4f4806861cde07e8811be2b23f1a0a07b4ed8373",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.237, DE 24 DE MARÇO DE 1982\nDeclara de utilidade pública o «Lar Escola Redenção», com sede em Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o «Lar Escola Redenção», com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de março de 1982.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 24 de março de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1982-03238",
+   "short": "Lei 3238/1982",
+   "title": "Lei nº 3.238, de 24/03/1982 (Dá denominação de \"Prof. Norival Mendes\" à EEPG de Monte Alto, em Monte Alto.)",
+   "url": "https://www.al.sp.gov.br/norma/36227",
+   "first_law": "lei-1982-03238",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1982-03-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1982/lei-3238-24.03.1982.html",
+     "sha256": "b696a847d83d3fe3eef9b38d3935d420b3df16cf103f1e41a31bb6ccc16b95e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.238, DE 24 DE MARÇO DE 1982\nDá a\ndenominação de «Prof. Norival Mendes»\nà Escola Estadual de 1.º Grau de Monte Alto, em Monte Alto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Norival Mendes» a Escola Estadual de 1.º Grau de Monte Alto, em Monte Alto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de março de 1982.\nPAULO SALIM MALUF\nJessen Vidal\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislatlva, aos 24 de março de 1982.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2257 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1985-04602": {
+   "label": "Lei nº 4.602, de 26/06/1985",
+   "title": "Declara de utilidade pública a \"Pia Sociedade de São Marcos\", com sede em Embú-Guaçu.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04603": {
+   "label": "Lei nº 4.603, de 26/06/1985",
+   "title": "Declara de utilidade pública o \"Centro Espírita Cáritas\", com sede em Mogi das Cruzes.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04604": {
+   "label": "Lei nº 4.604, de 26/06/1985",
+   "title": "Declara de utilidade pública a \"Fraternidade Espírita Evangélica de Jundiaí\", com sede em Jundiaí.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04605": {
+   "label": "Lei nº 4.605, de 26/06/1985",
+   "title": "Declara de utilidade pública o \"Lar São Vicente de Paulo de Piracaia\", com sede em Piracaia.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04606": {
+   "label": "Lei nº 4.606, de 26/06/1985",
+   "title": "Declara de utilidade pública a \"Fundação Pastor Rubens Lopes\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27545",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04607": {
+   "label": "Lei nº 4.607, de 26/06/1985",
+   "title": "Dá denominação de \"João Augustinho Panucci\" à Casa da Agricultura de Marabá Paulista, em Marabá Paulista.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04608": {
+   "label": "Lei nº 4.608, de 26/06/1985",
+   "title": "Dá denominação de \"Engº Agrônomo Loureliz Rodrigues Lourenço\" à Divisão Regional Agrícola de Bauru - DIRA.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04609": {
+   "label": "Lei nº 4.609, de 26/06/1985",
+   "title": "Dá denominação de \"Amador Celeste\" à Casa da Agricultura de Paraibuna",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04610": {
+   "label": "Lei nº 4.610, de 26/06/1985",
+   "title": "Dá denominação de \"Sebastião Queiroz\" ao acesso que liga São José da Bela Vista à SP-345.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04611": {
+   "label": "Lei nº 4.611, de 26/06/1985",
+   "title": "Dá denominação de \"Dr. José Roberto Melchior\" à EEPG(A) do Núcleo Residencial SABESP, em Mairiporã.",
+   "kind": "law",
+   "enacted": "1985-06-26",
+   "published": "1985-06-27",
+   "url": "https://www.al.sp.gov.br/norma/27550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04612": {
+   "label": "Lei nº 4.612, de 28/06/1985",
+   "title": "Dispõe sobre o provimento e exercício de cargos e funções privativas de jornalistas",
+   "kind": "law",
+   "enacted": "1985-06-28",
+   "published": "1985-06-29",
+   "url": "https://www.al.sp.gov.br/norma/27551",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04614": {
+   "label": "Lei nº 4.614, de 04/07/1985",
+   "title": "Dá denominação de \"Julio Fortes \" à EEPG(A) do Bairro Mavisou, em Lavrinhas.",
+   "kind": "law",
+   "enacted": "1985-07-04",
+   "published": "1985-07-05",
+   "url": "https://www.al.sp.gov.br/norma/27558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04615": {
+   "label": "Lei nº 4.615, de 04/07/1985",
+   "title": "Dá denominação de \"17 de Setembro\" à 2ª EEPG de Pompéia, em Pompéia.",
+   "kind": "law",
+   "enacted": "1985-07-04",
+   "published": "1985-07-05",
+   "url": "https://www.al.sp.gov.br/norma/27559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04616": {
+   "label": "Lei nº 4.616, de 04/07/1985",
+   "title": "Dá denominação de \"Profª Isaura Valentini Hanser\" à EEPG(A) de Vila Rosina, em Caieiras.",
+   "kind": "law",
+   "enacted": "1985-07-04",
+   "published": "1985-07-05",
+   "url": "https://www.al.sp.gov.br/norma/27560",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04617": {
+   "label": "Lei nº 4.617, de 04/07/1985",
+   "title": "Declara de utilidade pública o \"Fundo Araraquarense de Bolsas de Estudos (FABE)\", com sede em Araraquara.",
+   "kind": "law",
+   "enacted": "1985-07-04",
+   "published": "1985-07-05",
+   "url": "https://www.al.sp.gov.br/norma/27561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04618": {
+   "label": "Lei nº 4.618, de 10/07/1985",
+   "title": "Dá denominação de \"Dr. Humberto Mendes de Carvalho\" ao Distrito Sanitário de Olímpia , em Olímpia.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27567",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04619": {
+   "label": "Lei nº 4.619, de 10/07/1985",
+   "title": "Dá denominação de \"Achilles Luciano Dellevedove\" ao Centro de Saúde Escola de Botucatu.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27568",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04620": {
+   "label": "Lei nº 4.620, de 10/07/1985",
+   "title": "Dá denominação de \"Engº Agrônomo Eduir Paes de Barros\" à Delegacia Agrícola de Bauru, em Bauru.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04621": {
+   "label": "Lei nº 4.621, de 10/07/1985",
+   "title": "Dá denominação de \"Joaquim Perpétuo\" à EEPG do Sítio Santo Antônio, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27508",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04622": {
+   "label": "Lei nº 4.622, de 10/07/1985",
+   "title": "Dá denominação de \"Dr. Benedito de Lima Tucunduva\" à EEPG da Vila Creti, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04623": {
+   "label": "Lei nº 4.623, de 10/07/1985",
+   "title": "Dá denominação de \"Profª Maria do Socorro Brito de Almeida\" à EEPG do Bairro CECAP em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04624": {
+   "label": "Lei nº 4.624, de 10/07/1985",
+   "title": "Dá denominação de \"João Nascif Chalupp\" à 2ª EEPG de Amador Bueno, em Itapevi.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04625": {
+   "label": "Lei nº 4.625, de 10/07/1985",
+   "title": "Dá denominação de \"Monsenhor Evaristo Campista César\" à EEPG(A) do Parque Tabaeté, em Taubaté.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27512",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04626": {
+   "label": "Lei nº 4.626, de 10/07/1985",
+   "title": "Dá denominação de \"Comendador Emílio Sortino\" à EEPG de Vila Suíça, em Ribeirão Pires.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27513",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04627": {
+   "label": "Lei nº 4.627, de 10/07/1985",
+   "title": "Oficializa o \"Festival de Música Sertaneja\", comemorado, anualmente, no dia 24 de junho.",
+   "kind": "law",
+   "enacted": "1985-07-10",
+   "published": "1985-07-11",
+   "url": "https://www.al.sp.gov.br/norma/27514",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04630": {
+   "label": "Lei nº 4.630, de 11/07/1985",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Porto Feliz, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1985-07-11",
+   "published": "1985-07-12",
+   "url": "https://www.al.sp.gov.br/norma/27520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04631": {
+   "label": "Lei nº 4.631, de 11/07/1985",
+   "title": "Dá denominação de \"Profª Maria Rosa Nucci Pacífico Homem\" à EEPG(A) do Parque das Árvores, em Araras.",
+   "kind": "law",
+   "enacted": "1985-07-11",
+   "published": "1985-07-12",
+   "url": "https://www.al.sp.gov.br/norma/27521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04632": {
+   "label": "Lei nº 4.632, de 11/07/1985",
+   "title": "Dá denominação de \"Profª Celisa Mercadante Faria\" à EEPG da Cidade  Nova Jacareí, em Jacareí.",
+   "kind": "law",
+   "enacted": "1985-07-11",
+   "published": "1985-07-12",
+   "url": "https://www.al.sp.gov.br/norma/27522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04633": {
+   "label": "Lei nº 4.633, de 11/07/1985",
+   "title": "Dá denominação de \"Vereador José Bompani\" à EEPG do conjunto Valentino Figueiredo, em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1985-07-11",
+   "published": "1985-07-12",
+   "url": "https://www.al.sp.gov.br/norma/27523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04634": {
+   "label": "Lei nº 4.634, de 12/07/1985",
+   "title": "Autoriza a Fazenda do Estado a alienar, por venda, àreas de terreno situadas no Núcleo Colonial Barão de Antonina no Município do mesmo nome.",
+   "kind": "law",
+   "enacted": "1985-07-12",
+   "published": "1985-07-13",
+   "url": "https://www.al.sp.gov.br/norma/27524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04635": {
+   "label": "Lei nº 4.635, de 15/07/1985",
+   "title": "Revaloriza gratificações \"pro-labore\" concedidas a componentes da Polícia Militar à disposição da Assembléia Legislativa",
+   "kind": "law",
+   "enacted": "1985-07-15",
+   "published": "1985-07-16",
+   "url": "https://www.al.sp.gov.br/norma/27526",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04636": {
+   "label": "Lei nº 4.636, de 15/07/1985",
+   "title": "Reajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão",
+   "kind": "law",
+   "enacted": "1985-07-15",
+   "published": "1985-07-16",
+   "url": "https://www.al.sp.gov.br/norma/27527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04637": {
+   "label": "Lei nº 4.637, de 15/07/1985",
+   "title": "Reajusta os valores das escalas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o artigo 13 do Decreto-lei de 18 de setembro de 1969",
+   "kind": "law",
+   "enacted": "1985-07-15",
+   "published": "1985-07-16",
+   "url": "https://www.al.sp.gov.br/norma/27528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04638": {
+   "label": "Lei nº 4.638, de 15/07/1985",
+   "title": "Declara de utilidade pública o \"Centro Social São José\", com sede no Bairro de São José, Santo Amaro, na Capital.",
+   "kind": "law",
+   "enacted": "1985-07-15",
+   "published": "1985-07-16",
+   "url": "https://www.al.sp.gov.br/norma/27529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04640": {
+   "label": "Lei nº 4.640, de 16/07/1985",
+   "title": "Considera de interesse social a habitação com área construída não excedente a 70m², nas condições que especifica",
+   "kind": "law",
+   "enacted": "1985-07-16",
+   "published": "1985-07-17",
+   "url": "https://www.al.sp.gov.br/norma/27531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04641": {
+   "label": "Lei nº 4.641, de 19/07/1985",
+   "title": "Autoriza o Departamento de Estradas de Rodagem a alienar, por doação, ao Município de Lavínia, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1985-07-19",
+   "published": "1985-07-20",
+   "url": "https://www.al.sp.gov.br/norma/27535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04643": {
+   "label": "Lei nº 4.643, de 07/08/1985",
+   "title": "Declara de utilidade pública a \"Guarda Mirim de Votorantim\", com sede em Votorantim.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04644": {
+   "label": "Lei nº 4.644, de 07/08/1985",
+   "title": "Declara de utilidade pública o \"Hospital Psiquiátrico de Assis\", com sede em Assis.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27489",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04645": {
+   "label": "Lei nº 4.645, de 07/08/1985",
+   "title": "Dá denominação de \"Dr. Hugo Cavichini Pires\" ao edifício da Secretaria da Fazenda, em Bauru.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27490",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04646": {
+   "label": "Lei nº 4.646, de 07/08/1985",
+   "title": "Dá denominação de \"Profª Florinda da Silva Neta Asprino\" à EEPG de Irapuã, em Irapuã.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27491",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04647": {
+   "label": "Lei nº 4.647, de 07/08/1985",
+   "title": "Dá denominação de \"Prof. Sylvio de Araújo\" à EEPG da Vila Cristina, em Rio Claro.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27492",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04648": {
+   "label": "Lei nº 4.648, de 07/08/1985",
+   "title": "Dá denominação de \"Milton Marçal Silveira\" à EEPG do Bairro São José , em Viradouro.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04649": {
+   "label": "Lei nº 4.649, de 07/08/1985",
+   "title": "Institui o \"Dia do Capoeirista\" a ser comemorado anualmente, no dia 3 de agosto.",
+   "kind": "law",
+   "enacted": "1985-08-07",
+   "published": "1985-08-08",
+   "url": "https://www.al.sp.gov.br/norma/27494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04650": {
+   "label": "Lei nº 4.650, de 09/08/1985",
+   "title": "Dá denominação de \"Cherobin Lorenzetti\" à Via de Acesso que liga o município de Coroados à Via Rondon.",
+   "kind": "law",
+   "enacted": "1985-08-09",
+   "published": "1985-08-10",
+   "url": "https://www.al.sp.gov.br/norma/27500",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04651": {
+   "label": "Lei nº 4.651, de 12/08/1985",
+   "title": "Dispõe sobre contagem de tempo de advocacia aos integrantes da carreira de Delegado de Polícia",
+   "kind": "law",
+   "enacted": "1985-08-12",
+   "published": "1985-08-13",
+   "url": "https://www.al.sp.gov.br/norma/27501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04652": {
+   "label": "Lei nº 4.652, de 21/08/1985",
+   "title": "Dá denominação de \"Prof. Pedro Augusto Rangel Filho\" à EEPG  Bairro da Cohab, em Votorantim.",
+   "kind": "law",
+   "enacted": "1985-08-21",
+   "published": "1985-08-22",
+   "url": "https://www.al.sp.gov.br/norma/27504",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04653": {
+   "label": "Lei nº 4.653, de 21/08/1985",
+   "title": "Dá denominação de \"Prof. Antonio Lapate Netto\" à EEPG do Jardim Ipê, em Mauá.",
+   "kind": "law",
+   "enacted": "1985-08-21",
+   "published": "1985-08-22",
+   "url": "https://www.al.sp.gov.br/norma/27505",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04654": {
+   "label": "Lei nº 4.654, de 21/08/1985",
+   "title": "Declara de utilidade pública a \"Sociedade de Anestesiologia do Estado de SP - SAESP\", com sede em São Paulo.",
+   "kind": "law",
+   "enacted": "1985-08-21",
+   "published": "1985-08-22",
+   "url": "https://www.al.sp.gov.br/norma/27506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04655": {
+   "label": "Lei nº 4.655, de 21/08/1985",
+   "title": "Dá denominação de \"Prof. César Yasigi\" à EEPG Jardim Macedônia, Subdistrito de Campo Limpo, na Capital.",
+   "kind": "law",
+   "enacted": "1985-08-21",
+   "published": "1985-08-23",
+   "url": "https://www.al.sp.gov.br/norma/27483",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1985-04656": {
+   "label": "Lei nº 4.656, de 27/08/1985",
+   "title": "Dá denominação de \"Sérgio Antonio Corona Filho\" à Via de Acesso que liga o município de Santa Ernestina à Rodovia Faria Lima.",
+   "kind": "law",
+   "enacted": "1985-08-27",
+   "published": "1985-08-28",
+   "url": "https://www.al.sp.gov.br/norma/27459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1985-04602",
+   "short": "Lei 4602/1985",
+   "title": "Lei nº 4.602, de 26/06/1985 (Declara de utilidade pública a \"Pia Sociedade de São Marcos\", com sede em Embú-Guaçu.)",
+   "url": "https://www.al.sp.gov.br/norma/27541",
+   "first_law": "lei-1985-04602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4602-26.06.1985.html",
+     "sha256": "872299568273565cfa1f50f57c9fd12def0a97d0b9f2b400c22a271da6d81aee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.602, DE 26 DE JUNHO DE 1985\nDeclara de utilidade pública a \"Pia Sociedade de São Marcos\", com sede em Embu-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Pia Sociedade de São Marcos\", com sede em Embu-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04603",
+   "short": "Lei 4603/1985",
+   "title": "Lei nº 4.603, de 26/06/1985 (Declara de utilidade pública o \"Centro Espírita Cáritas\", com sede em Mogi das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/27542",
+   "first_law": "lei-1985-04603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4603-26.06.1985.html",
+     "sha256": "e06aeaaab7445700665fddf39bfaa043d26b4750575b9cd6b2fa2e1a40d744a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.603, DE 26 DE JUNHO DE 1985\nDeclara de utilidade pública o Centro Espírita Cáritas, com sede em Mogi das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro Espírita Cáritas, com sede em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\nLEI N. 4.603, DE 26 DE JUNHO DE 1985\nDeclara de utilidade pública o Centro Espírita Cáritas, com sede em Moji das Cruzes\nRetificação\nArtigo 1.º - na 2.ª linha\nonde se lê:\n\"... Centro Espírita Cáritas, com sede em Mogi das Cruzes.\"\nleia-se:\n\".... Centro Espírita Cáritas, com sede em Moji das Cruzes.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04604",
+   "short": "Lei 4604/1985",
+   "title": "Lei nº 4.604, de 26/06/1985 (Declara de utilidade pública a \"Fraternidade Espírita Evangélica de Jundiaí\", com sede em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/27543",
+   "first_law": "lei-1985-04604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4604-26.06.1985.html",
+     "sha256": "aca7a592ca5c374b3447fe5322c40fffa5d29a41dd1c50470e3e1e435bca9e2b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.604, DE 26 DE JUNHO DE 1985\nDeclara de utilidade\npública a \"Fraternidade Espírita Evangélica de\nJundiaí\", com sede em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Fraternidade Espírita Evangélica de Jundiaí\",\ncom sede em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04605",
+   "short": "Lei 4605/1985",
+   "title": "Lei nº 4.605, de 26/06/1985 (Declara de utilidade pública o \"Lar São Vicente de Paulo de Piracaia\", com sede em Piracaia.)",
+   "url": "https://www.al.sp.gov.br/norma/27544",
+   "first_law": "lei-1985-04605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4605-26.06.1985.html",
+     "sha256": "fb41e6ff9bf0bf3eed600397d05c5b7b799e276ec691df2169682c51772e1c61",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.605, DE 26 DE JUNHO DE 1985\nDeclara de utilidade publica o \"Lar São Vicente de Paulo de Piracaia'', com sede em Piracaia\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade publica o Lar São Vicente de Paulo de Piracaia, com sede em Piracaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04606",
+   "short": "Lei 4606/1985",
+   "title": "Lei nº 4.606, de 26/06/1985 (Declara de utilidade pública a \"Fundação Pastor Rubens Lopes\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/27545",
+   "first_law": "lei-1985-04606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4606-26.06.1985.html",
+     "sha256": "5a1c03b14155deb87ab65a0c985a064bd1eab6c467e30137ebe57449087a1827",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.606, DE 26 DE JUNHO DE 1985\nDeclara de utilidade publica a Fundação Pastor Rubens Lopes, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Fundação Pastor Rubens Lopes, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985\nFRANCO MONTORO\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04607",
+   "short": "Lei 4607/1985",
+   "title": "Lei nº 4.607, de 26/06/1985 (Dá denominação de \"João Augustinho Panucci\" à Casa da Agricultura de Marabá Paulista, em Marabá Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/27546",
+   "first_law": "lei-1985-04607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4607-26.06.1985.html",
+     "sha256": "84a65ca1e690220b263f035fb98b8e2618c59b65befd896a3260469d19d2b606",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.607, DE 26 DE JUNHO DE 1985\nDenomina \"João Augustinho Panucci\" a Casa da Agricultura de Marabá Paulista, em Marabá Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Augustinho\nPanucci\" a Casa da Agricultura de Marabá Paulista, em\nMarabá Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeitantes, 26 de junho de 1985.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04608",
+   "short": "Lei 4608/1985",
+   "title": "Lei nº 4.608, de 26/06/1985 (Dá denominação de \"Engº Agrônomo Loureliz Rodrigues Lourenço\" à Divisão Regional Agrícola de Bauru - DIRA.)",
+   "url": "https://www.al.sp.gov.br/norma/27547",
+   "first_law": "lei-1985-04608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4608-26.06.1985.html",
+     "sha256": "43b629ba6b7bff79869b3cddbadcf65e9c17df039e874f2efc2cc448f370b38e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.608, DE 26 DE JUNHO DE 1985\nDá a denominação de\n\"Eng.º Agr.º Loureliz Rodrigues Lourenço\" à\nDivisão Regional Agrícola de Bauru - DIRA\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng.º Agr. º\nLoureliz Rodrigues Lourenço\" a Divisão Regional\nAgrícola de Bauru - DIRA.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho nho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04609",
+   "short": "Lei 4609/1985",
+   "title": "Lei nº 4.609, de 26/06/1985 (Dá denominação de \"Amador Celeste\" à Casa da Agricultura de Paraibuna)",
+   "url": "https://www.al.sp.gov.br/norma/27548",
+   "first_law": "lei-1985-04609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4609-26.06.1985.html",
+     "sha256": "9df7a8fc5ffee54ae6c88a71349b6140173046c28cef6b6eb24782ca2db408ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.609, DE 26 DE JUNHO DE 1985\nDá a denominação de \"Amador Celeste\" à Casa da Agricultura de Paraibuna\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Amador Celeste\" a Casa da Agricultura de Paraibuna, em Paraibuna\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeitantes, 26 de junho de 1985.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04610",
+   "short": "Lei 4610/1985",
+   "title": "Lei nº 4.610, de 26/06/1985 (Dá denominação de \"Sebastião Queiroz\" ao acesso que liga São José da Bela Vista à SP-345.)",
+   "url": "https://www.al.sp.gov.br/norma/27549",
+   "first_law": "lei-1985-04610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4610-26.06.1985.html",
+     "sha256": "10f248aa9069e61aadcd74a75e47b27a823eaed93e66f9941f310305a9bc36e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.610, DE 26 DE JUNHO DE 1985\nDá\na denominação de \"Sebastião Queiroz\" ao acesso que\nliga São José da Bela Vista à SP-345\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sebastião Queiroz\" o acesso que liga São José da Bela Vista à SP-345.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04611",
+   "short": "Lei 4611/1985",
+   "title": "Lei nº 4.611, de 26/06/1985 (Dá denominação de \"Dr. José Roberto Melchior\" à EEPG(A) do Núcleo Residencial SABESP, em Mairiporã.)",
+   "url": "https://www.al.sp.gov.br/norma/27550",
+   "first_law": "lei-1985-04611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4611-26.06.1985.html",
+     "sha256": "6ab402e0cf5e38c00db6e0b8f1d5f218b8a70726d7d7c8ca6f28db4b19b4e9e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.611, DE 26 DE JUNHO DE 1985\nDá a denominação de\n\"Dr. José Roberto Melchior\" à Escola Estadual de 1.º Grau\n(Agrupada) do Núcleo Residencial SABESP, em Mairiporã\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembleia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. José Roberto\nMelchior\" a Escola Estadual de 1.º Grau (Agrupada) do Núcleo\nResidencial SABESP, em Mairiporã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1985.\nFRANCO MONTORO\nIara Glória Areias Prado\nRespondendo pelo Expediente da Secretaria da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 26 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04612",
+   "short": "Lei 4612/1985",
+   "title": "Lei nº 4.612, de 28/06/1985 (Dispõe sobre o provimento e exercício de cargos e funções privativas de jornalistas)",
+   "url": "https://www.al.sp.gov.br/norma/27551",
+   "first_law": "lei-1985-04612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4612-28.06.1985.html",
+     "sha256": "ad80917b77855e2bae4b74266f5a83694f96523054ecc113b31c70227f5d3de2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.612, DE 28 DE JUNHO DE 1985\nDispõe sobre provimento e exercício de cargos e funções privativas de jornalista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os cargos e funções de serviço\npúblico correspondentes às atividades disciplinadas no Decreto\nFederal n. 83.284, de 13 de março de 1979, somente\nserão providos ou exercidos no âmbito da\nadministração direta ou indireta do Estado por\njornalistas profissionais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As empresas das quais o Estado seja\nacionista majoritário adotarão dentro de 60 (sessenta)\ndias a partir da vigência desta lei providências para a\nincorporação em seus estatutos sociais da\nobrigação contida no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de junho de 1985\nFRANCO MONTORO\nAntonio Carlos Mesquita\nSecretário da Administração\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico Legislativa, aos 28 de junho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04614",
+   "short": "Lei 4614/1985",
+   "title": "Lei nº 4.614, de 04/07/1985 (Dá denominação de \"Julio Fortes \" à EEPG(A) do Bairro Mavisou, em Lavrinhas.)",
+   "url": "https://www.al.sp.gov.br/norma/27558",
+   "first_law": "lei-1985-04614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4614-04.07.1985.html",
+     "sha256": "fe1c89030ac98db919f9a46abd72d0a2064c59eeccc5110bcc9093de996c134b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.614, DE 4 DE JULHO DE 1985\nDá a\ndenominação de \"Júlio Fortes\" à Escola\nEstadual de 1.º Grau (Agrupada) do Bairro Mavisou, em Lavrinhas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Júlio Fortes\" a Escola Estadual de 1.º Grau (Agrupada) do Bairro Mavisou, em Lavrinhas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04615",
+   "short": "Lei 4615/1985",
+   "title": "Lei nº 4.615, de 04/07/1985 (Dá denominação de \"17 de Setembro\" à 2ª EEPG de Pompéia, em Pompéia.)",
+   "url": "https://www.al.sp.gov.br/norma/27559",
+   "first_law": "lei-1985-04615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4615-04.07.1985.html",
+     "sha256": "69afc3d1b41e7a3089a645960aeacb4ccd5bbeaeedc7f84793ff7b57c79b8458",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.615, DE 4 DE JULHO DE 1985\nDá a denominação de \"17 de Setembro\" à 2.ª EEPG de Pompéia, em Pompéia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"17 de Setembro\" a 2.ª Escola Estadual de 1.º Grau de Pompéia, em Pompéia\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04616",
+   "short": "Lei 4616/1985",
+   "title": "Lei nº 4.616, de 04/07/1985 (Dá denominação de \"Profª Isaura Valentini Hanser\" à EEPG(A) de Vila Rosina, em Caieiras.)",
+   "url": "https://www.al.sp.gov.br/norma/27560",
+   "first_law": "lei-1985-04616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4616-04.07.1985.html",
+     "sha256": "85196046b3d9ddfbcecfc1900e40f37c747324d4e6918c7ba9c906c7047de6c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.616, DE 4 DE JULHO DE 1985\nDá a\ndenominação de \"Prof.ª Isaura Valentin Hanser\"\nà Escola Estadual de 1.° Grau (Agrupada) de Vila Rosina, em\nCaieiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Isaura\nValentin Hanser\" a Escola Estadual de 1.° Grau (Agrupada) de Vila\nRosina, em Caieiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04617",
+   "short": "Lei 4617/1985",
+   "title": "Lei nº 4.617, de 04/07/1985 (Declara de utilidade pública o \"Fundo Araraquarense de Bolsas de Estudos (FABE)\", com sede em Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/27561",
+   "first_law": "lei-1985-04617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4617-04.07.1985.html",
+     "sha256": "7563aff4cfef46e4ca7f0599cc2e2ef02dffe1b0d6966a1a091c49e0b86cbe4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.617, DE 4 DE JULHO DE 1985\nDeclara de utilidade pública o \"Fundo Araraquarense de Bolsas de Estudos (FABE)\", com sede em Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Fundo Araraquarense de Bolsas de Estudos (FABE)\", com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de julho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretario do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04618",
+   "short": "Lei 4618/1985",
+   "title": "Lei nº 4.618, de 10/07/1985 (Dá denominação de \"Dr. Humberto Mendes de Carvalho\" ao Distrito Sanitário de Olímpia , em Olímpia.)",
+   "url": "https://www.al.sp.gov.br/norma/27567",
+   "first_law": "lei-1985-04618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4618-10.07.1985.html",
+     "sha256": "1a5734c538de9f1456b2c1a5e52d6c3383501878595ae8b428a1af9c5171fdee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.618, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Dr. Humberto Mendes de Carvalho\" ao\nDistrito Sanitário de Olímpia, em Olímpia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Humberto Mendes de Carvalho\" o Distrito Sanitário de Olímpia, em Olímpia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nOtávio Azevedo Mercadante\nRespondendo pelo expediente da Secretaria da Saúde\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04619",
+   "short": "Lei 4619/1985",
+   "title": "Lei nº 4.619, de 10/07/1985 (Dá denominação de \"Achilles Luciano Dellevedove\" ao Centro de Saúde Escola de Botucatu.)",
+   "url": "https://www.al.sp.gov.br/norma/27568",
+   "first_law": "lei-1985-04619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4619-10.07.1985.html",
+     "sha256": "5d2b25f7da99d47d2a1cd8f13e95cd5733af59836d2765ad882487823afd61a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.619, DE 10 DE JULHO DE 1985\nDenomina \"Achilles Luciano Dellevedove\" o Centro de Saúde Escola de Botucatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Achilles Luciano Dellevedove\" o Centro de Saúde Escola de Botucatu, em Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nOtávio Azevedo Mercadante\nRespondendo pelo Expediente da Secretaria da Saúde\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04620",
+   "short": "Lei 4620/1985",
+   "title": "Lei nº 4.620, de 10/07/1985 (Dá denominação de \"Engº Agrônomo Eduir Paes de Barros\" à Delegacia Agrícola de Bauru, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/27540",
+   "first_law": "lei-1985-04620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4620-10.07.1985.html",
+     "sha256": "e217641af4d431aedf27901a6445a8091d9ab21dcacd69a850bb73efc7ccbad8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.620, DE 10 DE JULHO DE 1985\nDá a denominação de\n\"Eng.º Agr.º Eduir Paes de Barros\" à Delegacia\nAgrícola de Bauru, em Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng.º Agr.º Eduir Paes de Barros\" a Delegacia Agrícola de Bauru, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nGilda Figueiredo Portugal Gouvea\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04621",
+   "short": "Lei 4621/1985",
+   "title": "Lei nº 4.621, de 10/07/1985 (Dá denominação de \"Joaquim Perpétuo\" à EEPG do Sítio Santo Antônio, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/27508",
+   "first_law": "lei-1985-04621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4621-10.07.1985.html",
+     "sha256": "64948d017ee80a288b64d073657967d7a3666452dfbac3f7f35f39c012aa70b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.621, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Joaquim Perpétuo\" à Escola\nEstadual de 1.º Grau do Sítio Santo Antônio, em\nItaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Perpétuo\"\na Escola Estadual de 1.º Grau do Sítio Santo Antônio,\nem Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04622",
+   "short": "Lei 4622/1985",
+   "title": "Lei nº 4.622, de 10/07/1985 (Dá denominação de \"Dr. Benedito de Lima Tucunduva\" à EEPG da Vila Creti, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/27509",
+   "first_law": "lei-1985-04622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4622-10.07.1985.html",
+     "sha256": "874606b6d9f82932fce3726fc3b6c078b8e54b3086d5be6653059ea64e6e92c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.622, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Dr. Benedito de Lima Tucunduva\" à\nEscola Estadual de 1.º Grau da Vila Cretti, em Carapicuíba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Benedito de Lima\nTucunduva\" a Escola Estadual de 1.º Grau da Vila Cretti, em\nCarapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvea\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\nLEI N. 4.622, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Dr. Benedito de Lima Tucunduva\" à Escola\nEstadual de 1.º Grau da Vila Cretti, em Carapicuíba\nRetificação\nArtigo 1.º - na 2.ª linha\nonde se lê:\n\". . . . . a Escola Estadual de 1.ª Grau da Vila Creti, em .\nleia-se:\n\" .. . . .. . a Escola Estadual de 1.º Grau da Vila Cretti, em\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04623",
+   "short": "Lei 4623/1985",
+   "title": "Lei nº 4.623, de 10/07/1985 (Dá denominação de \"Profª Maria do Socorro Brito de Almeida\" à EEPG do Bairro CECAP em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/27510",
+   "first_law": "lei-1985-04623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4623-10.07.1985.html",
+     "sha256": "9b0c852ac70b40a89ced0922a3148ab772ecafa40e81284069911e74b847a657",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.623, DE 10 DE JULHO DE 1985\nDá a denominacio de\n\"Prof.ª Maria do Socorro Brito de Almeida\" à Escola\nEstadual de 1.º Grau do Bairro CECAP, em Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria do\nSocorro Brito de Almeida\" a Escola Estadual de 1.º Grau do Bairro\nCECAP, em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04624",
+   "short": "Lei 4624/1985",
+   "title": "Lei nº 4.624, de 10/07/1985 (Dá denominação de \"João Nascif Chalupp\" à 2ª EEPG de Amador Bueno, em Itapevi.)",
+   "url": "https://www.al.sp.gov.br/norma/27511",
+   "first_law": "lei-1985-04624",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4624-10.07.1985.html",
+     "sha256": "b90f8d09f1d3ae071d96d4f288a184bd1cbe6d9894641fe394cd74adcd356b9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.624, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"João Nascif Chalupp\" à\n2.ª Escola Estadual de 1.º Grau de Amador Bueno, em Itapevi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Nascif Chalupp\" a 2.ª Escola Estadual de 1.º Grau de Amador Bueno, em Itapevi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza, Secretário da Educação\nGilda Figueiredo Portugal Gouvêa; Respondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04625",
+   "short": "Lei 4625/1985",
+   "title": "Lei nº 4.625, de 10/07/1985 (Dá denominação de \"Monsenhor Evaristo Campista César\" à EEPG(A) do Parque Tabaeté, em Taubaté.)",
+   "url": "https://www.al.sp.gov.br/norma/27512",
+   "first_law": "lei-1985-04625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4625-10.07.1985.html",
+     "sha256": "05909c1e80fa6124db101898ded5f36b8e716c6737174eddc25b3a654053d74c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.625, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Monsenhor Evaristo Campista César\" à\nEscola Estadual de 1.º Grau (Agrupada) do Parque Tabaeté,\nem Taubaté.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- Passa a denominar-se \"Monsenhor Evaristo\nCampista César\" a Escola Estadual de 1.º Grau (Agrupada) do Parque\nTabaeté, em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04626",
+   "short": "Lei 4626/1985",
+   "title": "Lei nº 4.626, de 10/07/1985 (Dá denominação de \"Comendador Emílio Sortino\" à EEPG de Vila Suíça, em Ribeirão Pires.)",
+   "url": "https://www.al.sp.gov.br/norma/27513",
+   "first_law": "lei-1985-04626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4626-10.07.1985.html",
+     "sha256": "dce6b5de8a3a33d8031219f0e21f13751de9d6509f24a59558b6d7932ee381fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.626, DE 10 DE JULHO DE 1985\nDá a\ndenominação de \"Comendador Emílio Sortino\" à\nEscola Estadual de 1.º Grau de Vila Suíça, em\nRibeirão Pires.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Comendador Emílio\nSortino\" a Escola Estadual de 1.º Grau de Vila\nSuíça,em Ribeirão Pires.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04627",
+   "short": "Lei 4627/1985",
+   "title": "Lei nº 4.627, de 10/07/1985 (Oficializa o \"Festival de Música Sertaneja\", comemorado, anualmente, no dia 24 de junho.)",
+   "url": "https://www.al.sp.gov.br/norma/27514",
+   "first_law": "lei-1985-04627",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4627-10.07.1985.html",
+     "sha256": "d68f37bed6bfaf73bbb050495807732bbaa22b9c5f8f116bf82bca590f569687",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.627, DE 10 DE JULHO DE 1985\nOficializa o \"Festival de Música Sertaneja\", comemorado, anualmente, no dia 24 de junho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica oficializado o \"Festival da Música Sertaneja\", comemorado, anualmente, no dia 24 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O festival de que trata o artigo anterior terá a denominação de José Fortuna.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1985.\nFRANCO MONTORO\nJorge Cunha Lima\nSecretário da Cultura\nCaio Sérgio Pompeu de Toledo\nSecretário de Esportes e Turismo\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04630",
+   "short": "Lei 4630/1985",
+   "title": "Lei nº 4.630, de 11/07/1985 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Porto Feliz, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/27520",
+   "first_law": "lei-1985-04630",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4630-11.07.1985.html",
+     "sha256": "7321b85c8715435f88607bed0efbbaa096dcceb03ccaef59cd0765539c8ce30a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.630, DE 11 DE JULHO DE 1985\nAuroriza a Fazenda do Estado a\nalienar, por doação, ao Município de Porto Feliz,\nimóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Município de Porto Feliz,\nimóvel com benfeitorias, situado nessa localidade, destinado à\ninstalação de serviços municipais e estacionamento\nde veículos, caracterizado na Planta constante do Processo\nn.º 77.526/80, da Procuradoria do Patrimônio\nImobiliário, assim descrito e confrontado:\ninicia no ponto denominado A, situado na Rua Antonio Magnatti defronte\nà Praça Duque de Caxias, antigo Largo da Penha e canto da\ndivisa da propriedade de Luiz Alves de Almeida; desse ponto, segue pelo\nmuro que divide a propriedade de Luiz Alves de Almeida com o rumo de\n66º55'NW e distância de 47,20m (quarenta e sete metros e\nvinte centímetros), atingindo o ponto B; desse ponto deflete\nà direita e segue pelo muro divisório com o rumo de\n23º03'NE e distância de 19,80m (dezenove metros e oitenta\ncentímetros), confrontando com a propriedade de Luiz Alves de\nAlmeida, atingindo o ponto C, canto da divisa da propriedade de Lauro\nDeoclestes Galvão; desse ponto, segue pelo muro divisório\ncom o rumo de 23º03'NE e distância de 12,70m (doze metros e\nsetenta centímetros), atingindo o ponto D, canto da divisa da\npropriedade de dona Maria de Paula Teixeira; desse ponto, deflete\nà direita e segue pelo muro divisório com o rumo de\n67º39'SE e distância de 47,10m (quarenta e sete metros e dez\ncentímetros), confrontando com a propriedade de Maria de Paula\nTeixeira, atingindo o ponto E, situado na Rua Antonio A. Sardinha;\ndesse ponto, deflete à direita e segue pelo muro e alinhamento\npredial da Praça Duque de Caxias, antigo Largo da Penha, com o\nrumo de 22º51'SW e distância de 33,10m (trinta e três\nmetros e dez centímetros), atingindo o ponto A, inicial,\nencerrando a área de 1.545m² (um mil, quinhentos e\nquarenta e cinco metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência, a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento, o\nimóvel reverterá à Fazenda do Estado,\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de julho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nChopin Tavares de Lima\nSecretário do Interior\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04631",
+   "short": "Lei 4631/1985",
+   "title": "Lei nº 4.631, de 11/07/1985 (Dá denominação de \"Profª Maria Rosa Nucci Pacífico Homem\" à EEPG(A) do Parque das Árvores, em Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/27521",
+   "first_law": "lei-1985-04631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4631-11.07.1985.html",
+     "sha256": "8b1968f2b6c8ed7d9d9f70fbee76e6520158bea3ada9f6ef80ea7a2fd359ddc8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.631, DE 11 DE JULHO DE 1985\nDá a\ndenominação de \"Prof.ª Maria Rosa Nucci Pacífico\nHomem\" à Escola Estadual de 1.º Grau (Agrupada) do Parque\ndas Árvores, em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Rosa Nucci\nPacífico Homem\" a Escola Estadual de 1.º Grau (Agrupada) do\nParque das Árvores, em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04632",
+   "short": "Lei 4632/1985",
+   "title": "Lei nº 4.632, de 11/07/1985 (Dá denominação de \"Profª Celisa Mercadante Faria\" à EEPG da Cidade  Nova Jacareí, em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/27522",
+   "first_law": "lei-1985-04632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4632-11.07.1985.html",
+     "sha256": "83a491c8a9c40ebde1dbdaa558b56c93e26af9eb98a0fbe062ae921b36082908",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.632, DE 11 DE JULHO DE 1985\nDá a\ndenominação de \"Prof.ª Celisa Mercadante Faria\" à\nEscola Estadual de 1.º Grau da Cidade Nova Jacareí, em\nJacareí\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Celisa Mercadante\nFaria\" a Escola Estadual de 1.º Grau da Cidade Nova Jacareí,\nem Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 11 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04633",
+   "short": "Lei 4633/1985",
+   "title": "Lei nº 4.633, de 11/07/1985 (Dá denominação de \"Vereador José Bompani\" à EEPG do conjunto Valentino Figueiredo, em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/27523",
+   "first_law": "lei-1985-04633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4633-11.07.1985.html",
+     "sha256": "e800ee9c0f3a3c36f509d4113ee6e9cc08539039eff641c1b36de16340813b88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.633, DE 11 DE JULHO DE 1985\nDá a\ndenominação de \"Vereador José Bompani\" à EEPG do\nConjunto Valentino Figueiredo, em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador José Bompani\" a\nEscola Estadual de 1.º Grau do Conjunto Valentino Figueiredo, em\nRibeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de julho de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04634",
+   "short": "Lei 4634/1985",
+   "title": "Lei nº 4.634, de 12/07/1985 (Autoriza a Fazenda do Estado a alienar, por venda, àreas de terreno situadas no Núcleo Colonial Barão de Antonina no Município do mesmo nome.)",
+   "url": "https://www.al.sp.gov.br/norma/27524",
+   "first_law": "lei-1985-04634",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4634-12.07.1985.html",
+     "sha256": "b440792005e7e7f658681ac8cd4357eab62e63091390c7f8c172d71bf0b99a1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.634, DE 12 DE JULHO DE 1985\nAutoriza a Fazenda do Estado a\nalienar, por venda, áreas de terreno situadas no Núcleo\nColonial \"Barão de Antonina\", no município do mesmo nome\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor venda, nos termos dos Decretos n. 2.400, de 9 de julho de\n1913 e 4.740, de 16 de julho de 1930, aos Senhores Paulino Pedro dos\nSantos, Tomoki Fukunaga, Nobuyoshi Fukuoka ou Fukuoka Nobuyoshi, Jorge\nPinto Ferreira, Manoel Felix da Cunha, ou sucessores, as áreas\nde terreno, em cuja posse se encontram, situadas no Núcleo\nColonial \"Barão de Antonina\", no Município de\nBarão de Antonina, caracterizadas na Planta n.º 60-04-05/81,\nda Procuradoria Regional de Sorocaba da Procuradoria Geral do Estado,\nassim descritas e confrontadas:\n1. Área na posse de Paulino Pedro dos Santos ou sucessores:\ninicia no ponto A, intersecção dos alinhamentos da Rua\nBelém (antiga M), com o prolongamento da Rua S. Luiz (antiga\nS) ou Projetada. Desse ponto, segue pelo alinhamento da Rua\nBelém com o rumo de 5º09'NE e na distância de 90,74m\n(noventa metros e setenta e quatro centímetros), atinge o ponto\nB (P.C.); desse ponto, descreve uma curva à direita e com o\ndesenvolvimento de 40,42m (quarenta metros e quarenta e dois\ncentímetros) atinge o ponto C, situado no alinhamento da Rua Rio\nde Janeiro (antiga K); desse ponto, deflete à direita e segue\npelo alinhamento da Rua Rio de Janeiro com o rumo de 42º30'SE e na\ndistância de 153,89m (cento e cinquenta e três metros,\noitenta e nove centímetros) atinge o ponto D; desse ponto,\ndeflete à direita com o rumo de 30º00'SW e na\ndistância de 5m (cinco metros) atinge o ponto E no alinhamento da\nRua Projetada ou prolongamento da Rua S. Luiz; desse ponro, deflete\nà direita e seguindo pelo alinhamento da Rua Projetada com o\nrumo de 84º51'NW atinge na distância de 143,63m (cento e\nquarenta e três metros e sessenta e três\ncentímetros) o ponto A, inicial, encerrando uma área de\n8.760,12m² (oito mil, setecentos e sessenta metros quadrados e doze\ndecímetros quadrados).\n2. Área na posse de Tomoki Fukunaga ou sucessores: inicia no\nponto A, alinhamento da Avenida Brasília e divisa da\nchácara n.º 3. Desse ponro, desenvolve para a direita uma\ncurva de concordância com 70,90m (setenta metros e noventa\ncentímetros), indo atingir o ponto B situado no alinhamento da\nRua Porto Alegre (antiga A); desse ponto, deflete à direita e\nseguindo pelo alinhamento da Rua Porto Alegre com o rumo de 7º30'NE\natinge o ponto C na distância de 78m (setenta e oito metros);\ndesse ponto, deflete à direira e confrontando com a\nchácara n.º 1, vai atingir o ponto D numa distância de\n54m (cinquenta e quatro metros) e o rumo de 84º45'SE; desse ponto,\ndeflete à direita com o rumo de 8º7'SW e na distância\nde 125m (cento e vinte e cinco metros), confronta com a chácara\nn.º 3 indo atingir o ponto A, inicial, encerrando uma área\nde 5.783m² (cinco mil, setecentos e oitenta e três metros\nquadrados).\n3. Área na posse de Nobuyoshi Fukuoka ou Fukuoka Nobuyoshi ou\nsucessores: inicia no ponto C, alinhamento da Rua Porto Alegre (antiga\nA) e divisa da chácara n.º 2; desse ponto, segue pelo\nalinhamento da Rua Porto Alegre com o rumo de 7º30'NE e na\ndistância de 100m (cem metros) atinge o ponto J na\nconfluência da Rua Goiânia com a Porto Alegre; desse ponto,\ndeflete à direita e segue pelo alinhamento da Rua Goiânia\ncom o rumo de 84º45'SE e na distância de 184m (cento e\noitenta e quatro metros) atinge o ponto I, na confluência da Rua\nGoiânia com a Rua Rio Branco; desse ponto, deflete à\ndireita e segue pelo alinhamento da Rua Rio Branco com o rumo de\n22º15'SW e na distância de 105m (cento e cinco metros) atinge\no ponto H, divisa da chácara n.º 4; desse ponto, deflete\nà direita e segue confrontando com as chácaras 4, 3 e 2,\ncom o rumo de 84º45'NW e na distância de 159m (cento e\ncinquenta e nove metros) atinge o ponto C, inicial, encerrando uma\nárea de 17.350m² (dezessete mil, trezentos e cinquenta metros\nquadrados).\n4. Área na posse de Jorge Pinto Ferreira ou sucessores: inicia\nno ponto E, divisas das chácaras 1 e 3; desse ponto, segue\ndivisando com a chácara n.º 1, com o rumo de 84º45'SE e\nna distância de 47m (quarenta e sete metros) atinge o ponto H\nsituado no alinhamento da Rua Rio Branco (antiga D); desse ponto,\ndeflete à direita, segue pelo alinhamento da Rua Rio Branco com\no rumo de 22º15'SW e na distância de 154m (cento e cinquenta\ne quatro metros) atinge o ponto G, confluência da Rua Rio Branco\ncom a Av. Brasília; desse ponto, deflete à direita, segue\npelo alinhamento da Av. Brasília com o rumo de 57º02'NW e na\ndistância de 33m (trinta e três metros) atinge o ponto F;\ndesse ponto deflete à direita e com o rumo de 18º07'NE,\nconfronta com a chácara n.º 3 na distância de 144m\n(cento e quarenta e quatro metros), atingindo o ponto E, inicial,\nencerrando uma área de 5.783m² (cinco mil, setecentos e oitenta\ne três metros quadrados).\n5. Área na posse de Manoel Felix da Cunha ou sucessores: inicia\nno ponto D, divisa com as chácaras 1 e 2. Desse ponto, segue\npela divisa da chácara n.º 1 com o rumo de 84º45'SE e na\ndistância de 58m (cinquenta e oito metros) atinge o ponto E,\ndivisa das chácaras 1 e 4; desse ponto deflete à direita\ne confrontando com a chácara n.º 4, vai atingir o ponto F,\ncom a distância de 144m (cento e quarenta e quatro metros) e rumo\nde 18º07'SW, situado no alinhamento da Av. Brasília; desse\nponto deflete à direita, segue pelo alinhamento da Av.\nBrasília com o rumo de 57º00'NW e na distância de 32m\n(trinta e dois metros) atinge o ponto A; desse ponto, deflete à\ndireita com o rumo de 08º07'NE e confrontando com a chácara\nn.º 2 vai atingir o ponto D numa distância de 125m (cento e\nvinte e cinco metros), inicial, encerrando uma área de 5.783m²\n(cinco mil, setecentos e oitenta e tres metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de julho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de julho de 1985.\nLEI N. 4.634, DE 12 DE JULHO DE 1985\nAutoriza a Fazenda do Estado a\nalíenar, por venda, áreas de terreno situadas no\nNúcleo Colonial \"Barão de Antonina\", no município\ndo mesmo nome\nRetificação\nArtigo 1.º -\n2. na 13. linha\nonde se lê:\n\" com o rumo de 8º7' SW e na \"\nleia-se:\n\"..... com o tumo de 8º07' SW e na . . . .\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04635",
+   "short": "Lei 4635/1985",
+   "title": "Lei nº 4.635, de 15/07/1985 (Revaloriza gratificações \"pro-labore\" concedidas a componentes da Polícia Militar à disposição da Assembléia Legislativa)",
+   "url": "https://www.al.sp.gov.br/norma/27526",
+   "first_law": "lei-1985-04635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4635-15.07.1985.html",
+     "sha256": "62628cd633c8b43e57d66946bb4742dacb2ce2bacc1e05cc116246516791e1cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.635, DE 15 DE JULHO DE 1985\nRevaloriza\ngratificações \"pro labore\" concedidas a componentes da\nPolícia Militar à disposição da\nAssembléia Legislativa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - As gratificações \"pro labore\" de\nque tratam o Artigo 2.º da Lei n. 53, de 23 de novembro de\n1972, e o Artigo 1.º da Lei n. 1.637, de 10 de maio de 1978,\npassam a ser as seguintes, calculadas percentualmente sobre o valor do\nPadrão 1-A da Tabela I da Escala de Vencimentos 4:\nI - em 23% (vinte e três por cento) as do Comandante do\nDestacamento da Polícia Militar, do Comandante do Destacamento\nde Bombeitos e do Encarregado do Setor\n(Telecomunicações);\nII - em 14% (quatorze por cento) as do Subcomandante do\nDestacamento da Polícia Militar e do Operador de\nTelecomunicações Policial ou Operador de\nTelecomunicações;\nIII - em 10% (dez por cento) as dos Subtenentes e Sargentos;\nIV - em 8 % (oito por cento) as dos Cabos;\nV - em 6% (seis por cento) as dos Soldados\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Para atender às despesas resultantes da\naplicação desta lei, no corrente exercício, fica o\nPoder Executivo autorizado a abrir créditos suplementares\naté o limite de Cr$ 72.000.000 (setenta e dois milhões de\ncruzeiros).\nParágrafo único - Os créditos\nsuplementares, de que trata este artigo, serão cobertos na forma\nprevista pelo Artigo 43 da Lei Federal n. 4.320, de 17 de\nmarço de 1964.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1985.\nFRANCO MONTORO\nRomeu Ricupero\nRespondendo pelo Expediente da Secretaria da Fazenda\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nJosé Serra, Secretário de Economia e Planejamento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04636",
+   "short": "Lei 4636/1985",
+   "title": "Lei nº 4.636, de 15/07/1985 (Reajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão)",
+   "url": "https://www.al.sp.gov.br/norma/27527",
+   "first_law": "lei-1985-04636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4636-15.07.1985.html",
+     "sha256": "da4c42c2ec5cbfb65f955ade2b3051010eb52c5fd7dccfb158023614375d4a50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.636, DE 15 DE JULHO DE 1985\nReajusta os valores das escalas de vencimentos e salários dos servidores da Estrada de Ferro Campos do Jordão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os valores da escala de vencimentos e\nsalários a que se refere o Artigo 1.º da Lei n. 3.787,\nde 14 de julho de 1983, com as alterações efetuadas nos\ntermos do Artigo 1.º da Lei n. 4.589, de 14 de junho de 1985,\nficam reajustado na seguinte conformidade:\nI - servidores que exercem funções de nível universitário:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os valores\ndas escalas salariais a que se refere o Artigo 21 da Lei n. 4.569,\nde 16 de maio de 1985, ficam reajustados na conformidade do anexo que\nfaz parte integrante desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os valores do salário-família e\ndo salário-esposa ficam fixados em Cr$ 16.650 (dezesseis mil,\nseiscentos e cinqüenta cruzeiros).\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O disposto nesta lei aplica-se aos inativos.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Para atender às despesas decorrentes da\naplicação desta lei, fica o Poder Executivo autotizado a\nabrir créditos suplementares até o limite de Cr$\n1.300.000.000 (um bihão e trezentos milhões de\ncruzeiros), mediante utilização de recursos nos termos do\n§ 1.º do Artigo 43 da Lei federal n. 4.320, de 17 de\nmarço de 1964.\nParágrafo único - Fica, ainda, o Poder Executivo\nautorizado a promover, se necessário, remanejamento de\ndotações específicas ao atendimento de despesas\ncom pessoal e reflexos.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei e sua Disposição\nTransitória entrarão em vigor na data de sua\npublicação produzindo efeitos a partir de 1.º de\njulho de 1985.\nDisposição Transitória\nArtigo único - A patrir de 1.º de julho de 1985, o\nservidor da Estrada de Ferro Campos do Jordão fará jus a\num abono mensal na seguinte conformidade:\nI - quando, em jornada de 40 (quarenta) horas semanais de\ntrabalho, o servidor perceber retribuição mensal inferior\na Cr$ 667.000 (seiscentos e sessenta e sete mil cruzeiros), o abono\nmensal será de valor correspondente à diferença entre\nesses valores;\nII - quando, em jornada de 30 (trinta) horas semanais de\ntrabalho, o servidor perceber retribuição mensal inferior\na Cr$ 500.250 (quinhentos mil, duzentos e cinqüenta cruzeiros), o\nabono mensal será de valor correspondente à diferença entre esses\nvalores.\n§ 1.º - Pata efeito do disposto neste artigo,\nserão considerados todas as vantagens pecuniárias percebidas\npelo servidor, exceto, o salário-família e o\nsalário-esposa.\n§ 2.º - O abono mensal de que trata este artigo será computado para cálculo da gratificação de Natal.\n§ 3.º - O abono de que trata este artigo não se\nincorporará aos salários, nem será considerado para\nefeito de cálculo de quaisquer vantagens.\n§ 4.º - O disposto neste artigo aplica-se, nas mesmas bases e condições:\n1. no cálculo dos proventos do inativo;\n2. no cálculo da retribuição-base para\ndeterminação da pensão mensal devida aos\nbeneficiários de servidor falecido.\nPalácio dos Bandeirantes, 15 de julho de 1985.\nFRANCO MONTORO\nRomeu Ricupero\nRespondendo pelo Expediente da Secretaria da Fazenda\nCaio Sérgio Pompeu de Toledo\nSecretário de Esportes e Turismo\nJosé Serra\nSecretário de Econormia e Planejamento.\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1985.\nLEI N. 4.636, DE 15 DE JULHO DE 1985\nReajusta os valores das\nescalas de vencimentos e salários dos servidores da Estrada de\nFerro Campos do Jordão\nRetificação\nLeia-se como segue e não como foi publicada.\nPalácio dos Bandeirantes, 15 de julho de 1985.\nFRANCO MONTORO\nRomeu Ricupero\nRespondendo pelo Expediente da Secretaria da Fazenda\nSérgio Barbour\nRespondendo pelo Expediente da Secretaria de Esportes e Turismo\nJosé Serra\nSecretário de Economia e Planejamento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04637",
+   "short": "Lei 4637/1985",
+   "title": "Lei nº 4.637, de 15/07/1985",
+   "url": "https://www.al.sp.gov.br/norma/27528",
+   "first_law": "lei-1985-04637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4637-15.07.1985.html",
+     "sha256": "ee6b4793088271cdec6d11490a77bbc2ddc3b29378ce9e65e343d40b95282458",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.637, DE 15 DE JULHO DE 1985\nReajusta os valores das escalas\nde vencimentos e salários dos integrantes dos Quadros Especiais\nde que trata o Artigo 13 do Decreto-lei de 18 de setembro dc 1969\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os valores das escalas de vencimentos e\nsalários a que se refere o Artigo 1 ° da Lei n. 3.788,\nde 14 de julho de 1983, com as alterações efetuadas nos\ntermos do Artigo 1.° da Lei n. 4.588, de 14 de junho de 1985,\nficam reajustados na seguinte conformidade:\nI - servidores que exercem funções de nível universitario:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os valores do\nsalario-familia e do salário-esposa ficam fixados em Cr$ 16.650\n(dezesseis mil, seiscentos e cinquenta cruzeiros).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O disposto nesta lei aplica-se aos inativos\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Para atender às despesas decorrentes da\naplicação desta lei, fica o Poder Executivo autorizado a\nabrir créditos suplementares até o limite de Cr$ 1.600.000.000\n(hum bilhão e seiscentos milhões de cruzeiros), mediante\nutilização de recursos nos termos do § 1.° do\n"
+      },
+      "art-0043": {
+       "label": "Artigo 43",
+       "kind": "article",
+       "text": "Artigo 43 da Lei Federal n. 4.320, de 17 de março de 1964.\nParágrafo único - Fica, ainda, o Poder Executivo\nautorizado a promover, se necessario, remanejamento de\ndotações específicas ao atendimento de despesas com\npessoal e reflexos.\nArtigo 5.º - Esta lei e sua Disposição\nTransitória entrarão em vigor na data de sua\npublicação, produzindo efeitos a partir de 1.° de\njulho de 1985.\nDisposição Transitória\nArtigo único - A partir de 1.° de julho de 1985, o\nservidor dos Quadros Especiais de que trata esta lei fará jus a um\nabono mensal na seguinte conformidade:\nI - quando, em jornada de 40 (quarenta) horas semanais de\ntrabalho, o servidor perceber retribuição mensal inferior\na Cr$ 667.000 (seiscentos e sessenta e sete mil cruzeiros), o abono\nmensal será de valor correspondente à diferença entre esses\nvalores;\nII - quando, em jornada de 30 (trinta) horas semanais de\ntrabalho, o servidor perceber retribuição mensal inferior\na Cr$ 500.250 (quinhentos mil, duzentos e cinquenta cruzeiros) o abono\nmensal será de valor correspondente à diferença entre\nesses valores.\n§ 1.º - Para efeito do disposto neste artigo,\nserão consideradas todas as vantagens pecuniárias percebidas\npelo servidor exceto o salário-familia e o salário-esposa.\n§ 2.º - O abono mensal de que trata este artigo será computado para calculo da gratificação de Natal\n§ 3.º - O abono de que trata este artigo não se\nincorporará aos salários, nem será considerado para\nefeito de cálculo de quaisquer vantagens\n§ 4.º- O disposto neste artigo aplica-se, nas mesmas bases e condições:\n1. no cálculo dos proventos do inativo;\n2. no cálculo da retribuição-base para\ndeterminação da pensão mensal devida aos\nbeneficiários de servidor falecido.\nPalácio dos Bandeirantes, 15 de julho de 1985.\nFRANCO MONTORO\nRomeu Ricupero\nRespondendo pelo Expediente da Secretaria da Fazenda\nAntônio Carlos Mesquita\nSecretário da Administração\nJosé Serra\nSecretário de Economia e Planejamento\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04638",
+   "short": "Lei 4638/1985",
+   "title": "Lei nº 4.638, de 15/07/1985 (Declara de utilidade pública o \"Centro Social São José\", com sede no Bairro de São José, Santo Amaro, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/27529",
+   "first_law": "lei-1985-04638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4638-15.07.1985.html",
+     "sha256": "ca0e20680f406134e5a0648539e2d1b9cbc43341063da7082b5104595fc83ae6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.638, DE 15 DE JULHO DE 1985\nDeclara de utilidade\npública o \"Centro Social São José\", com sede no\nBairro de São José, Santo Amaro, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no \"Centro Social São José\", com sede no Bairro de\nSão José, Santo Amaro, Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça.\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04640",
+   "short": "Lei 4640/1985",
+   "title": "Lei nº 4.640, de 16/07/1985 (Considera de interesse social a habitação com área construída não excedente a 70m², nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/27531",
+   "first_law": "lei-1985-04640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4640-16.07.1985.html",
+     "sha256": "fb86cfc67edf642f86327f85d5ecd6b6207662cd2cb3fe5478a1f2b9c5d14a07",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.640, DE 16 DE JULHO DE 1985\nConsidera de interesse\nsocial a\nhabitação com área construída não excedente\na 70,00m², nas condições que especifica\nO GOVERNADOR DO ESTADO DE\nSÃO PAULO:\nFaço saber que a\nAssembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nConsidera-se de interesse social a\nhabitação com área construida não excedente\na 70,00m² (setenta metros quadrados), integrando conjuntos\nhabitacionais, constituidos ou financiados por entidades\npúblicas, da administração direta ou indireta, ou\npor outras entidades e empresas privadas, que, a critério dos\nmunicipios, estiverem cadastradas e habilitadas para esses fins.\nParagrafo 1.º -\nÉ\ntambém considerada de interesse social e moradia econômica\na residência unifamiliar, destinada ao uso do\nproprietário, térrea, de caráter popular, com área\ntotal não excedente a 70,00m² (setenta metros quadrados), cuja\nexecução não exija cálculo estrutural e que\nnão constitua parte de agrupamento ou conjunto de\nrealização simultânea.\nParagrafo 2.º -\nA\ncritério dos municípios, o Poder Público Municipal\npoderá elaborar projetos-tipo para construção, sob\nresponsabilidade do proprietário, de residência\nunifamiliar, considerada de interesse social e moradia econômica,\ncomo definida no parágrafo anterior.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º -\nOs programas\nhabitacionais de interesse social e as moradias econômicas\npoderão ser objeto, em cada município, respeitadas as\ndisposições federais e estaduais, de normas\ntécnicas especiais, a serem fixadas por ato do Executivo ou por\nlei municipal, de acordo com as finalidades do empreendimento e das\ncondições socio-econômicas locais.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º -\nEsta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio dos\nBandeirantes, 16 de julho de 1985.\nFRANCO MONTORO\nJosé Carlos\nDias\nSecretário da Justiça\nJoão Yunes\nSecretário da Saúde\nChopin Tavares de\nLima\nSecretário do Interior\nLuiz Carlos Bresser\nPereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa,\naos 16 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04641",
+   "short": "Lei 4641/1985",
+   "title": "Lei nº 4.641, de 19/07/1985 (Autoriza o Departamento de Estradas de Rodagem a alienar, por doação, ao Município de Lavínia, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/27535",
+   "first_law": "lei-1985-04641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-07-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4641-19.07.1985.html",
+     "sha256": "834ef5bad9110c3c0bb7b0a3d1c99210acdc526d45e26a180a35065cfcfe6669",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.641, DE 19 DE JULHO DE 1985\nAutoriza o Departamento de\nEstradas de Rodagem a alienar, por doação, ao Município\nde Lavínia, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem -\nDER autorizado a alienar, por doação, ao Municipio de\nLavínia, faixa de terra nele situada, caracterizada no desenho\nconstante do Processo n.º 182689/83-DER, assim descrita e\nconfrontada:\nInicia no marco de número 1 (um) ou \"A\"; daí segue rumo\nN48º14'E, na distância de 100m (cem metros), divisando com\nterras de propriedade do espólio Raphael Franco de Mello e Prefeitura\nMunicipal de Lavínia, até atingir o ponto de número 2 (dois) ou\n\"B\"; daí segue rumo S41º46'E, na distância de 30m (trinta\nmetros), divisando com terras de propriedade do Departamento de\nEstradas de Rodagem do Estado de São Paulo,\ncontinuação do acesso de Lavínia à SP-300, até\natingir o ponto de número 3 (três) ou \"C\"; daí segue rumo\nS48º14'W, na distância de 100m (cem metros), divisando com\nterras de propriedade do espólio Raphael Franco de Mello, até\natingir o ponto de número 4 (quatro) ou \"D\"; daí segue rumo\nN41º46'W, na distância de 30m (trinta metros), divisando com\na Avenida Redentore Gonfiantini, antiga Avenida Paulista, atingindo o\nmarco inicial de número 1 (um) ou \"A\" encerrando a\nárea de 3.000m² (três mil metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas,\ntermos e condições que assegurem a efetiva\nutilização do imóvel como via pública e que\nimpeçam a sua transferência a qualquer titulo, estipulando-se\nque, em caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na dara de sua publicação.\nPalácio dos Bandeirantes, 19 de julho de 1985.\nFRANCO MONTORO\nAdriano Murgel Branco\nSecrerario dos Transpones\nLuiz Carlos Bresser Pereira\nSecretario do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 19 de julho de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04643",
+   "short": "Lei 4643/1985",
+   "title": "Lei nº 4.643, de 07/08/1985 (Declara de utilidade pública a \"Guarda Mirim de Votorantim\", com sede em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/27488",
+   "first_law": "lei-1985-04643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4643-07.08.1985.html",
+     "sha256": "c7800cb776ff8b01fc944c4495039277f2a0db7d0520f567f441e19917e012ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.643, DE 7 DE AGOSTO DE 1985\nDeclara de utilidade pública a Guarda Mirim de Votorantim, com sede em Votorantim\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Guarda Mirim de Votorantim, com sede em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04644",
+   "short": "Lei 4644/1985",
+   "title": "Lei nº 4.644, de 07/08/1985 (Declara de utilidade pública o \"Hospital Psiquiátrico de Assis\", com sede em Assis.)",
+   "url": "https://www.al.sp.gov.br/norma/27489",
+   "first_law": "lei-1985-04644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4644-07.08.1985.html",
+     "sha256": "f2d72293a9907ad5ac4d4bb20529c00f4ea252560f55359e37e08eb9809badf9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.644, DE 7 DE AGOSTO DE 1985\nDeclara de utilidade pública o \"Hospital Psiquiátrico de Assis\", com sede em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Hospital Psiquiátrico de Assis\", com sede em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJoão Yunes\nSecretário da Saúde\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04645",
+   "short": "Lei 4645/1985",
+   "title": "Lei nº 4.645, de 07/08/1985 (Dá denominação de \"Dr. Hugo Cavichini Pires\" ao edifício da Secretaria da Fazenda, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/27490",
+   "first_law": "lei-1985-04645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4645-07.08.1985.html",
+     "sha256": "719355892d673ac0bb1a98ffb056d07afd0158d03ed2c17ec9059d48c509e19a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.645, DE 7 DE AGOSTO DE 1985\nDá a denominação de \"Dr. Hugo Cavichini Pires\" ao edifício da Secretaria da Fazenda, em Bauru\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Hugo Cavichini\nPires\" o edifício da Secretaria da Fazenda do Estado de\nSão Paulo, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nMarcos Giannetti da Fonseca\nSecretário da Fazenda\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04646",
+   "short": "Lei 4646/1985",
+   "title": "Lei nº 4.646, de 07/08/1985 (Dá denominação de \"Profª Florinda da Silva Neta Asprino\" à EEPG de Irapuã, em Irapuã.)",
+   "url": "https://www.al.sp.gov.br/norma/27491",
+   "first_law": "lei-1985-04646",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4646-07.08.1985.html",
+     "sha256": "aa81296aa260c99bc8415ea274df70facd50e7cc520e98ebe28de8655a7ccb27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.646, DE 7 DE AGOSTO DE 1985\nDá a\ndenominação de \"Professora Florinda da Silva Neta\nAsprino\" à Escola Estadual de Irapuã, em Irapuã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Florinda da\nSilva Neta Asprino\" a Escola Estadual de 1.º Grau de Irapuã,\nem Irapuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04647",
+   "short": "Lei 4647/1985",
+   "title": "Lei nº 4.647, de 07/08/1985 (Dá denominação de \"Prof. Sylvio de Araújo\" à EEPG da Vila Cristina, em Rio Claro.)",
+   "url": "https://www.al.sp.gov.br/norma/27492",
+   "first_law": "lei-1985-04647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4647-07.08.1985.html",
+     "sha256": "60beb89164fcf225a91f2fedd65307d1585875f52e7f8f81dc50424f93872a84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.647, DE 7 DE AGOSTO DE 1985\nDá a\ndenominação de \"Professor Sylvio de Araújo\"\nà Escola Estadual de Primeiro Grau da Vila Cristina, em Rio\nClaro\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Sylvio de Araújo\" a Escola Estadual de 1.º Grau da Vila Cristina, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04648",
+   "short": "Lei 4648/1985",
+   "title": "Lei nº 4.648, de 07/08/1985 (Dá denominação de \"Milton Marçal Silveira\" à EEPG do Bairro São José , em Viradouro.)",
+   "url": "https://www.al.sp.gov.br/norma/27493",
+   "first_law": "lei-1985-04648",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4648-07.08.1985.html",
+     "sha256": "4aea27be7110deb7d30252b7eba137e8467b494e52d92cfc0963f4ed4e5a80cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.648, DE 7 DE AGOSTO DE 1985\nDà a\ndenominação de \"Milton Marçal Silveira\" à Escola\nEstadual de 1.º Grau do Bairro São José, em Viradouro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Milton Marçal Silveira\" a Escola Estadual de\n1.º Grau do Bairro São José, em Viradouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nGilda Figueiredo Portugal Gouvea\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04649",
+   "short": "Lei 4649/1985",
+   "title": "Lei nº 4.649, de 07/08/1985 (Institui o \"Dia do Capoeirista\" a ser comemorado anualmente, no dia 3 de agosto.)",
+   "url": "https://www.al.sp.gov.br/norma/27494",
+   "first_law": "lei-1985-04649",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4649-07.08.1985.html",
+     "sha256": "df1ebf66614d0dd001df816891e2c8e90427f8011c827a7fd47b5f1a4fbb1313",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.649, DE 7 DE AGOSTO DE 1985\nInstitui o \"Dia do Capoeirista\" a ser comemorado, anualmente, no dia 3 de agosto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o \"Dia do Capoeirista\", a ser comemorado, anualmente, no dia 3 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de agosto de 1985.\nFRANCO MONTORO\nSérgio Barbour\nRespondendo pelo Expediente da Secretaria de Esportes e Turismo\nJorge Cunha Lima\nSecretário da Cultura\nGilda Figueiredo Portugal Gouvêa\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 7 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04650",
+   "short": "Lei 4650/1985",
+   "title": "Lei nº 4.650, de 09/08/1985 (Dá denominação de \"Cherobin Lorenzetti\" à Via de Acesso que liga o município de Coroados à Via Rondon.)",
+   "url": "https://www.al.sp.gov.br/norma/27500",
+   "first_law": "lei-1985-04650",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4650-09.08.1985.html",
+     "sha256": "f318a79a6e5776a66e985aac1cb6b02574cecb29199a4a66e88ec997cbbbe405",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.650, DE 9 DE AGOSTO DE 1985\nDá a\ndenominação de \"Cherobin Lorenzetti\" à via de acesso que\nliga o Munícipio de Coroados à Via Rondon\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cherobin Lorenzetti\" a via de acesso que liga o Municipio de Coroados à Via Rondon.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Bandeirantes, 9 de agosto de 1985.\nFRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nGilda Figueiredo Portugal Gouvea\nRespondendo pelo Expediente da Secretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 9 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04651",
+   "short": "Lei 4651/1985",
+   "title": "Lei nº 4.651, de 12/08/1985 (Dispõe sobre contagem de tempo de advocacia aos integrantes da carreira de Delegado de Polícia)",
+   "url": "https://www.al.sp.gov.br/norma/27501",
+   "first_law": "lei-1985-04651",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4651-12.08.1985.html",
+     "sha256": "8fc66f65141a40181cdd48dd9ba63d8d655310aa0371183477854bee578dc0f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.651, DE 12 DE AGOSTO DE 1985\nDispõe sobre contagem de tempo de advocacia aos integrantes da Carreira de Delegado de Polícia\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Computar-se-á como tempo de serviço,\npara todos efeitos legais, aos integrantes da Carreira de Delegado de\nPolícia, o de efetivo exercício de advocacia, devidamente,\ncomprovado, até o máximo de 5 (cinco) anos, desde que não\ndesempenhado cumulativamente com qualquer função\npública, sem prejuízo da aplicação da\nlegislação estadual atinente à contagem\nrecíproca do tempo de serviço.\nParágrafo único -\nA contagem de tempo a que se refere este artigo far-se-á\nmediante prova de inscrição nos quadros da Ordem dos\nAdvogados do Brasil durante o período a ser computado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de agosto de 1985.\nFRANCO MONTORO\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nAntônio Carlos Mesquita\nSecretário da Administração\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 12 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04652",
+   "short": "Lei 4652/1985",
+   "title": "Lei nº 4.652, de 21/08/1985 (Dá denominação de \"Prof. Pedro Augusto Rangel Filho\" à EEPG  Bairro da Cohab, em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/27504",
+   "first_law": "lei-1985-04652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4652-21.08.1985.html",
+     "sha256": "0f012bc761cc8c4dfbecc98a7083d80ece43034cd01f6f67fdd9ceffaf443f97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.652, DE 21 DE AGOSTO DE 1985\nDà a\ndenominação de \"Prof. Pedro Augusto Rangel Filho\" à Escola\nEstadual de 1.º Grau Bairro da COHAB, em Votorantim\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- Passa a denominar-se \"Prof. Pedro Augusto Rangel Filho\" a Escola Estadual de 1.º Grau Bairro da COHAB, em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na dara de sua publicação.\nPalácio dos Bandeirantes, 21 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 21 de agosto de 1985\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04653",
+   "short": "Lei 4653/1985",
+   "title": "Lei nº 4.653, de 21/08/1985 (Dá denominação de \"Prof. Antonio Lapate Netto\" à EEPG do Jardim Ipê, em Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/27505",
+   "first_law": "lei-1985-04653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4653-21.08.1985.html",
+     "sha256": "813a5850edc5babfd651b6f15051ea41db568de7f1c98a486d98702d2ea7fd3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.653, DE 21 DE AGOSTO DE 1985\nDá a\ndenominação de \"Prof. Antonio Lapate Netto\" à Escola\nEstadual de 1.º Grau do Jardim Ipê, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Antonio Lapate Netto\" a Escola Estadual de 1.º Grau do Jardim Ipê, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 21 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04654",
+   "short": "Lei 4654/1985",
+   "title": "Lei nº 4.654, de 21/08/1985 (Declara de utilidade pública a \"Sociedade de Anestesiologia do Estado de SP - SAESP\", com sede em São Paulo.)",
+   "url": "https://www.al.sp.gov.br/norma/27506",
+   "first_law": "lei-1985-04654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4654-21.08.1985.html",
+     "sha256": "3ff9ee3e958dc3af035dc74255164f70bc1fc9e28f869e9acbdd38e1a15d6014",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.654, DE 21 DE AGOSTO DE 1985\nDeclara de utilidade\npública a \"Sociedade de Anestesiologia do Estado de São\nPaulo - SAESP\", com sede em São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Sociedade de Anestesiologia do Estado de São Paulo - SAESP\",\ncom sede em São Paulo\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeiranres, 21 de agosto de 1985.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 21 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04655",
+   "short": "Lei 4655/1985",
+   "title": "Lei nº 4.655, de 21/08/1985 (Dá denominação de \"Prof. César Yasigi\" à EEPG Jardim Macedônia, Subdistrito de Campo Limpo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/27483",
+   "first_law": "lei-1985-04655",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4655-21.08.1985.html",
+     "sha256": "916d94869cd307d186242ae5d87dbbb79540376a07a83e042714fcd51a84c932",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.651, DE 21 DE AGOSTO DE 1985\nDá a\ndenominação de \"Prof. César Yásigi\" à\nEscola Estadual de 1.º Grau Jardim Macedônia, Subdistrito de\nCampo Limpo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. César\nYásigi\" a Escola Estadual de 1.º Grau Jardim Macedônia,\nSubdistrito de Campo Limpo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de agosto de 1985\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 21 de agosto de 1985\n(*)LEI N. 4.655, DE 21 DE AGOSTO DE 1985\nDá a\ndenominação de \"Prof. César Yásigi\" à Escola\nEstadual de 1.º Grau Jardim Macedônia, Subdistrito de Campo\nLimpo, na Capital\nO GOVERNADOR DO ESTADO DE\nSÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo 1.º -\nPassa a denominar-se \"Prof. César\nYásigi\" a Escola Estadual de 1.º Grau Jardim\nMacedônia, Subdistrito de Campo Limpo, na Capital.\nArtigo 2.º -\nEsta lei entrará em vigor na data de sua\npublicação.\nPalácio dos\nBandeirantes, 21 de agosto de 1985.\nFRANCO MONTORO\nPaulo Renato Costa\nSouza\nSecretário da Educação\nLuiz Carlos Bresser\nPereira\nSecretário do Governo\nPublicada na\nAssessoria Técnico-Legislativa, aos 21 de agosto de 1985.\n*(Republicada por ter saído com duplicidade de\nnúmero)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1985-04656",
+   "short": "Lei 4656/1985",
+   "title": "Lei nº 4.656, de 27/08/1985 (Dá denominação de \"Sérgio Antonio Corona Filho\" à Via de Acesso que liga o município de Santa Ernestina à Rodovia Faria Lima.)",
+   "url": "https://www.al.sp.gov.br/norma/27459",
+   "first_law": "lei-1985-04656",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1985-08-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1985/lei-4656-27.08.1985.html",
+     "sha256": "6cb05df9025bd44e970a85bdd8ed8204d5d012d78bf025302299a6cf994b3d1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.656, DE 27 DE AGOSTO DE 1985\nDá a\ndenominação de \"Sérgio Antonio Corona Filho\"\nà via de acesso que liga o Município da Santa Ernestina\nà Rodovia Faria Lima\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sérgio Antonio\nCorona Filho\" a via de acesso que liga o Município de Santa\nErnestina à Rodovia Faria Lima.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de agosto de 1985.\nFRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nLuiz Carlos Bresser Pereira\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 27 de agosto de 1985.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2257 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1984-04018": {
+   "label": "Lei nº 4.018, de 11/05/1984",
+   "title": "Declara de utilidade pública a entidade \"Centro Vocacional Nova Granada\", com sede em Nova Granada.",
+   "kind": "law",
+   "enacted": "1984-05-11",
+   "published": "1984-05-12",
+   "url": "https://www.al.sp.gov.br/norma/38178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04019": {
+   "label": "Lei nº 4.019, de 11/05/1984",
+   "title": "Dá denominação de \"Profª Maria Ester das Neves Dutra Damásio\" à EEPG do Morro do Algodão, em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1984-05-11",
+   "published": "1984-05-12",
+   "url": "https://www.al.sp.gov.br/norma/38180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04020": {
+   "label": "Lei nº 4.020, de 11/05/1984",
+   "title": "Declara de utilidade  pública o \"Lar Evangélico Alice de Oliveira\", com sede em Campinas.",
+   "kind": "law",
+   "enacted": "1984-05-11",
+   "published": "1984-05-12",
+   "url": "https://www.al.sp.gov.br/norma/38185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04021": {
+   "label": "Lei nº 4.021, de 22/05/1984",
+   "title": "Transfere às Prefeituras Municipais a prestação dos serviços de fornecimento de merenda escolar, nas condições que especifica",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38187",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04022": {
+   "label": "Lei nº 4.022, de 22/05/1984",
+   "title": "Dá denominação de \"Dr. Vicente Octávio Guida\" ao Centro de Saúde III Vila Constância, na Capital.",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38189",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04023": {
+   "label": "Lei nº 4.023, de 22/05/1984",
+   "title": "Declara área de proteção ambiental a região urbana e rural do Município de Cabreúva",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04024": {
+   "label": "Lei nº 4.024, de 22/05/1984",
+   "title": "Dá denominação de \"Adelaide Patrocínio dos Santos\" à EEPG do Recanto do Forte, em Praia Grande.",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04025": {
+   "label": "Lei nº 4.025, de 22/05/1984",
+   "title": "Dá denominação de \"Izabel Maria Duarte\" à EEPG de Fátima Paulista, em Turmalina.",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04026": {
+   "label": "Lei nº 4.026, de 22/05/1984",
+   "title": "Dá denominação de \"Prefeito Rinaldo Poli\", à EEPG do Bairro Jardim Acácio, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1984-05-22",
+   "published": "1984-05-23",
+   "url": "https://www.al.sp.gov.br/norma/38198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04027": {
+   "label": "Lei nº 4.027, de 23/05/1984",
+   "title": "Dá denominação de \"Prefeito Antônio Zanaga\", à EEPSG do Núcleo Habitacional Antônio Zanaga, em Americana.",
+   "kind": "law",
+   "enacted": "1984-05-23",
+   "published": "1984-05-24",
+   "url": "https://www.al.sp.gov.br/norma/38200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04028": {
+   "label": "Lei nº 4.028, de 23/05/1984",
+   "title": "Declara de utilidade pública o \"Lar Criança Feliz\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1984-05-23",
+   "published": "1984-05-24",
+   "url": "https://www.al.sp.gov.br/norma/38202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04029": {
+   "label": "Lei nº 4.029, de 23/05/1984",
+   "title": "Altera a redação do Artigo 1.º da Lei n. 519, de 26/11/74: Art.1º - É declarada de utilidade pública a \"Sociedade Matonense de Benemerência\", com sede em Matão",
+   "kind": "law",
+   "enacted": "1984-05-23",
+   "published": "1984-05-24",
+   "url": "https://www.al.sp.gov.br/norma/38204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04030": {
+   "label": "Lei nº 4.030, de 23/05/1984",
+   "title": "Dá denominação de \"Profª Anna Leite Julião Torres\" à EEPG da Praia Grande, em Ilhabela.",
+   "kind": "law",
+   "enacted": "1984-05-23",
+   "published": "1984-05-24",
+   "url": "https://www.al.sp.gov.br/norma/38209",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04031": {
+   "label": "Lei nº 4.031, de 23/05/1984",
+   "title": "Dá denominação de \"General José Artigas\" à EEPG do Jardim Marilene, em Diadema.",
+   "kind": "law",
+   "enacted": "1984-05-23",
+   "published": "1984-05-24",
+   "url": "https://www.al.sp.gov.br/norma/38211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04032": {
+   "label": "Lei nº 4.032, de 24/05/1984",
+   "title": "Declara de utilidade pública o \"Departamento Intersindical de Estudos e Pesquisas de Saúde e dos Ambientes de Trabalho - DIESAT\", com sede nesta Capital.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04033": {
+   "label": "Lei nº 4.033, de 24/05/1984",
+   "title": "Declara de utilidade pública o \"Instituto Concórdia de São Paulo\", com sede na Capital do Estado.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38215",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04034": {
+   "label": "Lei nº 4.034, de 24/05/1984",
+   "title": "Dá denominação de \"Prefeito José Benigo Gomes\" ao acesso que liga Sud Menucci ao trecho da SP-310, denominado Rodovia Feliciano Salles Cunha.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04035": {
+   "label": "Lei nº 4.035, de 24/05/1984",
+   "title": "Dá denominação de \"Yvan Braga de Oliveira\" à ponte situada sobre o Rio Santa Rita, em Embú-Guaçu.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04036": {
+   "label": "Lei nº 4.036, de 24/05/1984",
+   "title": "Dá denominação de \"Profª Eunice Marques de Moura Bastos\" à EEPG Nossa Senhora Aparecida no Distrito de São Miguel Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04037": {
+   "label": "Lei nº 4.037, de 24/05/1984",
+   "title": "Dá denominação de \"Giuseppe Formigoni\", à EEPSG de Santa Adélia, em Santa Adélia.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04038": {
+   "label": "Lei nº 4.038, de 24/05/1984",
+   "title": "Declara de utilidade pública a \"Associação de Educação do Homem de Amanhã\", com sede em Jundiaí.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04039": {
+   "label": "Lei nº 4.039, de 24/05/1984",
+   "title": "Dá denominação de \"Ismael Iglésias\" à EEPG do Barranco Alto, em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04040": {
+   "label": "Lei nº 4.040, de 24/05/1984",
+   "title": "Declara de utilidade pública o \"Lar São Vicente de Paulo\", com sede em Estrela D'Oeste",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/46896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04041": {
+   "label": "Lei nº 4.041, de 24/05/1984",
+   "title": "Dá denominação de \"Pedro Celete\" à via de acesso que liga Tremembé à Rodovia SP-123.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04042": {
+   "label": "Lei nº 4.042, de 24/05/1984",
+   "title": "Dá denominação de \"Gladys Bernardes Minhoto\" à Rodovia SP-129, que liga Boituva a Itapetininga.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04043": {
+   "label": "Lei nº 4.043, de 24/05/1984",
+   "title": "Dá denominação de \"Doutor Hermógenes Godoy\" ao Centro de Saúde III, de Cabreúva.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04044": {
+   "label": "Lei nº 4.044, de 24/05/1984",
+   "title": "Dá denominação de \"Aldo Fortes\" ao Centro de Saúde III, em Bananal.",
+   "kind": "law",
+   "enacted": "1984-05-24",
+   "published": "1984-05-25",
+   "url": "https://www.al.sp.gov.br/norma/38239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04045": {
+   "label": "Lei nº 4.045, de 25/05/1984",
+   "title": "Institui a \"Semana de Martins Fontes\", a ser comemorada, anualmente, no Estado de São Paulo, na data do aniversário de seu nascimento. Oficializa a Medalha Comemorativa do Centenário de nascimento do poeta, o Patrono da Ordem Nacional dos Escritores.",
+   "kind": "law",
+   "enacted": "1984-05-25",
+   "published": "1984-05-26",
+   "url": "https://www.al.sp.gov.br/norma/38241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04047": {
+   "label": "Lei nº 4.047, de 28/05/1984",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação à APAE - Associação de Pais e Amigos  dos Excepcionais de Bernardino de Campos, imóvel situado naquele município",
+   "kind": "law",
+   "enacted": "1984-05-28",
+   "published": "1984-05-29",
+   "url": "https://www.al.sp.gov.br/norma/38245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04048": {
+   "label": "Lei nº 4.048, de 28/05/1984",
+   "title": "Declara de utilidade pública a \"Casa do Menor Santa Lúcia\", com sede em São Joaquim da Barra",
+   "kind": "law",
+   "enacted": "1984-05-28",
+   "published": "1984-05-29",
+   "url": "https://www.al.sp.gov.br/norma/38247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04049": {
+   "label": "Lei nº 4.049, de 29/05/1984",
+   "title": "Oficializa a \"Semana Prof. Queiroz Filho\", a ser realizada, anualmente, em outubro.",
+   "kind": "law",
+   "enacted": "1984-05-29",
+   "published": "1984-05-30",
+   "url": "https://www.al.sp.gov.br/norma/38249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04050": {
+   "label": "Lei nº 4.050, de 29/05/1984",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao município de Altinópolis, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1984-05-29",
+   "published": "1984-05-30",
+   "url": "https://www.al.sp.gov.br/norma/38254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04051": {
+   "label": "Lei nº 4.051, de 29/05/1984",
+   "title": "Dá denominação de \"Prof. Beneraldo de Toledo Piza\" à EEPG do Parque Capuava, em Santo André.",
+   "kind": "law",
+   "enacted": "1984-05-29",
+   "published": "1984-05-30",
+   "url": "https://www.al.sp.gov.br/norma/38256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04052": {
+   "label": "Lei nº 4.052, de 29/05/1984",
+   "title": "Declara de utilidade pública a \"Sociedade São Vicente de Paulo de Novo Horizonte\", com sede em Novo Horizonte.",
+   "kind": "law",
+   "enacted": "1984-05-29",
+   "published": "1984-05-30",
+   "url": "https://www.al.sp.gov.br/norma/38258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04053": {
+   "label": "Lei nº 4.053, de 29/05/1984",
+   "title": "Declara de utilidade pública o \"Centro Espírita Beneficente 30 de Julho\", com sede em Santos.",
+   "kind": "law",
+   "enacted": "1984-05-29",
+   "published": "1984-05-30",
+   "url": "https://www.al.sp.gov.br/norma/38260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04054": {
+   "label": "Lei nº 4.054, de 04/06/1984",
+   "title": "Dispõe sobre a necessidade de constar das correspondências, documentos e papéis oficiais, expedidos pelos órgãos da Administração Direta e Indireta do Estado, o nome, o cargo ou a função e o número de registro funcional do signatário e dá providências correlatas ",
+   "kind": "law",
+   "enacted": "1984-06-04",
+   "published": "1984-06-05",
+   "url": "https://www.al.sp.gov.br/norma/38262",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04055": {
+   "label": "Lei nº 4.055, de 04/06/1984",
+   "title": "Declara área de proteção ambiental a  região urbana e rural do município de Cajamar",
+   "kind": "law",
+   "enacted": "1984-06-04",
+   "published": "1984-06-05",
+   "url": "https://www.al.sp.gov.br/norma/38264",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04056": {
+   "label": "Lei nº 4.056, de 04/06/1984",
+   "title": "Dispõe sobre a área mínima dos lotes no parcelamento do solo para fins urbanos",
+   "kind": "law",
+   "enacted": "1984-06-04",
+   "published": "1984-06-05",
+   "url": "https://www.al.sp.gov.br/norma/38266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04058": {
+   "label": "Lei nº 4.058, de 06/06/1984",
+   "title": "Dá a denominação de \"Dr. Menotti José Parolari\" ao Centro de Saúde - CS-II de Parelheiros, na Capital.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04059": {
+   "label": "Lei nº 4.059, de 06/06/1984",
+   "title": "Dá denominação de \"Profª Sebastiana Costa Bittencourt\" à EEPG(A) da Barra do Una, em São Sebastião.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38272",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04060": {
+   "label": "Lei nº 4.060, de 06/06/1984",
+   "title": "Dá denominação de \"Pref. Fuad Eid\" ao acesso que liga o Município de Glicério à Rodovia Marechal Rondon, SP - 300.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04061": {
+   "label": "Lei nº 4.061, de 06/06/1984",
+   "title": "Declara de utilidade pública a entidade \"Obras Sociais da Basílica Nacional\", em Aparecida.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38282",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04062": {
+   "label": "Lei nº 4.062, de 06/06/1984",
+   "title": "Institui o \"Dia da Alimentação\" a ser comemorado, anualmente, no dia 16 de outubro.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38284",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04063": {
+   "label": "Lei nº 4.063, de 06/06/1984",
+   "title": "Dá denominação de \"Prof. Manoel Camillo Junior\" à EEPSG de Pariquera-Açu, em Pariquera-Açu.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04064": {
+   "label": "Lei nº 4.064, de 06/06/1984",
+   "title": "Dá denominação de \"Profª Maria Helena Colonia\" à EEPG do Parque das Américas, em Mauá.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38288",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04065": {
+   "label": "Lei nº 4.065, de 06/06/1984",
+   "title": "Declara de utilidade pública o \"Conservatório Musical Marcelo Tupinambá\" com sede em São Paulo.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38290",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04066": {
+   "label": "Lei nº 4.066, de 06/06/1984",
+   "title": "Dá denominação de \"Prefeito Décio Pacheco de Almeida Prado\" ao Centro Comunitário Rural do Bairro Pouso Alegre de Baixo, em Jaú.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38292",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04067": {
+   "label": "Lei nº 4.067, de 06/06/1984",
+   "title": "Institui o município de Registro como \"Capital Paulista do Chá\".",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38294",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04068": {
+   "label": "Lei nº 4.068, de 06/06/1984",
+   "title": "Dá denominação de \"Profª Maria Antônia Luporini Sampaio\" à EEPG(A) do Lar Escola Santo Inácio, em Itu.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1984-04069": {
+   "label": "Lei nº 4.069, de 06/06/1984",
+   "title": "Dá denominação de \"Antonio Alves Bernardino\" à EEPG no Bairro do Tingá, em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1984-06-06",
+   "published": "1984-06-07",
+   "url": "https://www.al.sp.gov.br/norma/38298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1984-04018",
+   "short": "Lei 4018/1984",
+   "title": "Lei nº 4.018, de 11/05/1984 (Declara de utilidade pública a entidade \"Centro Vocacional Nova Granada\", com sede em Nova Granada.)",
+   "url": "https://www.al.sp.gov.br/norma/38178",
+   "first_law": "lei-1984-04018",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4018-11.05.1984.html",
+     "sha256": "f9815ec192ce79e39bce1a3484406744a02377820d3c8ffb30638edf0779d3cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.018, DE 11 DE MAIO DE 1984\nDeclara de utilidade pública a entidade \"Centro Vocacional de\nNova Granada\", com sede em Nova Granada\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na entidade \"Centro Vocacional de Nova Granada\", com sede em Nova\nGranada.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 11 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça.\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo.\nPublicada na Assessoria Técnico-Legislativa, aos 11 de maio de\n1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04019",
+   "short": "Lei 4019/1984",
+   "title": "Lei nº 4.019, de 11/05/1984 (Dá denominação de \"Profª Maria Ester das Neves Dutra Damásio\" à EEPG do Morro do Algodão, em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/38180",
+   "first_law": "lei-1984-04019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4019-11.05.1984.html",
+     "sha256": "c956e72bf31fe5bfde9b824eaa94ead350ca86ac8ce59d1cce0658721139fe34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.019, DE 11 DE MAIO DE 1984\nDá a\ndenominação de \"Prof.ª Maria Ester das Neves Dutra\nDamásio\" à Escola Estadual de 1.° Grau do Morro do\nAlgodão, em Caraguatatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Professora Maria Ester\ndas Neves Dutra Damásio\" a Escola Estadual de 1.° Grau do\nMorro do Algodão, em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação.\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04020",
+   "short": "Lei 4020/1984",
+   "title": "Lei nº 4.020, de 11/05/1984 (Declara de utilidade  pública o \"Lar Evangélico Alice de Oliveira\", com sede em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/38185",
+   "first_law": "lei-1984-04020",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4020-11.05.1984.html",
+     "sha256": "d8ee1b4c5138e632348c4d25d503d40deed198272b3244bab09213dd1f5a08b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.020, DE 11 DE MAIO DE 1984\nDeclara de utilidade pública o Lar Evangélico \"Alice de Oliveira\", com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Lar Evangélico \"Alice de Oliveira\", com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social.\nRoberto Gusmão\nSecretário do Governo.\nPublicada na Assessoria Técnico-Legislativa, aos 11 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04021",
+   "short": "Lei 4021/1984",
+   "title": "Lei nº 4.021, de 22/05/1984 (Transfere às Prefeituras Municipais a prestação dos serviços de fornecimento de merenda escolar, nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/38187",
+   "first_law": "lei-1984-04021",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4021-22.05.1984.html",
+     "sha256": "d23e146725626f4b22c5db783186f0cc19e12a905135bd430021f591a65a7d59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.021, DE 22 DE MAIO DE 1984\nTransfere às Prefeituras\nMunicipais a prestação dos serviços de\nfornecimento de merenda escolar, nas condições que\nespecifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica acrescentado ao inciso II, do Artigo 15,\nda Lei n. 906, de 18 de dezembro de 1975, com a\nredação pela Lei n. 1.388, de 8 de setembro de\n1977, a seguinte alínea:\n\"g) subvenção às Prefeituras Municipais para\natender a prestação de serviços de fornecimento da\nmerenda escolar nos períodos diurno e noturno, nas\ncondições a serem estabelecidas pelo Poder Executivo\nEstadual, respeitada a legislação federal vigente e\ndemais disposições atinentes à matéria.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - O Poder Execurivo regulamentará esta lei\nno prazo de 60 (sessenta) dias, a contar da data de sua\npublicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Na regulamentação a ser\nestabelecida pelo Poder Executivo deverá constar,\nobrigatoriamente, o dever dos Municípios em conceder a merenda\nnas férias e aos alunos do período noturno.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nJosé Serra\nSecretário de Economia e Planejamento\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04022",
+   "short": "Lei 4022/1984",
+   "title": "Lei nº 4.022, de 22/05/1984 (Dá denominação de \"Dr. Vicente Octávio Guida\" ao Centro de Saúde III Vila Constância, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38189",
+   "first_law": "lei-1984-04022",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4022-22.05.1984.html",
+     "sha256": "430d9b4bd26aad2d2b629efadb2d5ff1749547e26fe93c1a2e7509387a996fdf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.022, DE 22 DE MAIO DE 1984\nDá a\ndenominação de \"Dr. Vicente Octávio Guida\" ao\nCentro de Saúde III Vila Constância, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Vicente Octávio Guida\" o Centro de Saúde III Vila Constância, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJoão Yunes\nSecretário da Saúde\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04023",
+   "short": "Lei 4023/1984",
+   "title": "Lei nº 4.023, de 22/05/1984 (Declara área de proteção ambiental a região urbana e rural do Município de Cabreúva)",
+   "url": "https://www.al.sp.gov.br/norma/38191",
+   "first_law": "lei-1984-04023",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/original-lei-4023-22.05.1984.html",
+     "sha256": "d194420086cf1e79ff686d08d5baf9bac0cf2049b24199f7cca3f1663649bf45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.023, DE 22 DE MAIO DE 1984\nDeclara área de proteção ambiental a região urbana e rural do Município de Cabreúva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica declarada área de proteção ambiental a região urbana e rural do Município de Cabreúva, respeitada a legislação municipal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A implantaçao da área de proteção ambiental será coordenada pela Conselho Estadual do Meio Ambiente, em colaboração com os órgãos e entidades da Administração Estadual - centralizada e descentralizada - ligados à preservação ambiental, com o Executivo e o Legislativo do Município e com a comunidade local.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Na implantação da área de proteção ambiental serão aplicadas as medidas previstas na legislação e poderão ser celebrados convênios visando evitar ou impedir o exercício de atividades causadoras de degradação da qualidade ambiental.\nParágrafo único - Tais medidas procurarão impedir, especialmente:\nI - a implantação de atividades potencialmente poluidoras, capazes de afetar os mananciais de águas, o solo e o ar;\nII - a realização de obras de terraplenagem e a abertura de canais que impliquem sensível alteração das condições ecológicas locais, principalmente na zona de vida silvestre;\nIII - o exercício de atividades capazes de provocar acelerada erosão das terras ou acentuado assoreamenro nas coleções hídricas; e\nIV - o exercício de atividades que ameacem extinguir as espécies raras da flora e da fauna locais.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Fica estabelecida uma zona de vida silvestre, abrangendo todos os remanescentes da flora original existente nesta área de proteção ambiental e as áreas definidas como de preservação permanente pelo Código Florestal.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Na zona de vida silvestre não será permitida nenhuma atividade degradadora ou potencialmente causadora de degradação ambiental, inclusive porte de armas de fogo, armadilhas, gaiolas, artefatos ou de instrumentos de destruição da natureza.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nJoão Oswaldo Leiva\nSecretário de Obras e do Meio Ambiente\nChopin Tavares de Lima\nSecretário do Interior\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04024",
+   "short": "Lei 4024/1984",
+   "title": "Lei nº 4.024, de 22/05/1984 (Dá denominação de \"Adelaide Patrocínio dos Santos\" à EEPG do Recanto do Forte, em Praia Grande.)",
+   "url": "https://www.al.sp.gov.br/norma/38194",
+   "first_law": "lei-1984-04024",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4024-22.05.1984.html",
+     "sha256": "47f1c6507932414ccbd61aed66d9a689042b3b0c83fba6c191c45bf3767788db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.024, DE 22 DE MAIO DE 1984\nDá a\ndenominação de \"Adelaide Patrocínio dos Santos\"\nà Escola Estadual de 1.° Grau do Recanto do Forte, em Praia\nGrande\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Adelaide\nPatrocínio dos Santos\" a Escola Estadual de 1.° Grau do\nRecanto Forte, em Praia Grande.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04025",
+   "short": "Lei 4025/1984",
+   "title": "Lei nº 4.025, de 22/05/1984 (Dá denominação de \"Izabel Maria Duarte\" à EEPG de Fátima Paulista, em Turmalina.)",
+   "url": "https://www.al.sp.gov.br/norma/38196",
+   "first_law": "lei-1984-04025",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4025-22.05.1984.html",
+     "sha256": "c740ed0cb09d5160af5509f5516cb75030b4862ba62c3a4b7ecf8802f9e9c447",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.025, DE 22 DE MAIO DE 1984\nDá a\ndenominação de \"Izabel Maria Duarte\" à Escola Estadual de\n1.° Grau de Fátima Paulista, em Turmalina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Izabel Maria Duarte\" a Escola Estadual de 1.° Grau de Fátima Paulista, em Turmalina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04026",
+   "short": "Lei 4026/1984",
+   "title": "Lei nº 4.026, de 22/05/1984 (Dá denominação de \"Prefeito Rinaldo Poli\", à EEPG do Bairro Jardim Acácio, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/38198",
+   "first_law": "lei-1984-04026",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4026-22.05.1984.html",
+     "sha256": "e5cf52f2afd78914524ff2b3a337a3f104b198c49d1e34c974fc035159e4245f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.026, DE 22 DE MAIO DE 1984\nDá a\ndenominação de \"Prefeito Rinaldo Poli\" à Escola\nEstadual de 1.° Grau do Bairro Jardim Acácio, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prefeito Rinaldo Poli\" a Escola Estadual de 1.° Grau do Bairro Jardim Acácio, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04027",
+   "short": "Lei 4027/1984",
+   "title": "Lei nº 4.027, de 23/05/1984 (Dá denominação de \"Prefeito Antônio Zanaga\", à EEPSG do Núcleo Habitacional Antônio Zanaga, em Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/38200",
+   "first_law": "lei-1984-04027",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4027-23.05.1984.html",
+     "sha256": "eb7a3b7475906118024d1e1ec815a297b8e50fbba2e97905a78993cce71c4e4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.027, DE 23 DE MAIO DE 1984\nDá a\ndenominação de \"Prefeito Antônio Zanaga\" à Escola\nEstadual de 1.° e 2.° Graus do Núcleo Habitacional\n\"Antônio Zanaga\", em Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prefeito Antônio\nZanaga\" a Escola Estadual de 1.° e 2.° Graus do Núcleo\nHabitacional \"Antônio Zanaga\", em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04028",
+   "short": "Lei 4028/1984",
+   "title": "Lei nº 4.028, de 23/05/1984 (Declara de utilidade pública o \"Lar Criança Feliz\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38202",
+   "first_law": "lei-1984-04028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4028-23.05.1984.html",
+     "sha256": "41c2d3261222bbbbf94416f0be1aefd44d205889e0f33383e7b5322351706a10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.028, DE 23 DE MAIO DE 1984\nDeclara de utilidade pública o \"Lar Criança Feliz\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Lar Criança Feliz\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04029",
+   "short": "Lei 4029/1984",
+   "title": "Lei nº 4.029, de 23/05/1984 (Altera a redação do Artigo 1.º da Lei n. 519, de 26/11/74: Art.1º - É declarada de utilidade pública a \"Sociedade Matonense de Benemerência\", com sede em Matão)",
+   "url": "https://www.al.sp.gov.br/norma/38204",
+   "first_law": "lei-1984-04029",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4029-23.05.1984.html",
+     "sha256": "ff747ad384a315e85ec3fc4dd1d284ffad48f0e5b6811db707eec8ef43bda14e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.029, DE 23 DE MAIO DE 1984\nAltera a redação do Artigo 1.° da Lei n. 519, de 26 de novembro de 1974\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 519, de 26 de novembro de 1974, passa a ter a seguinte redação:\n\"Artigo 1.º - É declarada de utilidade pública a\nSociedade Matonense de Benemerência, com sede em Matão.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará cm vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJoão Yunes\nSecretário da Saúde\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04030",
+   "short": "Lei 4030/1984",
+   "title": "Lei nº 4.030, de 23/05/1984 (Dá denominação de \"Profª Anna Leite Julião Torres\" à EEPG da Praia Grande, em Ilhabela.)",
+   "url": "https://www.al.sp.gov.br/norma/38209",
+   "first_law": "lei-1984-04030",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4030-23.05.1984.html",
+     "sha256": "c267f4dfd1205c48152e441181015914e373b668d6ddaf56bce0e35b2702e013",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.030, DE 23 DE MAIO DE 1984\nDá a\ndenominação de \"Prof.ª Anna Leite Julião\nTorres\" à Escola Estadual de 1.° Grau da Praia Grande, em Ilhabela\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Anna Leite\nJulião Torres\" a Escola Estadual de 1.° Grau da Praia\nGrande, em Ilhabela.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de suapublicação.\nPalácio dos Bandeirantes, 23 de maio de 1984\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04031",
+   "short": "Lei 4031/1984",
+   "title": "Lei nº 4.031, de 23/05/1984 (Dá denominação de \"General José Artigas\" à EEPG do Jardim Marilene, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/38211",
+   "first_law": "lei-1984-04031",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4031-23.05.1984.html",
+     "sha256": "97d1dfa8fd3ff2967e244a4d50f3df43a3bb52246d444134ff9dc300f440187f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.031, DE 23 DE MAIO DE 1984\nDá a\ndenominação de \"General José Artigas\" à\nEscola Estadual de 1.° Grau do Jardim Marilene, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"General José Artigas\" a Escola Estadual de 1.° Grau do Jardim Marilene, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de maio de 1984\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04032",
+   "short": "Lei 4032/1984",
+   "title": "Lei nº 4.032, de 24/05/1984 (Declara de utilidade pública o \"Departamento Intersindical de Estudos e Pesquisas de Saúde e dos Ambientes de Trabalho - DIESAT\", com sede nesta Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38213",
+   "first_law": "lei-1984-04032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4032-24.05.1984.html",
+     "sha256": "c6f71e79a838db6463a460130e99e4ca8311d3c179ede7a599e39537f509be06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.032, DE 24 DE MAIO DE 1984\nDeclara de utilidade\npública o Departamento Intersindical de Estudos e Pesquisas de\nSaúde e dos Ambientes de Trabalho - DIESAT, com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Departamento Intersindical de Estudos e Pesquisas de Saúde e\ndos Ambientes de Trabalho - DIESAT, com sede nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJoão Yunes\nSecretário da Saúde\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04033",
+   "short": "Lei 4033/1984",
+   "title": "Lei nº 4.033, de 24/05/1984 (Declara de utilidade pública o \"Instituto Concórdia de São Paulo\", com sede na Capital do Estado.)",
+   "url": "https://www.al.sp.gov.br/norma/38215",
+   "first_law": "lei-1984-04033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4033-24.05.1984.html",
+     "sha256": "22aa0a746c04173fdaf7b4155b314cb4512cd62a2d78debe13a29b68218a0e88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.033, DE 24 DE MAIO DE 1984\nDeclara de utilidade pública o \"Instituto Concórdia de São Paulo\", com sede na Capital do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Instituto Concórdia de São Paulo\", com sede nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nPaulo de Tarso Santos\nSecretário da Educação\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04034",
+   "short": "Lei 4034/1984",
+   "title": "Lei nº 4.034, de 24/05/1984 (Dá denominação de \"Prefeito José Benigo Gomes\" ao acesso que liga Sud Menucci ao trecho da SP-310, denominado Rodovia Feliciano Salles Cunha.)",
+   "url": "https://www.al.sp.gov.br/norma/38217",
+   "first_law": "lei-1984-04034",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4034-24.05.1984.html",
+     "sha256": "565807c3ac8c8484d96cf08136cde71126f870a192793f67414222aafb7b7b7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.034, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Prefeito José Benigo Gomes\" ao\nacesso que liga Sud Menucci ao trecho da SP-310, denominado Rodovia\nFeliciano Salles Cunha\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prefeito José\nBenigo Gomes\" o acesso que liga Sud Menucci ao trecho SP-310,\ndenominado Rodovia Feliciano Salles Cunha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04035",
+   "short": "Lei 4035/1984",
+   "title": "Lei nº 4.035, de 24/05/1984 (Dá denominação de \"Yvan Braga de Oliveira\" à ponte situada sobre o Rio Santa Rita, em Embú-Guaçu.)",
+   "url": "https://www.al.sp.gov.br/norma/38219",
+   "first_law": "lei-1984-04035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4035-24.05.1984.html",
+     "sha256": "bc0980142256886f2dec22cc249a3067c5f0f132ca0bc7cad1728aa312d74fa7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.035, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Yvan Braga de Oliveira\" à ponte\nsituada sobre o Rio Santa Rita, em Embu-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É denominada Ponte \"Yvan Braga de\nOliveira\" a ponte situada na Rodovia SP-214 sobre o Rio Santa Rita, em\nEmbu-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeiranres, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de\n1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04036",
+   "short": "Lei 4036/1984",
+   "title": "Lei nº 4.036, de 24/05/1984 (Dá denominação de \"Profª Eunice Marques de Moura Bastos\" à EEPG Nossa Senhora Aparecida no Distrito de São Miguel Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38221",
+   "first_law": "lei-1984-04036",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4036-24.05.1984.html",
+     "sha256": "09f118ad2292f00e46cafee71c1fecde1f9c67b1dab4e4ecf3300cd515fda8a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.036, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Prof.ª Eunice Marques de Moura\nBastos\" à Escola Estadual de 1.º Grau Nossa Senhora Aparecida no\nDistrito de São Miguel Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Eunice\nMarques de Moura Bastos\" a Escola Estadual de 1.° Grau Nossa\nSenhora Aparecida, no Distrito de São Miguel Paulista, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04037",
+   "short": "Lei 4037/1984",
+   "title": "Lei nº 4.037, de 24/05/1984 (Dá denominação de \"Giuseppe Formigoni\", à EEPSG de Santa Adélia, em Santa Adélia.)",
+   "url": "https://www.al.sp.gov.br/norma/38223",
+   "first_law": "lei-1984-04037",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4037-24.05.1984.html",
+     "sha256": "cdceb556ad4e2a48a618e8fc7ea29b602cbbb904797e1a8f5079cb5f87c98686",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.037, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Giuseppe Formigoni\" à Escola\nEstadual de 1.º e 2.º Graus de Santa Adélia, em Santa\nAdélia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Giuseppe Formigoni\", a\nEscola Estadual de 1.° e 2.° Graus de Santa Adélia, em\nSanta Adélia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04038",
+   "short": "Lei 4038/1984",
+   "title": "Lei nº 4.038, de 24/05/1984 (Declara de utilidade pública a \"Associação de Educação do Homem de Amanhã\", com sede em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/38225",
+   "first_law": "lei-1984-04038",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4038-24.05.1984.html",
+     "sha256": "d0f0507ed17d23f819729c96c3a887d7e7e70e776f092876aba9e6e885ffce1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.038, DE 24 DE MAIO DE 1984\nDeclara de utilidade\npública a \"Associação de Educação do\nHomem de Amanhã\", com sede em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na \"Associação de Educação do Homem de\nAmanhã\", com sede em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04039",
+   "short": "Lei 4039/1984",
+   "title": "Lei nº 4.039, de 24/05/1984 (Dá denominação de \"Ismael Iglésias\" à EEPG do Barranco Alto, em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/38227",
+   "first_law": "lei-1984-04039",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4039-24.05.1984.html",
+     "sha256": "b3de26a88665f9cef57da3d055566a05b3900507f679a0e2859f7ebd215c8f21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.039, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Ismael Iglesias\" à Escola Estadual\nde 1.º Grau do Barranco Alto, em Caraguatatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Ismael Iglesias\" a Escola Estadual de 1.° Grau do Barranco Alto, em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984\nANDRÉ FRANCO MONTORO\nPaulo de Tarso Santos\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04040",
+   "short": "Lei 4040/1984",
+   "title": "Lei nº 4.040, de 24/05/1984 (Declara de utilidade pública o \"Lar São Vicente de Paulo\", com sede em Estrela D'Oeste)",
+   "url": "https://www.al.sp.gov.br/norma/46896",
+   "first_law": "lei-1984-04040",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4040-24.05.1984.html",
+     "sha256": "ee7062845f6e88a71257a9ebc4738acf54fb8538d505b5858e19e0de67ca098b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.040, DE 24 DE MAIO DE 1984\nDeclara de utilidade pública o \"Lar São Vicente de Paulo\", com sede no Município de Estrela D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na entidade \"Lar São Vicente de Paulo\", com sede no\nMunicípio de Estrela D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04041",
+   "short": "Lei 4041/1984",
+   "title": "Lei nº 4.041, de 24/05/1984 (Dá denominação de \"Pedro Celete\" à via de acesso que liga Tremembé à Rodovia SP-123.)",
+   "url": "https://www.al.sp.gov.br/norma/38233",
+   "first_law": "lei-1984-04041",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4041-24.05.1984.html",
+     "sha256": "507138f4748c4f9e43df6986f4233fa4d0da68069b43af723cffae01d119cf4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.041, DE 24 DE MAIO DE 1984\nDá a denominação de \"Pedro Celete\" à via de acesso que liga Tremembé à Rodovia SP-123\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Pedro Celete\" a via de acesso que liga Tremembé à Rodovia SP-123.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04042",
+   "short": "Lei 4042/1984",
+   "title": "Lei nº 4.042, de 24/05/1984 (Dá denominação de \"Gladys Bernardes Minhoto\" à Rodovia SP-129, que liga Boituva a Itapetininga.)",
+   "url": "https://www.al.sp.gov.br/norma/38235",
+   "first_law": "lei-1984-04042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4042-24.05.1984.html",
+     "sha256": "fbdb22a80ff22ca155ec0e68d5f801316cf578e23e3ade6980df206f1da2aa1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.042, DE 24 DE MAIO DE 1984\nDá a denominação de \"Gladys Bernardes Minhoto\" à Rodovia SP-129, que liga Boituva a Itapetininga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Gladys Bernardes Minhoto\" a Rodovia SP-129, que liga Boituva a Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04043",
+   "short": "Lei 4043/1984",
+   "title": "Lei nº 4.043, de 24/05/1984 (Dá denominação de \"Doutor Hermógenes Godoy\" ao Centro de Saúde III, de Cabreúva.)",
+   "url": "https://www.al.sp.gov.br/norma/38237",
+   "first_law": "lei-1984-04043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4043-24.05.1984.html",
+     "sha256": "43b7b1d85ccc5ced31ac31b12628c962be7f9c353e4bb07ae937c2a34d93c0aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.043, DE 24 DE MAIO DE 1984\nDá a\ndenominação de \"Doutor Hermógenes Godoy\" ao Centro\nde Saúde III Cabreúva, em Cabreúva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Doutor Hermógenes Godoy\" o Centro de Saúde III Cabreúva, em Cabreúva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJoão Yunes\nSecretário da Saúde\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04044",
+   "short": "Lei 4044/1984",
+   "title": "Lei nº 4.044, de 24/05/1984 (Dá denominação de \"Aldo Fortes\" ao Centro de Saúde III, em Bananal.)",
+   "url": "https://www.al.sp.gov.br/norma/38239",
+   "first_law": "lei-1984-04044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4044-24.05.1984.html",
+     "sha256": "47aedba75210bf1442e207af6a477b3b204c90ba711e92bd3898d3e2df9d6712",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.044, DE 24 DE MAIO DE 1984\nDá a denominação de \"Aldo Fortes\" ao Centro de Saúde III Bananal, em Bananal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Aldo Fortes\" o Centro de Saúde III Bananal, em Bananal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJoão Yunes\nSecretário da Saúde\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04045",
+   "short": "Lei 4045/1984",
+   "title": "Lei nº 4.045, de 25/05/1984",
+   "url": "https://www.al.sp.gov.br/norma/38241",
+   "first_law": "lei-1984-04045",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4045-25.05.1984.html",
+     "sha256": "f488bc58227252a3c1d5f1b8602d566915ccadd086c1a78a83d4d8d0e3a540d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.045, DE 25 DE MAIO DE 1984\nInstitui a \"Semana de Martins Fontes\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituída a \"Semana de Martins Fontes\", a ser promovida, anualmente, no Estado de São Paulo.\nParágrafo único - A promoção a que se refere este artigo coincidirá com o aniversário de nascimento do poeta.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Fica\noficializada, sem ônus para o Estado, a Medalha Comemorativa do\nCentenário de Nascimento de Martins Fontes, Patrono da Ordem\nNacional dos Escritores.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário, em especial a Lei n. 1.603, de 18 de abril de\n1978.\nPalácio dos Bandeirantes, 25 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJorge Cunha Lima\nSecretário Extraordinário da Cultura\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04047",
+   "short": "Lei 4047/1984",
+   "title": "Lei nº 4.047, de 28/05/1984",
+   "url": "https://www.al.sp.gov.br/norma/38245",
+   "first_law": "lei-1984-04047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4047-28.05.1984.html",
+     "sha256": "2a04605270ad51c21e497c31a1839564370251a89ee6dfbf156d5009eafc77b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.047, DE 28 DE MAIO DE 1984\nAuroriza a Fazenda do Estado a\nalienar, por doação, à APAE - Associação de\nPais e Amigos dos Excepcionais de Bernardino de Campos,\nimóvel\nsituado naquele município\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienada\npor doação, à APAE - Associação de Pais e\nAmigos dos Excepcionais de Bernardino de Campos, imóvel com\nbenfeitorias situado nessa localidade, encerrando área de 2.600m²\n(dois mil e seiscentos metros quadrados), destinado a abrigar\ninstalações, caracterizado na Planta n.° 0061-C3 da\nProcuradoria Geral do Estado, sendo que o terreno assim se desse\nconfronta de acordo com o seu título aquisitivo:\n\"medindo de frente para a Rua Minas Gerais, fazendo esquina com a Rua\nFernando Prestes, numa linha que mede 40m (quarenta metros) de onde\nsobe numa linha de 15m (quinze metros), onde confronta com Leandro de\nMatos e quebra à linha de 40m (quarenta metros), tendo como\nconfrontante o mesmo Leandro de Matos e Rua Diogo Feijó, de onde\nsobe numa linha de 25m (vinte e cinco metros), que quebra à\nesquerda 80m (oitenta metros), confrontando com quem de direito,\naté encontrar o ponto de partida.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina, e que impeçam sua transferência, a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento,\nserá o contrato rescindido independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04048",
+   "short": "Lei 4048/1984",
+   "title": "Lei nº 4.048, de 28/05/1984 (Declara de utilidade pública a \"Casa do Menor Santa Lúcia\", com sede em São Joaquim da Barra)",
+   "url": "https://www.al.sp.gov.br/norma/38247",
+   "first_law": "lei-1984-04048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4048-28.05.1984.html",
+     "sha256": "a31732f892eb6882da3a7d0b036532e891dc7394de4465ffd2a599f2b6fe9ddc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.048, DE 28 DE MAIO DE 1984\nDeclara de utilidade pública a \"Casa do Menor Santa Lúcia\", com sede em São Joaquim da Barra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Casa do Menor Santa Lúcia\", com sede em São Joaquim da Barra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04049",
+   "short": "Lei 4049/1984",
+   "title": "Lei nº 4.049, de 29/05/1984 (Oficializa a \"Semana Prof. Queiroz Filho\", a ser realizada, anualmente, em outubro.)",
+   "url": "https://www.al.sp.gov.br/norma/38249",
+   "first_law": "lei-1984-04049",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4049-29.05.1984.html",
+     "sha256": "5a8524a918a3d6c963e192603ff3c29e34183e016cd0646049d51ca17ce700ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.049, DE 29 DE MAIO DE 1984\nOficializa a \"Semana Prof. Queiróz Filho\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É oficializada a \"Semana Prof. Queiróz Filho\", a ser realizada, anualmente, durante o mês de outubro.\nParágrafo único - A coordenação dos trabalhos previstos neste artigo caberá à Secretaria de Estado da Cultura.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJorge Cunha Lima\nSecretário Extraordinário da Cultura\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04050",
+   "short": "Lei 4050/1984",
+   "title": "Lei nº 4.050, de 29/05/1984 (Autoriza a Fazenda do Estado a alienar, por doação, ao município de Altinópolis, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/38254",
+   "first_law": "lei-1984-04050",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4050-29.05.1984.html",
+     "sha256": "fdb0d60217866a2735b2f0e5ba31cc145ac523821ba742b35b8a7cf50b5910a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.050, DE 29 DE MAIO DE 1984\nAuroriza a Fazenda do Estado a\nalienar, por doação, ao Município de\nAltinópolis, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Municipio de Altinópolis,\nimóvel com benfeitorias caracterizado na Planta n.° 138 da\nProcuradoria Geral do Estado, destinado à instalação de\ndependências municipais, cujo terreno é assim descrito e\nconfrontado:\nInicia no ponto \"A\", situado na intersecção\ndos alinhamentos prediais da Rua Cel. Joaquim Alberto com a Rua Major\nGarcia; daí, segue o alinhamento predial desta última,\nconfrontando com a mesma, na distância de 39,21m (trinta e nove\nmetros e vinte e um centímetros), até encontrar o ponto \"B\";\ndeste, deflete à direita, e segue o muro de divisa, confrontando com\npropriedade de Dirceu Vicentini, Odete Figueiredo Barroso e outros, na\ndistância de 55,63m (cinquenta e cinco metros e sessenta e\ntrês centímetros), até encontrar o ponto \"C\";\ndeste, deflete à direita, e segue o alinhamento predial da Rua\nFernando Vicentini, confrontando com a mesma, na distância de\n39,22m (trinta e nove metros e vinte e dois centímetros),\naté o ponto \"D\"; deste, deflente à direita, e segue o\nalinhamento predial da Rua Cel. Joaquim Alberto, confrontando com a\nmesma, na distância de 55,63m (cinquenta e cinco metros e\nsessenta e três centimetros), até encontrar o ponto\ninicial \"A\", perfazendo esses alinhamentos e distâncias a\nsuperfície de 2.181,53m² (dois mil, cento e oitenta e um metros\nquadrados e cinquenta e três decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam a sua transferência a qualquer\ntítulo, estipulando-se que em caso de inadimplemento será\no contrato rescindido independentemente de indenização\npor benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04051",
+   "short": "Lei 4051/1984",
+   "title": "Lei nº 4.051, de 29/05/1984 (Dá denominação de \"Prof. Beneraldo de Toledo Piza\" à EEPG do Parque Capuava, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/38256",
+   "first_law": "lei-1984-04051",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4051-29.05.1984.html",
+     "sha256": "2d6f339df94e22b0dd470d2ce3936de73b22c9337afba3bf13d5394acc2f2c16",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.051, DE 29 DE MAIO DE 1984\nDá a\ndenominação de \"Prof. Beneraldo de Toledo Piza\" à Escola\nEstadual de 1.º Grau do Parque Capuava, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Beneraldo de Toledo\nPiza\" a Escola Estadual de 1.° Grau do Parque Capuava , em Santo\nAndré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de maio de 1984.\nANDRÉ FRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04052",
+   "short": "Lei 4052/1984",
+   "title": "Lei nº 4.052, de 29/05/1984 (Declara de utilidade pública a \"Sociedade São Vicente de Paulo de Novo Horizonte\", com sede em Novo Horizonte.)",
+   "url": "https://www.al.sp.gov.br/norma/38258",
+   "first_law": "lei-1984-04052",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4052-29.05.1984.html",
+     "sha256": "663a1bcc6b3d00cfb197d6e7e91b4105168957035380b8984685f81fa2c2641d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.052, DE 29 DE MAIO DE 1984\nDeclara de utilidade pública a \"Sociedade de São Vicente de Paulo de Novo Horizonte\", com sede em Novo Horizonte\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na \"Sociedade de São Vicente de Paulo de Novo Horizonte\", com\nsede em Novo Horizonte.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de maio de 1984.\nANDRÉ FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04053",
+   "short": "Lei 4053/1984",
+   "title": "Lei nº 4.053, de 29/05/1984 (Declara de utilidade pública o \"Centro Espírita Beneficente 30 de Julho\", com sede em Santos.)",
+   "url": "https://www.al.sp.gov.br/norma/38260",
+   "first_law": "lei-1984-04053",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-05-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4053-29.05.1984.html",
+     "sha256": "4c8fdc9862e7b408e548b5df7e0e2c4c616ff352a0b0c45d7b7cd927412429fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.053, DE 29 DE MAIO DE 1984\nDeclara de utilidade pública o Centro Espírita Beneficente \"30 de Julho\", com sede de em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada de utilidade pública o \"Centro Espírita Beneficente \"30 de Julho\", com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de maio de 1984.\nANDRE FRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de maio de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04054",
+   "short": "Lei 4054/1984",
+   "title": "Lei nº 4.054, de 04/06/1984",
+   "url": "https://www.al.sp.gov.br/norma/38262",
+   "first_law": "lei-1984-04054",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4054-04.06.1984.html",
+     "sha256": "0603d4531dded48b5d8aa38cd177858ec99686da1e0f438f4a926e16877e65e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.054, DE 4 DE JUNHO DE 1984\nDispõe sobre a necessidade\nde constar das correspondências, documentos e papéis\noficiais, expedidos pelos órgãos da\nAdministração Direta e Indireta do Estado,\no nome, o\ncargo ou a função e o número de registro funcional\ndo signatário e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Em toda a correspondência, documentos e\npapéis oficiais, expedidos pelos órgãos da\nAdministração Direta e Indireta do Estado, deverão\nconstar, obrigatoriamente, o nome, o cargo ou\nfunção e o número de registro funcional do\nsignatário.\nParágrafo único -\nA identificação de que trata este artigo poderá\nser formalizada mediante a utilização de carimbo, a ser\naposto imediatamente abaixo da respectiva assinatura.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de junho de 1984.\nFRANCO MONTORO\nAntonio Carlos Mesquita\nSecretário da Administração\nFranco Baruselli\nSecretário Extraordinário de Descentralização e Participação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04055",
+   "short": "Lei 4055/1984",
+   "title": "Lei nº 4.055, de 04/06/1984 (Declara área de proteção ambiental a  região urbana e rural do município de Cajamar)",
+   "url": "https://www.al.sp.gov.br/norma/38264",
+   "first_law": "lei-1984-04055",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4055-04.06.1984.html",
+     "sha256": "0bc8af671dcb5ee852615b47ce947f6bcf01892350eed360c7f2f893a1c1a86b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.055, DE 4 DE JUNHO DE 1984\nDeclara área de proteção ambiental a região urbana e rural do Município de Cajamar\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada área de\nproteção ambiental a região urbana e rural do\nMunícipio de Cajamar, respeitada a legislação\nmunicipal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A implantação da área de\nproteção ambiental será coordenada pelo Conselho\nEstadual do Meio Ambiente , em colaboração com os\nórgãos e entidades da Administração\nestadual centralizada e descentralizada ligados à\npreservação ambiental, com o Executivo e o Legislativo do\nMunicípio e com a comunidade local.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Na implantação da área de\nproteção ambiental serão aplicadas as medidas\nprevistas na legislação e poderão ser celebrados\nconvênios visando a evitar ou a impedir o exercício de\natividades causadoras de degradação da qualidade\nambiental.\nParágrafo único - Tais medidas procurarão impedir, especialmente:\nI - a implantação de atividades potencialmente poluidoras\n, capazes de afetar mananciais de águas, o solo e o ar;\nII - a realização de obras de terraplenagem e\nabertura de canais que importem em sensível\nalteração das condições ecológicas\nlocais, principalmente na zona de vida silvestre;\nIII - o exerícicio de atividades capazes de provocar\nacelerada erosão das terras ou acentuado assoreamento nas\ncoleções hídricas; e\nIV - o exercício de atividades que ameacem extinguir as espécies raras da flora e da fauna locais.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Fica\nestabelecida uma zona de vida silvestre , abrangendo todos os\nremanescentes da flora original existente nesta área de\nproteção ambiental e as áreas definidas como de\npreservação permanente pelo Código Florestal.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Na zona de vida silvestre não\nserá permitida nenhuma atividade degradadora ou potencialmente\ncausadora de degradação ambiental, inclusive porte de\narmas de fogo, armadilhas, gaiolas, artefatos ou de instrumentos de\ndestruição da natureza.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de junho de 1984.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nChopin Tavares de Lima\nSecretário do Interior\nAlmino Monteiro Alvares Affonso\nSecretário dos Negócios Metropolitanos\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de junho de 1984.\nLEI N. 4.055, DE 4 DE JUNHO DE 1984\nDeclara área de proteção ambiental a região urbana e rural do Município de Cajamar\nRetificação\nLeia-se como segue e não como foi publicada.\nPalácio dos Bandeirantes, 4 de junho de 1984.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nChopin Tavares de Lima\nSecretário do Interior\nAlmino Monteiro Alvares Affonso\nSecretário dos Negócios Metropolitanos\nJoão Oswaldo Leiva\nSecretário de Obras e do Meio Ambiente\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04056",
+   "short": "Lei 4056/1984",
+   "title": "Lei nº 4.056, de 04/06/1984 (Dispõe sobre a área mínima dos lotes no parcelamento do solo para fins urbanos)",
+   "url": "https://www.al.sp.gov.br/norma/38266",
+   "first_law": "lei-1984-04056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4056-04.06.1984.html",
+     "sha256": "f0bb92d74cf77a71b61db1b3dc5c3d720d843837e44721dd793f870ca500d3cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.056, DE 4 DE JUNHO DE 1984\nDispõe sobre a área mínima dos lotes no parcelamento do solo para fins urbanos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - No parcelamento do solo para fins urbanos os\nlotes terão área mínima de 125m² (cento e vinte e\ncinco metros quadrados) e frente mínima de 5m (cinco metros),\nsalvo quando a legislação municipal determinar maiores\nexigências, ou quando o loteamento se destinar à\nurbanização específica ou\nedificações de conjuntos habitacionais de interesse\nsocial, previamente aprovados pelos órgãos\npúblicos competentes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de junho de 1984.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJoão Oswaldo Leiva\nSecretário de Obras e do Meio Ambiente\nJoão Yunes\nSecretário da Saúde\nChopin Tavares de Lima\nSecretário do Interior\nAlmino Monteiro Alvares Affonso\nSecretário dos Negócios Metropolitanos\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 4 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04058",
+   "short": "Lei 4058/1984",
+   "title": "Lei nº 4.058, de 06/06/1984 (Dá a denominação de \"Dr. Menotti José Parolari\" ao Centro de Saúde - CS-II de Parelheiros, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38270",
+   "first_law": "lei-1984-04058",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4058-06.06.1984.html",
+     "sha256": "000fb93bd1cf2e0215de8d2849ba30887353304b6c599891cd3dedc0c556225e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.058, DE 06 DE JUNHO DE 1984\nDá a denominação de \"Dr. Menotti José Parolari\" ao Centro de Saúde - CS-II de Parelheiros, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Menotti José Parolari\" o Centro de Saúde - CS II de Parelheiros, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nJoão Yunes\nSecretário da Saúde\nRoberto Gusmão\nSecretário do Governo\nPúblicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\nLEI N. 4.058, DE 6 DE JUNHO DE 1984\nDá a denominação de \"Dr. Manotti José Parolari\" ao Centro de Saúde - CS-II de Parelheiros, na Capital\nRetificação\nOnde se lê:\nArtigo 2.° % - Esta lei...\"\nLeia-se:\nArtigo 2.° - Esta lei...\"\nLEI N. 4.058, DE 6 DE JUNHO DE 1984\nDá a denominação de \"Dr. Menotti José Parolari\" ao Centro de Saúde - CS-II de Parelheiros, na Capital\nRetificação do D.O. de 16-6-84\nOnde se lê:\nArtigo 2.º % - Esta lei...\"\nleia-se:\nArtigo 2.º - Esta lei...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04059",
+   "short": "Lei 4059/1984",
+   "title": "Lei nº 4.059, de 06/06/1984 (Dá denominação de \"Profª Sebastiana Costa Bittencourt\" à EEPG(A) da Barra do Una, em São Sebastião.)",
+   "url": "https://www.al.sp.gov.br/norma/38272",
+   "first_law": "lei-1984-04059",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4059-06.06.1984.html",
+     "sha256": "2e6c85d72e09dd71a0f795781b4503f09ade5d4495c2e89ee6065c22546478ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.059, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Professora Sebastiana Costa Bittencourt\nà Escola Estadual de 1.º Grau (Agrupada) da Barra do Una,\nem São Sebastião\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Sebastiana\nCosta Bittencourt'' a Escola Estadual de 1.º Grau (Agrupada) da\nBarra do Una, em São Sebastião.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\nLEI N. 4.059, DE 6 DE JUNHO DE 1984\nRetificação\nLeia-se a Ementa como segue e não como foi publicada\nDá a denominação de \"Professora Sebastiana Costa\nBittencourt\" à Escola Estadual de 1.º Grau (Agrupada) da Barra do\nUna, em São Sebastião\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04060",
+   "short": "Lei 4060/1984",
+   "title": "Lei nº 4.060, de 06/06/1984 (Dá denominação de \"Pref. Fuad Eid\" ao acesso que liga o Município de Glicério à Rodovia Marechal Rondon, SP - 300.)",
+   "url": "https://www.al.sp.gov.br/norma/38280",
+   "first_law": "lei-1984-04060",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4060-06.06.1984.html",
+     "sha256": "67d52305f65de149b54b4597cb2630406321df7888d54f1ba1f79eb132eb3a88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.060, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Prefeito Fuad Eid\" ao acesso que liga o\nMunicípio de Glicério à Rodovia Marechal Rondon,\nSP-300\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Fuad Eid\" o\nacesso que liga o Município de Glicério à Rodovia\nMarechal Rondon, SP-300.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nAdriano Murgel Branco\nSecretário dos Transportes\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04061",
+   "short": "Lei 4061/1984",
+   "title": "Lei nº 4.061, de 06/06/1984 (Declara de utilidade pública a entidade \"Obras Sociais da Basílica Nacional\", em Aparecida.)",
+   "url": "https://www.al.sp.gov.br/norma/38282",
+   "first_law": "lei-1984-04061",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4061-06.06.1984.html",
+     "sha256": "fb0a4a80f1f9e22c498de87424f0a9353fa5c7aa7a7ad61f2ed887845d6b9654",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.061, DE 6 DE JUNHO DE 1984\nDeclara de utilidade pública a entidade \"Obras Sociais da Basílica Nacional\", em Aparecida\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Obras Sociais da Basílica Nacional\", com sede em Aparecida.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nCarlos Alfredo de Souza Queiróz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04062",
+   "short": "Lei 4062/1984",
+   "title": "Lei nº 4.062, de 06/06/1984 (Institui o \"Dia da Alimentação\" a ser comemorado, anualmente, no dia 16 de outubro.)",
+   "url": "https://www.al.sp.gov.br/norma/38284",
+   "first_law": "lei-1984-04062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4062-06.06.1984.html",
+     "sha256": "6e4f17ec7999979a13b7539875da4e003c51cce75b2df9813a8c2f7c53ecc8bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.062, DE 6 DE JUNHO DE 1984\nInstitui o \"Dia da Alimentação\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica instituído o \"Dia da Alimentação\", a ser comemorado, anualmente, no dia 16 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04063",
+   "short": "Lei 4063/1984",
+   "title": "Lei nº 4.063, de 06/06/1984 (Dá denominação de \"Prof. Manoel Camillo Junior\" à EEPSG de Pariquera-Açu, em Pariquera-Açu.)",
+   "url": "https://www.al.sp.gov.br/norma/38286",
+   "first_law": "lei-1984-04063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4063-06.06.1984.html",
+     "sha256": "6bb34b804e89e40754de320bcedb0a5daa5b682d4d3cfd568c3dfdfc5e8564cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.063, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Professor Manoel Camillo Júnior'' à Escola Estadual de 1.º e 2.º Graus de\nPariquera-Açú, em Pariquera-Açú\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Manoel Camillo\nJúnior\" a Escola Estadual de 1.° e 2.º Graus de\nPariquera-Açú, em Pariquera-Açú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRobeno Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04064",
+   "short": "Lei 4064/1984",
+   "title": "Lei nº 4.064, de 06/06/1984 (Dá denominação de \"Profª Maria Helena Colonia\" à EEPG do Parque das Américas, em Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/38288",
+   "first_law": "lei-1984-04064",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4064-06.06.1984.html",
+     "sha256": "18a528f2eacf6c1e31a26735b2cae09bfa853500d398787150fca0593af1da5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.064, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Prof.ª Maria Helena Colonia \" a\n1.ª Escola Estadual de 1.º Grau do Parque das\nAméricas, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Helena Colonia\" à 1.ª Escola Estadual de 1.º Grau do Parque\ndas Américas, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\nLEI N. 4.064, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Prof.ª Maria Elena Colonia\" à\nEscola Estadual de 1.º Grau do Parque das Américas, em\nMauá\nRetificação\nArtigo 1.º - na 1.ª linha\nOnde se lê:\n\"...denominar-se \"Prof.ª Maria Helena Colonia\" à...\"\nLeia-se:\n\"...denominar-se \"Prof.ª Maria Elena Colonia\" à...\"\nLEI N. 4.064, DE 6 DE JUNHO DE 1984\nDa a denominação de\n\"Prof.ª Maria Elena Colonia\" a 1.º Escola Estadual de 1.º Grau\ndo Parque das Américas, em Mauá\nRetificação do D.O. de 16-6-84\nArtigo 1.º - na 1.ª linha\nOnde se lê:\n\"...denominar-se \"Profa. Maria Helena Colonia\" à...\"\nleia-se:\n\"...denominar-se \"Profa. Maria Elena Colonia\" à...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04065",
+   "short": "Lei 4065/1984",
+   "title": "Lei nº 4.065, de 06/06/1984 (Declara de utilidade pública o \"Conservatório Musical Marcelo Tupinambá\" com sede em São Paulo.)",
+   "url": "https://www.al.sp.gov.br/norma/38290",
+   "first_law": "lei-1984-04065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4065-06.06.1984.html",
+     "sha256": "cb1bc63c19a64936ef6776f2cbbfeb2ecce9eac125a6f2cbfd28f89ea444cccf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.065, DE 6 DE JUNHO DE 1984\nDeclara de utilidade pública o Conservatório Musical \"Marcelo Tupinambá\", com sede em São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1. ° - É\ndeclarado de utilidade pública o Conservatório Musical\n\"Marcelo Tupinambá\", com sede em São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nJosé Carlos Dias\nSecretário da Justiça\nJorge Cunha Lima\nSecretário Extraordinário da Cultura\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04066",
+   "short": "Lei 4066/1984",
+   "title": "Lei nº 4.066, de 06/06/1984 (Dá denominação de \"Prefeito Décio Pacheco de Almeida Prado\" ao Centro Comunitário Rural do Bairro Pouso Alegre de Baixo, em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/38292",
+   "first_law": "lei-1984-04066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4066-06.06.1984.html",
+     "sha256": "c06033db2b5484e788a708dc4a0fc312075d8aba0c013d760371756fa3a52116",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.066, DE 6 DE JUNHO DE 1984\nDenomina \"Prefeito Décio\nPacheco de Almeida Prado\" o Centro Comunitário Rural do Bairro\nPouso Alegre de Baixo, em Jaú\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prefeito Décio\nPacheco de Almeida Prado\" o Centro Comunitário Rural do Bairro\nPouso Alegre de Baixo, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultura e Abastecimento\nCarlos Alfredo de Souza Queiroz\nSecretário da Promoção Social\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04067",
+   "short": "Lei 4067/1984",
+   "title": "Lei nº 4.067, de 06/06/1984 (Institui o município de Registro como \"Capital Paulista do Chá\".)",
+   "url": "https://www.al.sp.gov.br/norma/38294",
+   "first_law": "lei-1984-04067",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4067-06.06.1984.html",
+     "sha256": "84ec102905f6fc35813cdf2840c5f3b4a61ba2d3566cfb6eef4f65243ab79045",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.067, DE 6 DE JUNHO DE 1984\nInstitui o Município de Registro como \"Capital Paulista do Chá\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica instituído o Município de Registro como \"Capital Paulista do Chá\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nNelson Mancini Nicolau\nSecretário de Agricultuta e Abastecimento\nChopin Tavares de Lima\nSecretário do Interior\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04068",
+   "short": "Lei 4068/1984",
+   "title": "Lei nº 4.068, de 06/06/1984 (Dá denominação de \"Profª Maria Antônia Luporini Sampaio\" à EEPG(A) do Lar Escola Santo Inácio, em Itu.)",
+   "url": "https://www.al.sp.gov.br/norma/38296",
+   "first_law": "lei-1984-04068",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4068-06.06.1984.html",
+     "sha256": "8bb6d1d6ae14d9f9268cc597080a474b3ac71d27ba60aa27e58508b6206c8cd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.068, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Prof.ª Maria Antônia Luporini\nSampaio\" à Escola Estadual de 1.º Grau (Agrupada) do Lar Escola\nSanto Inácio, em Itu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Maria\nAntônia Luporini Sampaio\" a Escola Estadual de 1.° Grau\n(Agrupada) do Lar Escola Santo Inácio, em Itu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984.\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1984-04069",
+   "short": "Lei 4069/1984",
+   "title": "Lei nº 4.069, de 06/06/1984 (Dá denominação de \"Antonio Alves Bernardino\" à EEPG no Bairro do Tingá, em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/38298",
+   "first_law": "lei-1984-04069",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1984-06-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1984/lei-4069-06.06.1984.html",
+     "sha256": "6c5a0979c634835d7521edd0d72e064b393a7b381a452a49ddcc064662faecf8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4.069, DE 6 DE JUNHO DE 1984\nDá a\ndenominação de \"Antonio Alves Bernardino\" à Escola\nEstadual de 1.º Grau do Bairro do Tinga, em Caraguatatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Antonio Alves Bernardino\" a Escola Estadual de 1.° Grau do Bairro do Tinga, em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de junho de 1984\nFRANCO MONTORO\nPaulo Renato Costa Souza\nSecretário da Educação\nRoberto Gusmão\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 6 de junho de 1984.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

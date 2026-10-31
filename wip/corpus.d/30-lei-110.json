@@ -1,0 +1,2217 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1980-02665": {
+   "label": "Lei nº 2.665, de 30/12/1980",
+   "title": "Declara de utilidade pública o \"Centro de Assistência de Capão Bonito\", com sede em Capão Bonito.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32959",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02666": {
+   "label": "Lei nº 2.666, de 30/12/1980",
+   "title": "Dá denominação de \"Prof. Benedicto Montenegro\" ao trecho do acesso rodoviário que liga a Rodovia SP-255 à cidade de Bocaina.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32961",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02667": {
+   "label": "Lei nº 2.667, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Associação Antialcoólica da Alta Araraquarense\", com sede em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32963",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02668": {
+   "label": "Lei nº 2.668, de 30/12/1980",
+   "title": "Dá denominação de \"Prof. Mario Nakata\" à EEPG da Cidade Tupinambá, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32965",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02669": {
+   "label": "Lei nº 2.669, de 30/12/1980",
+   "title": "Dá a denominação de \"Sadamita Ivassaki\" à EEPG(A) do Bairro Abaitinga, em São Miguel Arcanjo.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32967",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02670": {
+   "label": "Lei nº 2.670, de 30/12/1980",
+   "title": "Dá a denominação de \"Oswaldo Sampaio Alves\" à EEPG do Jardim Maria Dirce, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32973",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02671": {
+   "label": "Lei nº 2.671, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Associação dos Alfaiates de Botucatu\" com sede em Botucatu.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02672": {
+   "label": "Lei nº 2.672, de 30/12/1980",
+   "title": "Dá denominação de \"Engenheiro Heitor de Souza Pinheiro\" ao acesso rodoviário que liga a SP-310 ao município de Araraquara.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32977",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02673": {
+   "label": "Lei nº 2.673, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Associação Sebastianense de Promoção Social\" com sede em São Sebastião.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32979",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02674": {
+   "label": "Lei nº 2.674, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Assistência Universal Bom Pastor\" com sede em Guarulhos.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32981",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02675": {
+   "label": "Lei nº 2.675, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais - APAE de Caraguatatuba\", com sede em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32983",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02676": {
+   "label": "Lei nº 2.676, de 30/12/1980",
+   "title": "Dá denominação de \"Prof. João Cruz Costa\" à EEPG(A) de Vila Nova Jaguaré, Butantã, em São Paulo, Capital.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32985",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02677": {
+   "label": "Lei nº 2.677, de 30/12/1980",
+   "title": "Declara de utilidade pública o \"Grupo de Assistência ao Menor Trabalhador\", com sede em Caçapava.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32987",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02678": {
+   "label": "Lei nº 2.678, de 30/12/1980",
+   "title": "Dá denominação de \"Sebastião Walter Fusco\" à EEPSG do Conjunto Residencial Paes de Barros, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32989",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02679": {
+   "label": "Lei nº 2.679, de 30/12/1980",
+   "title": "Dá denominação de \"Afonso Moreno\" à EEPG do Bairro Saci, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02680": {
+   "label": "Lei nº 2.680, de 30/12/1980",
+   "title": "Dá denominação de \"Odylo Costa Filho\" à EEPG de Santo André, em Santo André.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32997",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02681": {
+   "label": "Lei nº 2.681, de 30/12/1980",
+   "title": "Dá denominação de \"Profª Fabíola de Lima Goyano\" à EEPG Jardim União, em Diadema.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/32999",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02682": {
+   "label": "Lei nº 2.682, de 30/12/1980",
+   "title": "Dá denominação de \"Ministro Francisco de Paula Quintanilha Ribeiro\" à EEPG do Jardim Promissão, em Diadema.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02683": {
+   "label": "Lei nº 2.683, de 30/12/1980",
+   "title": "Declara de utilidade pública o \"Serviço de Obras Sociais - SOS\", com sede em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33003",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02684": {
+   "label": "Lei nº 2.684, de 30/12/1980",
+   "title": "Dá denominação de \"Prof. Osmar Bastos Conceição\" à EEPG do Jardim Monte Alegre, Subdistrito de Brasilândia, na Capital.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33005",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02685": {
+   "label": "Lei nº 2.685, de 30/12/1980",
+   "title": "Dá denominação de \"Mamede de Barreto\" à via de acesso que liga o município de Álvaro de Carvalho à Rodovia SP-333.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02686": {
+   "label": "Lei nº 2.686, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"Sociedade para Reabilitação e Reintegração do Incapacitado\" (SORRI), com sede em Bauru.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33009",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02687": {
+   "label": "Lei nº 2.687, de 30/12/1980",
+   "title": "Dá denominação de \"Profª Isabel Christina Marques de Oliveira\" à EEPG do Jardim Guanabara, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33011",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02688": {
+   "label": "Lei nº 2.688, de 30/12/1980",
+   "title": "Declara de utilidade pública o \"Recanto Infantil Santa Rita de Cássia\" com sede em Taguaí.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33013",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02689": {
+   "label": "Lei nº 2.689, de 30/12/1980",
+   "title": "Dá denominação de \"Gofredo Teixeira da Silva Telles\" à EEPG do Alto do Baeta Neves, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33015",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02690": {
+   "label": "Lei nº 2.690, de 30/12/1980",
+   "title": "Dá denominação de \"Profª Helena Pavanelli Porto\" à 1ª EEPG de Tupã, em Tupã.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33021",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1980-02691": {
+   "label": "Lei nº 2.691, de 30/12/1980",
+   "title": "Declara de utilidade pública a \"União Brasileira dos Servidores Públicos - UBRASP\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1980-12-30",
+   "published": "1980-12-31",
+   "url": "https://www.al.sp.gov.br/norma/33023",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02692": {
+   "label": "Lei nº 2.692, de 08/01/1981",
+   "title": "Dá denominação de \"Pedro Sabino de Brito\" ao Anel Viário de Pirapora do Bom Jesus, que liga a SP-312, Estrada dos Romeiros, do Km 53 à Rua José Bonifácio.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33025",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02693": {
+   "label": "Lei nº 2.693, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Alvina Maria Adamson\" à EEPG do Jardim São Jorge, em Nova Odessa.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33027",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02694": {
+   "label": "Lei nº 2.694, de 08/01/1981",
+   "title": "Dá denominação de Rodovia \"Prefeito Hilário Ferrari\" ao acesso que liga Salto à Rodovia Marechal Rondon - SP 300.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33029",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02695": {
+   "label": "Lei nº 2.695, de 08/01/1981",
+   "title": "Dá denominação de \"Prof. Lênio Vieira de Moraes\" à EEPG do Jardim Alberto, Bairro Santa Mônica, em Barueri.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33031",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02696": {
+   "label": "Lei nº 2.696, de 08/01/1981",
+   "title": "Dá denominação de \"Prof. Otto de Barros Vidal\" à EEPG de Vila Jaraguá, em Pirituba, na Capital.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33033",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02697": {
+   "label": "Lei nº 2.697, de 08/01/1981",
+   "title": "Dá denominação de \"Domingos Pignatari\" ao Aeroporto de Votuporanga.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33035",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02698": {
+   "label": "Lei nº 2.698, de 08/01/1981",
+   "title": "Dá denominação de \"Prof. Alberto José Ismael\" à EEPG do Jardim Santa Catarina, em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33037",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02699": {
+   "label": "Lei nº 2.699, de 08/01/1981",
+   "title": "Dá denominação de \"Prof. Pedro Amauri Silva\" à EEPG de São Joaquim da Barra, em São Joaquim da Barra.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33039",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02700": {
+   "label": "Lei nº 2.700, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Maria de Lourdes Guimarães\" à EEPG do Jardim Cristiana, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33051",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02701": {
+   "label": "Lei nº 2.701, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Josephina Cintra Damião\" à EEPG do Jardim dos Reis, Capela do Socorro, na Capital.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33053",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02702": {
+   "label": "Lei nº 2.702, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Nercy Amélia Martelini Daher\" à EEPG(A) de Vila Nova, em Pirapora do Bom Jesus.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02703": {
+   "label": "Lei nº 2.703, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Elizabeth Dellivenneri Rolim\"  à EEPG do Jardim Cambará, do bairro Butantã, na Capital.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33057",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02704": {
+   "label": "Lei nº 2.704, de 08/01/1981",
+   "title": "Dá denominação de \"Prefeito Décio Pacheco de Almeida Prado\" ao Núcleo de Colonização Pouso Alegre do Baixo, em Jaú.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33059",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02705": {
+   "label": "Lei nº 2.705, de 08/01/1981",
+   "title": "Dá denominação de \"Deputado Waldemar Lopes Ferraz\" à EEPG(A) do Bairro do Poção, em Urânia.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02706": {
+   "label": "Lei nº 2.706, de 08/01/1981",
+   "title": "Dá denominação de \"Prof. Percio Puccini\" à EEPSG do Parque Erasmo Assunção, em Santo André.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33063",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02707": {
+   "label": "Lei nº 2.707, de 08/01/1981",
+   "title": "Dá denominação de \"Profª Júlia Della Casa Paula\" à EEPG do Jardim São Jorge, subdistrito de Santo Amaro, da Capital.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33065",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02708": {
+   "label": "Lei nº 2.708, de 08/01/1981",
+   "title": "Dá denominação de \"Estevão Brett\" ao trevo de acesso ao Pico do Jaraguá, localizado no Km 15 da Via Anhanguera.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33067",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02709": {
+   "label": "Lei nº 2.709, de 08/01/1981",
+   "title": "Dá a denominação de \"Dr. Mario Lopes Leão\" à EEPG do Jardim dos Alamos, distrito de Parelheiros, na Capital.",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02710": {
+   "label": "Lei nº 2.710, de 08/01/1981",
+   "title": "Cria cargos de Diretor de Escola no Quadro do Magistério da Secretaria da Educação",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02711": {
+   "label": "Lei nº 2.711, de 08/01/1981",
+   "title": "Cria cargos de Supervisor de Ensino no Quadro do Magistério da Secretaria da Educação",
+   "kind": "law",
+   "enacted": "1981-01-08",
+   "published": "1981-01-09",
+   "url": "https://www.al.sp.gov.br/norma/33077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02712": {
+   "label": "Lei nº 2.712, de 02/04/1981",
+   "title": "Dá denominação de \"Prof. Jorge Fernandes\" à EEPG(A) do Bairro do Cascalho, em Cordeirópolis.",
+   "kind": "law",
+   "enacted": "1981-04-02",
+   "published": "1981-04-03",
+   "url": "https://www.al.sp.gov.br/norma/33079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02713": {
+   "label": "Lei nº 2.713, de 02/04/1981",
+   "title": "Dá denominação de \"José Orestes Corradi - Nenzinho\", ao trecho da Rodovia que liga a Cidade de Cerquilho à SP-127.",
+   "kind": "law",
+   "enacted": "1981-04-02",
+   "published": "1981-04-03",
+   "url": "https://www.al.sp.gov.br/norma/33081",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1981-02714": {
+   "label": "Lei nº 2.714, de 02/04/1981",
+   "title": "Dá denominação de \"Antonio Rodrigues de Almeida\" à EEPG de Cruzeiro do Sul em Suzano.",
+   "kind": "law",
+   "enacted": "1981-04-02",
+   "published": "1981-04-03",
+   "url": "https://www.al.sp.gov.br/norma/33083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1980-02665",
+   "short": "Lei 2665/1980",
+   "title": "Lei nº 2.665, de 30/12/1980 (Declara de utilidade pública o \"Centro de Assistência de Capão Bonito\", com sede em Capão Bonito.)",
+   "url": "https://www.al.sp.gov.br/norma/32959",
+   "first_law": "lei-1980-02665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2665-30.12.1980.html",
+     "sha256": "37154ef0324712072741808cb4c9a0ff3a8700e0f66f019a6fc5e8378ab56e46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.665, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública o Centro de Assistência Social de Capão Bonito, com sede em Capão Bonito\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica declarado de utilidade pública o Centro de\nAssistência Social de Capão Bonito, com sede em\nCapão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02666",
+   "short": "Lei 2666/1980",
+   "title": "Lei nº 2.666, de 30/12/1980 (Dá denominação de \"Prof. Benedicto Montenegro\" ao trecho do acesso rodoviário que liga a Rodovia SP-255 à cidade de Bocaina.)",
+   "url": "https://www.al.sp.gov.br/norma/32961",
+   "first_law": "lei-1980-02666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2666-30.12.1980.html",
+     "sha256": "cbd473ef00a2e55eaff4dcd13b5e713b43e96155c01af98ee3c802f5aa2a29c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.666, DE 30 DE DEZEMBRO DE 1980\nDá\na denominação de «Prof. Benedicto Montenegro»\nao trecho do acesso rodoviário que liga a Rodovia SP-255\nà cidade de Bocaina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Prof. Benedicto Montenegro» o trecho do acesso\nrodoviário que liga a Rodovia SP-255 à cidade de Bocaina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Níve II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02667",
+   "short": "Lei 2667/1980",
+   "title": "Lei nº 2.667, de 30/12/1980 (Declara de utilidade pública a \"Associação Antialcoólica da Alta Araraquarense\", com sede em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/32963",
+   "first_law": "lei-1980-02667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2667-30.12.1980.html",
+     "sha256": "562abed61983ee5541cde77cfbe012d1dd6d8226080e2b41cf891c8376741d3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.667, DE 30 DEZEMBRO DE 1980\nDeclara de utilidade pública a\nAssociação Antialcoólica da Alta Araraquarense,\ncom sede em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Associação\nAntialcoólica da Alta Araraquarense, com sede em São\nJosé do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiall\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02668",
+   "short": "Lei 2668/1980",
+   "title": "Lei nº 2.668, de 30/12/1980 (Dá denominação de \"Prof. Mario Nakata\" à EEPG da Cidade Tupinambá, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/32965",
+   "first_law": "lei-1980-02668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2668-30.12.1980.html",
+     "sha256": "513c68a45170ad0d00d15396700bdade45b9675b11f70385f26af882e71f9b3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.668, DE 30 DE DEZEMBRO DE 1980\nDá\na denominação de «Prof. Mário Nakata»\nà Escola Estadual de 1.º Grau da Cidade Tupinambá,\nem Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Mário Nakata» a Escola Estadual\nde 1.º Grau da Cidade Tupinambá, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02669",
+   "short": "Lei 2669/1980",
+   "title": "Lei nº 2.669, de 30/12/1980 (Dá a denominação de \"Sadamita Ivassaki\" à EEPG(A) do Bairro Abaitinga, em São Miguel Arcanjo.)",
+   "url": "https://www.al.sp.gov.br/norma/32967",
+   "first_law": "lei-1980-02669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2669-30.12.1980.html",
+     "sha256": "c360a7627b0e0ea929900eb61cefb76bbe979f40af48fd3761a2bad39b83455b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.669, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Sadamita Ivassaki» à\nEscola Estadual de 1.º Grau (Agrupada) do Bairro do Abaitinga, em\nSão Miguel Arcanjo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Sadamita Ivassaki» a Escola Estadual de\n1.º Grau (Agrupada) do Bairro de Abaitinga, em São Miguel\nArcanjo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02670",
+   "short": "Lei 2670/1980",
+   "title": "Lei nº 2.670, de 30/12/1980 (Dá a denominação de \"Oswaldo Sampaio Alves\" à EEPG do Jardim Maria Dirce, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/32973",
+   "first_law": "lei-1980-02670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2670-30.12.1980.html",
+     "sha256": "2a70ab1fdffcf29ac72748bc459c0c0d4c528390aa3b1b47e5d5a80a430bb96f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.670, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Oswaldo Sampaio Alves»\nà Escola de 1.º Grau do Jardim Maria Dirce, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se «Oswaldo Sampaio Alves» a Escola Estadual de\n1.º Grau do Jardim Maria Dirce, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02671",
+   "short": "Lei 2671/1980",
+   "title": "Lei nº 2.671, de 30/12/1980 (Declara de utilidade pública a \"Associação dos Alfaiates de Botucatu\" com sede em Botucatu.)",
+   "url": "https://www.al.sp.gov.br/norma/32975",
+   "first_law": "lei-1980-02671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2671-30.12.1980.html",
+     "sha256": "97b66f7dd679f5783d9c0db501f733d77b45b3143012f1ee7fae533fb0a90e8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.671, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública a «Associação dos Alfaiates de Botucatu», com sede em Botucatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a «Associação dos Alfaiates de Botucatu» com sede em Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicaçao.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nSebastião de Paula Coelho\nSecretário de Relações do Trabalho\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02672",
+   "short": "Lei 2672/1980",
+   "title": "Lei nº 2.672, de 30/12/1980 (Dá denominação de \"Engenheiro Heitor de Souza Pinheiro\" ao acesso rodoviário que liga a SP-310 ao município de Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/32977",
+   "first_law": "lei-1980-02672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2672-30.12.1980.html",
+     "sha256": "6e1f50304a209d70848748c60ec46eb4eb8b627dedb7535b7b86e01ed211082f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.672, DE 30 DE DEZEMBRO DE 1980\nDá a denominação\n\"Engenheiro Heitor de Souza Pinheiro\" ao acesso rodoviário que liga a\nSP-310 ao Município de Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Engenheiro Heitor de Souza Pinheiro\" o acesso\nrodoviário que liga a SP-310 ao Município de Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02673",
+   "short": "Lei 2673/1980",
+   "title": "Lei nº 2.673, de 30/12/1980 (Declara de utilidade pública a \"Associação Sebastianense de Promoção Social\" com sede em São Sebastião.)",
+   "url": "https://www.al.sp.gov.br/norma/32979",
+   "first_law": "lei-1980-02673",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2673-30.12.1980.html",
+     "sha256": "9133ffdd2178af2338867bbd92951dc3ac40f3d7149301a26c6d092e9112a020",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.673, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública a \"Associação Sebastianense de Promoção Social\", com sede em São Sebastião\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É declarada de utilidade pública a\n\"Associação Sebastianense de Promoção\nSocial\", com sede em São Sebastião.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntônio Salim Curiati\nSecretário da Promoção Social\nPublicada na\nAssessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02674",
+   "short": "Lei 2674/1980",
+   "title": "Lei nº 2.674, de 30/12/1980 (Declara de utilidade pública a \"Assistência Universal Bom Pastor\" com sede em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/32981",
+   "first_law": "lei-1980-02674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2674-30.12.1980.html",
+     "sha256": "fa2b5ccfed681ec64c7c9484a5bc792e0d4ded67b58e8403b79f0ade087b36f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.674, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública a \"Assistência Universal Bom Pastor\" com sede em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Assistência Universal Bom Pastor\", com sede em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 30 de\ndezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de\nOliveira\nSecretário da Justiça\nAntônio Salim\nCuriati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa. aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02675",
+   "short": "Lei 2675/1980",
+   "title": "Lei nº 2.675, de 30/12/1980 (Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais - APAE de Caraguatatuba\", com sede em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/32983",
+   "first_law": "lei-1980-02675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2675-30.12.1980.html",
+     "sha256": "4b078de50245225283f9c84a50d17340268ca9def056fdfc35f6ce2f19423a32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.675, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade\npública a \" Associação de Pais e Amigos dos\nExcepcionais de Caraguatatuba\", com sede em Cararguatatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembleia a Legislativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Associação de Pais e Amigos dos Excepcionais de\nCaraguatatuba\", com sede em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Êsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira do Oliveira\nSecretaria da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social.\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Director (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02676",
+   "short": "Lei 2676/1980",
+   "title": "Lei nº 2.676, de 30/12/1980 (Dá denominação de \"Prof. João Cruz Costa\" à EEPG(A) de Vila Nova Jaguaré, Butantã, em São Paulo, Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/32985",
+   "first_law": "lei-1980-02676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2676-30.12.1980.html",
+     "sha256": "f597508fd0354acbf8a970861359643bf6b0b281f51a698a46d40c1ba8a7398f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.676, DE 30 DE DEZEMBRO DE 1980\nDá a denominação de\n\"Prof. João Cruz Costa\" à Escola Estadual de 1.º Grau (Agrupada) de Vila Nova\nJaguaré, Butantã, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa\na denominar-se \"Prof. João Cruz Costa\", a Escola Estadual de\n1.º Grau (Agrupada) de Vila Nova Jaguaré, Butantã,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Diretoria Técnico-Legislativa aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível ll).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02677",
+   "short": "Lei 2677/1980",
+   "title": "Lei nº 2.677, de 30/12/1980 (Declara de utilidade pública o \"Grupo de Assistência ao Menor Trabalhador\", com sede em Caçapava.)",
+   "url": "https://www.al.sp.gov.br/norma/32987",
+   "first_law": "lei-1980-02677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2677-30.12.1980.html",
+     "sha256": "a55359237995837409dd175df9b7d3080dbaf5953a52c2d57e6e6992af411c86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.677, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública o «Grupo de Assistência ao Menor Trabalhador\", com sede em Caçapava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade publica o\n«Grupo de Assistência ao Menor Trabalhador», com sede em\nCaçapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Perreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02678",
+   "short": "Lei 2678/1980",
+   "title": "Lei nº 2.678, de 30/12/1980 (Dá denominação de \"Sebastião Walter Fusco\" à EEPSG do Conjunto Residencial Paes de Barros, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/32989",
+   "first_law": "lei-1980-02678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2678-30.12.1980.html",
+     "sha256": "26f1bce9fc12f626ddaf4f6eebad609c7931a804d874f8c81cb4a361c02e0e5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.678, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Sebastião Walter\nFusco» à Escola Estadual de 1.º e 2.º Graus do\nConjunto Residencial Paes de Barros, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Sebastião\nWalter Fusco» a Escola Estadual de 1.º e 2.º Graus do\nConjunto Residencial Paes de Barros, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data se\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zuisty, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02679",
+   "short": "Lei 2679/1980",
+   "title": "Lei nº 2.679, de 30/12/1980 (Dá denominação de \"Afonso Moreno\" à EEPG do Bairro Saci, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/32991",
+   "first_law": "lei-1980-02679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2679-30.12.1980.html",
+     "sha256": "b0db4a4d04734ea07a24660c42be8f142c46e0927bad564a4be144df01442890",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.679, DE 30 DE DEZEMBRO DE 1980\nDá\ndenominação de «Afonso Moreno» à\nEscola Estadual de 1.° Grau do Barro Saci, em Francisco Morato\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se a «Afonso Moreno» a Escola Estadual de 1.° Grau do Bairro Saci, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Dirtor (DIvisão - Nível II).\nLEI N. 2.679, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Afonso Moreno» à\nEscola Estadual de 1.° Grau do Bairro Saci, em Francisco Morato\nRetificação\nArtigo 1.º -\nonde se lê:\n«............do Bairro Saci em Francisco Morato»,\nleia-se:\n«............do Bairro Saci, em Francisco Morato».\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02680",
+   "short": "Lei 2680/1980",
+   "title": "Lei nº 2.680, de 30/12/1980 (Dá denominação de \"Odylo Costa Filho\" à EEPG de Santo André, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/32997",
+   "first_law": "lei-1980-02680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2680-30.12.1980.html",
+     "sha256": "bb29cde38d58dbe2e2de9c3c194f90b405725e1bb1a4103459b6e8879c431dcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.680, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Odylo Costa Filho\" à Escola\nEstadual de 1.º Grau de Santo André, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Odylo Costa Filho\" a Escola Estadual de 1.º Grau de Santo André, em\nSanto André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02681",
+   "short": "Lei 2681/1980",
+   "title": "Lei nº 2.681, de 30/12/1980 (Dá denominação de \"Profª Fabíola de Lima Goyano\" à EEPG Jardim União, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/32999",
+   "first_law": "lei-1980-02681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2681-30.12.1980.html",
+     "sha256": "86777ea593e59ec4e111e23a871f5e2aba94520d465d0f415044115b7c9914c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.681, DE 30 DE DEZEMBRO DE 1980\nDá a denominação de «Prof.ª Fabíola de Lima Goyano», à Escola Estadual de 1.º Grau do Jardim União, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Fabíola de Lima Goyano\" a Escola Estadual de 1.º Grau do Jardim União, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na dara de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técinoca-Legislativa, aos 30 de dezembro de1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\nLEI N. 2.681, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Prof.ª Fabíola de Lima\nGoyano» à Escola Estadual de 1.° Grau do Jardim\nUnião, em Diadema\nRetificação\nArtigo 2.º -\nonde se lê:\n«Esta le entrará em vigor ............ »\nleia-se:\n«Esta lei entrará em vigor ........... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02682",
+   "short": "Lei 2682/1980",
+   "title": "Lei nº 2.682, de 30/12/1980 (Dá denominação de \"Ministro Francisco de Paula Quintanilha Ribeiro\" à EEPG do Jardim Promissão, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/33001",
+   "first_law": "lei-1980-02682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2682-30.12.1980.html",
+     "sha256": "ac3b4ceea015f52588404cf45fa639e34c49fd9499147762103af455b8222fe2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.682, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de \"Ministro Francisco de Paula Quintanilha\nRibeiro\" à Escola Estadual de 1.º Grau do Jardim\nPromissão, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ministro Francisco de\nPaula Quintana Ribeiro\" a Escola Estadual de 1.º Grau do Jardim\nPromissão, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02683",
+   "short": "Lei 2683/1980",
+   "title": "Lei nº 2.683, de 30/12/1980 (Declara de utilidade pública o \"Serviço de Obras Sociais - SOS\", com sede em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/33003",
+   "first_law": "lei-1980-02683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2683-30.12.1980.html",
+     "sha256": "fad602229c9c17e81b7023a61c10023478f226510bdadb68c1b432df7eab74ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.683, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública o serviço\nde Obras Sociais S.O.S., com sede em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a A ssembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Serviço de Obras Sociais S.O.S., com sede em São\nJosé dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes,30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02684",
+   "short": "Lei 2684/1980",
+   "title": "Lei nº 2.684, de 30/12/1980 (Dá denominação de \"Prof. Osmar Bastos Conceição\" à EEPG do Jardim Monte Alegre, Subdistrito de Brasilândia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33005",
+   "first_law": "lei-1980-02684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2684-30.12.1980.html",
+     "sha256": "619768b7338a38f74f8b99413f035212d4942b9f6b7e53e5afec2a452dfbe3ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.684, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de «Prof. Osmar Bastos\nConceição» à Escola Estadual de 1.º\nGrau\ndo Jardim Monte Alegre, subdistrito de Brasilândia, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislaliva decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Osmar Bastos\nConceição» a Escola Estadual de 1.º Grau do\nJardim Monte Alegre, subdistrito de Brasilândia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02685",
+   "short": "Lei 2685/1980",
+   "title": "Lei nº 2.685, de 30/12/1980 (Dá denominação de \"Mamede de Barreto\" à via de acesso que liga o município de Álvaro de Carvalho à Rodovia SP-333.)",
+   "url": "https://www.al.sp.gov.br/norma/33007",
+   "first_law": "lei-1980-02685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2685-30.12.1980.html",
+     "sha256": "4e2a0f3baa4beeb4e1bf5eae789f1703bc79dc500e2c216c620edfc03ea31714",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.685, DE 30 DE DEZEMBRO DE 1980\nDá a denominação de\n«Mamede de Barreto» à via de acesso que liga o\nMunicipio de Álvaro de Carvalho à Rodovia SP-333\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinfe lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Mamede de\nBarreto» a via de acesso que liga o Município de\nÁlvaro de Carvalho à Rodovia SP-333.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislaliva, aos 30 de dezembro\nde 1980.\nEsthe Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02686",
+   "short": "Lei 2686/1980",
+   "title": "Lei nº 2.686, de 30/12/1980 (Declara de utilidade pública a \"Sociedade para Reabilitação e Reintegração do Incapacitado\" (SORRI), com sede em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/33009",
+   "first_law": "lei-1980-02686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2686-30.12.1980.html",
+     "sha256": "99a17a070a8f4b23fd78e6bbdcfa74acba6251ff1f0bc78ee9a50c47b959baf9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.686, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade\npública a \"Sociedade para Reabilitação e\nReintegração do Incapacitado\" (SORRI), com sede em Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Sociedade para Reabilitação e\nReintegração do Incapacitado\" (SORRI), com sede em\nBauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nAdib Domingos Jatene\nSecretário da Saúde\nAntonio Salim Curati\nSecretário da Promoção\nSocial\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II),\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02687",
+   "short": "Lei 2687/1980",
+   "title": "Lei nº 2.687, de 30/12/1980 (Dá denominação de \"Profª Isabel Christina Marques de Oliveira\" à EEPG do Jardim Guanabara, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/33011",
+   "first_law": "lei-1980-02687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2687-30.12.1980.html",
+     "sha256": "50f722d7bf8df6c8660c79f36d6e8df69ba58081cd4af0a96158381ca8803908",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.687, DE 30 DE\nDEZEMBRO DE 1980\nDá a\ndenominação de «Prof.ª Isabel Christina Marques de\nOliveira» à Escola\nEstadual de 1.º Grau do Jardim Guanabara, em Jundiaí\nO GOVERNADOR DO ESTADO DE\nSÃO PAULO\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Isabel\nChristina Marques de Oliveira» a Escola Estadual de 1.º Grau do Jardim Guanabara, em Junduaí.\nArtigo\n2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira\nMartins\nSecretário da Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor\n(Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02688",
+   "short": "Lei 2688/1980",
+   "title": "Lei nº 2.688, de 30/12/1980 (Declara de utilidade pública o \"Recanto Infantil Santa Rita de Cássia\" com sede em Taguaí.)",
+   "url": "https://www.al.sp.gov.br/norma/33013",
+   "first_law": "lei-1980-02688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2688-30.12.1980.html",
+     "sha256": "925a8c069c510bed202586c05e6a8eb056faa0e88b73297ba86e326ac7054ef5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.688, DE 30 DE DEZEMBRO DE 1980\nDeclara de utilidade pública o \"Recanto Infantil Santa Rita de\nCássia\", com sede em Taguaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o\n\"Recanto Infantil Santa Rita de Cássia\", com sede em\nTaguaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02689",
+   "short": "Lei 2689/1980",
+   "title": "Lei nº 2.689, de 30/12/1980 (Dá denominação de \"Gofredo Teixeira da Silva Telles\" à EEPG do Alto do Baeta Neves, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/33015",
+   "first_law": "lei-1980-02689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2689-30.12.1980.html",
+     "sha256": "06762f36ce8fb6e43254dab8521a8ccb5f354da29ecdeccb28c06620827b45ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.689, DE 30 DE\nDEZEMBRO DE 1980\nDá a\ndenominação de \"Gofredo Teixeira da Silva Telles\",\nà Escola Estadual de 1.º Grau do Alto do Baeta Neves, em\nSão Bernardo do Campo\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se \"Gofredo Teixeira da Silva Telles\", a Escola\nEstadual de 1.º Grau do Alto do Baeta Neves, em São\nBernardo\ndo Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na\ndata de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da\nEducação\nPublicada na Assessoria\nTécnico-Legislativa, aos 30 de dezembro de 1980.\nEsther Zinsly, Diretor\n(Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02690",
+   "short": "Lei 2690/1980",
+   "title": "Lei nº 2.690, de 30/12/1980 (Dá denominação de \"Profª Helena Pavanelli Porto\" à 1ª EEPG de Tupã, em Tupã.)",
+   "url": "https://www.al.sp.gov.br/norma/33021",
+   "first_law": "lei-1980-02690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2690-30.12.1980.html",
+     "sha256": "5d7850e1397598af05092d6caaca14400f728ff8915c4bf277dc1e2e138268ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.690, DE 30 DE DEZEMBRO DE 1980\nDá a\ndenominação de \"Prof.ª Helena Pavanelli Porto\"\nà 1.ª Escola Estadual de 1.º Grau de Tupã, em\nTupã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Helena\nFavanelli Porto\", a 1.ª Escola Estadual de 1.º Grau de\nTupã, em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1980-02691",
+   "short": "Lei 2691/1980",
+   "title": "Lei nº 2.691, de 30/12/1980 (Declara de utilidade pública a \"União Brasileira dos Servidores Públicos - UBRASP\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33023",
+   "first_law": "lei-1980-02691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1980-12-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1980/lei-2691-30.12.1980.html",
+     "sha256": "e12d8028d2abb33f836a789fd29704e8a2737201a360f2380f10f504e33c22d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.691, DE 30 DE\nDEZEMBRO DE 1980\nDeclara de\nutilidade pública a \"União Brasileira dos Servidores\nPúblicos\" - UBRASP, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a \"União Brasileira dos\nServidores Públicos\" - UBRASP, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de dezembro de 1980.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da\nJustiça\nWadih Helú\nSecretário da Administração\nPublicada na Assessoria Técnico-Legislativa, aos 30 de dezembro\nde 1980.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02692",
+   "short": "Lei 2692/1981",
+   "title": "Lei nº 2.692, de 08/01/1981 (Dá denominação de \"Pedro Sabino de Brito\" ao Anel Viário de Pirapora do Bom Jesus, que liga a SP-312, Estrada dos Romeiros, do Km 53 à Rua José Bonifácio.)",
+   "url": "https://www.al.sp.gov.br/norma/33025",
+   "first_law": "lei-1981-02692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2692-08.01.1981.html",
+     "sha256": "a4d50a089eeee835dc38b11a3183318921c6f690498251f981634b8ba957b3c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.692, DE 8 DE JANEIRO DE 1981\nDá a denominação de \"Pedro Sabino\nde Brito\" ao Anel Viário de Pirapora do Bom Jesus, que liga a SP-312,\nEstrada dos Romeiros, do km 53, à Rua José Bonifácio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pedro Sabino de Brito\" o Anel\nViário de Pirapora do Bom Jesus, que liga a SP-312, Estrada dos\nRomeiros, do km 53, à Rua José Bonifácio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretora (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02693",
+   "short": "Lei 2693/1981",
+   "title": "Lei nº 2.693, de 08/01/1981 (Dá denominação de \"Profª Alvina Maria Adamson\" à EEPG do Jardim São Jorge, em Nova Odessa.)",
+   "url": "https://www.al.sp.gov.br/norma/33027",
+   "first_law": "lei-1981-02693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2693-08.01.1981.html",
+     "sha256": "ff55bbc255b68999c02d65ef56c864e8cffabe87cba6083d6038a4664f4b7cca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.693, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Prof.ª Alvina Maria Adamson\" à\nEscola Estadual de 1.º Grau do Jardim São Jorge, em Nova\nOdessa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Alvina\nMaria Adamson\" a Escola Estadual de 1.º Grau do Jardim São\nJorge, em Nova Odessa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretora - Divisão - Nível (II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02694",
+   "short": "Lei 2694/1981",
+   "title": "Lei nº 2.694, de 08/01/1981 (Dá denominação de Rodovia \"Prefeito Hilário Ferrari\" ao acesso que liga Salto à Rodovia Marechal Rondon - SP 300.)",
+   "url": "https://www.al.sp.gov.br/norma/33029",
+   "first_law": "lei-1981-02694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2694-08.01.1981.html",
+     "sha256": "3e104e3bf4338982c906710f06df93ab8814d2d0710367915d2ce8fa08bb8a1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.694, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Rodovia Prefeito Hilário Ferrari\"\nao acesso que liga Salto à Rodovia Marechal Rondon - SP-300\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Rodovia Prefeito\nHilário Ferrari\" o acesso que liga Salto à Rodovia\nMarechal Rondon - SP-300.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretora (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02695",
+   "short": "Lei 2695/1981",
+   "title": "Lei nº 2.695, de 08/01/1981 (Dá denominação de \"Prof. Lênio Vieira de Moraes\" à EEPG do Jardim Alberto, Bairro Santa Mônica, em Barueri.)",
+   "url": "https://www.al.sp.gov.br/norma/33031",
+   "first_law": "lei-1981-02695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2695-08.01.1981.html",
+     "sha256": "80480eb45bad98387321f307c4b7756fb9bac27d2aee375dafa4d79946b06252",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.695, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Prof. Lênio Vieira de Moraes\"\nà Escola Estadual de 1.º Grau do Jardim Alberto, Bairro\nSanta Mônica, em Barueri\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Lênio Vieira\nde Moraes\" à Escola Estadual de 1.º Grau do Jardim Alberto, Bairro\nSanta Mônica, em Barueri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretora (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02696",
+   "short": "Lei 2696/1981",
+   "title": "Lei nº 2.696, de 08/01/1981 (Dá denominação de \"Prof. Otto de Barros Vidal\" à EEPG de Vila Jaraguá, em Pirituba, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33033",
+   "first_law": "lei-1981-02696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2696-08.01.1981.html",
+     "sha256": "c32893257a75775848f9227eb38e7024a01a603fb8617a3d40128f10dc1c1105",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.696, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de «Prof. Otto de Barros Vidal»\nà Escola Estadual de 1.º Grau da Vila Jaraguá, em\nPirituba, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Otto de\nBarros Vidal» a Escola Estadual de 1.º Grau da Vila\nJaraguá, em Pirituba, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02697",
+   "short": "Lei 2697/1981",
+   "title": "Lei nº 2.697, de 08/01/1981 (Dá denominação de \"Domingos Pignatari\" ao Aeroporto de Votuporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/33035",
+   "first_law": "lei-1981-02697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2697-08.01.1981.html",
+     "sha256": "22a9daab989936dfb43e3ffb5cb651eb75acccc5b5f4816a66c1541c1778794a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.697, DE 8 DE JANEIRO DE 1981\nDá a denominação de «Domingos Pignatari» ao Aeroporto de Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Domingos Pignatari» o Aeroporto de Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02698",
+   "short": "Lei 2698/1981",
+   "title": "Lei nº 2.698, de 08/01/1981 (Dá denominação de \"Prof. Alberto José Ismael\" à EEPG do Jardim Santa Catarina, em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/33037",
+   "first_law": "lei-1981-02698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2698-08.01.1981.html",
+     "sha256": "f333c4dfb8f63f92b69d20cf37404a0bd486a25c2f5cf6e389ebc14397feb84e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.698, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de «Prof. Alberto José\nIsmael» à Escola Estadual de 1.º Grau do Jardim Santa\nCatarina, em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Alberto\nJosé Ismael» a Escola Estadual de 1.° Grau do Jardim\nSanta Catarina, em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02699",
+   "short": "Lei 2699/1981",
+   "title": "Lei nº 2.699, de 08/01/1981 (Dá denominação de \"Prof. Pedro Amauri Silva\" à EEPG de São Joaquim da Barra, em São Joaquim da Barra.)",
+   "url": "https://www.al.sp.gov.br/norma/33039",
+   "first_law": "lei-1981-02699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2699-08.01.1981.html",
+     "sha256": "bc2e6ed10264ae7780cdd96c290a60fbb70728de4614d74169a3280e82bf04be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.699, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de «Prof. Pedro Amauri Silva» a\nEscola Estadual de 1.° Grau de São Joaquim da Barra, em\nSão Joaquim da Barra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Pedro Amauri\nSilva» a Escola Estadual de 1.° Grau de São Joaquim da\nBarra, em São Joaquim da Barra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02700",
+   "short": "Lei 2700/1981",
+   "title": "Lei nº 2.700, de 08/01/1981 (Dá denominação de \"Profª Maria de Lourdes Guimarães\" à EEPG do Jardim Cristiana, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/33051",
+   "first_law": "lei-1981-02700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2700-08.01.1981.html",
+     "sha256": "755232b91b47406d225322073b311e539848b080bb8ef14700a2dfc80dd1e69b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.700, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de «Prof.ª Maria de Lourdes\nGuimarães» à Escola Estadual de 1.° Grau do\nJardim Cristiana, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Maria de\nLourdes Guimarães\" a Escola Estadual de 1.° Grau do Jardim\nCristiana, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02701",
+   "short": "Lei 2701/1981",
+   "title": "Lei nº 2.701, de 08/01/1981 (Dá denominação de \"Profª Josephina Cintra Damião\" à EEPG do Jardim dos Reis, Capela do Socorro, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33053",
+   "first_law": "lei-1981-02701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2701-08.01.1981.html",
+     "sha256": "b860b93740620e049d2f25bfa0ca02c821e2f502c64a64a7101c78b8b333ddd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.701, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de «Prof.ª Josephina Cintra\nDamião» à Escola Estadual de 1.° Grau do Jardim\ndos Reis, Capela do Socorro, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Josephina Cintra Damião» a Escola Estadual de 1.° Grau\ndo Jardim dos Reis, Capela do Socorro, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02702",
+   "short": "Lei 2702/1981",
+   "title": "Lei nº 2.702, de 08/01/1981 (Dá denominação de \"Profª Nercy Amélia Martelini Daher\" à EEPG(A) de Vila Nova, em Pirapora do Bom Jesus.)",
+   "url": "https://www.al.sp.gov.br/norma/33055",
+   "first_law": "lei-1981-02702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2702-08.01.1981.html",
+     "sha256": "28d8dfbd3e66e46148483ee71521d563979c45cba2ab5eb3ca42ea294f3ff96f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.702, DE 8 DE JANEIRO DE 1981\nDá a denominação de \"Prof.ª Nercy\nAmélia Martelini Daher\" à Escola Estadual de 1.º Grau (Agrupada) de\nVila Nova, em Pirapora do Bom Jesus\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Nercy Amélia Martelini\nDaher\" a Escola Estadual de 1.º Grau (Agrupada) de Vila Nova, em\nPirapora do Bom Jesus.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02703",
+   "short": "Lei 2703/1981",
+   "title": "Lei nº 2.703, de 08/01/1981 (Dá denominação de \"Profª Elizabeth Dellivenneri Rolim\"  à EEPG do Jardim Cambará, do bairro Butantã, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33057",
+   "first_law": "lei-1981-02703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/original-lei-2703-08.01.1981.html",
+     "sha256": "4414c537ef7b917a32664b2ccbb17d297406a32139c9f5d745b1a2d1b1e12582",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.703, DE 08 DE JANEIRO DE 1981\nDá denominação de \"Profª Elizabeth Dellivenneri Rolim\" à EEPG do Jardim Cambará, do bairro Butantã, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denonominar-se \"Prof.ª Elizabeth Dellivenneri Rolim\" a Escola Estadual, do 1º Grau do Jardim Cambará, no bairro do Butantã, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1581.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02704",
+   "short": "Lei 2704/1981",
+   "title": "Lei nº 2.704, de 08/01/1981 (Dá denominação de \"Prefeito Décio Pacheco de Almeida Prado\" ao Núcleo de Colonização Pouso Alegre do Baixo, em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/33059",
+   "first_law": "lei-1981-02704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2704-08.01.1981.html",
+     "sha256": "4a86c3e9a938f2ac6176f66a31d6078e9955972fb02a11d269f5d1a5f0f87cd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.704, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Prefeito Décio Pacheco de Almeida\nPrado\" ao Núcleo de Colonização \"Pouso Alegre do\nBaixo\", em Jaú\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Décio\nPacheco de Almeida Prado\" o Núcleo de Colonização\n\"Pouso Alegre do Baixo\", vinculado à Assistência\nTécnica de Revisão Agrária da Secretaria de Estado\nde Agricultura e Abastecimento, da cidade de Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nGuilherme Afif Domingos\nSecretário de Agricultura e Abastecimento\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02705",
+   "short": "Lei 2705/1981",
+   "title": "Lei nº 2.705, de 08/01/1981 (Dá denominação de \"Deputado Waldemar Lopes Ferraz\" à EEPG(A) do Bairro do Poção, em Urânia.)",
+   "url": "https://www.al.sp.gov.br/norma/33061",
+   "first_law": "lei-1981-02705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2705-08.01.1981.html",
+     "sha256": "f4e0e54802533110452eabc9433e063af9152d51c912cb34072ea9a8ac83ff63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.705, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Deputado Waldemar Lopes Ferraz\" à\nEscola Estadual de 1.º Grau (Agrupada) do Bairro do\nPoção, em Urânia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Deputado Waldemar Lopes\nFerraz\" a Escola Estadual de 1.º Grau (Agrupada) do Bairro do\nPoção, em Urânia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02706",
+   "short": "Lei 2706/1981",
+   "title": "Lei nº 2.706, de 08/01/1981 (Dá denominação de \"Prof. Percio Puccini\" à EEPSG do Parque Erasmo Assunção, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/33063",
+   "first_law": "lei-1981-02706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2706-08.01.1981.html",
+     "sha256": "3de04f6c8991287d3b9f662657e758a1176b1b9c278d6cb0fd9c7442d1130812",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.706, DE 8 DE JANEIRO DE 1981\nDá\ndenominação de \"Prof. Percio Puccini\" à Escola\nEstadual de 1.º e 2.º Graus do Parque Erasmo\nAssunção, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Percio Puccini\" a\nEscola Estadual de 1.º e 2.º Graus do Parque Erasmo\nAssunção, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02707",
+   "short": "Lei 2707/1981",
+   "title": "Lei nº 2.707, de 08/01/1981 (Dá denominação de \"Profª Júlia Della Casa Paula\" à EEPG do Jardim São Jorge, subdistrito de Santo Amaro, da Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33065",
+   "first_law": "lei-1981-02707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2707-08.01.1981.html",
+     "sha256": "39664a498ac5d688cfcf884996726f8be4bd9e9d7443658eb4c3a06bcd2e08d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.707, DE 8 DE JANEIRO DE 1981\nDá a\ndenominação de \"Prof.ªJúlia Della Casa Paula\"\nà Escola Estadual de 1.º Grau do Jardim São Jorge, subdistrito de Santo Amaro, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Júlia Della Casa\nPaula\" a Escola Estadual de 1.º Grau do Jardim São Jorge,\nsubdistrito de Santo Amaro, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02708",
+   "short": "Lei 2708/1981",
+   "title": "Lei nº 2.708, de 08/01/1981 (Dá denominação de \"Estevão Brett\" ao trevo de acesso ao Pico do Jaraguá, localizado no Km 15 da Via Anhanguera.)",
+   "url": "https://www.al.sp.gov.br/norma/33067",
+   "first_law": "lei-1981-02708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/original-lei-2708-08.01.1981.html",
+     "sha256": "c1103704592296479a37d8c24b2a447caffba1b7775d943454e6687388735744",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.708, DE 08 DE JANEIRO DE 1981\nDá denominação de \"Estevão Brett\" ao trevo de acesso ao Pico do Jaraguá, localizado no Km 15 da Via Anhanguera.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Estevão Brett\" o trevo de acesso ao Pico do Jaraguá, localizado no km 15 da Via Anhanguera.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02709",
+   "short": "Lei 2709/1981",
+   "title": "Lei nº 2.709, de 08/01/1981 (Dá a denominação de \"Dr. Mario Lopes Leão\" à EEPG do Jardim dos Alamos, distrito de Parelheiros, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/33069",
+   "first_law": "lei-1981-02709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2709-08.01.1981.html",
+     "sha256": "21892d8532ffceebdb0ac730b1a5ee2f574c24fdc14bec21f55e7e89cbb5315f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.709, DE 8 DE JANEIRO DE 1981\nDá a denominação de \"Dr. Mario\nLopes Leão\" à Escola Estadual de 1.º Grau do Jardim dos Alamos,\ndistrito de Parelheiros, na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Mario Lopes Leão\" a\nEscola Estadual de 1.º Grau do Jardim dos Alamos, distrito de\nParelheiros, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02710",
+   "short": "Lei 2710/1981",
+   "title": "Lei nº 2.710, de 08/01/1981 (Cria cargos de Diretor de Escola no Quadro do Magistério da Secretaria da Educação)",
+   "url": "https://www.al.sp.gov.br/norma/33075",
+   "first_law": "lei-1981-02710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2710-08.01.1981.html",
+     "sha256": "d44141d6825aa5a5ae05cab59676ebf59de7f50cafa264dd36c244c0587ffa84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.710, DE 8 DE JANEIRO DE 1981\nCria cargos de Diretor de Escola no Quadro do Magistério da Secretaria da Educação\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Tabela II do Subquadro de\nCargos Públicos, do Quadro do Magistério, da Secretaria\nda Educação, 150 (cento e cinquenta) cargos de Diretor de\nEscola, referência \"47\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Para o provimento dos cargos criados pelo\nartigo anterior deverão ser atendidos os requisitos\nmínimos de titulações e experiência exigidos\npela Lei Complementar n. 201, de 9 de novembro de 1978.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Vetado.\nParágrafo único - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas\nresultantes da execução desta lei correrão\nà conta das dotações consignadas no\norçamento da Secretaria da Educação.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nLuiz Ferreira Martins\nSecretário da Educação\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02711",
+   "short": "Lei 2711/1981",
+   "title": "Lei nº 2.711, de 08/01/1981 (Cria cargos de Supervisor de Ensino no Quadro do Magistério da Secretaria da Educação)",
+   "url": "https://www.al.sp.gov.br/norma/33077",
+   "first_law": "lei-1981-02711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-01-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2711-08.01.1981.html",
+     "sha256": "2f499de623226e56684cab433ff07461602e2c6421322cbd9c91733aebf1fd63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.711, DE 8 DE JANEIRO DE 1981\nCria cargos de Supervisor de Ensino no Quadro do Magistério da Secretaria da Educação\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Tabela II do Subquadro de\nCargos Públicos, do Quadro do Magistério, da Secretaria\nda Educação, 200 (duzentos) cargos de Supervisor de\nEnsino, referência «48».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Para o provimento dos cargos criados no artigo\nanterior deverão ser atendidos os requisitos mínimos de\ntitulações e experiência exigidos pela Lei\nComplementar n. 201, de 9 de novembro de 1978.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Vetado.\nParágrafo único - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas\ndecorrentes da aplicação desta lei serão atendidas\nmediante créditos suplementares às\ndotações consignadas no orçamento da Secretaria\nda Educação para 1981, que o Poder Executivo fica\nautorizado a abrir até o limite de Cr$ 89.000.000,00 (oitenta e\nnove milhões de cruzeiros).\nParágrafo único -\nOs créditos suplementares de que trata o artigo serão\ncobertos na forma prevista pelo Artigo 43 da Lei Federal n. 4.320,\nde 17 de março de 1964.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de janeiro de 1981.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nLuiz Ferreira Martins\nSecretário da Educação\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 8 de janeiro de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02712",
+   "short": "Lei 2712/1981",
+   "title": "Lei nº 2.712, de 02/04/1981 (Dá denominação de \"Prof. Jorge Fernandes\" à EEPG(A) do Bairro do Cascalho, em Cordeirópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/33079",
+   "first_law": "lei-1981-02712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-04-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/original-lei-2712-02.04.1981.html",
+     "sha256": "717c1aa7a1cbb85be40477261ec2b3bff40826bc87ba62df7129562dd02418f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.712, DE 02 DE ABRIL DE 1981\nDá denominação de \"Prof. Jorge Fernandes\" à EEPG(A) do Bairro do Cascalho, em Cordeirópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se «Prof. Jorge Fernandes» a Escola Estadual de 1º Grau (Agrupada) do Bairro do Cascalho, em Cordeirópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de abril de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de abril de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02713",
+   "short": "Lei 2713/1981",
+   "title": "Lei nº 2.713, de 02/04/1981 (Dá denominação de \"José Orestes Corradi - Nenzinho\", ao trecho da Rodovia que liga a Cidade de Cerquilho à SP-127.)",
+   "url": "https://www.al.sp.gov.br/norma/33081",
+   "first_law": "lei-1981-02713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-04-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2713-02.04.1981.html",
+     "sha256": "9e392e053d909a77aa0cbd5268f97dc575b1739a264b3f797280b2fd41d67fab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.713, DE 2 DE ABRIL DE 1981\nDá a\ndenominação de «José Orestes Corradi»\n- Nenzinho - ao trecho da rodovia que liga a cidade de Cerquilho\nà SP-127\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «José\nOrestes Corradi» - Nenzinho - o trecho da rodovia que liga a\ncidade de Cerquilho à SP-127.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de abril de 1981.\nPAULO SALIM MALUF\nJosé Maria Siqueira de Barros\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 2 de abril de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1981-02714",
+   "short": "Lei 2714/1981",
+   "title": "Lei nº 2.714, de 02/04/1981 (Dá denominação de \"Antonio Rodrigues de Almeida\" à EEPG de Cruzeiro do Sul em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/33083",
+   "first_law": "lei-1981-02714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1981-04-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1981/lei-2714-02.04.1981.html",
+     "sha256": "b489e67bdec96bbc299665510e125c768c9003a958d818eed5607923baf3501c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.714, DE 2 DE ABRIL DE 1981\nDá a\ndenominação de «Antonio Rodrigues de Almeida»\nà Escola Estadual de 1.º Grau do Cruzeiro do Sul, em Suzano\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa, a denominar-se «Antonio Rodrigues\nde Almeida» a Escola Estadual de 1.º Grau do Cruzeiro do Sul,\nem Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de abril de 1981.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de abril de 1981.\nEsther Zinsly, Diretor (Divisão - Nível II)\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}
