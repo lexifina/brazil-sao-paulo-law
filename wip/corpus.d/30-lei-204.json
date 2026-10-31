@@ -1,0 +1,2418 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1991-07572": {
+   "label": "Lei nº 7.572, de 22/11/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Itararé.",
+   "kind": "law",
+   "enacted": "1991-11-22",
+   "published": "1991-11-23",
+   "url": "https://www.al.sp.gov.br/norma/19200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07573": {
+   "label": "Lei nº 7.573, de 22/11/1991",
+   "title": "Dá denominação de \"Profª. Belkice Manhães Reis\", à EEPG(A) Jardim Cidade Nova América, no Distrito de Parelheiros, na Capital.",
+   "kind": "law",
+   "enacted": "1991-11-22",
+   "published": "1991-11-23",
+   "url": "https://www.al.sp.gov.br/norma/19201",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07574": {
+   "label": "Lei nº 7.574, de 22/11/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-11-22",
+   "published": "1991-11-23",
+   "url": "https://www.al.sp.gov.br/norma/19202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07575": {
+   "label": "Lei nº 7.575, de 25/11/1991",
+   "title": "Dá denominação de \"Prof. Sidney Conceição Medeiros Egydio\" à EEPG da Vila São João, em Pariquera-Açu.",
+   "kind": "law",
+   "enacted": "1991-11-25",
+   "published": "1991-11-26",
+   "url": "https://www.al.sp.gov.br/norma/19204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07576": {
+   "label": "Lei nº 7.576, de 27/11/1991",
+   "title": "Cria o Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CONDEPE e dá providências correlatas.",
+   "kind": "law",
+   "enacted": "1991-11-27",
+   "published": "1991-11-28",
+   "url": "https://www.al.sp.gov.br/norma/19220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07577": {
+   "label": "Lei nº 7.577, de 29/11/1991",
+   "title": "Autoriza a Fazenda do Estado a contratar com a Sociedade Beneficente Israelita Brasileira \"Hospital Albert Einstein\" a concessão de uso de terreno situado na Capital",
+   "kind": "law",
+   "enacted": "1991-11-29",
+   "published": "1991-11-30",
+   "url": "https://www.al.sp.gov.br/norma/19157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07578": {
+   "label": "Lei nº 7.578, de 03/12/1991",
+   "title": "Reajusta os vencimentos, salários, valor-base de remuneração e proventos dos funcionários, servidores e inativos do Estado e dá outras providências",
+   "kind": "law",
+   "enacted": "1991-12-03",
+   "published": "1991-12-04",
+   "url": "https://www.al.sp.gov.br/norma/19161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07579": {
+   "label": "Lei nº 7.579, de 05/12/1991",
+   "title": "Autoriza a Fazenda do Estado a contratar a concessão de uso de terreno situado em Braúna",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07580": {
+   "label": "Lei nº 7.580, de 05/12/1991",
+   "title": "Autoriza a Fazenda do Estado a receber, mediante concessão de uso, com encargos, imóvel pertencente ao Município de São Paulo",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19107",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07581": {
+   "label": "Lei nº 7.581, de 05/12/1991",
+   "title": "Dá denominação de \"Prof. Itajahy Feitosa Martins\" à EEPG do Parque dos Camargos II, em Barueri.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19108",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07582": {
+   "label": "Lei nº 7.582, de 05/12/1991",
+   "title": "Dá denominação de \"Prof. Benedito Rodrigues\" à EEPG Bairro Santa Julieta, em Salto de Pirapora.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07583": {
+   "label": "Lei nº 7.583, de 05/12/1991",
+   "title": "Dá denominação de \"Profª. Divani Maria Cardoso\" à EEPG(A) de Vila Loty, em Itanhaém.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07584": {
+   "label": "Lei nº 7.584, de 05/12/1991",
+   "title": "Dá denominação de \"Profª. Yolanda Marinho Lessa\" à EEPG da Vila Jurumirim, em Piraju.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07585": {
+   "label": "Lei nº 7.585, de 05/12/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Jacareí.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07586": {
+   "label": "Lei nº 7.586, de 05/12/1991",
+   "title": "Dá denominação de \"Renato Nogueira\" à Casa da Agricultura de Porangaba, em Porangaba.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19113",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07587": {
+   "label": "Lei nº 7.587, de 05/12/1991",
+   "title": "Dá denominação de \"Profª. Cecília da Palma Valentim Sardinha\" à EEPG da Cidade Ariston, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07588": {
+   "label": "Lei nº 7.588, de 05/12/1991",
+   "title": "Dá denominação de \"Doardo Borsari\" à EEPG(R) do Bairro Videira, em  Indaiatuba.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07589": {
+   "label": "Lei nº 7.589, de 05/12/1991",
+   "title": "Dá denominação de \"Profª. Hermínia de Andrade Pfuhl Neves\" à EEPG Vila Verde I, em São Miguel Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07590": {
+   "label": "Lei nº 7.590, de 05/12/1991",
+   "title": "Dá denominação de \"Prof. José Sanches Josende\" à EEPG Conjunto Residencial Jd. Aeroporto, em Mogi das Cruzes.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19117",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07591": {
+   "label": "Lei nº 7.591, de 05/12/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07592": {
+   "label": "Lei nº 7.592, de 05/12/1991",
+   "title": "Dá denominação ao Centro de Saúde de Guaraci.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07593": {
+   "label": "Lei nº 7.593, de 05/12/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07594": {
+   "label": "Lei nº 7.594, de 05/12/1991",
+   "title": "Dá denominação de \"Prof. Edson Morro\" à Delegacia de Ensino de Carapicuíba, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07595": {
+   "label": "Lei nº 7.595, de 05/12/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Jaguariuna.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07596": {
+   "label": "Lei nº 7.596, de 05/12/1991",
+   "title": "Altera a redação da <a target='_blank' class='anotacao-link' href='/norma/20755'>Lei n. 7.175, de 30 de abril de 1991</a>",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19123",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07597": {
+   "label": "Lei nº 7.597, de 05/12/1991",
+   "title": "Dá denominação de \"Padre Bento\" ao Complexo Hospitalar de Guarulhos, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07598": {
+   "label": "Lei nº 7.598, de 05/12/1991",
+   "title": "Dá denominação de \"Doutor Mousart Alves da Silva\" à EEPG de Cajuru, em Cajuru.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19125",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07599": {
+   "label": "Lei nº 7.599, de 05/12/1991",
+   "title": "Dá denominação de \"Prof. Sérgio Rocha Kiehl\" à EEPG(A) Conjunto Residencial Preste Maia, Distrito de Guaianazes, na Capital.",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07600": {
+   "label": "Lei nº 7.600, de 05/12/1991",
+   "title": "Altera a redação da <a target='_blank' class='anotacao-link' href='/norma/20090'>Lei n. 7.446, de 16/07/1991</a>",
+   "kind": "law",
+   "enacted": "1991-12-05",
+   "published": "1991-12-06",
+   "url": "https://www.al.sp.gov.br/norma/19127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07601": {
+   "label": "Lei nº 7.601, de 10/12/1991",
+   "title": "Dá denominação de \"Prof. William Ortiz\" ao Viaduto localizado na Rodovia Raposo Tavares, KM 22,800, que serve de acesso à Granja Viana e adjacências.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19098",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07602": {
+   "label": "Lei nº 7.602, de 10/12/1991",
+   "title": "Dá denominação de \"Eufrozina Maria de Jesus\" ao Centro de Saúde III, em Aguaí.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19065",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07603": {
+   "label": "Lei nº 7.603, de 10/12/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Votorantim.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19066",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07604": {
+   "label": "Lei nº 7.604, de 10/12/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19067",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07605": {
+   "label": "Lei nº 7.605, de 10/12/1991",
+   "title": "Dá denominação de \"Profª Dímpina Rocha Lopes\", à EEPG(R) do Bairro Miguel Russo, em Piedade.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19068",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07606": {
+   "label": "Lei nº 7.606, de 10/12/1991",
+   "title": "Dá denominação de \"Engº Hugo Takahashi\" à EEPG Jardim Silvestre II, em São Miguel Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07607": {
+   "label": "Lei nº 7.607, de 10/12/1991",
+   "title": "Dá denominação de \"Dr. Afiz Gebara\", à EEPG Jardim São Bento, em Campo Limpo, na Capital.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19070",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07608": {
+   "label": "Lei nº 7.608, de 10/12/1991",
+   "title": "Dá denominação de \"Prof. Antonio José Falcone\" ao Centro Estadual de Educação Supletiva de Piracicaba, em Piracicaba.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07609": {
+   "label": "Lei nº 7.609, de 10/12/1991",
+   "title": "Dá denominação de \"Roger Jules de Carvalho Mange\" à EEPG Conjunto Habitacional Encosta Norte III, em Itaim Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19072",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07610": {
+   "label": "Lei nº 7.610, de 10/12/1991",
+   "title": "Dá denominação de \"Profª. Maria Tereza de Souza Falçareli\", à EEPSG da Vila Bandeirantes, em Itaberá.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07611": {
+   "label": "Lei nº 7.611, de 10/12/1991",
+   "title": "Dá denominação de \"José Marcato\" à EEPSG do Jardim Rey, em Diadema.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19074",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07612": {
+   "label": "Lei nº 7.612, de 10/12/1991",
+   "title": "Dá denominação de \"Djanira dos Santos Benetti\" à EEPG Agrovila Parque dos Canavieiros, em Valparaíso.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07613": {
+   "label": "Lei nº 7.613, de 10/12/1991",
+   "title": "Dá denominação de \"Maria Tereza Piva\" à EEPG do Bairro Nova Jaguariúna, em Jaguariúna.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19076",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07614": {
+   "label": "Lei nº 7.614, de 10/12/1991",
+   "title": "Dá denominação de \"Prefeito Lázaro de Almeida Filho\" à EEPG(R) Fazenda Londra, em Itaí.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07615": {
+   "label": "Lei nº 7.615, de 10/12/1991",
+   "title": "Dá denominação de \"Iracema Ribeiro de Freitas\" à EEPG da Vila Iracema, em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07616": {
+   "label": "Lei nº 7.616, de 10/12/1991",
+   "title": "Dá denominação de \"Alfredo Benedetti\" à EEPG(A) Jardim Bandeirantes, em Orlândia.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07617": {
+   "label": "Lei nº 7.617, de 10/12/1991",
+   "title": "Dá denominação de \"João Camacho\" à EEPG do Jardim  Maldonado, em Severínia.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07618": {
+   "label": "Lei nº 7.618, de 10/12/1991",
+   "title": "Dá denominação de \"Dr. Antonio Giancursi\" ao Centro de Saúde II , em Flórida Paulista.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19081",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07619": {
+   "label": "Lei nº 7.619, de 10/12/1991",
+   "title": "Dá denominação de \"Prof. Horácio da Silveira\" à EEPG do Bairro Capixinga, em Moji das Cruzes.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19082",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07620": {
+   "label": "Lei nº 7.620, de 10/12/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07621": {
+   "label": "Lei nº 7.621, de 10/12/1991",
+   "title": "Dá denominação de \"Dr. Walter Pimentel\" à EEPG(R) do Distrito de Juliania, em Herculândia.",
+   "kind": "law",
+   "enacted": "1991-12-10",
+   "published": "1991-12-11",
+   "url": "https://www.al.sp.gov.br/norma/19084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1991-07572",
+   "short": "Lei 7572/1991",
+   "title": "Lei nº 7.572, de 22/11/1991 (Dá denominação a estabelecimento de ensino situado em Itararé.)",
+   "url": "https://www.al.sp.gov.br/norma/19200",
+   "first_law": "lei-1991-07572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-11-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7572-22.11.1991.html",
+     "sha256": "5c48fb79bb86050158972b0742b60efa5619fcb2995111364d866abf41770f5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.572, DE 22 DE NOVEMBRO DE 1991\n(Projeto de lei nº 256/91, do deputado Edinho Araújo)\nDá denominação a estabelecimento de ensino situado em Itararé.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Hercules Peppo Traballi\" a Escola Estadual de 1.° Grau (Rural) Bairro do Quadro, em Itararé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de novembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07573",
+   "short": "Lei 7573/1991",
+   "title": "Lei nº 7.573, de 22/11/1991 (Dá denominação de \"Profª. Belkice Manhães Reis\", à EEPG(A) Jardim Cidade Nova América, no Distrito de Parelheiros, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19201",
+   "first_law": "lei-1991-07573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-11-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/original-lei-7573-22.11.1991.html",
+     "sha256": "339b872cf44bfc7bbde204f7001d7cb5c5110afb9eaa5fe515076db1beacee70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.573, DE 22 DE NOVEMBRO DE 1991\nDá denominação de \"Profª. Belkice Manhães Reis\", à EEPG(A) Jardim Cidade Nova América, no Distrito de Parelheiros, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof.ª Belkice Manhães Reis\" a Escola Estadual de 1° Grau (Agrupada) Jardim Cidade Nova América, no Distrito de Parelheiros, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de novembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07574",
+   "short": "Lei 7574/1991",
+   "title": "Lei nº 7.574, de 22/11/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/19202",
+   "first_law": "lei-1991-07574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-11-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7574-22.11.1991.html",
+     "sha256": "260a6363252e487ff05332f80de50d66e755c8612c60c72f4da37b0ecb655bc6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.574, DE 22 DE NOVEMBRO DE 1991\nDeclara de utilidade pública o \"Educandário Sagrados Corações\", com sede em Barretos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Educandário Sagrados Corações\", com sede em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de novembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07575",
+   "short": "Lei 7575/1991",
+   "title": "Lei nº 7.575, de 25/11/1991 (Dá denominação de \"Prof. Sidney Conceição Medeiros Egydio\" à EEPG da Vila São João, em Pariquera-Açu.)",
+   "url": "https://www.al.sp.gov.br/norma/19204",
+   "first_law": "lei-1991-07575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-11-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7575-25.11.1991.html",
+     "sha256": "71bb7006c792e16c54c2c6873ea633d58ba3170bade89a7038bdf14476790d25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.575, DE 25 DE NOVEMBRO DE 1991\nDá denominação de \"Prof. Sidney Conceição Medeiros Egydio\" à EEPG da Vila São João, em Pariquera-Açu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Sidney Conceição Medeiros Egydio\" a Escola Estadual de 1.º Grau da Vila São João, em Pariquera-Açu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 25 de novembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07576",
+   "short": "Lei 7576/1991",
+   "title": "Lei nº 7.576, de 27/11/1991 (Cria o Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CONDEPE e dá providências correlatas.)",
+   "url": "https://www.al.sp.gov.br/norma/19220",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1991-07576"
+   ],
+   "versions": [
+    {
+     "from": "1992-09-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7576-27.11.1991.html",
+     "sha256": "c3fee2e94f83095a1aea3e8435c64e56983413f2fb86c79dc015666bf5daafdf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.576, DE 27 DE NOVEMBRO DE 1991\nCria o Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CONDEPE e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica criado, nos termos do Artigo 110 da Constituição do Estado, o Conselho Estadual de Defesa dos Direitos da Pessoa Humana, com a finalidade de investigar as violações de direitos humanos no território do Estado, encaminhar às autoridades competentes as denúncias e representações que lhe sejam dirigidas, estudar e propor soluções de ordem geral para os problemas referentes à defesa dos direitos fundamentais da pessoa humana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Compete ao Conselho:\nI - receber e encaminhar às autoridades competentes petições, representações, denúncias ou queixas de qualquer pessoa ou entidade por desrespeito aos direitos individuais e coletivos assegurados nas Constituições Federal e Estadual;\nII - propor às autoridades de qualquer dos Poderes do Estado a instauração de sindicâncias ou processos administrativos para a apuração de responsabilidades por violações de direitos humanos;\nIII - redigir e publicar trabalhos, emitir pareceres, promover seminários e palestras, realizar e divulgar pesquisas, organizar campanhas pelo rádio, televisão e jornal, de forma a difundir o conhecimento e a conscientização dos direitos fundamentais e dos instrumentos legais e serviços existentes para a sua proteção;\nIV - manter intercâmbio e cooperação com as entidades e órgãos, públicos ou privados, nacionais ou internacionais, de defesa dos direitos humanos;\nV - instituir e manter atualizado um centro de documentação onde sejam sistematizados dados e informações sobre as denúncias recebidas;\nVI - editar revista com periodicidade semestral, pelo menos;\nVII - elaborar o seu Regimento;\nVIII - instalar colegiados nos municípios do Estado, na forma prevista no Regimento;\nIX - exercer outras atribuições especificadas nesta lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O Conselho, no exercício de suas atribuições, não está sujeito a qualquer subordinação hierárquica, integrando-se na estrutura da Secretaria da Justiça e da Defesa da Cidadania para fins de suporte administrativo, operacional e financeiro, devendo contar, para o desempenho de suas funções, com um corpo permanente de servidores públicos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Para cumprir suas finalidades institucionais, o Conselho ou qualquer de seus membros, no exercício de suas atribuições, poderá:\nI - requisitar dos órgãos públicos estaduais certidões, atestados, informações, cópias de documentos e de expedientes ou processos administrativos;\nII - solicitar aos órgãos federais e municipais os elementos referidos no inciso anterior;\nIII - propor às autoridades estaduais a instauração de sindicâncias, inquéritos, processos administrativos ou judiciais para a apuração de responsabilidades pela violação de direitos fundamentais da pessoa humana;\nIV - realizar as diligências que reputar necessárias, tomando depoimentos de pessoas, para a apuração de fatos considerados violadores de direitos fundamentais da pessoa humana; (NR)\nV - ter acesso a todas as dependências de unidades prisionais estaduais e estabelecimentos destinados à custódia de pessoas, para o cumprimento de diligências; (NR)\nVI - estar presente aos fatos de formalização de prisões em flagrante; (NR)\nVII - solicitar às autoridades competentes a designação de servidores públicos para o exercício de atividades específicas.\nParágrafo único - Os pedidos de informações ou providências feitos pelo Conselho deverão ser respondidos pelas autoridades estaduais no prazo improrrogável de 30 (trinta) dias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - O Conselho será composto pelos seguintes membros efetivos, nomeados pelo Governador do Estado:\nI - um representante do Poder Executivo;\nII - dois advogados, indicados pelo Presidente da Secção de São Paulo da Ordem dos Advogados do Brasil, dentre os membros de sua Comissão de Direitos Humanos;\nIII - seis representantes da sociedade civil, indicados por entidades de defesa dos direitos humanos com personalidade jurídica, sede e atuação no Estado de São Paulo há mais de 5 (cinco) anos.\n§ 1.º - O Conselho poderá contar, ainda, com mais 2 (dois) membros efetivos, sendo um representante do Poder Legislativo, indicado pelo Presidente da Assembléia Legislativa Estadual, e um representante do Poder Judiciária indicado pelo Presidente do Tribunal de Justiça do Estado.\n§ 2.º - Os Conselhos de Participação e Desenvolvimento da Comunidade Negra, da Condição Feminina, da Juventude, de Entorpecentes, de Política Criminal e Penitenciária, do Idoso e de Assuntos da Pessoa Deficiente, assim como a Universidade de São Paulo, a Universidade Estadual de Campinas e a Universidade Estadual Paulista \"Julio de Mesquita Filho\", poderão indicar representantes para acompanhar discussões, deliberações, atos e diligências do Conselho.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - O mandato dos Conselheiros será de 2 (dois) anos, permitida uma única recondução.\nParágrafo único - As funções de membro do Conselho não serão remuneradas, a qualquer titulo, sendo, porém, consideradas serviço público relevante, para todos os fins.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - A direção do Conselho será exercida por um Presidente e um Vice-Presidente, eleitos pelos Conselheiros.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Caberá ao Presidente do Conselho:\nI - gerir os recursos destinados ao Conselho;\nII - dirigir e fiscalizar todas as atividades do Conselho;\nIII - representar o Conselho perante autoridades, órgãos e entidades;\nIV - dirigir-se à autoridades, órgãos e entidades para obter elementos de que necessite para o cumprimento das finalidades institucionais do Conselho;\nV - proferir voto de desempate nas deliberações do Conselho, quando necessário;\nVI - exercer outras atribuições definidas no Regimento do Conselho.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - A dependência em que funcionar o Conselho será denominada \"Sala da Cidadania\".\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - O orçamento do Estado consignará, nas dotações próprias da Secretaria da Justiça e da Defesa da Cidadania, recursos necessários para que o Conselho possa desenvolver suas atividades.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Esta lei e suas Disposições Transitórias entrarão em vigor na data de sua publicação.\n"
+      },
+      "adt-0001": {
+       "label": "ADT Artigo 1",
+       "kind": "article",
+       "text": "## Disposições Transitórias\nArtigo 1.º - As primeiras indicações dos membros do Conselho de que tratam os incisos I a III do Artigo 5.° deverão ser feitas ao Governador do Estado, em 30 (trinta) dias contados da publicação desta lei\n"
+      },
+      "adt-0002": {
+       "label": "ADT Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esgotado o prazo de que trata o artigo anterior, o Governador do Estado, no prazo de 10 (dez) dias, nomeará os Conselheiros, que tomarão posse dentro de 5 (cinco) dias e instalarão o Conselho.\nPalácio dos Bandeirantes, 27 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 27 de novembro de 1991.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 7.576, de 27/11/1991) was altered 1 time(s) by the dates the portal cites, the latest on 1992-09-28."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07577",
+   "short": "Lei 7577/1991",
+   "title": "Lei nº 7.577, de 29/11/1991",
+   "url": "https://www.al.sp.gov.br/norma/19157",
+   "first_law": "lei-1991-07577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7577-29.11.1991.html",
+     "sha256": "813515c04277864c9fec6b245e00691bd20bf7f5054b2aecebfc2f4a595f8ee1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.577, DE 29 DE NOVEMBRO DE 1991\nAutoriza a Fazenda do Estado a contratar com a Sociedade Beneficente Israelita Brasileira \"Hospital Albert Einstein\" a concessão de uso de terreno situado na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a contratar, nos termos do Artigo 7.° do Decreto-lei Federal n. 271, de 28 de fevereiro de 1967, com a Sociedade Beneficente Israelita Brasileira \"Hospital Albert Einstein\", associação de caráter beneficente, social e científico, sem fins lucrativos, com sede na Capital, gratuitamente e pelo prazo de 30 (trinta) anos, a concessão de uso de imóvel situado na Capital, constituído de duas áreas com a superfície total de 4.473,97m2, destinado à construção de estacionamento de veículos, com cobertura, para servir, em caráter auxiliar, ao Palácio dos Bandeirantes, sede do Governo do Estado, e ao aludido Hospital.\nParágrafo único - As áreas, caracterizadas na Planta n.° 6.864 da Procuradoria Geral do Estado, assim se descrevem e confrontam:\nÁrea I - localizada na Rua Combatentes do Gueto, no lado da numeração par dessa rua e distante 130,09m (cento e trinta metros e nove centímetros) da esquina da Avenida Albert Einstein com aquele logradouro público; no final dessa medida de 130,09m (cento e trinta metros e nove centímetros) encontra-se uma intersecção de muros de divisas denominada \"D\"; desse ponto, segue pela lateral da Rua Combatentes do Gueto, ou seja, na mesma direção anteriormente descrita, por uma distância de 28,84m (vinte e oito metros e oitenta e quatro centímetros) e rumo magnético de 53°03'SE, chegando ao ponto \"A\"; desse ponto \"A\", a divisa deflete à direita e segue por uma distância de 56,01m (cinquenta e seis metros e um centímetro) e rumo magnético de 36°57'SW chegando ao ponto \"B\", confrontando neste lado AB, com a área ocupada pelo imóvel de n.° 186 que faz frente para a Rua Combatentes do Gueto; desse ponto \"B\" a divisa deflete à direita e segue por uma distância de 37,80m (trinta e sete metros e oitenta centímetros) e rumo magnético de 47°59'NW chegando ao ponto \"C\", confrontando neste lado com o Palácio do Governo Estadual; desse ponto \"C\" a divisa deflete à direita e segue por uma distância de 53,40m (cinquenta e três metros e quarenta centímetros) e rumo magnético de 46°26'NE, chegando ao ponto \"D\", inicial, confrontando neste lado com o imóvel de n.° 50 da rua Combatentes do Gueto, que pertence ou pertencia ao Sr. Sylvio Ferraz, encerrando área de 1.768,33m2 (um mil, setecentos e sessenta e oito metros quadrados e trinta e três decímetros quadrados).\nÁrea II - inicia no ponto denominado \"C\", que é materializado pelas divisas muradas dos imóveis de n.° 50, que da frente para a Rua Combatentes do Gueto e muro lateral do Hospital \"Albert Einstein\", ponto \"C\" esse distante 53,40m (cinquenta e três metros e quarenta centímetros) do alinhamento da Rua Combatentes do Gueto, medidos pelo muro divisório do imóvel de n.° 50 e que da frente para a Rua Combatentes do Gueto; desse ponto \"C\" a divisa segue pela distância de 19,25m (dezenove metros e vinte e cinco centímetros) e rumo magnético de 47°59'SE, chegando ao ponto \"G\", confrontando neste lado com terreno que da frente para a Rua Combatentes do Gueto e que ora esta sendo ocupado pelo Hospital \"Albert Einstein\" para estacionamento de automóveis dos médicos do referido Hospital; desse ponto \"G\" a divisa deflete à direita e segue pela distância de 154m (cento e cinquenta e quatro metros) e rumo magnético de 48°06'17\"SW, chegando ao ponto \"H\"; desse ponto \"H\", a divisa deflete à direita e segue pela distância de 17m (dezessete metros) e rumo magnético de 41°53'45\"NW chegando ao ponto \"I\". Desse ponto \"G\", até esse ponto \"I\" o terreno confronta-se com a área onde esta construído o Palácio do Governo Estadual; do ponto \"I\" a divisa deflete à direita e segue por uma cerca de alambrado pela distância de 75,08m (setenta e cinco metros e oito centímetros) e rumo magnético de 48°06'17\"NE, chegando ao ponto \"J\"; desse ponto \"J\", a divisa deflete à esquerda e segue por um muro na distância de 0,60m (sessenta centímetros) e rumo magnético de 17°11'38\"NW, chegando ; ao ponto \"K\"; nesse ponto \"K\" a divisa deflete à direita e segue por um muro na distância de 76,64m (setenta e seis metros e sessenta e quatro centímetros) e rumo magnético de 46°54'43\"NE, chegando ao ponto inicial \"C\". Desde o ponto \"I\" até o ponto \"C\", o terreno confronta-se com o Hospital \"Albert Einstein\", encerrando área de 2.705,64m² (dois mil, setecentos e cinco metros quadrados dos e sessenta e quatro decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem.\nI - a efetiva utilização do imóvel para o fim a que se destina, vedada a sua transferência a qualquer título;\nII - a construção, pela concessionária, por sua conta e responsabilidade, no imóvel a que alude o artigo anterior, de dois pavimentos cobertos, devidamente impermeabilizados e incomunicáveis entre si, além de um piso superior descoberto, com as seguintes finalidades:o primeiro pavimento será utilizado para o estacionamento de veículos do Palácio dos Bandeirantes, sem qualquer acesso para o Hospital \"Albert Einstein\"; o segundo pavimento e o piso superior descoberto destinar-se-ão ao estacionamento de veículos do Hospital \"Albert Einstein\" ou de seus usuários, sem qualquer acesso para o Palácio;\nIII - a efetiva utilização da renda obtida com o serviço de estacionamento, apurada em prestação de contas, no atendimento gratuito aos servidores públicos, através de convênio com o Instituto de Assistência Médica ao Servidor Público Estadual - IAMSPE.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Na hipótese de não cumprimento pela concessionária dos encargos previstos no artigo anterior, resolver-se-á a concessão de uso objeto desta lei antes do seu termo, independentemente de indenização por benfeitorias de qualquer natureza.\nParágrafo único - No caso de extinção ou dissolução da sociedade, resolver-se-á a concessão de uso, perdendo a concessionária todas e quaisquer benfeitorias introduzidas no imóvel.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por benfeitorias de qualquer natureza, ao término do prazo contratual.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07578",
+   "short": "Lei 7578/1991",
+   "title": "Lei nº 7.578, de 03/12/1991 (Reajusta os vencimentos, salários, valor-base de remuneração e proventos dos funcionários, servidores e inativos do Estado e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/19161",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1991-07578"
+   ],
+   "versions": [
+    {
+     "from": "2008-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7578-03.12.1991.html",
+     "sha256": "2d17b4eece7e20627d095162e6926f3779207ba98855c2ede2e6b71c0805f4ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.578, DE 03 DE DEZEMBRO DE 1991\nReajusta os vencimentos, salários, valor-base de remuneração e proventos dos funcionários, servidores e inativos do Estado e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os vencimentos, salários, valor-base de remuneração e proventos dos funcionários, servidores e inativos do Estado ficam reajustados em 8% (oito por cento).\n§ 1.° - Os valores decorrentes do reajuste de que trata o \"caput\" deste artigo são os constantes dos Anexos I a XIII, na seguinte conformidade:\n1 - Anexo I - correspondente à carreira de Delegado de Polícia, de que trata o Artigo 2.° da Lei Complementar n. 492, de 23 de dezembro de 1986;\n2 - Anexo II - correspondente aos componentes da Polícia Militar, a que se refere o Artigo 10 da Lei Complementar n. 546, de 24 de junho de 1988;\n3 - Anexo III - correspondente aos servidores a que se refere o Artigo 1.° da Lei n. 3.787, de 14 de julho de 1983;\n4 - Anexo IV - correspondente aos servidores a que se refere o Artigo 1.° da Lei n. 3.788, de 14 de julho de 1983;\n5 - Anexo V - correspondente aos funcionários, servidores e inativos que optaram pela permanência na situação retribuitória anterior à Lei Complementar n. 247, de 6 de abril de 1981;\n6 - Anexos VI e VII - correspondentes aos funcionários, servidores e inativos que estejam percebendo vencimentos, salários, remuneração ou proventos calculados com base nas disposições do Decreto-lei Complementar n. 11, de 2 de março de 1970;\n7 - Anexos VIII e IX - correspondentes aos funcionários, servidores e inativos que estejam percebendo vencimentos, salários, remuneração ou proventos calculados com base na legislação anterior ao Decreto-lei Complementar n. 11, de 2 de março de 1970;\n8 - Anexo X - correspondente aos Integrantes da série de classes de Agente Fiscal de Rendas, de que trata o inciso I do Artigo 5.° da Lei Complementar n. 567, de 20 de julho de 1988;\n9 - Anexo XI - correspondente aos integrantes das séries de classes de Engenheiro, Arquiteto, Engenheiro Agrônomo e Assistente Agropecuário, de que trata o § 1.° do Artigo 1.° da Lei Complementar n. 540, de 27 de maio de 1988;\n10 - Anexo XII - correspondente aos integrantes da série de classes de Assistente Técnico de Pesquisa Científica e Tecnológica, de que trata o Artigo 6.° da Lei Complementar n. 662, de 11 de julho de 1991;\n11 - Anexo XIII - correspondente aos integrantes das classes de Auxiliar de Apoio à Pesquisa Científica e Tecnológica, Oficial de Apoio à Pesquisa Científica e Tecnológica, Agente de Apoio à Pesquisa Científica e Tecnológica e de Técnico de Apoio à Pesquisa Científica e Tecnológica, de que trata o Artigo 7.° da Lei Complementar n. 661, de 11 de julho de 1991.\n§ 2.° - Os valores da Escala de Vencimentos - Quadro do Magistério, instituída pelo Artigo 26 - A da Lei Complementar n. 444, de 27 de dezembro de 1985, constante do Artigo 2.° da Lei Complementar n. 645, de 27 de dezembro de 1989, são, em decorrência do disposto no \"caput\", os fixados no Anexo XIV.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Os vencimentos, salários e proventos dos funcionários, servidores e inativos, mencionados neste artigo, em decorrência de reclassificação das respectivas classes, carreiras e série de classes, já computado o percentual de que trata o Artigo 1.°, são os fixados nos Anexos XV a XXVI, na seguinte conformidade:\nI - Anexo XV - correspondente aos integrados da série de classes de Pesquisador Científico, de que trata o Artigo 1.° da Lei Complementar n. 327, de 14 de julho de 1983;\nII - Anexo XVI - correspondente aos integrantes da carreira de Procurador do Estado e dos Cargos em Comissão privativos de Procurador do Estado, de que trata o Artigo 2.° da Lei Complementar n. 560, de 15 de julho de 1988;\nIII - Anexo XVII - correspondente aos integrantes da carreira de Delegado de Polícia, de que trata o Artigo 2.° da Lei Complementar n. 545, de 24 de junho de 1988;\nIV - Anexo XVIII - correspondente aos integrantes das carreiras policiais civis, de que trata o § 1.° do Artigo 1.° da Lei Complementar n. 547, de 24 de junho de 1988;\nV - Anexo XIX - correspondente aos integrantes da série de classes de Agente de Segurança Penitenciária, de que trata o § 1.° do Artigo 1.° da Lei Complementar n. 548, de 24 de junho de 1988;\nVI - Anexo XX - correspondente aos integrantes das classes de Auxiliar Administrativo Tributário e Técnico Administrativo Tributário, de que trata o § 1.° do Artigo 5.° da Lei Complementar n. 565, de 20 de julho de 1988;\nVII - Anexo XXI - correspondente aos integrantes da série de classes de Contador e dos Cargos em Comissão, de que trata o § 1.° do Artigo 12 da Lei Complementar n. 549, de 24 de junho de 1988;\nVIII - Anexo XXII - correspondente aos integrantes das classes de Auditor I, II e III, de trata a Lei Complementar n. 574, de 11 de novembro de 1988;\nIX - Anexo XXIII - correspondente aos integrantes das classes de Auxiliar Administrativo Fazendário I, II, III e IV, de que trata o Artigo 11 da Lei Complementar n. 591, de 29 de dezembro de 1988;\nX - Anexo XXIV - correspondente aos integrantes das classes de Controlador de Pagamento de Pessoal I, II, III e IV, de que trata o § 1.° do Artigo 1.° da Lei Complementar n. 578, de 13 de dezembro de 1988;\nXI - Anexo XXV - correspondente aos componentes da Polícia Militar, a que se refere o Artigo 2.° da Lei Complementar n. 546, de 24 de junho de 1988;\nXII - Anexo XXVI - correspondente aos servidores a que se refere o Artigo 21 da Lei n. 4.569, de 16 de maio de 1985.\n§ 1.° - Os valores das Escalas de Vencimentos Nível Básico, Nível Médio, Área Saúde Nível Básico e Área Saúde Nível Médio, instituídas pelo Artigo 7.° da Lei Complementar n. 585, de 21 de dezembro de 1988, são, em decorrência do disposto no \"caput\", os fixados nos Anexos XXVII, XXVIII, XXIX e XXX.\n§ 2.° - Os valores das Escalas de Vencimentos Nível Superior e Cargos em Comissão, instituídas pelo Artigo 6.° da Lei Complementar n. 556, de 15 de julho de 1988, são em decorrência do disposto no \"caput\", os fixados nos Anexos XXXI e XXXII.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - A Escala de Vencimentos - Quadro do Magistério, instituída pelo Artigo 26-A da Lei Complementar n. 444, de 27 de dezembro de 1985, constante do Artigo 2.° da Lei Complementar n. 645, de 27 de dezembro de 1989, passa a ser constituída de 50 (cinqüenta) referências.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - A série de classes de docentes e as classes de Especialistas de Educação do Quadro do Magistério, a que se refere o Artigo 1.° da Lei Complementar n. 645, de 27 de dezembro de 1989, mantidas a denominação e a Tabela, ficam com as referências iniciais e finais fixadas na conformidade do Anexo XXXIII, que faz parte integrante desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.° - As classes constantes do Anexo XXXIV, que faz parte integrante desta lei, pertencentes à Escala de Vencimentos Nível Superior, instituída pelo Artigo 6.° da Lei Complementar n. 556, de 15 de julho de 1988, ficam com as respectivas faixas alteradas na conformidade do referido anexo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.° - As classes constantes do Anexo XXXV, que faz parte integrante desta lei, pertencentes à Escala de Vencimentos Nível Médio, instituída pelo Artigo 7.° da Lei Complementar n. 585, de 21 de dezembro de 1988, ficam com as respectivas faixas alteradas na conformidade do referido anexo.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.° - As classes constantes do Anexo XXXVI, que faz parte integrante desta lei, pertencentes à Escala de Vencimentos Área Saúde Nível Médio, instituída pelo Artigo 7.° da Lei Complementar n. 585, de 21 de dezembro de 1988, ficam com as respectivas faixas alteradas na conformidade do referido anexo.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.° - As classes constantes do Anexo XXXVII, previstas nas alíneas \"a\" e \"b\" do inciso II do Artigo 1.° da Lei n. 7.000, de 27 de dezembro de 1990, pertencentes ao Quadro do Ministério Público, ficam com as respectivas faixas alteradas na conformidade do referido anexo.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.° - Os títulos dos funcionários e servidores abrangidos pelo disposto nos Artigos 4.°, 5.°, 6.°, 7.° e 8.° desta lei serão apostilados pelas autoridades competentes.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - O vencimento mensal de Secretário de Estado fica fixado em Cr$ 478.087,56 (quatrocentos e setenta e oito mil, oitenta e sete cruzeiros e cinqüenta e seis centavos).\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Os valores das gratificações concedidas nos termos do Artigo 1.° da Lei n. 5.225, de 7 de julho de 1986, ficam reajustados na seguinte conformidade:\nI - para os servidores que exercem funções de nível universitário, enquadrados nas referências alfabéticas de A a Q:\na) Cr$ 4.240,88 (quatro mil, duzentos e quarenta cruzeiros e oitenta e oito centavos), quando em jornada de 40 (quarenta) horas semanais de trabalho;\nb) Cr$ 3.180,75 (três mil, cento e oitenta cruzeiros e setenta e cinco centavos), quando em jornada de 30 (trinta) horas semanais de trabalho;\nII - para os servidores enquadrados nas referências numéricas de I a XXXIII:\na) Cr$ 8.305,36 (oito mil, trezentos e cinco cruzeiros e trinta e seis centavos), quando em jornada de 40 (quarenta) horas semanais de trabalho;\nb) Cr$ 6.228,86 (seis mil, duzentos e vinte e oito cruzeiros e oitenta e seis centavos), quando em jornada de 30 (trinta) horas semanais de trabalho.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Os valores das gratificações concedidas nos termos do Artigo 1.° da Lei n. 5.226, de 7 de julho de 1986, ficam reajustados na seguinte conformidade:\nI - para os servidores que exercem funções de nível universitário, enquadrados nas referências alfabéticas de A a Q:\na) Cr$ 4.240,88 (quatro mil, duzentos e quarenta cruzeiros e oitenta e oito centavos), quando em jornada de 40 (quarenta) horas semanais de trabalho;\nb) Cr$ 3.180,75 (três mil, cento e oitenta cruzeiros e setenta e cinco centavos), quando em jornada de 30 (trinta) horas semanais de trabalho;\nII - para os servidores enquadrados nas referências numéricas de I a XXXIII:\na) Cr$ 8.305,36 (oito mil, trezentos e cinco cruzeiros e trinta e seis centavos), quando em jornada de 40 (quarenta) horas semanais de trabalho;\nb) Cr$ 6.228,86 (seis mil, duzentos e vinte e oito cruzeiros e oitenta e seis centavos), quando em jornada de 30 (trinta) horas semanais de trabalho.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - O valor das pensões mensais concedidas aos participantes civis da Revolução Constitucionalista de 1932, de que trata a Lei n. 1.890, de 18 de dezembro de 1978, alterada pelas Leis n. 3.988, de 26 de dezembro de 1983 e 5.417, de 15 de dezembro de 1986 e o Artigo 6.° da Lei Complementar n. 519, de 1.° de outubro de 1987, fica fixado em Cr$ 29.123,00 (vinte e nove mil, cento e vinte e três cruzeiros).\nParágrafo único - O disposto neste artigo aplica-se, também, às pensões concedidas a mutilados civis da Revolução Constitucionalista de 1932, de que trata a Lei n. 3.242, de 16 de novembro de 1955, alterada pelas Leis n. 4.101, de 4 de setembro de 1957, 9.936, de 4 de dezembro de 1967 e 5.417, de 15 de dezembro de 1986.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - O valor das pensões mensais vitalícias concedidas aos portadores de hanseníase, de que trata a Lei n. 1.907, de 20 de dezembro de 1978, alterada pelo Artigo 21 da Lei Complementar n. 467, de 2 de julho de 1986 e pelo Artigo 17 da Lei Complementar n. 581, de 20 de dezembro de 1988, fica fixado em Cr$ 29.123,00 (vinte e nove mil, cento e vinte três cruzeiros).\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Quando, com o reajuste concedido por esta lei, resultar retribuição global mensal inferior aos valores fixados nos incisos deste artigo, será concedido ao funcionário ou servidor um reajuste complementar, para que sua retribuição global mensal corresponda a esses valores, na seguinte conformidade:\nI - Cr$ 32.473,33 (trinta e dois mil, quatrocentos e setenta e três cruzeiros e trinta e três centavos), quando em jornada completa de trabalho;\nII - Cr$ 24.355,00 (vinte e quatro mil, trezentos e cinqüenta e cinco cruzeiros) quando em jornada comum de trabalho;\nIII - Cr$ 16.236,67 (dezesseis mil, duzentos e trinta e seis cruzeiros e sessenta e sete centavos), quando em jornada de 20 (vinte) horas semanais de trabalho.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Os valores do salário-família e do salário-esposa ficam fixados em Cr$ 484,94 (quatrocentos e oitenta e quatro cruzeiros e noventa e quatro centavos).\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - O limite máximo de retribuição global mensal, a que se refere o inciso XII do Artigo 115 da Constituição Estadual, aplicável aos servidores de quem tratam os Artigos 124 \"caput\" e 138 da mesma Constituição, fica fixado em 1.214.787,90 (um milhão, duzentos e catorze mil, setecentos e oitenta e sete cruzeiros e noventa centavos).\nParágrafo único - Se a aplicação desta lei acarretar retribuição global mensal superior ao limite fixado neste artigo, restringir-se-á o reajuste à importância que faltar para atingir esse limite.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - A gratificação fixa concedida aos funcionários, servidores e inativos, em 1.° de maio de 1991, fica com seus valores fixados na seguinte conformidade:\nI - Cr$ 23.744,00 (vinte e três mil, setecentos e quarenta e quatro cruzeiros), quando em jornada de 40 (quarenta) horas semanais de trabalho;\nII - Cr$ 17.808,00 (dezessete mil, oitocentos e oito cruzeiros), quando em jornada de 30 (trinta) horas semanais de trabalho;\nIII - Cr$ 11.872,00 (onze mil, oitocentos e setenta e dois cruzeiros), quando em jornada de 20 (vinte) horas semanais de trabalho.\n§ 1.° - Os funcionários e servidores, integrantes das Escalas de Vencimentos Nível Básico e Nível Médio, Área Saúde Nível Básico e Nível Médio não farão jus à gratificação de que trata este artigo, quando designados para o exercício de cargo de comando pertencente às Escalas de Vencimentos Nível Superior e Cargos em Comissão, na qualidade de substituto, responsável por cargo vago ou, ainda, em \"pro labore\" de que trata o Artigo 28 de Lei n. 10.168, de 10 de julho de 1968.\n§ 2.° - O disposto no parágrafo anterior aplica-se também à hipótese prevista no § 3.° do Artigo 7.° da Lei Complementar n. 180, de 12 de maio de 1978.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - A gratificação de que trata o artigo anterior desta lei não se incorporará aos vencimentos, salários, remuneração, ou proventos e não será considerada para efeito de cálculo de quaisquer vantagens pecuniárias.\nParágrafo único - Sobre o valor da gratificação de que trata este artigo incidirão os descontos devidos ao Instituto de Assistência Médica ao Servidor Público Estadual - IAMSPE e ao Instituto de Previdência do Estado de São Paulo - IPESP.\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20 - Revogado.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - Não farão jus à Gratificação de Informática de que trata o artigo anterior:\nI - os funcionários e servidores integrantes das classes de que tratam as Leis Complementares n. 565, de 20 de julho de 1988, 578, de 13 de dezembro de 1988 e 591, de 29 de dezembro de 1988, salvo se estiverem designados para o exercício de cargo de comando pertencente aos sistemas retribuitórios das Leis Complementares n. 556, de 15 de julho de 1988 e 585, de 21 de dezembro de 1988, na qualidade de substituto, responsável por cargo vago ou, ainda, em \"pro labore\" de que trata o Artigo 28 da Lei n. 10.168, de 10 de julho de 1968;\nII - os funcionários e servidores que percebam benefícios pecuniários a título de Gratificação Especial - SUDS e Programa de Gerenciamento Integral - PGI, oriundos do Convênio SUDS/SP-87, nos termos dos Decretos n. 28.368, de 3 de maio de 1988 e 28.410, de 20 de maio de 1988.\n"
+      },
+      "art-0022": {
+       "label": "Artigo 22",
+       "kind": "article",
+       "text": "Artigo 22 - Ficam incluídos na Lei n. 4.569, de 16 de maio de 1985, os seguintes dispositivos:\nI - o Artigo 21-A:\n\"Artigo 21-A - A retribuição pecuniária dos servidores ferroviários abrangidos por esta lei compreende salário e vantagem pecuniária.\";\nII - o Artigo 21 - B:\n\"Artigo 21-B - A vantagem pecuniária a que se refere o artigo anterior corresponde ao adicional por tempo de serviço, de trata o Artigo 129 da Constituição do Estado.\nParágrafo único - O adicional por tempo de serviço, a que se refere este artigo, será calculado na base de 5% (cinco por cento), por qüinqüênio de serviço, sobre o valor do salário, não podendo ser computado, nem acumulado para fins de concessão de acréscimos ulteriores, sobre o mesmo título ou idêntico fundamento nos termos do inciso XVI do Artigo 115 da Constituição do Estado.\"\n"
+      },
+      "art-0023": {
+       "label": "Artigo 23",
+       "kind": "article",
+       "text": "Artigo 23 - Passam a vigorar com a seguinte redação as alíneas \"f\" e \"k\" do inciso II do Artigo 1.° da Lei n. 7.383, de 19 de junho de 1991:\n\"f) 64 (sessenta e quatro) de Auxiliar de NECRÓPSIA I;\nk) 80 (oitenta) de Atendente de Necrotério Policial I;\"\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "Artigo 24 - O disposto nesta lei aplica-se nas mesmas bases e condições:\nI - aos funcionários e servidores das Autarquias do Estado;\nII - aos funcionários e servidores dos Quadros do Tribunal de Justiça, do Primeiro Tribunal e Segundo Tribunal de Alçada Civil, do Tribunal de Alçada Criminal, do Tribunal de Justiça Militar, do Tribunal de Contas e do Quadro da Secretaria da Assembléia Legislativa;\nIII - aos integrantes dos Quadros Especiais instituídos pelo Artigo 7.° da Lei n. 119, de 29 de junho de 1973, sob a responsabilidade da Secretaria de Energia e Saneamento; pelo Artigo 7.° da Lei n. 10.430, de 16 de dezembro de 1971; pelo inciso I do Artigo 1.° do Decreto n. 24.960, de 10 de abril de 1986, sob a responsabilidade da Secretaria da Fazenda; aos integrantes da Parte Especial do Quadro da ex-autarquia Instituto de Pesquisas Tecnológicas, sob a responsabilidade da Secretaria da Ciência, Tecnologia e Desenvolvimento Econômico, bem como aos integrantes do Quadro Especial instituído pelo Artigo 3.° da Lei n. 6.470, de 15 de junho de 1989, sob a responsabilidade da Secretaria de Esportes e Turismo.\n"
+      },
+      "art-0025": {
+       "label": "Artigo 25",
+       "kind": "article",
+       "text": "Artigo 25 - As disposições dos Artigos 5.°, 6.° e 7.° desta lei serão aplicados mediante decreto aos funcionários e servidores abrangidos pelos incisos I e III do artigo anterior.\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 - O disposto nesta lei será computado:\nI - no cálculo dos proventos dos inativos; e\nII - no cálculo da retribuição-base para determinação do valor da pensão mensal devida pelo Instituto de Previdência do Estado de São Paulo - Ipesp.\n"
+      },
+      "art-0027": {
+       "label": "Artigo 27",
+       "kind": "article",
+       "text": "Artigo 27 - As despesas resultantes da aplicação desta lei serão cobertas com as dotações próprias do orçamento, ficando o Poder Executivo autorizado a abrir, para o corrente exercício, créditos suplementares até o limite de Cr$ 210.000.000.000,00 (duzentos e dez bilhões de cruzeiros), na forma prevista pelo Artigo 43, § 1.°, da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0028": {
+       "label": "Artigo 28",
+       "kind": "article",
+       "text": "Artigo 28 - Esta lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1.° de agosto de 1991, ficando revogado o Artigo 10 da Lei Complementar n. 209, de 17 de janeiro de 1979.\nPalácio dos Bandeirantes, 3 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFrederico Mathias Mazzucchelli\nSecretário da Fazenda\nMiguel Tebar Barrionuevo\nSecretário da Administração e Modernização do Serviço Público\nEduardo Maia de Castro Ferraz\nSecretário de Planejamento e Gestão\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1991.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 7.578, de 03/12/1991) was altered 3 time(s) by the dates the portal cites, the latest on 2008-12-17."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07579",
+   "short": "Lei 7579/1991",
+   "title": "Lei nº 7.579, de 05/12/1991 (Autoriza a Fazenda do Estado a contratar a concessão de uso de terreno situado em Braúna)",
+   "url": "https://www.al.sp.gov.br/norma/19106",
+   "first_law": "lei-1991-07579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7579-05.12.1991.html",
+     "sha256": "4bbd22690e4400ff9ce5a1bf14c9494460eb4b45f884c6b8c218e84c09c3d2ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.579, DE 05 DE DEZEMBRO DE 1991\nAutoriza a Fazenda do Estado a contratar a concessão de uso de terreno situado em Braúna\nO GOVEVNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a contratar, nos termos do Artigo 7.° do Decreto-lei federal n. 271, de 28 de fevereiro de 1967, com o Município de Braúna, gratuitamente, pelo prazo de 20 (vinte) anos, a concessão de uso de terreno constituído de duas áreas, que formam um só todo com 1.060m², situado naquele município, para ampliação e reforma de prédio destinado à instalação de Unidade Mista de Saúde do Sistema Único de Saúde do Estado de São Paulo - SUS-SP, assim descrito e confrontado:\nInicia no ponto \"A\", situado na confluência dos alinhamentos prediais das Ruas Duque de Caxias e Tiradentes; desse ponto segue em linha reta pelo alinhamento predial da Rua Duque de Caxias na distância de 53m (cinquenta e três metros) até atingir o ponto \"B\"; daí, deflete à direita 90.°, segue em linha reta confrontando com a propriedade de Deziderio Zago e Egidio Zago na distância de 20m (vinte metros) até atingir o ponto \"C\"; daí, deflete à direita 90.°, segue em linha reta confrontando em 13m (treze metros) com Benedito T. Gomes e em 40m (quarenta metros) com quem de direito, perfazendo essas medidas o total de 53m (cinquenta e três metros) até atingir o ponto \"D\", situado junto ao alinhamento predial da Rua Tiradentes; daí, deflete à direita 90.°, segue em linha reta pelo último alinhamento predial citado na distância de 20m (vinte metros) até atingir o ponto \"A\", inicial, encerrando a superfície de 1.060m2 (um mil e sessenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nMarcos Pacheco de Toledo Ferraz\nRespondendo pelo Expediente da Secretaria da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07580",
+   "short": "Lei 7580/1991",
+   "title": "Lei nº 7.580, de 05/12/1991 (Autoriza a Fazenda do Estado a receber, mediante concessão de uso, com encargos, imóvel pertencente ao Município de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/19107",
+   "first_law": "lei-1991-07580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7580-05.12.1991.html",
+     "sha256": "7ada9cc571e68e5559d6cd8983671541b231bfe0b91f05732ec1cef357fadb83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.580, DE 05 DE DEZEMBRO DE 1991\nAutoriza a Fazenda do Estado a receber, mediante concessão de uso, com encargos, imóvel pertencente ao Município de São Paulo\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a receber, mediante concessão de uso, com encargos, pelo prazo de 40 (quarenta) anos, terreno de propriedade do Município de São Paulo e nele localizado, caracterizado na Planta n.º 06.914, da Procuradoria Geral do Estado, constante do Processo n.º 102.645/90-PPI/PGE, destinado à construção de prédio para abrigar o Foro Regional de Vila Prudente, assim descrito e confrontado:\ninicia no ponto \"0\" (zero) conforme planta de n.º 6914, situado a 5,45m (cinco metros e quarenta e cinco centímetros) aproximadamente da confluência da Rua Aracati-Mirim e Avenida Francisco Falconi; daí, segue em linha reta no rumo de NE31º12'55\" e na distância de 3,92m (três metros e noventa e dois centímetros) até o ponto \"1\"; daí, deflete à direita e segue em linha reta no rumo de NE71º27'08\" e na distância de 3,05m (três metros e cinco centímetros) até o ponto \"2\", situado no alinhamento predial da Rua Aracati-Mirim; dai, segue em linha reta pelo alinhamento predial da Rua Aracati-Mirim no rumo de SE76º58'01\" e na distância de 8,85m (oito metros e oitenta e cinco centímetros) até o ponto \"3\"; daí, segue em linha reta pelo mesmo alinhamento predial no rumo de SE76º56'29\" e na distância de 136,48m (cento e trinta e seis metros e quarenta e oito centímetros) até o ponto \"4\"; daí, segue em linha reta sempre pelo alinhamento predial da Rua Aracati-Mirim no rumo de SE76º51'32\" e na distância de 7,29m (sete metros e vinte e nove centímetros) até o ponto \"5\"; daí, deflete à direita e segue em linha reta confrontando com o terreno de propriedade da Prefeitura Municipal de São Paulo, no rumo de SW19º59'54\" e na distância de 117,66m (cento e dezessete metros e sessenta e seis centímetros) até o ponto \"6\", situado junto ao acesso do Crematório de Vila Alpina; daí, deflete à direita e segue em linha reta pelo acesso acima mencionado, no rumo de NW78º20'29\" e na distância de 75,37m (setenta e cinco metros e trinta e sete centímetros) até o ponto \"7\", situado no PC da curva e na Praça Heliponto; daí, em curva pela Praça acima mencionada e por alambrado no desenvolvimento de 80,22m (oitenta metros e vinte e dois centímetros) até o ponto \"8\", situado no PT da curva e no alinhamento predial da Av. Francisco Falconi; daí, segue em linha reta pelo alinhamento predial da mencionada avenida no rumo de NW0º19'51\" e na distância de 59,58m (cinquenta e nove metros e cinquenta e oito centímetros) até o ponto \"0\", início da presente descrição e encerrando a área de 15.515m² (quinze mil, quinhentos e quinze metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Fica a Fazenda do Estado autorizada a assumir os seguintes encargos e obrigações, previstos pela Lei Municipal n. 10.874, de 20 de julho de 1990:\nI - não utilizar a área para finalidade diversa da prevista nesta lei;\nII - construir na área concedida as edificações necessárias ao funcionamento do Fórum Regional de Vila Prudente;\nIII - apresentar, para aprovação pelos órgãos técnicos da Prefeitura, no prazo máximo de 1 (um) ano, a partir da lavratura do instrumento de concessão, os projetos e memoriais das edificações a serem executadas, que deverão atender às exigências legais;\nIV - iniciar as obras dentro de 2 (dois) anos a contar da aprovação dos projetos, e concluí-las no prazo máximo de 4 (quatro) anos após o seu início;\nV - não ceder o imóvel no todo ou em parte a terceiros;\nVI - não permitir que terceiros se apossem do imóvel, dando conhecimento imediato à Prefeitura de qualquer turbação de posse que se verifique;\nVII - zelar pela limpeza e conservação do imóvel, devendo providenciar, às suas expensas, qualquer obra de manutenção que se fizer necessária;\nVIII - responder, perante o Poder Público, pelos eventuais tributos referentes ao imóvel;\nIX - arcar com todas as despesas oriundas da concessão, inclusive as relativas à lavratura e registro do respectivo instrumento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel pelo Estado para o fim a que se destina e o cumprimento dos encargos estabelecidos no artigo anterior, sob pena de rescisão de pleno direito da concessão, revertendo a posse da área ao Município concedente e incorporando-se ao seu patrimônio as edificações e benfeitorias nela executadas, ainda que necessárias, sem direito de retenção e independentemente de pagamento ou indenização, o mesmo ocorrendo ao termo do prazo fixado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07581",
+   "short": "Lei 7581/1991",
+   "title": "Lei nº 7.581, de 05/12/1991 (Dá denominação de \"Prof. Itajahy Feitosa Martins\" à EEPG do Parque dos Camargos II, em Barueri.)",
+   "url": "https://www.al.sp.gov.br/norma/19108",
+   "first_law": "lei-1991-07581",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7581-05.12.1991.html",
+     "sha256": "82d8c31492a6736a2bfa26ec73655116b7b63bb14bc5f3e5d4c3356c4d8d11d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.581, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Itajahy Feitosa Martins\" à EEPG do Parque dos Camargos II, em Barueri.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Itajahy Feitosa Martins \" a Escola Estadual de 1.º Grau do Parque dos Camargos II, em Barueri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07582",
+   "short": "Lei 7582/1991",
+   "title": "Lei nº 7.582, de 05/12/1991 (Dá denominação de \"Prof. Benedito Rodrigues\" à EEPG Bairro Santa Julieta, em Salto de Pirapora.)",
+   "url": "https://www.al.sp.gov.br/norma/19109",
+   "first_law": "lei-1991-07582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7582-05.12.1991.html",
+     "sha256": "860a0d7ae30367cf7cf022c5855b27109357f9d6428a612b9a3dd7f4be1c104e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.582, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Benedito Rodrigues\" à EEPG Bairro Santa Julieta, em Salto de Pirapora.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Benedito Rodrigues\" a Escola Estadual de 1.º Grau Bairro Santa Julieta, em Salto de Pirapora.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07583",
+   "short": "Lei 7583/1991",
+   "title": "Lei nº 7.583, de 05/12/1991 (Dá denominação de \"Profª. Divani Maria Cardoso\" à EEPG(A) de Vila Loty, em Itanhaém.)",
+   "url": "https://www.al.sp.gov.br/norma/19110",
+   "first_law": "lei-1991-07583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7583-05.12.1991.html",
+     "sha256": "d9c06f31cf7a8c5592931bda1a827e60760c85fe14ecf27b3c7165d88c3992db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.583, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Profª. Divani Maria Cardoso\" à EEPG(A) de Vila Loty, em Itanhaém.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Divani Maria Cardoso\" a Escola Estadual de 1.° Grau (Agrupada) de Vila Loty, em Itanhaém.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07584",
+   "short": "Lei 7584/1991",
+   "title": "Lei nº 7.584, de 05/12/1991 (Dá denominação de \"Profª. Yolanda Marinho Lessa\" à EEPG da Vila Jurumirim, em Piraju.)",
+   "url": "https://www.al.sp.gov.br/norma/19111",
+   "first_law": "lei-1991-07584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7584-05.12.1991.html",
+     "sha256": "d965edee78634af0155339884258d8a87658bb032505a656ca7eff3c80af97aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.584, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Profª. Yolanda Marinho Lessa\" à EEPG da Vila Jurumirim, em Piraju.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Yolanda Marinho Lessa\" a Escola Estadual de 1.º Grau da Vila Jurumirim, em Piraju.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07585",
+   "short": "Lei 7585/1991",
+   "title": "Lei nº 7.585, de 05/12/1991 (Dá denominação a estabelecimento de ensino situado em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/19112",
+   "first_law": "lei-1991-07585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7585-05.12.1991.html",
+     "sha256": "40fc2fd58d1b62d8b7e728b19511ef5d7f3202bdd803ea1527f00a0bd898f688",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.585, DE 05 DE DEZEMBRO DE 1991\n(Projeto de lei nº 282/91, do deputado Junji Abe)\nDá denominação a estabelecimento de ensino situado em Jacareí.\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Tereza Ganessali de Oliveira\" a Escola Estadual de 1.º Grau (Rural) do Bairro da Cerâmica, em Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\nLEI N. 7.585, DE 5 DE DEZEMBRO DE 1991\n(Projeto de lei nº 282/91, do deputado Junji Abe)\nDá denominação a estabelecimento de ensino situado em Jacareí.\nRetificação do D.O. de 6-12-91\nArtigo 1.° - Na 2.ª linha\nOnde se lê:... \"Prof.ª Maria Tereza Ganessali de Oliveira\" a Escola...\nleia-se:... \"Prof.ª Maria Tereza Ganassali de Oliveira\" a Escola...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07586",
+   "short": "Lei 7586/1991",
+   "title": "Lei nº 7.586, de 05/12/1991 (Dá denominação de \"Renato Nogueira\" à Casa da Agricultura de Porangaba, em Porangaba.)",
+   "url": "https://www.al.sp.gov.br/norma/19113",
+   "first_law": "lei-1991-07586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7586-05.12.1991.html",
+     "sha256": "e8a8ba44d5b09aa6d4b56c1d13fb9a72295da40b1829486e3b9b76b31e883f29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.586, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Renato Nogueira\" à Casa da Agricultura de Porangaba, em Porangaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Renato Nogueira\" a Casa da Agricultura de Porangaba, em Porangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nJosé Antonio Barros Munhoz\nSecretário de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07587",
+   "short": "Lei 7587/1991",
+   "title": "Lei nº 7.587, de 05/12/1991 (Dá denominação de \"Profª. Cecília da Palma Valentim Sardinha\" à EEPG da Cidade Ariston, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/19114",
+   "first_law": "lei-1991-07587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7587-05.12.1991.html",
+     "sha256": "d39e3b14873191218d822a99f2903fdc8ea09c024fac4ff2a6fbefe9dd793510",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.587, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Profª. Cecília da Palma Valentim Sardinha\" à EEPG da Cidade Ariston, em Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Cecília da Palma Valentim Sardinha\" a Escola Estadual de 1.º Grau da Cidade Ariston, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07588",
+   "short": "Lei 7588/1991",
+   "title": "Lei nº 7.588, de 05/12/1991 (Dá denominação de \"Doardo Borsari\" à EEPG(R) do Bairro Videira, em  Indaiatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/19115",
+   "first_law": "lei-1991-07588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7588-05.12.1991.html",
+     "sha256": "f8e68be0dcc62121e584eba0c25ffab4e651ba2d26d97afb67e8f061edf593c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.588, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Doardo Borsari\" à EEPG(R) do Bairro Videira, em Indaiatuba.\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Doardo Borsari\" a Escola Estadual de 1.° Grau (Rural) do Bairro Videira, em Indaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07589",
+   "short": "Lei 7589/1991",
+   "title": "Lei nº 7.589, de 05/12/1991 (Dá denominação de \"Profª. Hermínia de Andrade Pfuhl Neves\" à EEPG Vila Verde I, em São Miguel Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19116",
+   "first_law": "lei-1991-07589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7589-05.12.1991.html",
+     "sha256": "ba784ff274e3e529c79c1de7483686feb28d8033fd4345db647adc6c9fb0dc74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.589, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Profª. Hermínia de Andrade Pfuhl Neves\" à EEPG Vila Verde I, em São Miguel Paulista, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Hermínia de Andrade Pfuhl Neves\" a Escola Estadual de 1.º Grau Vila Verde I, em São Miguel Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07590",
+   "short": "Lei 7590/1991",
+   "title": "Lei nº 7.590, de 05/12/1991 (Dá denominação de \"Prof. José Sanches Josende\" à EEPG Conjunto Residencial Jd. Aeroporto, em Mogi das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/19117",
+   "first_law": "lei-1991-07590",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7590-05.12.1991.html",
+     "sha256": "3a02a35edb3625d48189a24281834f04af8e7da171a39e2059630ff778be5e40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.590, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. José Sanches Josende\" à EEPG Conjunto Residencial Jd. Aeroporto, em Mogi das Cruzes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Sanches Josende\" a Escola Estadual de 1.º Grau Conjunto Residencial Jardim Aeroporto, em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07591",
+   "short": "Lei 7591/1991",
+   "title": "Lei nº 7.591, de 05/12/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/19118",
+   "first_law": "lei-1991-07591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7591-05.12.1991.html",
+     "sha256": "4e621394950634ee1abaab35d2f309ca31d567ffbd3234c35fb25b38823899b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.591, DE 05 DE DEZEMBRO DE 1991\nDeclara de utilidade pública a \"Creche O Pequeno Polegar\", com sede em Assis.\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei: ,\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Creche \"O Pequeno Polegar\", com sede em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nAlda Marco Antonio\nSecretária do Menor\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07592",
+   "short": "Lei 7592/1991",
+   "title": "Lei nº 7.592, de 05/12/1991 (Dá denominação ao Centro de Saúde de Guaraci.)",
+   "url": "https://www.al.sp.gov.br/norma/19119",
+   "first_law": "lei-1991-07592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7592-05.12.1991.html",
+     "sha256": "2e130cd9a432210b5141cc1e32c61cfad738d36b0cf2411ce9c2377ef71e37fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.592, DE 05 DE DEZEMBRO DE 1991\n(Projeto de lei nº 367/91, do Deputado Uebe Rezeck)\nDá denominação ao Centro de Saúde de Guaraci.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jeronimo Ferreira de Oliveira\" o Centro de Saúde de Guaraci, em Guaraci.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nMarcos Pacheco de Toledo Ferraz\nRespondendo pelo Expediente da Secretaria da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07593",
+   "short": "Lei 7593/1991",
+   "title": "Lei nº 7.593, de 05/12/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/19120",
+   "first_law": "lei-1991-07593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7593-05.12.1991.html",
+     "sha256": "cca1221f055ab783d68f435522a8dcf4ebc91e5ad54a9bd3ec0c485dad7da2b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.593, DE 05 DE DEZEMBRO DE 1991\nDeclara de utilidade pública a \"Legião Mirim de Lençóis Paulista\", com sede em Lençóis Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Legião Mirim de Lençóis Paulista\", com sede em Lençóis Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07594",
+   "short": "Lei 7594/1991",
+   "title": "Lei nº 7.594, de 05/12/1991 (Dá denominação de \"Prof. Edson Morro\" à Delegacia de Ensino de Carapicuíba, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/19121",
+   "first_law": "lei-1991-07594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7594-05.12.1991.html",
+     "sha256": "2fe91dfac4625de950f74407b6d24504191dc1af9937bb408ee4f6bc104c9771",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.594, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Edson Morro\" à Delegacia de Ensino de Carapicuíba, em Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Edson Morro\" a Delegacia de Ensino de Carapicuíba, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07595",
+   "short": "Lei 7595/1991",
+   "title": "Lei nº 7.595, de 05/12/1991 (Dá denominação a estabelecimento de ensino situado em Jaguariuna.)",
+   "url": "https://www.al.sp.gov.br/norma/19122",
+   "first_law": "lei-1991-07595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7595-05.12.1991.html",
+     "sha256": "93ae5582b07197c655ae0227724f068fd9392927ce78948815d0c82384fb2467",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.595, DE 05 DE DEZEMBRO DE 1991\n(Projeto de lei nº 478/91, do Deputado João Leiva)\nDá denominação a estabelecimento de ensino situado em Jaguariuna.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Júlia Calhau Rodrigues\" a Escola Estadual de 1.º Grau do Bairro Dom Bosco, em Jaguariuna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07596",
+   "short": "Lei 7596/1991",
+   "title": "Lei nº 7.596, de 05/12/1991 (Altera a redação da <a target='_blank' class='anotacao-link' href='/norma/20755'>Lei n. 7.175, de 30 de abril de 1991</a>)",
+   "url": "https://www.al.sp.gov.br/norma/19123",
+   "first_law": "lei-1991-07596",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7596-05.12.1991.html",
+     "sha256": "efdff3c2c69d87b42243cc774aa00500669c52091df0bbc80fd6882e9080c164",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.596, DE 05 DE DEZEMBRO DE 1991\nAltera a redação da Lei n. 7.175, de 30 de abril de 1991\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 7.175, de 30 de abril de 1991, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Prof. Flávio Nascimento\" a Escola Estadual de 1.º Grau (Rural) do Bairro Nova Suíça, em Piracicaba.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07597",
+   "short": "Lei 7597/1991",
+   "title": "Lei nº 7.597, de 05/12/1991 (Dá denominação de \"Padre Bento\" ao Complexo Hospitalar de Guarulhos, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/19124",
+   "first_law": "lei-1991-07597",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7597-05.12.1991.html",
+     "sha256": "5ef7b376a0dff4c8133864acc0e1c5201ed74204af6c1056eb5060456d9f5538",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.597, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Padre Bento\" ao Complexo Hospitalar de Guarulhos, em Guarulhos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Padre Bento\" o Complexo Hospitalar de Guarulhos, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nMarcos Pacheco de Toledo Ferraz\nRespondendo pelo Expediente da Secretaria da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07598",
+   "short": "Lei 7598/1991",
+   "title": "Lei nº 7.598, de 05/12/1991 (Dá denominação de \"Doutor Mousart Alves da Silva\" à EEPG de Cajuru, em Cajuru.)",
+   "url": "https://www.al.sp.gov.br/norma/19125",
+   "first_law": "lei-1991-07598",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7598-05.12.1991.html",
+     "sha256": "6ef1c9b0f0d13c2d23c5e526cd9f5446ecbc8d5c82707368e579a2ef159580d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.598, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Doutor Mousart Alves da Silva\" à EEPG de Cajuru, em Cajuru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Doutor Mousart Alves da Silva\" a Escola Estadual de 1.º Grau de Cajuru, em Cajuru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07599",
+   "short": "Lei 7599/1991",
+   "title": "Lei nº 7.599, de 05/12/1991 (Dá denominação de \"Prof. Sérgio Rocha Kiehl\" à EEPG(A) Conjunto Residencial Preste Maia, Distrito de Guaianazes, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19126",
+   "first_law": "lei-1991-07599",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7599-05.12.1991.html",
+     "sha256": "0be0d5e09ddaf1c6526701efbb7b1cc441e1a1911c78bbc7aaa7ccf6fd7c6ba7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.599, DE 05 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Sérgio Rocha Kiehl\" à EEPG(A) Conjunto Residencial Preste Maia, Distrito de Guaianazes, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Sérgio Rocha Kiehl\" a Escola Estadual de 1.° Grau (Agrupada) Conjunto Residencial Prestes Maia, Distrito de Guaianazes, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07600",
+   "short": "Lei 7600/1991",
+   "title": "Lei nº 7.600, de 05/12/1991 (Altera a redação da <a target='_blank' class='anotacao-link' href='/norma/20090'>Lei n. 7.446, de 16/07/1991</a>)",
+   "url": "https://www.al.sp.gov.br/norma/19127",
+   "first_law": "lei-1991-07600",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7600-05.12.1991.html",
+     "sha256": "5fd65994d26360e8bdd2162bcaf6a0c2795a9d169fc2b06facd3ee5e34b88677",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.600, DE 05 DE DEZEMBRO DE 1991\nAltera a redação da Lei n. 7.446, de 16/07/1991\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 7.446, de 16 de julho de 1991, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Prof. Jorge Nino Soares\" a Escola Estadual de 1.º Grau Bairro dos Justinos, em Juquitiba.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07601",
+   "short": "Lei 7601/1991",
+   "title": "Lei nº 7.601, de 10/12/1991 (Dá denominação de \"Prof. William Ortiz\" ao Viaduto localizado na Rodovia Raposo Tavares, KM 22,800, que serve de acesso à Granja Viana e adjacências.)",
+   "url": "https://www.al.sp.gov.br/norma/19098",
+   "first_law": "lei-1991-07601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7601-10.12.1991.html",
+     "sha256": "c056f4493bbdf4cd1c5d444490af961ec27a53841cc802a557d068260cb4de24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.601, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. William Ortiz\" ao Viaduto localizado na Rodovia Raposo Tavares, KM 22,800, que serve de acesso à Granja Viana e adjacências.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. William Ortiz\" o viaduto localizado na Rodovia Raposo Tavares, km 22,800, que serve de acesso à Granja Viana e adjacências.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudia Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07602",
+   "short": "Lei 7602/1991",
+   "title": "Lei nº 7.602, de 10/12/1991 (Dá denominação de \"Eufrozina Maria de Jesus\" ao Centro de Saúde III, em Aguaí.)",
+   "url": "https://www.al.sp.gov.br/norma/19065",
+   "first_law": "lei-1991-07602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7602-10.12.1991.html",
+     "sha256": "92b7b87702f47f6cef76cd262a6f6aa2914bbb27fdb075c21d9ef88183f4e255",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.602, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Eufrozina Maria de Jesus\" ao Centro de Saúde III, em Aguaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eufrozina Maria de Jesus\" o Centro de Saúde III, em Aguaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07603",
+   "short": "Lei 7603/1991",
+   "title": "Lei nº 7.603, de 10/12/1991 (Dá denominação a estabelecimento de ensino situado em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/19066",
+   "first_law": "lei-1991-07603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7603-10.12.1991.html",
+     "sha256": "d4ce540cff7c8f8dcd3743ca3ef8567a6a316e7b5186344503c2f594c340b136",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.603, DE 10 DE DEZEMBRO DE 1991\n(Projeto de lei nº 20/91, do deputado Barros Munhoz)\nDá denominação a estabelecimento de ensino situado em Votorantim.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Cândido dos Santos\" a Escola Estadual de 1.º (Agrupada) Campo Verde, em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\nLEI N. 7.603, DE 10 DE DEZEMBRO DE 1991\n(Projeto de lei nº 20/91, do deputado Barros Munhoz)\nRetificação do D.O. de 11-12-91\nLeia-se como segue e não como foi publicada\nArtigo 1.º - Passa a denominar-se \"Prof. Cândido dos Santos\" a Escola Estadual de 1.º Grau (Agrupada) Campo Verde, em Votorantim.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07604",
+   "short": "Lei 7604/1991",
+   "title": "Lei nº 7.604, de 10/12/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/19067",
+   "first_law": "lei-1991-07604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7604-10.12.1991.html",
+     "sha256": "3d8e218d0c447313fd4e195e3c4f7fd50a9a69e2cfa17a6863869fa6b79d992c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.604, DE 10 DE DEZEMBRO DE 1991\n(Projeto de lei nº 237/91, do deputado Dalla Pria)\nDeclara de utilidade pública a \"Sociedade Evangélica Lar de Betânia\", com sede em São José do Rio Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sociedade Evangélica Lar de Betânia\", com sede em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nNader Wafae\nSecretário da Saúde\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\nRetificação do D.O. de 11-12-91\nArtigo 1.º - Na 1.ª linha\nOnde se lê: E declarada de utilidade pública ...\nleia-se: É declarada de utilidade pública ...\nRetificação do D.O. de 11-12-91\nArtigo 1.º - Na 1.ª linha\nOnde se lê: E declarada de utilidade pública ...\nleia-se: É declarada de utilidade pública ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07605",
+   "short": "Lei 7605/1991",
+   "title": "Lei nº 7.605, de 10/12/1991 (Dá denominação de \"Profª Dímpina Rocha Lopes\", à EEPG(R) do Bairro Miguel Russo, em Piedade.)",
+   "url": "https://www.al.sp.gov.br/norma/19068",
+   "first_law": "lei-1991-07605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7605-10.12.1991.html",
+     "sha256": "00b8e0611a567b0b6e39651618e855bf461cf21baccd35b72a9a19bd48e04938",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.605, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Profª Dímpina Rocha Lopes\", à EEPG(R) do Bairro Miguel Russo, em Piedade.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Dímpina Rocha Lopes\" a Escola Estadual de 1.º Grau (Rural) do Bairro Miguel Russo, em Piedade.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07606",
+   "short": "Lei 7606/1991",
+   "title": "Lei nº 7.606, de 10/12/1991 (Dá denominação de \"Engº Hugo Takahashi\" à EEPG Jardim Silvestre II, em São Miguel Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19069",
+   "first_law": "lei-1991-07606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7606-10.12.1991.html",
+     "sha256": "73fe886b3fd4765cd02b25f41ce71dc982108b3ca53b9faed49c25808b35d058",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.606, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Engº Hugo Takahashi\" à EEPG Jardim Silvestre II, em São Miguel Paulista, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng. Hugo Takahashi\" a Escola Estadual de 1.º Grau Jardim Silvestre II, em São Miguel Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07607",
+   "short": "Lei 7607/1991",
+   "title": "Lei nº 7.607, de 10/12/1991 (Dá denominação de \"Dr. Afiz Gebara\", à EEPG Jardim São Bento, em Campo Limpo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19070",
+   "first_law": "lei-1991-07607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7607-10.12.1991.html",
+     "sha256": "4b2a1b3af6620c0cf7858e32c4b7be07ecb491e26dd31e9d2b5f88e32ed75244",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.607, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Dr. Afiz Gebara\", à EEPG Jardim São Bento, em Campo Limpo, na Capital.\nO GOVERNADOR DO ESTADO DE SAO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Afiz Gebara\" a Escola Estadual de 1.º Grau Jardim São Bento, em Campo Limpo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07608",
+   "short": "Lei 7608/1991",
+   "title": "Lei nº 7.608, de 10/12/1991 (Dá denominação de \"Prof. Antonio José Falcone\" ao Centro Estadual de Educação Supletiva de Piracicaba, em Piracicaba.)",
+   "url": "https://www.al.sp.gov.br/norma/19071",
+   "first_law": "lei-1991-07608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7608-10.12.1991.html",
+     "sha256": "260ed10a4d7097567898618abf9d17b59898450654e1fee1ffb04b1fdd695a55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.608, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Antonio José Falcone\" ao Centro Estadual de Educação Supletiva de Piracicaba, em Piracicaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Antonio José Falcone\" o Centro Estadual de Educação Supletiva de Piracicaba, em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\nLEI N. 7.608, DE 10 DE DEZEMBRO DE 1991\nRetificação do D.O. de 11-12-91\nLeia-se como segue e não como foi publicado\nDá denominação a centro de ensino situado em Piracicaba\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07609",
+   "short": "Lei 7609/1991",
+   "title": "Lei nº 7.609, de 10/12/1991 (Dá denominação de \"Roger Jules de Carvalho Mange\" à EEPG Conjunto Habitacional Encosta Norte III, em Itaim Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/19072",
+   "first_law": "lei-1991-07609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7609-10.12.1991.html",
+     "sha256": "11161702bec784218880bd507d43ad355ece1c2935f7991b29729b3c63d8d817",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.609, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Roger Jules de Carvalho Mange\" à EEPG Conjunto Habitacional Encosta Norte III, em Itaim Paulista, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Roger Jules de Carvalho Mange\" a Escola Estadual de 1.º Grau Conjunto Habitacional Encosta Norte III, em Itaim Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07610",
+   "short": "Lei 7610/1991",
+   "title": "Lei nº 7.610, de 10/12/1991 (Dá denominação de \"Profª. Maria Tereza de Souza Falçareli\", à EEPSG da Vila Bandeirantes, em Itaberá.)",
+   "url": "https://www.al.sp.gov.br/norma/19073",
+   "first_law": "lei-1991-07610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7610-10.12.1991.html",
+     "sha256": "a97b62ead095778b4ff7daf3f6c16dd0e2a1289a46570927e25578eb93c32afb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.610, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Profª. Maria Tereza de Souza Falçareli\", à EEPSG da Vila Bandeirantes, em Itaberá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Tereza de Souza Falçareli\" a Escola Estadual de 1.º e 2.º Graus da Vila Bandeirantes, em Itaberá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07611",
+   "short": "Lei 7611/1991",
+   "title": "Lei nº 7.611, de 10/12/1991 (Dá denominação de \"José Marcato\" à EEPSG do Jardim Rey, em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/19074",
+   "first_law": "lei-1991-07611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7611-10.12.1991.html",
+     "sha256": "d3f097f7706c71fb4986a6a65619969c434b8dbe2934b6fcc890c23743036736",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.611, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"José Marcato\" à EEPSG do Jardim Rey, em Diadema.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Marcato\" a Escola Estadual de 1.º e 2.º Graus do Jardim Rey, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07612",
+   "short": "Lei 7612/1991",
+   "title": "Lei nº 7.612, de 10/12/1991 (Dá denominação de \"Djanira dos Santos Benetti\" à EEPG Agrovila Parque dos Canavieiros, em Valparaíso.)",
+   "url": "https://www.al.sp.gov.br/norma/19075",
+   "first_law": "lei-1991-07612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7612-10.12.1991.html",
+     "sha256": "6caf4417b1113702b25071c75bcd25bba012a7ab77eb92bd9c18ec6e54305af5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.612, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Djanira dos Santos Benetti\" à EEPG Agrovila Parque dos Canavieiros, em Valparaíso.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Djanira dos Santos Benetti\" a Escola Estadual de 1.º Grau Agrovila Parque dos Canavieiros, em Valparaíso.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07613",
+   "short": "Lei 7613/1991",
+   "title": "Lei nº 7.613, de 10/12/1991 (Dá denominação de \"Maria Tereza Piva\" à EEPG do Bairro Nova Jaguariúna, em Jaguariúna.)",
+   "url": "https://www.al.sp.gov.br/norma/19076",
+   "first_law": "lei-1991-07613",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/original-lei-7613-10.12.1991.html",
+     "sha256": "81a16940772bc994e94148bb3d6869bcdfe1d2d3b2d44ce99b775f6e859fdfb5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.613, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Maria Tereza Piva\" à EEPG do Bairro Nova Jaguariúna, em Jaguariúna.\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Maria Tereza Piva\" a Escola Estadual de 1º Grau do Bairro Nova Jaguariúna, em Jaguariúna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07614",
+   "short": "Lei 7614/1991",
+   "title": "Lei nº 7.614, de 10/12/1991 (Dá denominação de \"Prefeito Lázaro de Almeida Filho\" à EEPG(R) Fazenda Londra, em Itaí.)",
+   "url": "https://www.al.sp.gov.br/norma/19077",
+   "first_law": "lei-1991-07614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7614-10.12.1991.html",
+     "sha256": "ca5639ab0fb3fbe866d8c897db2b1f4299915b22f0748e7355daf76c90fc20cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.614, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Prefeito Lázaro de Almeida Filho\" à EEPG(R) Fazenda Londra, em Itaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Lázaro de Almeida Filho\" a Escola Estadual de 1.º Grau (Rural) Fazenda Londra, em Itaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07615",
+   "short": "Lei 7615/1991",
+   "title": "Lei nº 7.615, de 10/12/1991 (Dá denominação de \"Iracema Ribeiro de Freitas\" à EEPG da Vila Iracema, em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/19078",
+   "first_law": "lei-1991-07615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7615-10.12.1991.html",
+     "sha256": "56f344eb93cd8b259bb08d4ad63d2c2a1b5eb77894b03ab7dcb659bd4fb26491",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.615, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Iracema Ribeiro de Freitas\" à EEPG da Vila Iracema, em São José dos Campos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Iracema Ribeiro de Freitas\" a Escola Estadual de 1.º Grau da Vila Iracema, em São José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07616",
+   "short": "Lei 7616/1991",
+   "title": "Lei nº 7.616, de 10/12/1991 (Dá denominação de \"Alfredo Benedetti\" à EEPG(A) Jardim Bandeirantes, em Orlândia.)",
+   "url": "https://www.al.sp.gov.br/norma/19079",
+   "first_law": "lei-1991-07616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/original-lei-7616-10.12.1991.html",
+     "sha256": "77f2f4925034574a9131506e43a58f8dab6441fd3105f50d4eb5c83aad77c1cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.616, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Alfredo Benedetti\" à EEPG(A) Jardim Bandeirantes, em Orlândia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Alfredo Benedetti\" a Escola Estadual de 1º Grau (Agrupada) Jardim Bandeirantes, em Orlândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07617",
+   "short": "Lei 7617/1991",
+   "title": "Lei nº 7.617, de 10/12/1991 (Dá denominação de \"João Camacho\" à EEPG do Jardim  Maldonado, em Severínia.)",
+   "url": "https://www.al.sp.gov.br/norma/19080",
+   "first_law": "lei-1991-07617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7617-10.12.1991.html",
+     "sha256": "d0b5b8bb94c0bea394928c89c6c4825556f65ead18595713ef1e1bb3e1fac16a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.617, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"João Camacho\" à EEPG do Jardim Maldonado, em Severínia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Camacho\" a Escola Estadual de 1.º Grau do Jardim Maldonado, em Severínia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretario do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07618",
+   "short": "Lei 7618/1991",
+   "title": "Lei nº 7.618, de 10/12/1991 (Dá denominação de \"Dr. Antonio Giancursi\" ao Centro de Saúde II , em Flórida Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/19081",
+   "first_law": "lei-1991-07618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7618-10.12.1991.html",
+     "sha256": "5032a873d3351e4f387c16254761a97463c4bb2b829f099f9404c60b3b3bf49e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.618, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Dr. Antonio Giancursi\" ao Centro de Saúde II , em Flórida Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Antonio Giancursi\" o Centro de Saúde II, em Flórida Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07619",
+   "short": "Lei 7619/1991",
+   "title": "Lei nº 7.619, de 10/12/1991 (Dá denominação de \"Prof. Horácio da Silveira\" à EEPG do Bairro Capixinga, em Moji das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/19082",
+   "first_law": "lei-1991-07619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7619-10.12.1991.html",
+     "sha256": "79f49df29ea16b8eb91cff2cd3cbf31399a1bcc9c27be7380eb63d8026b6d4f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.619, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Prof. Horácio da Silveira\" à EEPG do Bairro Capixinga, em Moji das Cruzes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO :\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Horácio da Silveira\" a Escola Estadual de 1.º Grau do Bairro Capixinga, em Moji das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07620",
+   "short": "Lei 7620/1991",
+   "title": "Lei nº 7.620, de 10/12/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/19083",
+   "first_law": "lei-1991-07620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7620-10.12.1991.html",
+     "sha256": "ca3ed58dcd03cf82bd7794a6cc30c5c3a69e59e291316e7ac40347ab52c80697",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.620, DE 10 DE DEZEMBRO DE 1991\nDeclara de utilidade pública a \"Sociedade Estrela Azul\", com sede em Mauá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sociedade Estrela Azul\", com sede em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07621",
+   "short": "Lei 7621/1991",
+   "title": "Lei nº 7.621, de 10/12/1991 (Dá denominação de \"Dr. Walter Pimentel\" à EEPG(R) do Distrito de Juliania, em Herculândia.)",
+   "url": "https://www.al.sp.gov.br/norma/19084",
+   "first_law": "lei-1991-07621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7621-10.12.1991.html",
+     "sha256": "5ad757c018b2bcad28138b96c3a4d26d8a5b670730e0da4333a899cb3571b8d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.621, DE 10 DE DEZEMBRO DE 1991\nDá denominação de \"Dr. Walter Pimentel\" à EEPG(R) do Distrito de Juliania, em Herculândia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Walter Pimentel\" a Escola Estadual de 1.º Grau (Rural) do Distrito de Juliania, em Herculândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1991.\nLEI N. 7.621, DE 10 DE DEZEMBRO DE 1991\nRetificação do D.O. de 11-12-91\nArtigo 1.º - Na 3.º linha\nOnde se lê:... do Distrito de uliania, em Herculândia.\nleia-se: ... do Distrito de Juliania, em Herculândia.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

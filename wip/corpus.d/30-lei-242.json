@@ -1,0 +1,2195 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1997-09560": {
+   "label": "Lei nº 9.560, de 02/05/1997",
+   "title": "Declara de utilidade pública a \"Associação Promocional Nova Genese\", em Taquaritinga.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09561": {
+   "label": "Lei nº 9.561, de 02/05/1997",
+   "title": "Declara de utilidade pública a entidade \"Patrulheiros Mirins de Cerquilho\", com sede em Cerquilho",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09562": {
+   "label": "Lei nº 9.562, de 02/05/1997",
+   "title": "Dá denominação de \"Prefeito Sérgio Vilela Pinto\" ao trevo de entroncamento da Rodovia SP-280 e SP-225, em Espírito Santo do Turvo.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9179",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09563": {
+   "label": "Lei nº 9.563, de 02/05/1997",
+   "title": "Dá  denominação de \"Comandante Luiz Gonzaga Lutti\" ao aeroporto Avaré-Arandu, em Avaré.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09564": {
+   "label": "Lei nº 9.564, de 02/05/1997",
+   "title": "Dá denominação de \"Lidia Lima da Silva\" à EEPG(A) Jardim Planalto, em Suzano.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09565": {
+   "label": "Lei nº 9.565, de 02/05/1997",
+   "title": "Dá denominação de \"Profª Haydée Hidalgo\" à EEPG Limoeiro, na Capital.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09566": {
+   "label": "Lei nº 9.566, de 02/05/1997",
+   "title": "Dá denominação de \"Arnaldo Júlio Mauerberg\" ao acesso que liga Nova Odessa a Rodovia Anhanguera.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9183",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09567": {
+   "label": "Lei nº 9.567, de 02/05/1997",
+   "title": "Dá denominação de \"Angelin Maro\" ao Centro Rural de Ajapi, em Rio Claro",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09568": {
+   "label": "Lei nº 9.568, de 02/05/1997",
+   "title": "Dá denominação de \"Dr. Cássio de Freitas Levy\" à Estrada SPV-17, que interliga Cordeirópolis e Limeira.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09569": {
+   "label": "Lei nº 9.569, de 02/05/1997",
+   "title": "Dá  denominação de \"Danilo César Castelucci\" à rotatória que liga Sorocaba à Porto Feliz.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9186",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09570": {
+   "label": "Lei nº 9.570, de 02/05/1997",
+   "title": "Dá denominação à Delegacia de Polícia do Município de Águas da Prata.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9187",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09571": {
+   "label": "Lei nº 9.571, de 02/05/1997",
+   "title": "Dá  denominação de \"Investigador de Polícia Benedito Olavo Rodrigues Gonçalves de Almeida\" à Delegacia de Polícia de São Sebastião da Grama.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9188",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09572": {
+   "label": "Lei nº 9.572, de 02/05/1997",
+   "title": "Dá  denominação de \"Carcereiro Lúcio Pierini\" à Cadeia Pública do Município de São João da Boa Vista.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9189",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09573": {
+   "label": "Lei nº 9.573, de 02/05/1997",
+   "title": "Declara de utilidade pública o \"Lar São Vicente de Paulo\", com sede em Altinópolis.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09574": {
+   "label": "Lei nº 9.574, de 02/05/1997",
+   "title": "Dá  denominação de \"Jorge Issa\" ao pontilhão da Rodovia Marechal Rondon (SP-300), em Birigui.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09576": {
+   "label": "Lei nº 9.576, de 02/05/1997",
+   "title": "Dá  denominação de \"Delegado de Polícia Dr. Benedito Ciro Rosa\" à Delegacia Seccional de Polícia de Sorocaba.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09577": {
+   "label": "Lei nº 9.577, de 02/05/1997",
+   "title": "Dá  denominação de \"Prof. Macário Ribeiro Macário\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em Marília.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09578": {
+   "label": "Lei nº 9.578, de 02/05/1997",
+   "title": "Dá  denominação de \"Giácomo Eurico Fiorotto\" ao trevo da Rodovia Gabriel Melhado, km 16, com a Rodovia Marechal Rondon, em Birigui.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09579": {
+   "label": "Lei nº 9.579, de 02/05/1997",
+   "title": "Dá  denominação de \"Ricardo José Poci Mendes\" ao Centro Estadual de Educação Supletiva de Registro.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09580": {
+   "label": "Lei nº 9.580, de 02/05/1997",
+   "title": "Dá  denominação de \"Policial Rodoviário Reginaldo José da Silva\" à passarela localizada no km 23,900 da Rodovia Raposo Tavares.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09581": {
+   "label": "Lei nº 9.581, de 02/05/1997",
+   "title": "Dá denominação de \"Dr. Gilberto Tibério Bonfim\" à Delegacia Seccional de Polícia de Araraquara.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09582": {
+   "label": "Lei nº 9.582, de 02/05/1997",
+   "title": "Dá  denominação de \"Engenheiro Ivo Najm\" ao acesso do Município de Araraquara, localizado no Km 268, da Rodovia Washington Luis.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09583": {
+   "label": "Lei nº 9.583, de 02/05/1997",
+   "title": "Dá  denominação de \"Prof. Antônio Maschietto\" à EEPG(A) Conjunto Residencial Santa Inês, em Suzano.",
+   "kind": "law",
+   "enacted": "1997-05-02",
+   "published": "1997-05-03",
+   "url": "https://www.al.sp.gov.br/norma/9200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09584": {
+   "label": "Lei nº 9.584, de 05/05/1997",
+   "title": "Dá  denominação de \"Delegado de Polícia Dr. Haroldo Segamarchi\" à Delegacia de Polícia de São Roque.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09585": {
+   "label": "Lei nº 9.585, de 05/05/1997",
+   "title": "Dá  denominação de \"Sebastião Valdecir Moura\" ao 1º Distrito Policial de Sertãozinho.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09586": {
+   "label": "Lei nº 9.586, de 05/05/1997",
+   "title": "Dá  denominação de \"Angelo Flose\" ao Centro Social Urbano, em Embu-Guaçu.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09587": {
+   "label": "Lei nº 9.587, de 05/05/1997",
+   "title": "Dá  denominação de \"Prof. Joaquim Rodrigues Filho\" à EEPG Vila Esperança, em Presidente Epitácio.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09588": {
+   "label": "Lei nº 9.588, de 05/05/1997",
+   "title": "Dá denominação de \"Adelino Bazan\" à EEPG(R) Dois Córregos, em Pontal.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9208",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09589": {
+   "label": "Lei nº 9.589, de 05/05/1997",
+   "title": "Dá  denominação de \"Profª Eney de Oliveira Moraes Campos\" à EEPG Parque Residencial Novo Mundo, em Boituva.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09590": {
+   "label": "Lei nº 9.590, de 05/05/1997",
+   "title": "Declara de utilidade pública a \"Sociedade de Santo Antonio\", com sede em Mogi Mirim.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09591": {
+   "label": "Lei nº 9.591, de 05/05/1997",
+   "title": "Declara de utilidade pública a \"Associação de Aposentados e Pensionistas de Tupã\", com sede em Tupã.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09592": {
+   "label": "Lei nº 9.592, de 05/05/1997",
+   "title": "Dá  denominação de \"José Camilo de Andrade\" à EEPG(A) Recanto das Palmas, em Suzano.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09593": {
+   "label": "Lei nº 9.593, de 05/05/1997",
+   "title": "Dá denominação de \"Prof. Suzel Polizalli Milani\" à EEPG(A) Bairro Colina, em Colina.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09594": {
+   "label": "Lei nº 9.594, de 05/05/1997",
+   "title": "Dá denominação de \"Prof. Antonio Gonçalves\" à EEPG(A) Vila Márcia, em Jandira.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9138",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09595": {
+   "label": "Lei nº 9.595, de 05/05/1997",
+   "title": "Dá  denominação de \"Carlos Roberto Araújo\" à Delegacia de Polícia, em Embu.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9139",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09596": {
+   "label": "Lei nº 9.596, de 05/05/1997",
+   "title": "Declara de utilidade pública a \"Casa José Coltro\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9140",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09597": {
+   "label": "Lei nº 9.597, de 05/05/1997",
+   "title": "Dá  denominação de \"Profª Alzira Acra de Almeida\" à EEPG Central Parque, em Batatais.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9141",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09598": {
+   "label": "Lei nº 9.598, de 05/05/1997",
+   "title": "Dá  denominação de \"Dr. Mauro José Vieira de Figueiredo\" à Delegacia de Polícia de Ibitinga.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09599": {
+   "label": "Lei nº 9.599, de 05/05/1997",
+   "title": "Dá  denominação de \"Luiz Antônio da Cruz\" à Delegacia de Polícia de Carapicuíba.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9143",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09600": {
+   "label": "Lei nº 9.600, de 05/05/1997",
+   "title": "Dá  denominação de \"Prof. Norberto Soares Ramos\" ao Centro Estadual de Educação Supletiva Leonor Pinto Thomaz, em Sorocaba.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09601": {
+   "label": "Lei nº 9.601, de 05/05/1997",
+   "title": "Dá  denominação de \"Dionísio Pereira\" ao pontilhão sobre o dispositivo de acesso ao Município de Barretos, na SP-326 (Rodovia Brigadeiro Faria Lima), Km 421,210, em Barretos.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09602": {
+   "label": "Lei nº 9.602, de 05/05/1997",
+   "title": "Dá  denominação de \"Vilso Estevam Baraldi\" à via de acesso da Rodovia Marechal Rondon, em Rubiácea.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9146",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09603": {
+   "label": "Lei nº 9.603, de 05/05/1997",
+   "title": "Dá  denominação de \"Prof. João Nivaldo de Morais\" à EEPG Ribeirão Branco, em Ribeirão Branco.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9147",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09604": {
+   "label": "Lei nº 9.604, de 05/05/1997",
+   "title": "Dá  denominação de \"Altair Gagliardi\" ao viaduto localizado no Km 379, 25  da SP-326 com SP-322, em Bebedouro.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9148",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09605": {
+   "label": "Lei nº 9.605, de 05/05/1997",
+   "title": "Dá denominação de \"Arrecieres Natali\" à EEPG(R) Bairro de Tataúva, em Caçapava.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9149",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09606": {
+   "label": "Lei nº 9.606, de 05/05/1997",
+   "title": "Dá  denominação de \"Miguel João Pereira Padilha\" à EEPG José Pereira Padilha do Bairro Padilhas, em Riversul.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09607": {
+   "label": "Lei nº 9.607, de 05/05/1997",
+   "title": "Dá  denominação de \"Padre Fiorente Elena\" ao viaduto sobre a Via Anchieta, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09608": {
+   "label": "Lei nº 9.608, de 05/05/1997",
+   "title": "Declara de utilidade pública a \"Associação Municipal de Proteção ao Menor\", com sede em Presidente Bernardes.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9152",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09609": {
+   "label": "Lei nº 9.609, de 05/05/1997",
+   "title": "Declara de utilidade pública a \"Associação de Apoio à Criança e ao Adolescente de Jales\", com sede em Jales.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9153",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1997-09610": {
+   "label": "Lei nº 9.610, de 05/05/1997",
+   "title": "Dá  denominação de \"Bárbara Vidal Cesar\" à EEPG do Distrito de Toriba do Sul, em Itaberá.",
+   "kind": "law",
+   "enacted": "1997-05-05",
+   "published": "1997-05-06",
+   "url": "https://www.al.sp.gov.br/norma/9154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1997-09560",
+   "short": "Lei 9560/1997",
+   "title": "Lei nº 9.560, de 02/05/1997 (Declara de utilidade pública a \"Associação Promocional Nova Genese\", em Taquaritinga.)",
+   "url": "https://www.al.sp.gov.br/norma/9177",
+   "first_law": "lei-1997-09560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9560-02.05.1997.html",
+     "sha256": "1d7625d6f68299044fb1188719cb13851e3d98056ca5999780f8f320e6af7935",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.560, DE 02 DE MAIO DE 1997\nDeclara de utilidade pública a \"Associação Promocional Nova Genese\", em Taquaritinga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação Promocional Nova Genese, com sede em Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nJosé da Silva Guedes\nSecretário da Saúde\nWalter Feldman\nSecretário-Chefe da Casa Civil Antonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09561",
+   "short": "Lei 9561/1997",
+   "title": "Lei nº 9.561, de 02/05/1997 (Declara de utilidade pública a entidade \"Patrulheiros Mirins de Cerquilho\", com sede em Cerquilho)",
+   "url": "https://www.al.sp.gov.br/norma/9178",
+   "first_law": "lei-1997-09561",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9561-02.05.1997.html",
+     "sha256": "30cf4784cede2f53970529895a8c1c715d4d1e361e5b7f77038b7c14acc351fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.561, DE 02 DE MAIO DE 1997\nDeclara de utilidade pública a entidade \"Patrulheiros Mirins de Cerquilho\", com sede em Cerquilho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a entidade Patrulheiros Mirins de Cerquilho, com sede em Cerquilho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09562",
+   "short": "Lei 9562/1997",
+   "title": "Lei nº 9.562, de 02/05/1997 (Dá denominação de \"Prefeito Sérgio Vilela Pinto\" ao trevo de entroncamento da Rodovia SP-280 e SP-225, em Espírito Santo do Turvo.)",
+   "url": "https://www.al.sp.gov.br/norma/9179",
+   "first_law": "lei-1997-09562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9562-02.05.1997.html",
+     "sha256": "5cd84a0720c98ddb1722d778b1a03a6be3325041263e2e2b58308171e2b56fc9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.562, DE 02 DE MAIO DE 1997\nDá denominação de \"Prefeito Sérgio Vilela Pinto\" ao trevo de entroncamento da Rodovia SP-280 e SP-225, em Espírito Santo do Turvo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Sérgio Vilela Pinto\" o trevo de entroncamento das Rodovias SP-280 e SP-225, no Município de Espírito Santo do Turvo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09563",
+   "short": "Lei 9563/1997",
+   "title": "Lei nº 9.563, de 02/05/1997 (Dá  denominação de \"Comandante Luiz Gonzaga Lutti\" ao aeroporto Avaré-Arandu, em Avaré.)",
+   "url": "https://www.al.sp.gov.br/norma/9180",
+   "first_law": "lei-1997-09563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9563-02.05.1997.html",
+     "sha256": "a3f6f44af3623acbe928a903eb8094c91cc10dbb4e252ff897addaa5132ecfe8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.563, DE 02 DE MAIO DE 1997\nDá denominação de \"Comandante Luiz Gonzaga Lutti\" ao aeroporto Avaré-Arandu, em Avaré.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Comandante Luiz Gonzaga Lutti\" o aeroporto Avaré-Arandu, em Avaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09564",
+   "short": "Lei 9564/1997",
+   "title": "Lei nº 9.564, de 02/05/1997 (Dá denominação de \"Lidia Lima da Silva\" à EEPG(A) Jardim Planalto, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/9181",
+   "first_law": "lei-1997-09564",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9564-02.05.1997.html",
+     "sha256": "a454a3a3fe6dbf4c14c4c509eab0d0da2b3567695d3c75db6ef64c4fc657c70d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.564, DE 02 DE MAIO DE 1997\nDá denominação de \"Lidia Lima da Silva\" à EEPG(A) Jardim Planalto, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Lídia Lima da Silva\" a Escola Estadual de 1.º Grau (Agrupada) Jardim Planalto, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva, Secretária da Educação\nWalter Feldman, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09565",
+   "short": "Lei 9565/1997",
+   "title": "Lei nº 9.565, de 02/05/1997 (Dá denominação de \"Profª Haydée Hidalgo\" à EEPG Limoeiro, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/9182",
+   "first_law": "lei-1997-09565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9565-02.05.1997.html",
+     "sha256": "15eadd14cf5bbca87ede1ad1dd898663642a422a6a720fee6bf6fb6534c8a7c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.565, DE 02 DE MAIO DE 1997\nDá denominação de \"Profª Haydée Hidalgo\" à EEPG Limoeiro, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Haydée Hidalgo\" a Escola Estadual de 1.º Grau Jardim Limoeiro, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09566",
+   "short": "Lei 9566/1997",
+   "title": "Lei nº 9.566, de 02/05/1997 (Dá denominação de \"Arnaldo Júlio Mauerberg\" ao acesso que liga Nova Odessa a Rodovia Anhanguera.)",
+   "url": "https://www.al.sp.gov.br/norma/9183",
+   "first_law": "lei-1997-09566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9566-02.05.1997.html",
+     "sha256": "febce31bfba125b915b1b0f3dd5c230f879ac8d0b57058eb4816d662f0690728",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.566, DE 02 DE MAIO DE 1997\nDá denominação de \"Arnaldo Júlio Mauerberg\" ao acesso que liga Nova Odessa a Rodovia Anhanguera.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Arnaldo Júlio Mauerberg\" o acesso que liga Nova Odessa à Rodovia Anhanguera (Km 119).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09567",
+   "short": "Lei 9567/1997",
+   "title": "Lei nº 9.567, de 02/05/1997 (Dá denominação de \"Angelin Maro\" ao Centro Rural de Ajapi, em Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/9184",
+   "first_law": "lei-1997-09567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9567-02.05.1997.html",
+     "sha256": "03c59be5c8a788aa007ad3b62c542a4cd3e398837a8b7d2923b8365c86fa13b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.567, DE 02 DE MAIO DE 1997\nDá denominação de \"Angelin Maro\" ao Centro Rural de Ajapi, em Rio Claro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Angelin Maro\" o Centro Rural de Ajapi, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1997.\nMARIO COVAS\nFrancisco Graziano Neto\nSecretário de Agricultura e Abastecimento\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Tecnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09568",
+   "short": "Lei 9568/1997",
+   "title": "Lei nº 9.568, de 02/05/1997 (Dá denominação de \"Dr. Cássio de Freitas Levy\" à Estrada SPV-17, que interliga Cordeirópolis e Limeira.)",
+   "url": "https://www.al.sp.gov.br/norma/9185",
+   "first_law": "lei-1997-09568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9568-02.05.1997.html",
+     "sha256": "4f8fef0ff206b7e73b1522e1582b90a68c53f09b0b053b4b71886d604d4cc6bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.568, DE 02 DE MAIO DE 1997\nDá denominação de \"Dr. Cássio de Freitas Levy\" à Estrada SPV-17, que interliga Cordeirópolis e Limeira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Cássio de Freitas Levy\" a Estrada SPV-17, que interliga Cordeirópolis e Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09569",
+   "short": "Lei 9569/1997",
+   "title": "Lei nº 9.569, de 02/05/1997 (Dá  denominação de \"Danilo César Castelucci\" à rotatória que liga Sorocaba à Porto Feliz.)",
+   "url": "https://www.al.sp.gov.br/norma/9186",
+   "first_law": "lei-1997-09569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9569-02.05.1997.html",
+     "sha256": "98f6b6d38182f741084cbf67a2f7290e20917eb38188dd8cdd1fea43e52a457a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.569, DE 02 DE MAIO DE 1997\nDá denominação de \"Danilo César Castelucci\" à rotatória que liga Sorocaba à Porto Feliz.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Danilo César Castelucci\" a rotatória localizada no entroncamento da Rodovia SP-97, que interliga Sorocaba a Porto Feliz, com a Rodovia Marechal Cândido Rondon SP-300.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09570",
+   "short": "Lei 9570/1997",
+   "title": "Lei nº 9.570, de 02/05/1997 (Dá denominação à Delegacia de Polícia do Município de Águas da Prata.)",
+   "url": "https://www.al.sp.gov.br/norma/9187",
+   "first_law": "lei-1997-09570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9570-02.05.1997.html",
+     "sha256": "fbf960c53b4011815bb19cda0b8117285ad0f8190879c2252b8b7c73044c4bf9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.570, DE 02 DE MAIO DE 1997\n(Projeto de lei nº 82/96, do deputado Sidney Beraldo)\nDá denominação à Delegacia de Polícia do Município de Águas da Prata.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Delegado Bel. Luiz Torres da Silva\" a Delegacia de Polícia do Município de Águas da Prata.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09571",
+   "short": "Lei 9571/1997",
+   "title": "Lei nº 9.571, de 02/05/1997 (Dá  denominação de \"Investigador de Polícia Benedito Olavo Rodrigues Gonçalves de Almeida\" à Delegacia de Polícia de São Sebastião da Grama.)",
+   "url": "https://www.al.sp.gov.br/norma/9188",
+   "first_law": "lei-1997-09571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9571-02.05.1997.html",
+     "sha256": "84869f294baefead4b49e9b2865e1e91b2f0f14d0ee0f8f0c88a0307346fcee7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.571, DE 02 DE MAIO DE 1997\nDá denominação de \"Investigador de Polícia Benedito Olavo Rodrigues Gonçalves de Almeida\" à Delegacia de Polícia de São Sebastião da Grama.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Investigador de Polícia Benedito Olavo Rodrigues Gonçalves de Almeida\" a Delegacia de Polícia do Município de São Sebastião da Grama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09572",
+   "short": "Lei 9572/1997",
+   "title": "Lei nº 9.572, de 02/05/1997 (Dá  denominação de \"Carcereiro Lúcio Pierini\" à Cadeia Pública do Município de São João da Boa Vista.)",
+   "url": "https://www.al.sp.gov.br/norma/9189",
+   "first_law": "lei-1997-09572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9572-02.05.1997.html",
+     "sha256": "f2dd930236ace7c466bb94eb861539af2acfd867a0e927ed8982b082625c46a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.572, DE 02 DE MAIO DE 1997\nDá denominação de \"Carcereiro Lúcio Pierini\" à Cadeia Pública do Município de São João da Boa Vista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Carcereiro Lúcio Pierini\" a Cadeia Pública do Município de São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silya\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09573",
+   "short": "Lei 9573/1997",
+   "title": "Lei nº 9.573, de 02/05/1997 (Declara de utilidade pública o \"Lar São Vicente de Paulo\", com sede em Altinópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/9190",
+   "first_law": "lei-1997-09573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9573-02.05.1997.html",
+     "sha256": "c35a3983779d43f88925e3b31ebc410fa7f497972b806f5b31c87eb38bed8d77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.573, DE 02 DE MAIO DE 1997\nDeclara de utilidade pública o \"Lar São Vicente de Paulo\", com sede em Altinópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar São Vicente de Paulo, com sede em Altinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nMarta Teresinha Godinho\nSecretária da Criança, Família e Bem-Estar Social\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09574",
+   "short": "Lei 9574/1997",
+   "title": "Lei nº 9.574, de 02/05/1997 (Dá  denominação de \"Jorge Issa\" ao pontilhão da Rodovia Marechal Rondon (SP-300), em Birigui.)",
+   "url": "https://www.al.sp.gov.br/norma/9191",
+   "first_law": "lei-1997-09574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9574-02.05.1997.html",
+     "sha256": "35d6b1049e7b1178b32dd9b5860c30fb0ef7a92ac441e1aae8645efe5b8798d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.574, DE 02 DE MAIO DE 1997\nDá denominação de \"Jorge Issa\" ao pontilhão da Rodovia Marechal Rondon (SP-300), em Birigui.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jorge Issa\" o pontilhão da Rodovia Marechal Rondon (SP-300) no Km 516+234,80 metros, em Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretario do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09576",
+   "short": "Lei 9576/1997",
+   "title": "Lei nº 9.576, de 02/05/1997 (Dá  denominação de \"Delegado de Polícia Dr. Benedito Ciro Rosa\" à Delegacia Seccional de Polícia de Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/9193",
+   "first_law": "lei-1997-09576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9576-02.05.1997.html",
+     "sha256": "cf16891f1f6e3e5b2705e5aa5b400ba3574732e0f1a375ec7c4eb0e3e5067e9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.576, DE 02 DE MAIO DE 1997\nDá denominação de \"Delegado de Polícia Dr. Benedito Ciro Rosa\" à Delegacia Seccional de Polícia de Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Delegado de Policia Dr. Benedito Ciro Rosa\" a Delegacia Seccional de Policia de Sorocaba, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09577",
+   "short": "Lei 9577/1997",
+   "title": "Lei nº 9.577, de 02/05/1997 (Dá  denominação de \"Prof. Macário Ribeiro Macário\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/9194",
+   "first_law": "lei-1997-09577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9577-02.05.1997.html",
+     "sha256": "bfa6b3a0c909ff03401c222c3ddf44616ccaa8453496991a95b52fe112374723",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.577, DE 02 DE MAIO DE 1997\nDá denominação de \"Prof. Macário Ribeiro Macário\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em Marília.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Macário Ribeiro Macário\" o Centro Específico de Formação e Aperfeiçoamento do Magistério (CEFAM), em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09578",
+   "short": "Lei 9578/1997",
+   "title": "Lei nº 9.578, de 02/05/1997 (Dá  denominação de \"Giácomo Eurico Fiorotto\" ao trevo da Rodovia Gabriel Melhado, km 16, com a Rodovia Marechal Rondon, em Birigui.)",
+   "url": "https://www.al.sp.gov.br/norma/9195",
+   "first_law": "lei-1997-09578",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9578-02.05.1997.html",
+     "sha256": "671a74c158b8b6a276653733db5f6a2ad0d0ccbcd60159c1dbd5b463102e3a5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.578, DE 02 DE MAIO DE 1997\nDá denominação de \"Giácomo Eurico Fiorotto\" ao trevo da Rodovia Gabriel Melhado, km 16, com a Rodovia Marechal Rondon, em Birigui.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Giácomo Eurico Fiorotto\" o trevo localizado na confluência da rodovia Gabriel Melhado, Km 16, com a Rodovia Marechal Rondon, Km 520,080, em Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09579",
+   "short": "Lei 9579/1997",
+   "title": "Lei nº 9.579, de 02/05/1997 (Dá  denominação de \"Ricardo José Poci Mendes\" ao Centro Estadual de Educação Supletiva de Registro.)",
+   "url": "https://www.al.sp.gov.br/norma/9196",
+   "first_law": "lei-1997-09579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9579-02.05.1997.html",
+     "sha256": "45fe68cd82a6685e67ab54156781ee8d3a00624ab37034139d298e25375c63dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.579, DE 02 DE MAIO DE 1997\nDá denominação de \"Ricardo José Poci Mendes\" ao Centro Estadual de Educação Supletiva de Registro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ricardo José Poci Mendes\" o Centro Estadual de Educação Supletiva de Registro, em Registro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09580",
+   "short": "Lei 9580/1997",
+   "title": "Lei nº 9.580, de 02/05/1997 (Dá  denominação de \"Policial Rodoviário Reginaldo José da Silva\" à passarela localizada no km 23,900 da Rodovia Raposo Tavares.)",
+   "url": "https://www.al.sp.gov.br/norma/9197",
+   "first_law": "lei-1997-09580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9580-02.05.1997.html",
+     "sha256": "f9f228eb6e0954f3ce6d4355db7cc2c302f2f786166235439ba29e123dbb4a7d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.580, DE 02 DE MAIO DE 1997\nDá denominação de \"Policial Rodoviário Reginaldo José da Silva\" à passarela localizada no km 23,900 da Rodovia Raposo Tavares.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Policial Rodoviário Reginaldo José da Silva\" a passarela localizada no Km 23,900 da Rodovia Raposo Tavares.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09581",
+   "short": "Lei 9581/1997",
+   "title": "Lei nº 9.581, de 02/05/1997 (Dá denominação de \"Dr. Gilberto Tibério Bonfim\" à Delegacia Seccional de Polícia de Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/9198",
+   "first_law": "lei-1997-09581",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9581-02.05.1997.html",
+     "sha256": "222b6fb5619f316572f6f0a9924d4534b2e205ec4cfdcc33732f29a841fc479d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.581, DE 02 DE MAIO DE 1997\nDá denominação de \"Dr. Gilberto Tibério Bonfim\" à Delegacia Seccional de Polícia de Araraquara.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Gilberto Tibério Bonfim\" a Delegacia Seccional de Policia de Araraquara, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09582",
+   "short": "Lei 9582/1997",
+   "title": "Lei nº 9.582, de 02/05/1997 (Dá  denominação de \"Engenheiro Ivo Najm\" ao acesso do Município de Araraquara, localizado no Km 268, da Rodovia Washington Luis.)",
+   "url": "https://www.al.sp.gov.br/norma/9199",
+   "first_law": "lei-1997-09582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9582-02.05.1997.html",
+     "sha256": "0acb25cb0e9f94e9ecee9eaa1602f525bce37f406a0639b52f165dfb1aac60a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.582, DE 02 DE MAIO DE 1997\nDá denominação de \"Engenheiro Ivo Najm\" ao acesso do Município de Araraquara, localizado no Km 268, da Rodovia Washington Luis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Engenheiro Ivo Najm\" o acesso ao Município de Araraquara, localizado no Km 268 da SP-310, Rodovia Washington Luís.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09583",
+   "short": "Lei 9583/1997",
+   "title": "Lei nº 9.583, de 02/05/1997 (Dá  denominação de \"Prof. Antônio Maschietto\" à EEPG(A) Conjunto Residencial Santa Inês, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/9200",
+   "first_law": "lei-1997-09583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9583-02.05.1997.html",
+     "sha256": "f97805bf80a8f0fb0ff7bad07ffa567030164c6994d0be192ec87af78360eeb0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.583, DE 02 DE MAIO DE 1997\nDá denominação de \"Prof. Antônio Maschietto\" à EEPG(A) Conjunto Residencial Santa Inês, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Antônio Maschietto\" a Escola Estadual de 1.º Grau (Agrupada) Conjunto Residencial Santa Inês, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 02 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 02 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09584",
+   "short": "Lei 9584/1997",
+   "title": "Lei nº 9.584, de 05/05/1997 (Dá  denominação de \"Delegado de Polícia Dr. Haroldo Segamarchi\" à Delegacia de Polícia de São Roque.)",
+   "url": "https://www.al.sp.gov.br/norma/9204",
+   "first_law": "lei-1997-09584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9584-05.05.1997.html",
+     "sha256": "cd13bb8b667086360fe6caa85119bae961dffbb7e428de2e2133e581432805d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.584, DE 05 DE MAIO DE 1997\nDá denominação de \"Delegado de Polícia Dr. Haroldo Segamarchi\" à Delegacia de Polícia de São Roque.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Delegado de Polícia Dr. Haroldo Segamarchi\" a Delegacia de Polícia de São Roque, em São Roque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09585",
+   "short": "Lei 9585/1997",
+   "title": "Lei nº 9.585, de 05/05/1997 (Dá  denominação de \"Sebastião Valdecir Moura\" ao 1º Distrito Policial de Sertãozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/9205",
+   "first_law": "lei-1997-09585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9585-05.05.1997.html",
+     "sha256": "54388ed8b912cc7899ebcfb86d1f7eb0c3476da71ffa4eb34cfd02473e377f2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.585, DE 05 DE MAIO DE 1997\nDá denominação de \"Sebastião Valdecir Moura\" ao 1º Distrito Policial de Sertãozinho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sebastião Valdecir Moura\" o 1.° Distrito Policial de Sertãozinho, em Sertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09586",
+   "short": "Lei 9586/1997",
+   "title": "Lei nº 9.586, de 05/05/1997 (Dá  denominação de \"Angelo Flose\" ao Centro Social Urbano, em Embu-Guaçu.)",
+   "url": "https://www.al.sp.gov.br/norma/9206",
+   "first_law": "lei-1997-09586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9586-05.05.1997.html",
+     "sha256": "aa4fea0280d7208182d3e0fdb971d0fb144704666f1c040792fd00cbb9623a34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.586, DE 05 DE MAIO DE 1997\nDá denominação de \"Angelo Flose\" ao Centro Social Urbano, em Embu-Guaçu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Angelo Flose\" o Centro Social Urbano, em Embu-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nIsrael Zekcer\nSecretário de Esportes e Turismo\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09587",
+   "short": "Lei 9587/1997",
+   "title": "Lei nº 9.587, de 05/05/1997 (Dá  denominação de \"Prof. Joaquim Rodrigues Filho\" à EEPG Vila Esperança, em Presidente Epitácio.)",
+   "url": "https://www.al.sp.gov.br/norma/9207",
+   "first_law": "lei-1997-09587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9587-05.05.1997.html",
+     "sha256": "9f22d33cbd072a7a3c49a85481a7c601dbe880c3def578aaa3409ab7c7b051ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.587, DE 05 DE MAIO DE 1997\nDá denominação de \"Prof. Joaquim Rodrigues Filho\" à EEPG Vila Esperança, em Presidente Epitácio.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Joaquim Rodrigues Filho\" a Escola Estadual de 1.° Grau Vila Esperança, em Presidente Epitácio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09588",
+   "short": "Lei 9588/1997",
+   "title": "Lei nº 9.588, de 05/05/1997 (Dá denominação de \"Adelino Bazan\" à EEPG(R) Dois Córregos, em Pontal.)",
+   "url": "https://www.al.sp.gov.br/norma/9208",
+   "first_law": "lei-1997-09588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9588-05.05.1997.html",
+     "sha256": "b747a7c6e411b6e1e8276581d24d02c7950825c9b28a70f4b6b2ef68b7c2e36d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.588, DE 05 DE MAIO DE 1997\nDá denominação de \"Adelino Bazan\" à EEPG(R) Dois Córregos, em Pontal.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Adelino Bazan\" a Escola Estadual de 1.º Grau (Rural) Dois Córregos, em Pontal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09589",
+   "short": "Lei 9589/1997",
+   "title": "Lei nº 9.589, de 05/05/1997 (Dá  denominação de \"Profª Eney de Oliveira Moraes Campos\" à EEPG Parque Residencial Novo Mundo, em Boituva.)",
+   "url": "https://www.al.sp.gov.br/norma/9171",
+   "first_law": "lei-1997-09589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9589-05.05.1997.html",
+     "sha256": "777ec467672544761b7c0d26fcba5455dd386222523f87d9bef72d336a8df290",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.589, DE 05 DE MAIO DE 1997\nDá denominação de \"Profª Eney de Oliveira Moraes Campos\" à EEPG Parque Residencial Novo Mundo, em Boituva.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Eney de Oliveira Moraes Campos\" a Escola Estadual de 1.° Grau Parque Residencial Novo Mundo, em Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMARIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09590",
+   "short": "Lei 9590/1997",
+   "title": "Lei nº 9.590, de 05/05/1997 (Declara de utilidade pública a \"Sociedade de Santo Antonio\", com sede em Mogi Mirim.)",
+   "url": "https://www.al.sp.gov.br/norma/9134",
+   "first_law": "lei-1997-09590",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9590-05.05.1997.html",
+     "sha256": "c4e8ffd309042b73e67631aeac594f93054ba409087ed61b60177035c08b229e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.590, DE 05 DE MAIO DE 1997\nDeclara de utilidade pública a \"Sociedade de Santo Antonio\", com sede em Mogi Mirim.\nO GOVERNADOR DO ESTADO DE SO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sociedade de Santo Antonio\", com sede em Mogi Mirim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09591",
+   "short": "Lei 9591/1997",
+   "title": "Lei nº 9.591, de 05/05/1997 (Declara de utilidade pública a \"Associação de Aposentados e Pensionistas de Tupã\", com sede em Tupã.)",
+   "url": "https://www.al.sp.gov.br/norma/9135",
+   "first_law": "lei-1997-09591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9591-05.05.1997.html",
+     "sha256": "5ae86d0f1731508236efe41d9e8b6bd4be84ac5a395ea4abc354fe5ea1556b96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.591, DE 05 DE MAIO DE 1997\nDeclara de utilidade pública a \"Associação de Aposentados e Pensionistas de Tupã\", com sede em Tupã.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Aposentados e Pensionistas de Tupã\", com sede em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09592",
+   "short": "Lei 9592/1997",
+   "title": "Lei nº 9.592, de 05/05/1997 (Dá  denominação de \"José Camilo de Andrade\" à EEPG(A) Recanto das Palmas, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/9136",
+   "first_law": "lei-1997-09592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9592-05.05.1997.html",
+     "sha256": "9b6686d2bee8ecb8439c61d87bd41c2ee6df1e6182145e41e6547cfb4ca5f3a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.592, DE 05 DE MAIO DE 1997\nDá denominação de \"José Camilo de Andrade\" à EEPG(A) Recanto das Palmas, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Camilo de Andrade\" a Escola Estadual de 1.° Grau (Agrupada) Recanto das Palmas, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09593",
+   "short": "Lei 9593/1997",
+   "title": "Lei nº 9.593, de 05/05/1997 (Dá denominação de \"Prof. Suzel Polizalli Milani\" à EEPG(A) Bairro Colina, em Colina.)",
+   "url": "https://www.al.sp.gov.br/norma/9137",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1997-09593"
+   ],
+   "versions": [
+    {
+     "from": "1999-03-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9593-05.05.1997.html",
+     "sha256": "53e028627c645137d4d076aa987af8e5ee2c234d006def99b49a961a6e5bcca2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.593, DE 05 DE MAIO DE 1997\n(Projeto de Lei nº 704, de 1995, do Deputado Uebe Rezeck - PMDB)\nDá denominação de \"Prof. Suzel Polizalli Milani\" à EEPG(A) Bairro Colina, em Colina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Suzel Polizelli Milani\" a Escola Estadual de 1.º Grau (Agrupada) Bairro Nova Colina, em Colina. (NR)\n- Artigo 1º com redação dada pela Lei nº 10.251, de 26/03/1999.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 9.593, de 05/05/1997) was altered 1 time(s) by the dates the portal cites, the latest on 1999-03-26."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09594",
+   "short": "Lei 9594/1997",
+   "title": "Lei nº 9.594, de 05/05/1997 (Dá denominação de \"Prof. Antonio Gonçalves\" à EEPG(A) Vila Márcia, em Jandira.)",
+   "url": "https://www.al.sp.gov.br/norma/9138",
+   "first_law": "lei-1997-09594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9594-05.05.1997.html",
+     "sha256": "04f915b0860a75ac1894f3a597a8b3d1c8db1656b333b8306d5e554e5c4e5516",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.594, DE 05 DE MAIO DE 1997\nDá denominação de \"Prof. Antonio Gonçalves\" à EEPG(A) Vila Márcia, em Jandira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Antonio Gonçalves\" a Escola Estadual de 1.° Grau (Agrupada) Vila Márcia, em Jandira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09595",
+   "short": "Lei 9595/1997",
+   "title": "Lei nº 9.595, de 05/05/1997 (Dá  denominação de \"Carlos Roberto Araújo\" à Delegacia de Polícia, em Embu.)",
+   "url": "https://www.al.sp.gov.br/norma/9139",
+   "first_law": "lei-1997-09595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9595-05.05.1997.html",
+     "sha256": "2ee6296a1bdb9d687182ed4491fce8a08864fe3716aaeb58acb178a79d53f60e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.595, DE 05 DE MAIO DE 1997\nDá denominação de \"Carlos Roberto Araújo\" à Delegacia de Polícia, em Embu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Carlos Roberto Araújo\" a Delegacia de Policia, em Embu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09596",
+   "short": "Lei 9596/1997",
+   "title": "Lei nº 9.596, de 05/05/1997 (Declara de utilidade pública a \"Casa José Coltro\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/9140",
+   "first_law": "lei-1997-09596",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9596-05.05.1997.html",
+     "sha256": "15bc4fc6fd28336ee52280781bc0991148e9a2aacf659b75d6eb3131102ad13e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.596, DE 05 DE MAIO DE 1997\nDeclara de utilidade pública a \"Casa José Coltro\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Casa José Coltro\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09597",
+   "short": "Lei 9597/1997",
+   "title": "Lei nº 9.597, de 05/05/1997 (Dá  denominação de \"Profª Alzira Acra de Almeida\" à EEPG Central Parque, em Batatais.)",
+   "url": "https://www.al.sp.gov.br/norma/9141",
+   "first_law": "lei-1997-09597",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9597-05.05.1997.html",
+     "sha256": "55f71b5a6a97bb4060e78092312c433d5f603ecdff5c421505f47cd4965c69d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.597, DE 05 DE MAIO DE 1997\nDá denominação de \"Profª Alzira Acra de Almeida\" à EEPG Central Parque, em Batatais.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Alzira Acra de Almeida\" a Escola Estadual de 1.º Grau \"Central Park\", em Batatais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMARIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09598",
+   "short": "Lei 9598/1997",
+   "title": "Lei nº 9.598, de 05/05/1997 (Dá  denominação de \"Dr. Mauro José Vieira de Figueiredo\" à Delegacia de Polícia de Ibitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/9142",
+   "first_law": "lei-1997-09598",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9598-05.05.1997.html",
+     "sha256": "5c7a01f8462680b2da711b13d907224e5054022273306affaf29e34302ba94fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.598, DE 05 DE MAIO DE 1997\nDá denominação de \"Dr. Mauro José Vieira de Figueiredo\" à Delegacia de Polícia de Ibitinga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Mauro José Vieira de Figueiredo\" a Delegacia de Polícia de Ibitinga, em Ibitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09599",
+   "short": "Lei 9599/1997",
+   "title": "Lei nº 9.599, de 05/05/1997 (Dá  denominação de \"Luiz Antônio da Cruz\" à Delegacia de Polícia de Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/9143",
+   "first_law": "lei-1997-09599",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9599-05.05.1997.html",
+     "sha256": "4253d3255401ede2881755e2f21bbe04b9e14c5853888664b524fde8a656aef6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.599, DE 05 DE MAIO DE 1997\nDá denominação de \"Luiz Antônio da Cruz\" à Delegacia de Polícia de Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Luiz Antônio da Cruz\" a Delegacia de Polícia de Carapicuíba, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nJosé Afonso da Silva, Secretário da Segurança Pública\nWalter Feldman, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09600",
+   "short": "Lei 9600/1997",
+   "title": "Lei nº 9.600, de 05/05/1997 (Dá  denominação de \"Prof. Norberto Soares Ramos\" ao Centro Estadual de Educação Supletiva Leonor Pinto Thomaz, em Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/9144",
+   "first_law": "lei-1997-09600",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9600-05.05.1997.html",
+     "sha256": "aad790a859f421ca11f425f3f9025f9de287f84ed75e783c134c2f85795bf242",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.600, DE 05 DE MAIO DE 1997\nDá denominação de \"Prof. Norberto Soares Ramos\" ao Centro Estadual de Educação Supletiva Leonor Pinto Thomaz, em Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Norberto Soares Ramos\" o Centro Estadual de Educação Supletiva \"Leonor Pinto Thomaz\", em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMARIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Tecnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09601",
+   "short": "Lei 9601/1997",
+   "title": "Lei nº 9.601, de 05/05/1997",
+   "url": "https://www.al.sp.gov.br/norma/9145",
+   "first_law": "lei-1997-09601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9601-05.05.1997.html",
+     "sha256": "aaf1d80744cd4dfb5b29d1e04630b1f8c8af87ca284517be48eca6c05396f42f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.601, DE 05 DE MAIO DE 1997\nDá denominação de \"Dionísio Pereira\" ao pontilhão sobre o dispositivo de acesso ao Município de Barretos, na SP-326 (Rodovia Brigadeiro Faria Lima), Km 421,210, em Barretos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dionísio Pereira\" o pontilhão sobre o dispositivo de acesso ao Município de Barretos, na SP-326 (Rodovia Brigadeiro Faria Lima), Km 421,210, em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09602",
+   "short": "Lei 9602/1997",
+   "title": "Lei nº 9.602, de 05/05/1997 (Dá  denominação de \"Vilso Estevam Baraldi\" à via de acesso da Rodovia Marechal Rondon, em Rubiácea.)",
+   "url": "https://www.al.sp.gov.br/norma/9146",
+   "first_law": "lei-1997-09602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9602-05.05.1997.html",
+     "sha256": "cb144f0fa9de3a19dfd8d1ef0bc650966a215d62efa76471163f0d10e0b3d3dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.602, DE 05 DE MAIO DE 1997\nDá denominação de \"Vilso Estevam Baraldi\" à via de acesso da Rodovia Marechal Rondon, em Rubiácea.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vilso Estevam Baraldi\" a via de acesso que liga a Rodovia Marechal Rondon, Km 561,354, ao Município de Rubiácea.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09603",
+   "short": "Lei 9603/1997",
+   "title": "Lei nº 9.603, de 05/05/1997 (Dá  denominação de \"Prof. João Nivaldo de Morais\" à EEPG Ribeirão Branco, em Ribeirão Branco.)",
+   "url": "https://www.al.sp.gov.br/norma/9147",
+   "first_law": "lei-1997-09603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9603-05.05.1997.html",
+     "sha256": "d12015d66611fdcfa097635f87265278f027e352a43674e95bba3006c192c94b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.603, DE 05 DE MAIO DE 1997\nDá denominação de \"Prof. João Nivaldo de Morais\" à EEPG Ribeirão Branco, em Ribeirão Branco.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. João Nivaldo de Morais\" a Escola Estadual de 1.º Grau Ribeirão Branco, em Ribeirão Branco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09604",
+   "short": "Lei 9604/1997",
+   "title": "Lei nº 9.604, de 05/05/1997 (Dá  denominação de \"Altair Gagliardi\" ao viaduto localizado no Km 379, 25  da SP-326 com SP-322, em Bebedouro.)",
+   "url": "https://www.al.sp.gov.br/norma/9148",
+   "first_law": "lei-1997-09604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9604-05.05.1997.html",
+     "sha256": "ada9b8dfbf886c9c4e95c4c9d626672eb9f8284869aa94306365fc08c1bb5922",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.604, DE 05 DE MAIO DE 1997\nDá denominação de \"Altair Gagliardi\" ao viaduto localizado no Km 379, 25 da SP-326 com SP-322, em Bebedouro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Altair Gagliardi\" o viaduto localizado no Km 379,25 da SP-326 (Rodovia Brigadeiro Faria Lima) com o cruzamento da SP-322 (Rodovia Armando Salles de Oliveira), em Bebedouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09605",
+   "short": "Lei 9605/1997",
+   "title": "Lei nº 9.605, de 05/05/1997 (Dá denominação de \"Arrecieres Natali\" à EEPG(R) Bairro de Tataúva, em Caçapava.)",
+   "url": "https://www.al.sp.gov.br/norma/9149",
+   "first_law": "lei-1997-09605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9605-05.05.1997.html",
+     "sha256": "6737005b704ef2b799a0badbd584fe615aa4b9a4e505d9653aa8717876c67c9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.605, DE 05 DE MAIO DE 1997\nDá denominação de \"Arrecieres Natali\" à EEPG(R) Bairro de Tataúva, em Caçapava.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Arrecieres Natali\" a Escola Estadual de 1.º Grau (Rural) Bairro de Tataúva, em Caçapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09606",
+   "short": "Lei 9606/1997",
+   "title": "Lei nº 9.606, de 05/05/1997 (Dá  denominação de \"Miguel João Pereira Padilha\" à EEPG José Pereira Padilha do Bairro Padilhas, em Riversul.)",
+   "url": "https://www.al.sp.gov.br/norma/9150",
+   "first_law": "lei-1997-09606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9606-05.05.1997.html",
+     "sha256": "6e55cb48aef4f3f65f9d0b1aac703bc56c515bf0ec7e71f625666794530561e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.606, DE 05 DE MAIO DE 1997\nDá denominação de \"Miguel João Pereira Padilha\" à EEPG José Pereira Padilha do Bairro Padilhas, em Riversul.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Miguel João Pereira Padilha\" a Escola Estadual de 1.° Grau \"José Pereira Padilha\" do Bairro dos Padilhas, em Riversul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoia Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09607",
+   "short": "Lei 9607/1997",
+   "title": "Lei nº 9.607, de 05/05/1997 (Dá  denominação de \"Padre Fiorente Elena\" ao viaduto sobre a Via Anchieta, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/9151",
+   "first_law": "lei-1997-09607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9607-05.05.1997.html",
+     "sha256": "1b335a6b41f2b38135de0a58f2f8972768a19d35f75884ae0282e0dc8877aa9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.607, DE 05 DE MAIO DE 1997\nDá denominação de \"Padre Fiorente Elena\" ao viaduto sobre a Via Anchieta, em São Bernardo do Campo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Padre Fiorente Elena\" o viaduto sobre a Via Anchieta, altura do Km 23,5, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09608",
+   "short": "Lei 9608/1997",
+   "title": "Lei nº 9.608, de 05/05/1997 (Declara de utilidade pública a \"Associação Municipal de Proteção ao Menor\", com sede em Presidente Bernardes.)",
+   "url": "https://www.al.sp.gov.br/norma/9152",
+   "first_law": "lei-1997-09608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9608-05.05.1997.html",
+     "sha256": "f42df1554115f2e55368122137372ad6079ccee436a7115f16866c6d369bb612",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.608, DE 05 DE MAIO DE 1997\nDeclara de utilidade pública a \"Associação Municipal de Proteção ao Menor\", com sede em Presidente Bernardes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação Municipal de Proteção ao Menor\", com sede em Presidente Bernardes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nMarta Teresinha Godinho\nSecretária da Criança, Família e Bem-Estar Social\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09609",
+   "short": "Lei 9609/1997",
+   "title": "Lei nº 9.609, de 05/05/1997 (Declara de utilidade pública a \"Associação de Apoio à Criança e ao Adolescente de Jales\", com sede em Jales.)",
+   "url": "https://www.al.sp.gov.br/norma/9153",
+   "first_law": "lei-1997-09609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9609-05.05.1997.html",
+     "sha256": "8e36ef86c60efa8018c03fb9bd88b035e34e21f6de9b149c713be63bcf8f7633",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.609, DE 05 DE MAIO DE 1997\nDeclara de utilidade pública a \"Associação de Apoio à Criança e ao Adolescente de Jales\", com sede em Jales.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Apoio à Criança e ao Adolescente de Jales\", com sede em Jales.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nMarta Teresinha Godinho\nSecretaria da Criança, Família e Bem-Estar Social\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1997-09610",
+   "short": "Lei 9610/1997",
+   "title": "Lei nº 9.610, de 05/05/1997 (Dá  denominação de \"Bárbara Vidal Cesar\" à EEPG do Distrito de Toriba do Sul, em Itaberá.)",
+   "url": "https://www.al.sp.gov.br/norma/9154",
+   "first_law": "lei-1997-09610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-05-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9610-05.05.1997.html",
+     "sha256": "ed921fc9dbdd4b91b5bc823c2f1d9e7f49f4841637e71ea456c1517b2d84eb13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.610, DE 05 DE MAIO DE 1997\nDá denominação de \"Bárbara Vidal Cesar\" à EEPG do Distrito de Toriba do Sul, em Itaberá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Barbara Vidal Cesar\" a Escola Estadual de 1.° Grau do Distrito de Toriba do Sul, em Itaberá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 05 de maio de 1997.\nMARIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nWalter Feldman\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 05 de maio de 1997.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

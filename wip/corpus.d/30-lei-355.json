@@ -1,0 +1,2227 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2014-15480": {
+   "label": "Lei nº 15.480, de 30/06/2014",
+   "title": "Inclui evento no calendário oficial do Estado",
+   "kind": "law",
+   "enacted": "2014-06-30",
+   "published": "2014-07-01",
+   "url": "https://www.al.sp.gov.br/norma/173130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15481": {
+   "label": "Lei nº 15.481, de 30/06/2014",
+   "title": "Institui o \"Dia Estadual do Reggae\"",
+   "kind": "law",
+   "enacted": "2014-06-30",
+   "published": "2014-07-01",
+   "url": "https://www.al.sp.gov.br/norma/173131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15482": {
+   "label": "Lei nº 15.482, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15483": {
+   "label": "Lei nº 15.483, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15484": {
+   "label": "Lei nº 15.484, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15485": {
+   "label": "Lei nº 15.485, de 02/07/2014",
+   "title": "Dá denominação ao túnel que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173138",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15486": {
+   "label": "Lei nº 15.486, de 02/07/2014",
+   "title": "Dá denominação ao viaduto que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173139",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15487": {
+   "label": "Lei nº 15.487, de 02/07/2014",
+   "title": "Dá denominação ao complexo viário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173140",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15488": {
+   "label": "Lei nº 15.488, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173141",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15489": {
+   "label": "Lei nº 15.489, de 02/07/2014",
+   "title": "Dá denominação à passarela que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15490": {
+   "label": "Lei nº 15.490, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15491": {
+   "label": "Lei nº 15.491, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173143",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15492": {
+   "label": "Lei nº 15.492, de 02/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-02",
+   "published": "2014-07-03",
+   "url": "https://www.al.sp.gov.br/norma/173144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15493": {
+   "label": "Lei nº 15.493, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15494": {
+   "label": "Lei nº 15.494, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15495": {
+   "label": "Lei nº 15.495, de 03/07/2014",
+   "title": "Institui a \"Semana de Orientação e Prevenção de Acidentes Domésticos\"",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173156",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15496": {
+   "label": "Lei nº 15.496, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15497": {
+   "label": "Lei nº 15.497, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15498": {
+   "label": "Lei nº 15.498, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15499": {
+   "label": "Lei nº 15.499, de 03/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-03",
+   "published": "2014-07-04",
+   "url": "https://www.al.sp.gov.br/norma/173160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15500": {
+   "label": "Lei nº 15.500, de 10/07/2014",
+   "title": "Dá denominação à Faculdade de Tecnologia - FATEC que especifica",
+   "kind": "law",
+   "enacted": "2014-07-10",
+   "published": "2014-07-11",
+   "url": "https://www.al.sp.gov.br/norma/173204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15501": {
+   "label": "Lei nº 15.501, de 16/07/2014",
+   "title": "Institui a \"Semana Estadual das Pessoas Vítimas de Violências no Estado de São Paulo\"",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173232",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15502": {
+   "label": "Lei nº 15.502, de 16/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15503": {
+   "label": "Lei nº 15.503, de 16/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15504": {
+   "label": "Lei nº 15.504, de 16/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15505": {
+   "label": "Lei nº 15.505, de 16/07/2014",
+   "title": "Dá denominação ao dispositivo rodoviário que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173236",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15506": {
+   "label": "Lei nº 15.506, de 16/07/2014",
+   "title": "Dá denominação à rotatória que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15507": {
+   "label": "Lei nº 15.507, de 16/07/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173238",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15508": {
+   "label": "Lei nº 15.508, de 16/07/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15509": {
+   "label": "Lei nº 15.509, de 16/07/2014",
+   "title": "Dá denominação ao dispositivo que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15510": {
+   "label": "Lei nº 15.510, de 16/07/2014",
+   "title": "Dá denominação à rotatória que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15511": {
+   "label": "Lei nº 15.511, de 16/07/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15512": {
+   "label": "Lei nº 15.512, de 16/07/2014",
+   "title": "Dá denominação ao viaduto que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15513": {
+   "label": "Lei nº 15.513, de 16/07/2014",
+   "title": "Dá denominação à Faculdade de Tecnologia - FATEC que especifica",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15514": {
+   "label": "Lei nº 15.514, de 16/07/2014",
+   "title": "Institui o \"Dia do Partido Social Democrático\"",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15515": {
+   "label": "Lei nº 15.515, de 16/07/2014",
+   "title": "Inclui evento no Calendário Oficial do Estado",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15516": {
+   "label": "Lei nº 15.516, de 16/07/2014",
+   "title": "Inclui evento no Calendário Oficial do Estado",
+   "kind": "law",
+   "enacted": "2014-07-16",
+   "published": "2014-07-17",
+   "url": "https://www.al.sp.gov.br/norma/173247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15518": {
+   "label": "Lei nº 15.518, de 17/07/2014",
+   "title": "Dispõe sobre instalação de câmeras de monitoramento e vigilância em áreas com incidência de ocorrências policiais",
+   "kind": "law",
+   "enacted": "2014-07-17",
+   "published": "2014-07-18",
+   "url": "https://www.al.sp.gov.br/norma/173252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15519": {
+   "label": "Lei nº 15.519, de 21/07/2014",
+   "title": "Dá denominação ao estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173267",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15520": {
+   "label": "Lei nº 15.520, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173268",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15521": {
+   "label": "Lei nº 15.521, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15522": {
+   "label": "Lei nº 15.522, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15523": {
+   "label": "Lei nº 15.523, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173271",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15524": {
+   "label": "Lei nº 15.524, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173272",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15525": {
+   "label": "Lei nº 15.525, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173273",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15526": {
+   "label": "Lei nº 15.526, de 21/07/2014",
+   "title": "Institui o \"Dia da Fraternidade Feminina Cruzeiro do Sul\"",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173274",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15527": {
+   "label": "Lei nº 15.527, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173275",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15528": {
+   "label": "Lei nº 15.528, de 21/07/2014",
+   "title": "Dá denominação ao estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173276",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15529": {
+   "label": "Lei nº 15.529, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173277",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15530": {
+   "label": "Lei nº 15.530, de 21/07/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-07-21",
+   "published": "2014-07-22",
+   "url": "https://www.al.sp.gov.br/norma/173278",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-15480",
+   "short": "Lei 15480/2014",
+   "title": "Lei nº 15.480, de 30/06/2014 (Inclui evento no calendário oficial do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173130",
+   "first_law": "lei-2014-15480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15480-30.06.2014.html",
+     "sha256": "3541153d3d41907351975dfebf67c0fe6594e75834d5cc34bebdfb8f38b6c30b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.480, DE 30 DE JUNHO DE 2014\n(Projeto de lei nº 784/13, do Deputado Afonso Lobato - PV)\nInclui evento no calendário oficial do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Oficial de Eventos Turísticos do Estado a Marcha da Fé, que se realiza, anualmente, na data mais próxima do dia 16 de junho, em Tambaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15481",
+   "short": "Lei 15481/2014",
+   "title": "Lei nº 15.481, de 30/06/2014 (Institui o \"Dia Estadual do Reggae\")",
+   "url": "https://www.al.sp.gov.br/norma/173131",
+   "first_law": "lei-2014-15481",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15481-30.06.2014.html",
+     "sha256": "58990fc3b043739f0bcb6cbf1468ef171b1317c65b970b6de3ac6c505673caa9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.481, DE 30 DE JUNHO DE 2014\n(Projeto de lei nº 941/13, da Deputada Regina Gonçalves - PV)\nInstitui o \"Dia Estadual do Reggae\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual do Reggae\", a ser comemorado, anualmente, em 11 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O \"Dia Estadual do Reggae\" passa a integrar o Calendário Oficial do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de junho de 2014.\nGERALDO ALCKMIN\nMarcelo Mattos Araújo\nSecretário da Cultura\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 30 de junho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15482",
+   "short": "Lei 15482/2014",
+   "title": "Lei nº 15.482, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173135",
+   "first_law": "lei-2014-15482",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15482-02.07.2014.html",
+     "sha256": "df6a70c33735e70a967ca36812745ae1e848a3a42d3a5c8b7b2801d8e1f3c939",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.482, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 12/13, do Deputado Itamar Borges - PMDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Horácio Fernandes Beata\" o dispositivo de retorno localizado no km 556,880 da Rodovia Euclides da Cunha - SP 320, no Município de Fernandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15483",
+   "short": "Lei 15483/2014",
+   "title": "Lei nº 15.483, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173136",
+   "first_law": "lei-2014-15483",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15483-02.07.2014.html",
+     "sha256": "b11d28d88d598629fc31e8a238aa72708a644b480d7146a8c2c062cc8cb828f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.483, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 14/13, do Deputado Itamar Borges - PMDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Jeronimo de Farias\" o dispositivo de acesso localizado no km 555,430 da Rodovia Euclides da Cunha - SP 320, no Município de Fernandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15484",
+   "short": "Lei 15484/2014",
+   "title": "Lei nº 15.484, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173137",
+   "first_law": "lei-2014-15484",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15484-02.07.2014.html",
+     "sha256": "f6ee45f8650577a0eef3a5ccb8bc8d37c0b9bd9b2ab44837ab4bc2f8983df0ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.484, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 302/13, do Deputado Antonio Salim Curiati - PP)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Darcy de Campos\" o dispositivo em nível localizado no km 38,560 (Distrito Industrial) da Rodovia Geraldo Martins de Souza - SP 287, no Município de Piraju.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15485",
+   "short": "Lei 15485/2014",
+   "title": "Lei nº 15.485, de 02/07/2014 (Dá denominação ao túnel que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173138",
+   "first_law": "lei-2014-15485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15485-02.07.2014.html",
+     "sha256": "6cc7150d179aaee6f58f526a862de81cc7f92ba6d7c82cf85ae04051eae0a2b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.485, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 303/13, do Deputado Antonio Salim Curiati - PP)\nDá denominação ao túnel que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Tuffik Mattar\" o túnel (TAX-7) localizado no km 49,670 da pista ascendente da Rodovia dos Imigrantes - SP 160, no Município de São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15486",
+   "short": "Lei 15486/2014",
+   "title": "Lei nº 15.486, de 02/07/2014 (Dá denominação ao viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173139",
+   "first_law": "lei-2014-15486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15486-02.07.2014.html",
+     "sha256": "7da39bef7c64d78884be414c4e4cd21f7d80b61bbec219d85ef5e35226ee8b6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.486, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 586/13, do Deputado Edson Ferrarini - PTB)\nDá denominação ao viaduto que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Soldado Policial Militar Rodoviário - PMR Diego Apolinário Garcia\" o viaduto localizado nas pistas leste e oeste do km 205,826 da Rodovia Vereador Rubens Leme Asprino - SP 344, que interliga os Municípios de Aguaí e São João da Boa Vista, no Município de Aguaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15487",
+   "short": "Lei 15487/2014",
+   "title": "Lei nº 15.487, de 02/07/2014 (Dá denominação ao complexo viário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173140",
+   "first_law": "lei-2014-15487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15487-02.07.2014.html",
+     "sha256": "c366f446bc8228b58fd40641f9dac4b1b630ef2c17713a0d01632980c541dce4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.487, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 594/13, do Deputado Mauro Bragato - PSDB)\nDá denominação ao complexo viário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prefeito Carlos Arruda Garms\" o complexo viário de entroncamento SPD 511/270, localizado no km 510,900 da Rodovia Raposo Tavares - SP 270 / SP 457, no Município de Rancharia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15488",
+   "short": "Lei 15488/2014",
+   "title": "Lei nº 15.488, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173141",
+   "first_law": "lei-2014-15488",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15488-02.07.2014.html",
+     "sha256": "a4f7741166227d61f3601b03b1a7c019476ef92de75f76542ecb9fa0b5c50aa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.488, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 761/13, do Deputado Vitor Sapienza - PPS)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Luiz Primo Zancheta\" o dispositivo de acesso em cruzamento em nível SPD 022/129, localizado no km 22 da Rodovia Vicente Palma - SP 129, no Município de Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15489",
+   "short": "Lei 15489/2014",
+   "title": "Lei nº 15.489, de 02/07/2014 (Dá denominação à passarela que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173145",
+   "first_law": "lei-2014-15489",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15489-02.07.2014.html",
+     "sha256": "8bf43f5d9f47d3abe40786d9fb29904735549ea93fe078973aa18eee4f0db6b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.489, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 960/13, do Deputado Chico Sardelli - PV)\nDá denominação à passarela que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Deputado Pinheiro Júnior\" a passarela localizada no km 312,603 da Rodovia Padre Manoel da Nóbrega - SP 55, no Balneário Agenor de Campos, no Município de Mongaguá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15490",
+   "short": "Lei 15490/2014",
+   "title": "Lei nº 15.490, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173142",
+   "first_law": "lei-2014-15490",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15490-02.07.2014.html",
+     "sha256": "75391dc400c3ba693d612bca6fc82846b2ef723ea4f7e6ce189a6291dc6c8da8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.490, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 771/13, da Deputada Rita Passos - PSD)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Lazinho Alves\" o dispositivo SPD 129/270, localizado no km 129,250 da Rodovia Raposo Tavares - SP 270, no Município de Capela do Alto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15491",
+   "short": "Lei 15491/2014",
+   "title": "Lei nº 15.491, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173143",
+   "first_law": "lei-2014-15491",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15491-02.07.2014.html",
+     "sha256": "35e172855be460cc7d32d07a6e066d26ec6a57e99b700406afcc68845d53fe54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.491, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 889/13, do Deputado Carlão Pignatari - PSDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Agnello Alves de Paula\" o dispositivo de retorno localizado no km 459 da Rodovia Euclides da Cunha - SP 320, no Município de Bálsamo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15492",
+   "short": "Lei 15492/2014",
+   "title": "Lei nº 15.492, de 02/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173144",
+   "first_law": "lei-2014-15492",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15492-02.07.2014.html",
+     "sha256": "94f5b049889a3c94bbcab2b64cc2bd2d3bab4cc2eef1399464ca1fe69a37883b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.492, DE 02 DE JULHO DE 2014\n(Projeto de lei nº 925/13, do Deputado Roberto Massafera - PSDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Professor Oswaldo Aparecido Ienco\" o dispositivo de acesso e retorno - SPD 240/310, localizado no km 240,300 da Rodovia Washington Luiz - SP 310, no Município de São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 2 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15493",
+   "short": "Lei 15493/2014",
+   "title": "Lei nº 15.493, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173154",
+   "first_law": "lei-2014-15493",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15493-03.07.2014.html",
+     "sha256": "109355acb26ef3691f96d9349201ec4dfbbfd6bbd9b7f242f74f173aab0f6c84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.493, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 625/12, do Deputado Afonso Lobato - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o C.A.S.C.A. - Centro de Atendimento Social à Criança e ao Adolescente, com sede em Tremembé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15494",
+   "short": "Lei 15494/2014",
+   "title": "Lei nº 15.494, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173155",
+   "first_law": "lei-2014-15494",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15494-03.07.2014.html",
+     "sha256": "f81298778e95294ce37da00ed526c61df7dd218613a74fa550b025d008b077a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.494, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 708/12, do Deputado Alex Manente - PPS)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Sociedade \"Fraternitas\" de São Bernardo do Campo, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15495",
+   "short": "Lei 15495/2014",
+   "title": "Lei nº 15.495, de 03/07/2014 (Institui a \"Semana de Orientação e Prevenção de Acidentes Domésticos\")",
+   "url": "https://www.al.sp.gov.br/norma/173156",
+   "first_law": "lei-2014-15495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15495-03.07.2014.html",
+     "sha256": "0badec7b29b8ae08b7064f2780f7507083826e22cd4fbbea3dbca497c7cd97e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.495, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 299/13, do Deputado Welson Gasparini - PSDB)\nInstitui a ¿Semana de Orientação e Prevenção de Acidentes Domésticos¿\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a \"Semana de Orientação e Prevenção de Acidentes Domésticos\" no Estado de São Paulo, destinada a alertar e conscientizar as pessoas para o risco destes acidentes, visando obter maior segurança no ambiente familiar, escolar e outros, tudo com o especial fim de atenuar a gravidade e diminuir o número de acidentes domésticos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A \"Semana de Orientação e Prevenção de Acidentes Domésticos\" ocorrerá, anualmente, na última semana do mês de junho, antes das férias escolares.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A \"Semana de Orientação e Prevenção de Acidentes Domésticos\" será divulgada em toda sociedade, especialmente nas escolas, creches, hospitais, centros de saúde, asilos e outros locais com grande concentração de crianças, adolescentes e idosos, maiores vítimas desta modalidade de acidente.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Vetado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nHerman Jacobus Cornelis Voordwald\nSecretário da Educação\nDavid Everson Uip\nSecretário da Saúde\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15496",
+   "short": "Lei 15496/2014",
+   "title": "Lei nº 15.496, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173157",
+   "first_law": "lei-2014-15496",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15496-03.07.2014.html",
+     "sha256": "1ae3cef6efcb31930ef29d6910537eb27d3aa439c07f4207eacb1a88d1f164d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.496, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 896/13, do Deputado Welson Gasparini - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Hospital São Marcos, com sede em Morro Agudo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15497",
+   "short": "Lei 15497/2014",
+   "title": "Lei nº 15.497, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173158",
+   "first_law": "lei-2014-15497",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15497-03.07.2014.html",
+     "sha256": "1928f19f1323a9aca96bea930035d4c94674c420e689a4f3d1ec08d3dd5d9b3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.497, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 59/14, do Deputado Rafael Silva - PDT)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Hospital de Misericórdia de Altinópolis, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15498",
+   "short": "Lei 15498/2014",
+   "title": "Lei nº 15.498, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173159",
+   "first_law": "lei-2014-15498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15498-03.07.2014.html",
+     "sha256": "0baa7ceabc6f2e93bbc4a72310cf5104abad1a218b709162bf2a857524be2834",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.498, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 224/14, do Deputado João Caramez - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Grupo de Apoio ao Portador de Câncer de Taguaí, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15499",
+   "short": "Lei 15499/2014",
+   "title": "Lei nº 15.499, de 03/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173160",
+   "first_law": "lei-2014-15499",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15499-03.07.2014.html",
+     "sha256": "8ca19f388a57c238f7832206c2f2b5ddc9cddd27d0491e6d1d8f8b83fd567233",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.499, DE 03 DE JULHO DE 2014\n(Projeto de lei nº 248/14, do Deputado Carlão Pignatari - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Irmandade da Santa Casa de Misericórdia de Aparecida d'Oeste, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15500",
+   "short": "Lei 15500/2014",
+   "title": "Lei nº 15.500, de 10/07/2014 (Dá denominação à Faculdade de Tecnologia - FATEC que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173204",
+   "first_law": "lei-2014-15500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15500-10.07.2014.html",
+     "sha256": "c45d6f16ee3380122b04fd1b7daef6d682b4b2044258f44188ddf18aec7a26af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.500, DE 10 DE JULHO DE 2014\n(Projeto de lei nº 29/14, do Deputado Barros Munhoz - PSDB)\nDá denominação à Faculdade de Tecnologia - FATEC que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Ogari de Castro Pacheco\" a Faculdade de Tecnologia de Itapira (FATEC Itapira), unidade de ensino tecnológico do Centro Estadual de Educação Tecnológica \"Paula Souza\" - (CEETEPS).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 2014.\nGERALDO ALCKMIN\nNelson Luiz Baeta Neves Filho\nSecretário Adjunto respondendo pelo Expediente da Secretaria de Desenvolvimento Econômico, Ciência, Tecnologia e Inovação\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15501",
+   "short": "Lei 15501/2014",
+   "title": "Lei nº 15.501, de 16/07/2014 (Institui a \"Semana Estadual das Pessoas Vítimas de Violências no Estado de São Paulo\")",
+   "url": "https://www.al.sp.gov.br/norma/173232",
+   "first_law": "lei-2014-15501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15501-16.07.2014.html",
+     "sha256": "d402c94dbccffe6103bb7653190f7a6c719bac2151ba20a2d8a4227d6d5eb2d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.501, DE 16 DE JULHO DE 2014\nInstitui a \"Semana Estadual das Pessoas Vítimas de Violências no Estado de São Paulo\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída a \"Semana Estadual das Pessoas Vítimas de Violências no Estado de São Paulo\", a ser celebrada, anualmente, na semana entre os dias 12 (doze) e 19 (dezenove) de maio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nFernando Grella Vieira\nSecretário da Segurança Pública\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15502",
+   "short": "Lei 15502/2014",
+   "title": "Lei nº 15.502, de 16/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173233",
+   "first_law": "lei-2014-15502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15502-16.07.2014.html",
+     "sha256": "f4e480fc6ded2d5ffbb5cc83d961c1289ade626853461b763eccf072a0da4ab1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.502, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 807/11, do Deputado Carlão Pignatari - PSDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Onofre Silva Rosateli\" o dispositivo de acesso e retorno (SPD 565/320) localizado no km 565,850 da Rodovia Euclides da Cunha - SP 320, no Município de Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15503",
+   "short": "Lei 15503/2014",
+   "title": "Lei nº 15.503, de 16/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173234",
+   "first_law": "lei-2014-15503",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15503-16.07.2014.html",
+     "sha256": "9cd324a01af82d40a855069c100e9a70bc7c2216b2249da853b5fef8d2352bc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.503, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 1163/11, do Deputado Itamar Borges - PMDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Attilio Gitti\" o dispositivo de acesso localizado no km 594,185 da Rodovia Euclides da Cunha - SP 320, no Município de Urânia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15504",
+   "short": "Lei 15504/2014",
+   "title": "Lei nº 15.504, de 16/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173235",
+   "first_law": "lei-2014-15504",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15504-16.07.2014.html",
+     "sha256": "72e5e1674e5cb9f965e559a69ddfa4f2645584c4027edc12a247d301ef9b5a76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.504, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 423/13, do Deputado Itamar Borges - PMDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Ester Rodrigues Rosa Vieira\" o dispositivo de acesso localizado no km 598,480 da Rodovia Euclides da Cunha - SP 320, no Município de Santa Salete.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15505",
+   "short": "Lei 15505/2014",
+   "title": "Lei nº 15.505, de 16/07/2014 (Dá denominação ao dispositivo rodoviário que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173236",
+   "first_law": "lei-2014-15505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15505-16.07.2014.html",
+     "sha256": "c1926989808e48aebfa68c863b03ad21902c6df6016c38f501e5b56539980eb9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.505, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 520/13, do Deputado Welson Gasparini - PSDB)\nDá denominação ao dispositivo rodoviário que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Sylvio Nicola Chiaperini\" o dispositivo de entroncamento localizado no km 300,400 da Rodovia Padre Donizetti - SP 332, no Município de Santa Rosa de Viterbo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15506",
+   "short": "Lei 15506/2014",
+   "title": "Lei nº 15.506, de 16/07/2014 (Dá denominação à rotatória que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173237",
+   "first_law": "lei-2014-15506",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15506-16.07.2014.html",
+     "sha256": "e0b1afafb5e79039558eb9309045aea6abe6458aeadc0c42be0922a536c2a3e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.506, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 944/13, do Deputado Roberto Massafera - PSDB)\nDá denominação à rotatória que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Eglantina Moriza Ataide Buscardi Pagliuso\" a rotatória tipo fechada localizada no km 6,700 da Rodovia Engenheiro Thirso Micali - SP 319, que liga o Município de Taquaritinga à Rodovia Washington Luiz - SP 310, no Município de Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15507",
+   "short": "Lei 15507/2014",
+   "title": "Lei nº 15.507, de 16/07/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173238",
+   "first_law": "lei-2014-15507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15507-16.07.2014.html",
+     "sha256": "7548f4fe1e74bcae2f9ca04fe61f2cd37a205ae975614ce453fee5cb9429e431",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.507, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 950/13, do Deputado José Bittencourt - PSD)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Copa Brasil de Futebol Infantil, que se realiza, anualmente, no mês de julho, em Laranjal Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15508",
+   "short": "Lei 15508/2014",
+   "title": "Lei nº 15.508, de 16/07/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173239",
+   "first_law": "lei-2014-15508",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15508-16.07.2014.html",
+     "sha256": "cc6b2abfe4cfd07445bbf8b3329f9beddcdae6a6eb8f6b4b69347e0a644fd3de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.508, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 951/13, do Deputado José Bittencourt - PSD)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Marcha para Jesus que se realiza, anualmente, no último sábado do mês de novembro, em Nazaré Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15509",
+   "short": "Lei 15509/2014",
+   "title": "Lei nº 15.509, de 16/07/2014 (Dá denominação ao dispositivo que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173240",
+   "first_law": "lei-2014-15509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15509-16.07.2014.html",
+     "sha256": "1998feef425509864a3ff5d7a354696f1f04f40f80eb76dc3df0ae0d070b68a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.509, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 954/13, do Deputado Roque Barbiere - PTB)\nDá denominação ao dispositivo que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Etelvino Pulzatto\" o dispositivo de acesso e retorno (SPD 022/461) localizado no km 22,120 da Rodovia Gabriel Melhado - SP 461 - Norte, acesso à Avenida Euclides da Cunha, sentido Birigui-Buritama, no Município de Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15510",
+   "short": "Lei 15510/2014",
+   "title": "Lei nº 15.510, de 16/07/2014 (Dá denominação à rotatória que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173241",
+   "first_law": "lei-2014-15510",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15510-16.07.2014.html",
+     "sha256": "c7709c818d0320b40dc23f77120e978cff4a9d5cbbd4a404733a1785c37bf4b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.510, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 955/13, do Deputado Roque Barbiere - PTB)\nDá denominação à rotatória que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Osvaldo Moterani - Badu\" a rotatória localizada no km 0,330 da Rodovia Hélio Rubens Najas Camargo - SPA 019/461, no Município de Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15511",
+   "short": "Lei 15511/2014",
+   "title": "Lei nº 15.511, de 16/07/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173242",
+   "first_law": "lei-2014-15511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15511-16.07.2014.html",
+     "sha256": "363c46dcc2da69ebd64fc4cbe579e0e463a474d71bdf4bc593ecb01e08df2be5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.511, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 981/13, do Deputado Mauro Bragato - PSDB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Feira Paulista de Assentamentos e Quilombos (FEPAQ), que se realiza várias vezes durante o ano, em diferentes regiões do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15512",
+   "short": "Lei 15512/2014",
+   "title": "Lei nº 15.512, de 16/07/2014 (Dá denominação ao viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173243",
+   "first_law": "lei-2014-15512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15512-16.07.2014.html",
+     "sha256": "a882e82017470d0a948075ce6bb30832a9c2135c90a074749bec7b049d451a38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.512, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 54/14, do Deputado Roberto Massafera - PSDB)\nDá denominação ao viaduto que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Moacyr Berwerth Júnior\" o viaduto situado no km 73,967 da Rodovia Antônio Machado Sant'ana - SP 255, no Município de Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15513",
+   "short": "Lei 15513/2014",
+   "title": "Lei nº 15.513, de 16/07/2014 (Dá denominação à Faculdade de Tecnologia - FATEC que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173244",
+   "first_law": "lei-2014-15513",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15513-16.07.2014.html",
+     "sha256": "0fcdd555be2d735ec046487ec21cbe36564c1d804a518ddbf1b8b3704cf7a320",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.513, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 909/11, da Deputada Rita Passos - PV)\nDá denominação à Faculdade de Tecnologia - FATEC que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Deputado Julio Julinho Marcondes de Moura\" a Faculdade de Tecnologia de Garça (FATEC Garça), unidade de ensino tecnológico do Centro Estadual de Educação Tecnológica \"Paula Souza\" (CEETEPS).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nNelson Luiz Baeta Neves Filho\nSecretário Adjunto respondendo pelo Expediente da Secretaria de Desenvolvimento Econômico, Ciência, Tecnologia e Inovação\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15514",
+   "short": "Lei 15514/2014",
+   "title": "Lei nº 15.514, de 16/07/2014 (Institui o \"Dia do Partido Social Democrático\")",
+   "url": "https://www.al.sp.gov.br/norma/173245",
+   "first_law": "lei-2014-15514",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15514-16.07.2014.html",
+     "sha256": "c6d6d063c1bc6cade6c6a5503b0a75adfc53ea092973e48affcfce2a09e8c114",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.514, DE 16 DE JULHO DE 2014\n(Projeto de Lei nº 194/12, dos Deputados José Bittencourt, Milton Vieira e Rita Passos - PSD)\nInstitui o \"Dia do Partido Social Democrático\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Partido Social Democrático\", a ser comemorado, anualmente, no dia 28 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15515",
+   "short": "Lei 15515/2014",
+   "title": "Lei nº 15.515, de 16/07/2014 (Inclui evento no Calendário Oficial do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173246",
+   "first_law": "lei-2014-15515",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15515-16.07.2014.html",
+     "sha256": "9e19bbad33f3f439985c1203e8fdd6ef2848a9d7ca708f3634c2bba653b08df0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.515, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 661/12, do Deputado Edmir Chedid - DEM)\nInclui evento no Calendário Oficial do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Oficial do Estado o Encontro Nacional de Contadores de Histórias, que se realiza, anualmente, em Santa Bárbara d'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nMarcelo Mattos Araújo\nSecretário da Cultura\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15516",
+   "short": "Lei 15516/2014",
+   "title": "Lei nº 15.516, de 16/07/2014 (Inclui evento no Calendário Oficial do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/173247",
+   "first_law": "lei-2014-15516",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15516-16.07.2014.html",
+     "sha256": "0c16f567909ea2c954f53744bed313df2054edef07c52431567ecd105dc4af21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.516, DE 16 DE JULHO DE 2014\n(Projeto de lei nº 660/13, do Deputado José Bittencourt - PSD)\nInclui evento no Calendário Oficial do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Oficial do Estado a Caminhada Rotary, que se realiza, anualmente, no último domingo do mês de agosto, em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de julho de 2014.\nGERALDO ALCKMIN\nJosé Auricchio Junior\nSecretário de Esporte, Lazer e Juventude\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15518",
+   "short": "Lei 15518/2014",
+   "title": "Lei nº 15.518, de 17/07/2014 (Dispõe sobre instalação de câmeras de monitoramento e vigilância em áreas com incidência de ocorrências policiais)",
+   "url": "https://www.al.sp.gov.br/norma/173252",
+   "first_law": "lei-2014-15518",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15518-17.07.2014.html",
+     "sha256": "0d05c17808d08e5ee1481a081f4189c2844b76c6492c9f7c07c104756a66e9e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.518, DE 17 DE JULHO DE 2014\n(Projeto de lei nº 611/13, do Deputado Jooji Hato - PMDB)\nDispõe sobre instalação de câmeras de monitoramento e vigilância em áreas com incidência de ocorrências policiais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Serão instaladas câmeras de monitoramento e vigilância nas áreas com índice de ocorrências policiais no Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação\nPalácio dos Bandeirantes, 17 de julho de 2014.\nGERALDO ALCKMIN\nFernando Grella Vieira\nSecretário da Segurança Pública\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 17 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15519",
+   "short": "Lei 15519/2014",
+   "title": "Lei nº 15.519, de 21/07/2014 (Dá denominação ao estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173267",
+   "first_law": "lei-2014-15519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15519-21.07.2014.html",
+     "sha256": "6fc76b4b2e3170fed65b1cf493b64d793f1207cbcd95e15caf79f37aa7b66ce5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.519, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 59/12, do Deputado Carlos Giannazi - PSOL)\nDá denominação ao estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Ilda Vieira Vilela\" a Escola Estadual Parque Cocaia V, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nHerman Jacobus Cornelis Voordwald\nSecretário da Educação\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15520",
+   "short": "Lei 15520/2014",
+   "title": "Lei nº 15.520, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173268",
+   "first_law": "lei-2014-15520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15520-21.07.2014.html",
+     "sha256": "7bc92960bbf65ed655ca1216dc1cb39661f405b6abbd7d462724fcbdbe77aad5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.520, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 181/12, do Deputado José Bittencourt - PSD)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação de Assistência Social Avivalista, com sede em Ubatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15521",
+   "short": "Lei 15521/2014",
+   "title": "Lei nº 15.521, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173269",
+   "first_law": "lei-2014-15521",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15521-21.07.2014.html",
+     "sha256": "b13c57344db40e3a2cecea5b4aeb2b2519f99f420273a26069a364c7bf8a9ac3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.521, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 279/12, do Deputado Antonio Salim Curiati - PP)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a União Negra Avareense (UNA), com sede em Avaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15522",
+   "short": "Lei 15522/2014",
+   "title": "Lei nº 15.522, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173270",
+   "first_law": "lei-2014-15522",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15522-21.07.2014.html",
+     "sha256": "cad3c847715a5fc2d2db45871dc2d5f7b7b85ba41b14106b921c991ff9f7632c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.522, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 376/12, do Deputado Beto Trícoli - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Casa do Pequeno Trabalhador de Atibaia (CAPETA), com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15523",
+   "short": "Lei 15523/2014",
+   "title": "Lei nº 15.523, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173271",
+   "first_law": "lei-2014-15523",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15523-21.07.2014.html",
+     "sha256": "acef96d081d325401bd83c794253139a134c21bddbd3c2bf2d37368ec59d9eb1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.523, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 508/12, do Deputado Welson Gasparini - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Protetora dos Animais e Ecológica de Mococa - APAM, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15524",
+   "short": "Lei 15524/2014",
+   "title": "Lei nº 15.524, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173272",
+   "first_law": "lei-2014-15524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15524-21.07.2014.html",
+     "sha256": "bd2fbe9125427fcce307388b19965b22b39d26bd700c0be53238f19fa3d3f89c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.524, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 790/13, do Deputado Pedro Tobias - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Nascer de Novo, com sede em Pirajuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15525",
+   "short": "Lei 15525/2014",
+   "title": "Lei nº 15.525, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173273",
+   "first_law": "lei-2014-15525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15525-21.07.2014.html",
+     "sha256": "f45b5b31a75749f39f3915ea05af1a33f454ae4ddab441ad8f3367fb941000d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.525, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 791/13, do Deputado Estevam Galvão - DEM)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Comunitária e Filantrópica Cristã Ebenezer de Itaquaquecetuba, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15526",
+   "short": "Lei 15526/2014",
+   "title": "Lei nº 15.526, de 21/07/2014 (Institui o \"Dia da Fraternidade Feminina Cruzeiro do Sul\")",
+   "url": "https://www.al.sp.gov.br/norma/173274",
+   "first_law": "lei-2014-15526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15526-21.07.2014.html",
+     "sha256": "0ae2e99a3c770d37f067125b49eb4b947be7d268fd8dbf446b03093b28765add",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.526, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 799/13, do Deputado Fernando Capez - PSDB)\nInstitui o \"Dia da Fraternidade Feminina Cruzeiro do Sul\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia da Fraternidade Feminina Cruzeiro do Sul\", a ser comemorado, anualmente, em 25 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15527",
+   "short": "Lei 15527/2014",
+   "title": "Lei nº 15.527, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173275",
+   "first_law": "lei-2014-15527",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15527-21.07.2014.html",
+     "sha256": "61c04a9a9f3976fdeedea8e445536e3a1dfaad2da63f08848b396e490cdac147",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.527, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 1036/13, do Deputado Cauê Macris - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Santa Casa de Misericórdia de Taquarituba, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15528",
+   "short": "Lei 15528/2014",
+   "title": "Lei nº 15.528, de 21/07/2014 (Dá denominação ao estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173276",
+   "first_law": "lei-2014-15528",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15528-21.07.2014.html",
+     "sha256": "d01fec4bc2645210f30ce79784de314eaaf8b591f49f06db657faff5189e217e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.528, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 60/14, do Deputado Fernando Capez - PSDB)\nDá denominação ao estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Professora Eliana Fischer Bambi Delfino Pinto\" a Escola Estadual Bairro das Senhorinhas, em Juquitiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nHerman Jacobus Cornelis Voordwald\nSecretário da Educação\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15529",
+   "short": "Lei 15529/2014",
+   "title": "Lei nº 15.529, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173277",
+   "first_law": "lei-2014-15529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15529-21.07.2014.html",
+     "sha256": "b92b477230536ac99821252f17e05f0934d8be62488f0641e9afe0430b820afc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.529, DE 21 DE JULHO DE 2014\n((Projeto de lei nº 129/14, do Deputado Itamar Borges - PMDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Irmandade da Santa Casa \"José Benigo Gomes\" de Sud Mennucci, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15530",
+   "short": "Lei 15530/2014",
+   "title": "Lei nº 15.530, de 21/07/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/173278",
+   "first_law": "lei-2014-15530",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15530-21.07.2014.html",
+     "sha256": "b56fa9297171d498ec5ca923bf8a08c212b8201e17e3772f6da36fea7ba7dd4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.530, DE 21 DE JULHO DE 2014\n(Projeto de lei nº 412/14, do Deputado Jooji Hato - PMDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Beneficente de Assistência Social Nossa Senhora do Pari, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de julho de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nSaulo de Castro Abreu Filho\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de julho de 2014.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

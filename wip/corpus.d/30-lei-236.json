@@ -1,0 +1,2380 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1995-09238": {
+   "label": "Lei nº 9.238, de 11/12/1995",
+   "title": "Altera as <a target='_blank' class='anotacao-link' href='/norma/25918'>Leis n.s 5.877, de 1987</a> e <a target='_blank' class='anotacao-link' href='/norma/13543'>8.769, de 1994</a>",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/171344",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09239": {
+   "label": "Lei nº 9.239, de 11/12/1995",
+   "title": "Dá denominação a estabelecimento de ensino situado em São José do Barreiro.",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09240": {
+   "label": "Lei nº 9.240, de 11/12/1995",
+   "title": "Autoriza o DER a ceder direitos possessórios sobre o imóvel situado em Dois Córregos",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09241": {
+   "label": "Lei nº 9.241, de 11/12/1995",
+   "title": "Autoriza o DER a ceder direitos possessórios sobre o imóvel situado em Sorocaba",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10914",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09242": {
+   "label": "Lei nº 9.242, de 11/12/1995",
+   "title": "Autoriza o DER a ceder ao Município de Avaré direitos possessórios sobre faixa de terra",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10915",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09243": {
+   "label": "Lei nº 9.243, de 11/12/1995",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel situado em Flórida Paulista",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10916",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09244": {
+   "label": "Lei nº 9.244, de 11/12/1995",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel situado em Brodowski",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09245": {
+   "label": "Lei nº 9.245, de 11/12/1995",
+   "title": "Revoga a <a target='_blank' class='anotacao-link' href='/norma/33087'>Lei n. 2.716, de 2 de abril de 1981</a>",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10918",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09246": {
+   "label": "Lei nº 9.246, de 11/12/1995",
+   "title": "Dá  denominação de \"Armando Augusto Caetano\" à passagem inferior para retorno no km 622,82 da SP-300, na Rodovia Marechal Rondon, em Murutinga do Sul.",
+   "kind": "law",
+   "enacted": "1995-12-11",
+   "published": "1995-12-12",
+   "url": "https://www.al.sp.gov.br/norma/10919",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09247": {
+   "label": "Lei nº 9.247, de 14/12/1995",
+   "title": "Estabelece a obrigatoriedade de ser publicado pelo Executivo relatório relativo à aplicação dos recursos que especifica",
+   "kind": "law",
+   "enacted": "1995-12-14",
+   "published": "1995-12-15",
+   "url": "https://www.al.sp.gov.br/norma/10864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09249": {
+   "label": "Lei nº 9.249, de 14/12/1995",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel situado no Município de Bady Bassit",
+   "kind": "law",
+   "enacted": "1995-12-14",
+   "published": "1995-12-15",
+   "url": "https://www.al.sp.gov.br/norma/10866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09251": {
+   "label": "Lei nº 9.251, de 18/12/1995",
+   "title": "Dá denominação de \"Ministro Renato da Costa Lima\" à sede da Secretaria de Estado da Agricultura e Abastecimento, na Capital.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10874",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09252": {
+   "label": "Lei nº 9.252, de 18/12/1995",
+   "title": "Dá  denominação de \"Edda Cardozo de Souza Marcussi\" à EEPG do Conjunto Habitacional Nosso Teto, em São Joaquim da Barra.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09253": {
+   "label": "Lei nº 9.253, de 18/12/1995",
+   "title": "Dá  denominação de \"Profª  Jacy Ferreira Cerqueira\" à EEPG(R) Distrito Morro Alto, em Itapetininga.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09254": {
+   "label": "Lei nº 9.254, de 18/12/1995",
+   "title": "Dá  denominação de \"Rosimares Camargo Benitez\" à EEPG Jardim Morumbi, em Santa Fé do Sul.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09255": {
+   "label": "Lei nº 9.255, de 18/12/1995",
+   "title": "Declara de utilidade pública a \"Criando - Promoções Sociais\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09256": {
+   "label": "Lei nº 9.256, de 18/12/1995",
+   "title": "Dá  denominação de \"Dr. Expedito Shizuo Kuroce\" ao Centro de Saúde II, de Mirante do Paranapanema\"",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09257": {
+   "label": "Lei nº 9.257, de 18/12/1995",
+   "title": "Dá denominação à Rodovia SP-316",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09258": {
+   "label": "Lei nº 9.258, de 18/12/1995",
+   "title": "Dá  denominação de \"Profª  Silvia Aparecida dos Santos\" à EEPG Jardim das Margaridas, em Taboão da Serra.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09259": {
+   "label": "Lei nº 9.259, de 18/12/1995",
+   "title": "Dá  denominação de \"Profª  Carolina Mendes Thame\" à EEPG Bairro São Francisco, em Piracicaba.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10882",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09260": {
+   "label": "Lei nº 9.260, de 18/12/1995",
+   "title": "Dá  denominação de \"Prof. Jorge Augusto de Camargo\" à EEPSG Engenho Novo II, em Barueri.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09261": {
+   "label": "Lei nº 9.261, de 18/12/1995",
+   "title": "Dá  denominação  de \"Luiz de Oliveira Machado\" à EEPG(A) do Bairro do Barroso, em Mogi da Cruzes.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10884",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09262": {
+   "label": "Lei nº 9.262, de 18/12/1995",
+   "title": "Dá denominação de \"Prof. Renato Fiuza Teles\" à EEPG do Jardim Conceição, em Osasco.",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10857",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09263": {
+   "label": "Lei nº 9.263, de 18/12/1995",
+   "title": "Autoriza a Fazenda do Estado a doar ao município de Capão Bonito, faixas de terra destinadas ao alargamento da malha viária local",
+   "kind": "law",
+   "enacted": "1995-12-18",
+   "published": "1995-12-19",
+   "url": "https://www.al.sp.gov.br/norma/10821",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09264": {
+   "label": "Lei nº 9.264, de 19/12/1995",
+   "title": "Dá  denominação de \"Olavo Amaral Ferraz\" à Estação Ecológica dos Caetetus, em Gália.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09265": {
+   "label": "Lei nº 9.265, de 19/12/1995",
+   "title": "Dá denominação a sede da Sucen, em Campinas.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10837",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09266": {
+   "label": "Lei nº 9.266, de 19/12/1995",
+   "title": "Dá denominação de \"Ida de Almeida Guimarães (Dona Mora)\" à ponte sobre o Rio Tietê, no km 63 da Rodovia Eliezer Monteiro Magalhães, divisa dos Municípios de Araçatuba e Santo Antonio do Aracanguá.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09267": {
+   "label": "Lei nº 9.267, de 19/12/1995",
+   "title": "Dá denominação de \"Profª  Maria Evanilda Gomes\" à EEPG(R) do Itororó do Paranapanema, em Pirapozinho.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10839",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09268": {
+   "label": "Lei nº 9.268, de 19/12/1995",
+   "title": "Dá  denominação de \"Profª  Jeanette de Andrade Godoy Aguila Martins\" ao Centro Estadual de Educação Supletiva no Conjunto Habitacional da Vila Costa e Silva, COHAB, em Campinas.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09269": {
+   "label": "Lei nº 9.269, de 19/12/1995",
+   "title": "Dá denominação de \"Hafiz Abi Chedid\" à EEPG do Bairro Uberaba, em Bragança Paulista.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09270": {
+   "label": "Lei nº 9.270, de 19/12/1995",
+   "title": "Dá denominação de \"Ayrton Senna da Silva\" à EEPG Bairro Terra Nova II, em São Bernardo do Campo",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10842",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09271": {
+   "label": "Lei nº 9.271, de 19/12/1995",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel situado no Município de Santa Cruz das Palmeiras",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10843",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09272": {
+   "label": "Lei nº 9.272, de 19/12/1995",
+   "title": "Dá denominação de \"Prefeito Francisco Ribeiro Nogueira\" à  SP-102 que liga os Municípios de Mogi das Cruzes e Taiaçupeba.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09273": {
+   "label": "Lei nº 9.273, de 19/12/1995",
+   "title": "Dá denominação de \"Delegado de Polícia Dr. João Roberto Costa\" à Delegacia de Polícia de Itapevi.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09274": {
+   "label": "Lei nº 9.274, de 19/12/1995",
+   "title": "Dá denominação a estabelecimento de ensino situado em Ocauçu.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09275": {
+   "label": "Lei nº 9.275, de 19/12/1995",
+   "title": "Dá denominação de \"Adolpho Berezin\" à Escola Técnica de 2º Grau de Mongaguá, em Mongaguá.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09276": {
+   "label": "Lei nº 9.276, de 19/12/1995",
+   "title": "Dá  denominação de \"Aladino Polon\" à EEPG Jardim Nova Era, em Caieiras.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09277": {
+   "label": "Lei nº 9.277, de 19/12/1995",
+   "title": "Declara de utilidade pública o Centro de Convivência da Terceira Idade \"Polvo\" de São Sebastião, com sede em São Sebastião.",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09278": {
+   "label": "Lei nº 9.278, de 19/12/1995",
+   "title": "Altera a Lei n. 6.374, de 1.º março de 1989, que dispõe sobre a instituição do Imposto sobre Operações relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09279": {
+   "label": "Lei nº 9.279, de 19/12/1995",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1995-12-19",
+   "published": "1995-12-20",
+   "url": "https://www.al.sp.gov.br/norma/10851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09280": {
+   "label": "Lei nº 9.280, de 21/12/1995",
+   "title": "Autoriza a Fazenda do Estado a adotar medidas para alienação e concessão de uso de hotéis e balneários e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1995-12-21",
+   "published": "1995-12-22",
+   "url": "https://www.al.sp.gov.br/norma/10790",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09281": {
+   "label": "Lei nº 9.281, de 22/12/1995",
+   "title": "Proíbe nas escolas públicas ou particulares, qualquer discriminação a portadores de AIDS",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09282": {
+   "label": "Lei nº 9.282, de 22/12/1995",
+   "title": "Dá denominação à Delegacia de Ensino que especifica",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10796",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09283": {
+   "label": "Lei nº 9.283, de 22/12/1995",
+   "title": "Dá denominação de \"Joaquim Pereira\" à Delegacia de Polícia de Defesa da Mulher, em Araras.",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09284": {
+   "label": "Lei nº 9.284, de 22/12/1995",
+   "title": "Dá denominação de \"Isamu Yuba\" ao viaduto e trevo de acesso ao Bairro Primeira, Segunda e Terceira Aliança, no km 608 da Rodovia Marechal Rondon, em Mirandópolis.",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09285": {
+   "label": "Lei nº 9.285, de 22/12/1995",
+   "title": "Autoriza a Fazenda do Estado a receber, em doação, imóvel situado em Barretos",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09286": {
+   "label": "Lei nº 9.286, de 22/12/1995",
+   "title": "Confere personalidade jurídica ao Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09287": {
+   "label": "Lei nº 9.287, de 22/12/1995",
+   "title": "Altera a redação do Artigo 2.º, da <a target='_blank' class='anotacao-link' href='/norma/26664'>Lei n. 5.261, de 26 de agosto de 1986</a>",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09288": {
+   "label": "Lei nº 9.288, de 22/12/1995",
+   "title": "Dá denominação à Rodovia Estadual SP-251 que liga o Município de São Manuel à Rodovia SP-255.",
+   "kind": "law",
+   "enacted": "1995-12-22",
+   "published": "1995-12-23",
+   "url": "https://www.al.sp.gov.br/norma/10802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1995-09289": {
+   "label": "Lei nº 9.289, de 26/12/1995",
+   "title": "Dispõe sobre a criação e a extinção dos cargos e das funções-atividades que especifica e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1995-12-26",
+   "published": "1995-12-27",
+   "url": "https://www.al.sp.gov.br/norma/10805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1995-09238",
+   "short": "Lei 9238/1995",
+   "title": "Lei nº 9.238, de 11/12/1995",
+   "url": "https://www.al.sp.gov.br/norma/171344",
+   "first_law": "lei-1995-09238",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9238-11.12.1995.html",
+     "sha256": "82657514c24547fc155f03da623a665fa8045b9bc8bdb850cbc22c8f051c4462",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.238, DE 11 DE DEZEMBRO DE 1995\nAltera as Leis n.s 5.877, de 1987 e 8.769, de 1994\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - No Artigo 1.º da Lei n. 5.877, de 29 de outubro de 1987, alterada pela Lei n. 8.769 de 8 de abril de 1994 onde se lê \"...1.º Grau (Agrupada)...., leia-se \"...1.º Grau (Rural)...\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. - O Artigo 2.º da Lei n. 8.769, de 8 de abril de 1994, passa a vigorar com a seguinte redação:\n\"Artigo 2.º - Passa a denominar-se Moyses José Godinho\" a Escola Estadual de 1.º Grau (Rural) do Bairro Campo Verde, em Ibiúna\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3. - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa aos 11 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09239",
+   "short": "Lei 9239/1995",
+   "title": "Lei nº 9.239, de 11/12/1995 (Dá denominação a estabelecimento de ensino situado em São José do Barreiro.)",
+   "url": "https://www.al.sp.gov.br/norma/10912",
+   "first_law": "lei-1995-09239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9239-11.12.1995.html",
+     "sha256": "90c26d1d59e6433f1f8d0eb9302aed53b8d3001da73e4045dad2a1aac940ad14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.239, DE 11 DE DEZEMBRO DE 1995\n(Projeto de lei nº 567/94, do deputado Junji Abe - PFL)\nDá denominação a estabelecimento de ensino situado em São José do Barreiro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dona Maria Figueiredo Amaral\" a Escola Estadual de 1.º Grau Rural (Emergência) Fazenda Haras Guanabara, em São José do Barreiro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09240",
+   "short": "Lei 9240/1995",
+   "title": "Lei nº 9.240, de 11/12/1995 (Autoriza o DER a ceder direitos possessórios sobre o imóvel situado em Dois Córregos)",
+   "url": "https://www.al.sp.gov.br/norma/10913",
+   "first_law": "lei-1995-09240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9240-11.12.1995.html",
+     "sha256": "164a8ff09bd6063373e8469a28ccb9808ce43fe6c5878dfe8944b73fb0333876",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.240, DE 11 DE DEZEMBRO DE 1995\nAutoriza o DER a ceder direitos possessórios sobre o imóvel situado em Dois Córregos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem - DER autorizado a ceder, gratuitamente, ao Município de Dois Córregos, os direitos possessórios que detém sobre faixa de terra, com benfeitorias, que constitui trecho do ramal de acesso daquela cidade à Rodovia SP-304, destinada à incorporação ao sistema viário municipal, caracterizada no Desenho n.º I38/79-CAT-3, constante do Processo n.º 179.993/82-DER, assim descrita e confrontada:\ninicia no ponto A, altura da estaca 0 (zero) e à esquerda do estaqueamento do acesso e segue em reta a distância de 456,16m (quatrocentos e cinquenta e seis metros e dezesseis centímetros), acompanhando a cerca do referido acesso, confrontando com a PM de Dois Córregos, até o ponto B; daí, entra em curva espiral à esquerda, com extensão de 98,75m (noventa e oito metros e setenta e cinco centímetros), confrontando com a PM de Dois Córregos, até o ponto C; daí, segue em curva circular à esquerda, com raio de 585m (quinhentos e oitenta e cinco metros) e desenvolvimento de 258,82m (duzentos e cinquenta e oito metros e oitenta e dois centímetros), ainda com a mesma confrontante, até o ponto D; daí, entra em curva espiral à esquerda, com extensão de 98,75m (noventa e oito metros e setenta e cinco centímetros), confrontando ainda com a PM de Dois Córregos, até o ponto E; daí, segue em reta à distância de 473,03m (quatrocentos e setenta e três metros e três centímetros), com a mesma confrontante, até o ponto F; daí, deflete à direita a 90º e segue em reta a distância de 30m (trinta metros), cruzando o eixo do acesso na estaca 69 + 18,67m (dezoito metros e sessenta e sete centímetros), confrontando com a PM de Dois Córregos, até o ponto G; daí, deflete novamente à direita a 90º e segue em reta à distância de 473,03m (quatrocentos e setenta e três metros e três centímetros), confrontando com a PM de Dois Córregos e José Antonio Maziero, até o ponto H; daí, entra em curva espiral à direita e extensão de 101,25m (cento e um metros e vinte e cinco centímetros), confrontando com José Antonio Maziero, até o ponto I; daí, entra em curva circular à direita com raio de 615m (seiscentos e quinze metros), e desenvolvimento de 272,10m (duzentos e setenta e dois metros e dez centímetros) com o mesmo confrontante, até o ponto J; daí, entra em curva espiral à direita e extensão de 101,25m (cento e um metros e vinte e cinco centímetros), ainda com o mesmo confrontante, até o ponto K; daí, segue em reta à distância de 464,20m (quatrocentos e sessenta e quatro metros e vinte centímetros), com a mesma confrontação, até o ponto L; daí. deflete à direita a 105.º graus e segue em reta à distância de 31,06m (trinta e um metros e seis centímetros), sobre a linha do antigo perímetro urbano de Dois Córregos, até o ponto A, início da poligonal, encerrando área de 41.960,10m²(quarenta e um mil, novecentos e sessenta metros quadrados e dez decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ao Município de Dois Córregos caberá a responsabilidade de regularização do domínio relativamente à área a que se refere o Artigo 1.º, sem quaisquer ônus para o Departamento de Estradas de Rodagem.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Este lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMARIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\nLEI N. 9.240, DE 11 DE DEZEMBRO DE 1995\nRetificações do D.O, de 12-12-95\nArtigo 1.º - .., na 30.ª linha\nOnde se Lê:...centímetros com..\nLeia-se:....centímetros, com....\n35.ª linha\nOnde se lê 105.º graus\nLeia-se:.. 105º....\nArtigo 2.º - .... na 3ª linha\nOnde se lê:..transferência a..\nLeia-se:..transferência, a..\nna 4.ª - linha\nOnde se Lê...rescindido,...\nLeia-se:...rescindido...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09241",
+   "short": "Lei 9241/1995",
+   "title": "Lei nº 9.241, de 11/12/1995 (Autoriza o DER a ceder direitos possessórios sobre o imóvel situado em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/10914",
+   "first_law": "lei-1995-09241",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9241-11.12.1995.html",
+     "sha256": "cb8c78d53308c14e022143f95df03ddf1e731e9caf66d830a106235f6ad62a0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.241, DE 11 DE DEZEMBRO DE 1995\nAutoriza o DER a ceder direitos possessórios sobre o imóvel situado em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem - DER autorizado a ceder, gratuitamente, ao Município de Sorocaba. os direitos possessórios que detém sobre faixa de terra, com benfeitorias, com área de 126.643m², destinada à utilização como via publica municipal, caracterizada nos Desenhos 4699 e 4699-A, constantes do Processo n.º 150.360/74-DER, assim descrita e caracterizada:\nÁrea A - inicia no eixo da Rodovia SP-75, Km 77,05-SP-79; deste ponto, segue em reta no sentido horário, na extensão de 60m (sessenta metros), confrontando com a Rodovia SP-75; dai, deflete à direita e segue em reta na extensão de 233m (duzentos e trinta e três metros), confrontando com o Trevo de SP-75; dai, deflete à direita e segue em reta na extensão de 52m (cinquenta e dois metros), confrontando com propriedade de Oswaldo José Stecca; deste ponto, segue em reta na extensão de 300,10m (trezentos metros e dez centímetros), confrontando com o Jardim do Paço; daí, deflete à direita e segue em reta na extensão de 9,20m (nove metros e vinte centímetros); deflete, então, à esquerda e segue em reta na extensão de 150m (cento e cinquenta metros), todos confrontando com propriedade de Francisco Antonio Rodrigues; deste ponto, segue em reta na extensão de 15m (quinze metros), confrontando com propriedade de CGN-Galli; daí, segue em reta na extensão de 99m (noventa e nove metros), confrontando com propriedade do Banespa e deste ponto, segue em reta na extensão de 73m (setenta e três metros), confrontando com propriedade de Jorge Rodrigues Ayalla e Outros; daí, segue em reta na extensão de 59,70m (cinquenta e nove metros e setenta centímetros), confrontando com propriedade de Sérgio Francisco Rodrigues; deste ponto, segue em reta na extensão de 56,75m (cinquenta e seis metros e setenta e cinco centímetros), confrontando com propriedade de Jorge Rodrigues Ayalla; e daí, seguindo em reta na extensão de 94m (noventa e quatro metros), deflete à esquerda e segue 14,30m (catorze metros e trinta centímetros), todos confrontando com propriedade de Jorge Rodrigues Ayalla; deflete, então, à direita e segue em reta na extensão de 18m (dezoito metros); deflete à esquerda e segue em reta na extensão de 40,40m (quarenta metros e quarenta centímetros), todos confrontando com a Fundação Ubaldino do Amaral; deste ponto, segue em reta na extensão de 30m (trinta metros), confrontando com propriedade de Loja Maçônica Perseverança III; deste ponto, segue em reta na extensão de 28,70m (vinte e oito metros e setenta centímetros), deflete à direita e segue 79,20 (setenta e nove metros e vinte centímetros); daí, segue em reta na extensão de 50m (cinquenta metros) deflete à esquerda e segue em reta na extensão de 65m (sessenta e cinco metros), todos confrontando com propriedade de Adriana Frakel Grosman; deste ponto segue em curva à direita num desenvolvimento de 74,50m (setenta e quatro metros e cinquenta centímetros), confrontando com a Av. 3 de Março; deste ponto, segue em curva à direita num desenvolvimento de 253,50m (duzentos e cinqüenta e três metros e cinqüenta centímetros), confrontando com propriedade de Geraldo Gomide de Mello Peixoto; deste ponto, segue em reta na extensão de 7m (sete metros), confrontando com propriedade de Antonio Simões Cardoso; daí, segue em reta na extensão de 22m (vinte e dois metros), confrontando com a propriedade de Ernesto Alarcon; deste ponto, segue em reta na extensão de 29m (vinte e nove metros), confrontando com propriedade de Fernando Inicio Martinez; deste ponto, segue em curva à esquerda num desenvolvimento de 140m (cento e quarenta metros), confrontando com propriedade de Ernesto Alarcon: daí segue 55,48m (cinqüenta e cinco metros e quarenta e oito centímetros), confrontando com propriedade de Renato Rodrigues da Silva; deste ponto, segue 90,60m (noventa metros e sessenta centímetros) confrontando com propriedade de Brabena Mecânica Ltda: deste ponto, deflete à direita e segue na extensão de 21 m (vinte e um metros); daí, deflete à esquerda e segue na extensão de 380m (trezentos e oitenta metros), todos confrontando com a Fepasa - Ferrovia Paulista S/A; deflete, então, à direita e segue na extensão de 35m (trinta e cinco metros), confrontando com a Av. Carlos Reinaldo Mendes; daí, deflete à direita e segue na extensão de 146,50m (cento e quarenta e seis metros e cinquenta centímetros), confrontando com propriedade de Jimenez Ind. Com.; deste ponto, segue na extensão de 220m (duzentos e vinte metros), confrontando com o Clube de Campo Sorocaba; deste ponto, segue em reta e em curva à direita na extensão de 330m (trezentos e trinta metros), confrontando com a Fatec, Centro Tecnológico de São Paulo, deste ponto segue em reta na extensão de 105m (cento e cinco metros), confrontando com propriedade de Francisco Dalla Mora; segue em curva à esquerda, na extensão de 180,50m (cento e oitenta metros e cinquenta centímetros), confrontando com propriedade da Prefeitura Municipal de Sorocaba; deste ponto, segue em reta na extensão de 25m (vinte e cinco metros), deflete à esquerda e segue em reta na extensão de 50m (cinquenta metros); deste ponto, segue em reta na extensão de 40m (quarenta metros), todos confrontando com propriedade de Narciso Della Rosa; deflete à esquerda e segue na extensão de 719m (setecentos e dezenove metros), confrontando com propriedade da Prefeitura Municipal de Sorocaba; deste ponto, segue em reta na extensão de 150m (cento e cinquenta metros), confrontando com propriedade da URBES; daí, segue em reta na extensão de 32,50m (trinta e dois metros cinquenta centímetros), confrontando com a Av. Rodolf Daffneer; deflete, então, à esquerda e segue em reta na extensão de 30m (trinta metros), confrontando com a Av. Rodolfo Daffneer; deflete, a seguir, à direita e segue na extensão de 200m (duzentos metros), confrontando com propriedade de Artur \"Clink; deste ponto, segue em reta na extensão de 255m (duzentos e cinquenta e cinco metros) confrontando com o trevo da SP-75, alcançando o ponto que deu origem a esta descrição, perfazendo a área de 95.583m² (noventa e cinco mil, quinhentos e oitenta e três metros quadrados).\nÁrea B - inicia no vértice formado pela propriedade da Fepasa S/A e pela de Alcides Hingst e Sinésio Amaral Hingst, deste ponto, segue em reta e sentido horário, na extensão de 96,50m (noventa e seis metros e cinqüenta centímetros); confrontando com a Fepasa S/A, deflete à direita e segue em reta na extensão de 90,50m (noventa metros e cinquenta centímetros), deflete à direita e segue em reta na extensão de 116m (cento e dezesseis metros), deflete à esquerda em curva num desenvolvimento de 80,50m (oitenta metros e cinquenta centímetros), segue em reta na extensão de 210,50m (duzentos e dez metros e cinquenta centímetros), deflete à esquerda e segue em reta na extensão de 12,50m (doze metros e cinquenta centímetros), confrontando todos com propriedade da Heublcin do Brasil Comércio e Industria Ltda; deflete, então à direita e segue em reta na extensão de 21,50m (vinte e um metros e cinquenta centímetros), deflete à esquerda e segue em reta na extensão de 33m (trinta e três metros), confrontando com a Quadra 2 do Loteamento Vila São Pedro; deflete à esquerda e segue em reta na extensão de 22m (vinte e dois metros), confrontando a Rua Ananias Pires do Amaral; deflete à esquerda e segue em reta na extensão de 60,50m (sessenta metros e cinquenta centímetros), confrontando com Quadra 3 do Loteamento Vila São Pedro; daí, deflete à direita e segue em curva à esquerda num desenvolvimento de 196m (cento e noventa e seis metros), confrontando com a Rodovia SP-92/270; daí deflete à direita e segue em curva à esquerda num desenvolvimento de 56m (cinquenta e seis metros); segue, então, em reta na extensão de 213m (duzentos e treze metros) e deflete à direita em curva num desenvolvimento de 59,50m (cinquenta e nove metros e cinquenta centímetros), segue, daí, em reta, na extensão de 125m (cento e vinte e cinco metros), todos confrontando com a Rua Sadrac de Arruda, antiga Rua n.º 5 do Loteamento Jardim Bela Vista; daí deflete à esquerda e segue em curva num desenvolvimento de 37,50m (trinta e sete metros e cinquenta centímetros), confrontando com área da Prefeitura Municipal de Sorocaba e Rua Yashica, segue em reta na extensão de 79m (setenta e nove metros), confrontando com a Rua Yashica e propriedade de Alcides Hingst e Sinésio Amaral Hingst, atingindo o ponto de partida que deu origem a esta descrição, perfazendo a área de 31.060m² (trinta e um mil e sessenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Município de Sorocaba assumirá a responsabilidade de regularizar o domínio e responder por eventual indenização relativamente à faixa de terra a que se refere o artigo anterior, sem quaisquer ônus para o DER.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º- Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência a qualquer titulo, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\nLEI N. 9.241, DE 11 DE DEZEMBRO DE 1995\nRetificações do D.O. de 12-12-95\nArtigo 1.º - .......\nÁrea A - ........; na 18.ª linha\nOnde se lê:...... (cinquenta e seis.....centímetros),....\nLeia-se:.....(cinquenta e seis.....centimetros).....\nna 35.ª linha\nOnde se lê:....(duzentos e cinquenta e três metros e cinqnta...),....\nLeia-se:....(duzentos e cinqüenta e três metros e cinqüenta...)....\nna 68.ª linha\nOnde se lê:.....323,50m....\nLeia-se:....32,50m\nna 73.ª linha\nOnde se lê:....(duzentos e cinquenta e cinco metros)....\nLeia-se:....(duzentos e cinquenta e cinco metros)....\nÁrea B - ...., na 3.ª linha\nOnde se lê:....(noventa e seis metros e cinquenta....),...\nLeia-se:....(noventa e seis metros e cinquenta....),....\nLEI N. 9.241, DE 11 DE DEZEMBRO DE 1995\nRetificação do DO, de 12-12-95\nArtigo 1.º ...\nÁrea A - .... na 18.ª linha\nOnde se lê: ... (cinqnenta e seis ... centímetros), ...\nLeia-se: ... (cinqüenta e seis ... centímetros), ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09242",
+   "short": "Lei 9242/1995",
+   "title": "Lei nº 9.242, de 11/12/1995 (Autoriza o DER a ceder ao Município de Avaré direitos possessórios sobre faixa de terra)",
+   "url": "https://www.al.sp.gov.br/norma/10915",
+   "first_law": "lei-1995-09242",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9242-11.12.1995.html",
+     "sha256": "c1a69542f772dd8176fd868ebf0c9e2eb279334fa1af0d3810bfd38c0f69865b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.242, DE 11 DE DEZEMBRO DE 1995\nAutoriza o DER a ceder ao Município de Avaré direitos possessórios sobre faixa de terra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Departamento de Estradas de Rodagem - DER autorizado a transmitir, por cessão gratuita, ao Município de Avaré, os direitos possessórios que detém sobre faixa de terra sem benfeitorias, com a área de 61.037.50m², que integra trecho da antiga estrada estadual SP-251, para fins de sua utilização como via pública municipal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O imóvel, a que se refere o artigo anterior, caracterizado no Desenho 001/94 (DR.7), constante do Processo 211.191/DER/9I, assim se descreve e confronta:\ninicia no ponto A, cravado e localizado na divisa da Fazenda Brabância e faixa de domínio da SP-255, próximo ao km 325 + 200m (duzentos metros), deste ponto segue pelo rumo de 27º25'NE, numa distância de 760,05m (setecentos e sessenta metros e cinco centímetros), confrontando com terras da Fazenda Brabância até encontrar o ponto B; deste ponto segue ao rumo de 29º05'NE, numa distância de 135,98m (cento e trinta e cinco metros e noventa e oito centímetros), confrontando com propriedade do Sr. Gilberto Filgueiras (Loteamento Jardim Brabância) até encontrar o ponto C; deste ponto segue ao rumo de 33º00'NE, numa distância de 292,24m (duzentos e noventa e dois metros e vinte e quatro centímetros), confrontando com terras de propriedade do Sr. Gilberto Filgueiras (Loteamento Jardim Brabância) e a propriedade do Departamento de Estradas de Rodagem de São Paulo (RC7.5) até encontrar o ponto D; deste ponto segue ao rumo de 37º00'NE, numa distância de 77.86m (setenta e sete metros e oitenta e seis centímetros) confrontando com a propriedade do Departamento de Estradas de Rodagem do Estado de São Paulo (RC7.S) e a propriedade da Prefeitura Municipal de Avaré (Lar Anália Franco) até encontrar o ponto E; segue por este ao rumo de 47000'NE, numa distância de 91,87m (noventa e um metros e oitenta e sete centímetros) confrontando com a propriedade da Prefeitura Municipal de Avaré (Lar Anália Franco), até encontrar o ponto F; segue por este ao rumo de 43º00'NW numa distância de 50m (cinquenta metros) confrontando com a propriedade da CEAGESP até encontrar o ponto G; dai segue ao rumo de 47º00'SW numa distância de 92,92m (noventa e dois metros e noventa e dois centímetros), confrontando com a propriedade do Loteamento do Parque Industrial Jurumirim até encontrar o ponto H; daí segue ao rumo de 37º00'SW numa distância de 78,75m (setenta e oito metros e setenta e cinco centímetros) confrontando com a propriedade do Loteamento Parque Industrial Jurumirim até encontrar o ponto I; segue por este ao rumo de 33º50'SW numa distância de 295,59m (duzentos e noventa e cinco metros e cinquenta e nove centímetros) confrontando com a propriedade do Loteamento Parque Industrial Jurumirim até encontrar o ponto J; daí segue ao rumo de 29º05'SW numa distância de 137,54m (cento e trinta e sete metros e cinquenta e quatro centímetros) confrontando com a estrada velha municipal até encontrar o ponto K; daí segue ao rumo de 27º25'SW numa distância de 523,95m (quinhentos e vinte e três metros e noventa e cinco centímetros) confrontando com a estrada velha municipal e propriedade do Depósito de Materiais de Construção Jurumirim-COPAS, até encontrar o ponto l junto ao km 325 da SP-255); daí segue por este em curva acompanhando a cerca da faixa de domínio da SP-255, pelo lado esquerdo, no sentido Avaré-ltaí, numa distância de 232m (duzentos e trinta e dois metros) até encontrar o ponto A, inicial, encerrando o perímetro de 2.786,75m (dois mil, setecentos e oitenta e seis metros e setenta e cinco centímetros) contendo uma área de 61.037,50m² (sessenta e um mil e trinta e sete metros quadrados e cinquenta decímetros quadrados).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Caberá ao donatário providenciar a regularização do domínio da faixa de terra de que trata o Artigo 1.º sem quaisquer ônus para o doador.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer titulo, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nPlinio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\nLEI N. 9.242, DE 11 DE DEZEMBRO DE 1995\nRetificações do D.O. De 12-12-95\nArtigo 2.º - ..... na 2.ª linha\nOnde se lê:.... Desenho 001/94....\nLeia-se:..... Desenho n.º 001/94..\nna 6.ª linha\nOnde se lê:.... 27°25'NE.....\nLeia-se:...... 27°25'NE...\nna 8.ª linha\nOnde se lê:.... 29º05'NE...\nLeia-se:..... 29º05'NE...\nna 11.ª linha\nOnde se lê:.... 33º00'NE...\nLeia-se:.... 33°00'NE...\nna 15.ª linha\nOnde se lê:...... Rodagem de São Paulo....\nLeia-se:.... Rodagem do Estado de São Paulo...\nna 16.ª linha\nOnde se lê:.... 37º00'NE....\nLeia-se:.... 37°00'NE,...\nna 20.ª linha\nOnde se lê:..... 47º00'NE\nLeia-se:.... 47°00,NE...\nna 23.ª linha\nOnde se lê:... 43º00'NW...\nLeia-se:... 43°00'NW...\nna 24.ª linha\nOnde se lê:...47º00'SE...\nLeia-se:...47°00'SE...\nna 27.ª linha\nOnde se lê:...37º00'SW...\nLeia-se:...37°00'SW...\nna 30.ª linha\nOnde se lê:...33º50'SW...\nLeia-se:...33°50'SW...\nna 33.ª linha\nOnde se lê:...29º05'SW...\nLeia-se:...29°05'SW...\nna 35.ª linha\nOnde se lê:...27º25,SW...\nLeia-se:...27°25'SW...\nLEI N. 9.242, DE 11 DE DEZEMBRO DE 1995\nRetificação do DO, de 12-12-95\nArtigo 2.º ..., na 24.ª linha\nOnde se lê:... 47º00'SE ...\nLeia-se: ... 47º00'SW ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09243",
+   "short": "Lei 9243/1995",
+   "title": "Lei nº 9.243, de 11/12/1995 (Autoriza a Fazenda do Estado a doar imóvel situado em Flórida Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/10916",
+   "first_law": "lei-1995-09243",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9243-11.12.1995.html",
+     "sha256": "668ac78635d6ea5f5df35013c664b75844df8e87e93c4aa432d9b02e9334bade",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.243, DE 11 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a doar imóvel situado em Flórida Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, à Prefeitura do Município de Flórida Paulista, o imóvel ali situado, caracterizado na Planta n.º 525 da Procuradoria Regional de Presidente Prudente, constante do Processo n.º 102.285/88-PR-10/PGE, assim descrito e confrontado: tem início no ponto \"A\", localizado no alinhamento da Avenida Regina Stefani (antiga Flórida), divisa com próprio municipal; desse ponto segue por 26,90m (vinte e seis metros e noventa centímetros), confrontando com o referido próprio municipal, até atingir o ponto \"B\"; desse ponto deflete à direita e segue por 13,80m (treze metros e oitenta centímetros), confrontando com Dr. Antonio Giancursi, até atingir o ponto \"C\"; desse ponto deflete à direita e segue por 31,50m (trinta e um metros e cinqüenta centímetros), confrontando com Nelson França e Silva até atingir o ponto \"D\"; desse ponto deflete à direita e segue por 15,40m (quinze metros e quarenta centímetros), confrontando com a Avenida Regina Stefani, até atingir o ponto inicial \"A\", encerrando área de 426,32m² (quatrocentos e vinte e seis metros quadrados e trinta e dois decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09244",
+   "short": "Lei 9244/1995",
+   "title": "Lei nº 9.244, de 11/12/1995 (Autoriza a Fazenda do Estado a doar imóvel situado em Brodowski)",
+   "url": "https://www.al.sp.gov.br/norma/10917",
+   "first_law": "lei-1995-09244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9244-11.12.1995.html",
+     "sha256": "957019b1c838401c22437cc8d17c6da4626899677bd360c8358de3741dd3f8f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.244, DE 11 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a doar imóvel situado em Brodowski\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a doar ao Município de Brodowski imóvel com benfeitorias, destinado à instalação de serviços municipais, caracterizado na Planta n.º 292 da Procuradoria Geral do Estado, constante do Processo n.º 98.404/87-PGE, cujo terreno assim se descreve e confronta:\nInicia no ponto \"A\", situado no alinhamento predial da Rua General Carneiro, distante 24,61m (vinte e quatro metros e sessenta e um centímetros) da intersecção desta com a Av. Champagnat; daí segue reto pelo muro de divisa, confrontando com a Sociedade Brasileira Recreativa na distância de 30m (trinta metros), até encontrar o ponto \"B\"; daí deflete à direita, e segue o muro de divisa, confrontando com Izabel Cristina de Souza e outros e Alberto Brizoti, na distância de 50m (cinqüenta metros), até encontrar o ponto \"C\"; daí deflete à direita, e segue o muro de divisa, confrontando com Alberto Finoto e José Zapolla na distância de 30m (trinta metros), até encontrar o ponto \"D\"; daí deflete à direita, e segue pelo alinhamento predial da Rua General Carneiro, confrontando com a mesma na distância de 50m (cinqüenta metros), até encontrar o ponto inicial \"A\"; perfazendo esses alinhamentos e distâncias a superfície de 1.500m² (um mil e quinhentos metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam a sua transferência, a qualquer titulo, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09245",
+   "short": "Lei 9245/1995",
+   "title": "Lei nº 9.245, de 11/12/1995 (Revoga a <a target='_blank' class='anotacao-link' href='/norma/33087'>Lei n. 2.716, de 2 de abril de 1981</a>)",
+   "url": "https://www.al.sp.gov.br/norma/10918",
+   "first_law": "lei-1995-09245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9245-11.12.1995.html",
+     "sha256": "25e311c382526bee5e84f5427a3be73d9fc85d4ed38c731ebbae79ffb1b09137",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.245, DE 11 DE DEZEMBRO DE 1995\nRevoga a Lei n. 2.716, de 2 de abril de 1981\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica revogada a Lei n. 2.716, de 2 de abril de 1981, que autorizou o Executivo a ceder a particulares, para o plantio de culturas baixas, as áreas de domínio do Estado que margeiam nossas rodovias.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nAntonio Cabrera Mano Filho Secretário de Agricultura e Abastecimento\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09246",
+   "short": "Lei 9246/1995",
+   "title": "Lei nº 9.246, de 11/12/1995 (Dá  denominação de \"Armando Augusto Caetano\" à passagem inferior para retorno no km 622,82 da SP-300, na Rodovia Marechal Rondon, em Murutinga do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/10919",
+   "first_law": "lei-1995-09246",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9246-11.12.1995.html",
+     "sha256": "76b876e34ce7823ddbce9d9f54723623ace3692252f97e9a433932f1db7ec88e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.246, DE 11 DE DEZEMBRO DE 1995\nDá denominação de \"Armando Augusto Caetano\" à passagem inferior para retorno no km 622,82 da SP-300, na Rodovia Marechal Rondon, em Murutinga do Sul.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Armando Augusto Caetano\" a passagem inferior para retorno no km 622,82 da SP-300, na Rodovia Marechal Rondon, em Murutinga do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1995.\nLEI N. 9.246, DE 11 DE DEZEMBRO DE 1995\nRetificação do D.O. de 12-12-95\nOnde se lê: Secretária dos Transportes\nLeia-se: Secretário dos Transportes\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09247",
+   "short": "Lei 9247/1995",
+   "title": "Lei nº 9.247, de 14/12/1995 (Estabelece a obrigatoriedade de ser publicado pelo Executivo relatório relativo à aplicação dos recursos que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/10864",
+   "first_law": "lei-1995-09247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9247-14.12.1995.html",
+     "sha256": "b814a523ce69627fcddd92b3b8b9f9dcb815d688f9bc02208044f325f9a0cacf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.247, DE 14 DE DEZEMBRO DE 1995\nEstabelece a obrigatoriedade de ser publicado pelo Executivo relatório relativo à aplicação dos recursos que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Poder Executivo publicará, trimestralmente, no Diário Oficial do Estado, relatório detalhado sobre a aplicação dos recursos de que trata o inciso l do Artigo 2.º da Lei n. 9.171, de 31 de maio de 1995.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas oriundas da aplicação da presente lei correrão por conta das dotações próprias consignadas no Orçamento, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Este lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1995.\nMÁRIO COVAS\nJoão Benedicto de Azevedo Marques\nSecretário da Administração Penitenciária\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Govemo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09249",
+   "short": "Lei 9249/1995",
+   "title": "Lei nº 9.249, de 14/12/1995 (Autoriza a Fazenda do Estado a doar imóvel situado no Município de Bady Bassit)",
+   "url": "https://www.al.sp.gov.br/norma/10866",
+   "first_law": "lei-1995-09249",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9249-14.12.1995.html",
+     "sha256": "4aefaa26004163300bd8155edf3c797b9144f298251a838fc8a4eb3703aa078a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.249, DE 14 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a doar imóvel situado no Município de Bady Bassit\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Bady Bassitt, destinado a integrar logradouro público municipal, terreno caracterizado na Planta n.º 708/90 da Procuradoria Geral do Estado, assim descrito e confrontado:\nInicia no ponto \"A\", localizado a 22m (vinte e dois metros) da intersecção dos alinhamentos prediais das Ruas Pontes e Visconde de Cayrú; desse ponto, segue perpendicular ao alinhamento predial da Rua Visconde de Cayrú, na distância de 44m (quarenta e quatro metros), até o ponto \"B\"; desse ponto, deflete à esquerda, com ângulo interno de 90º00 e segue na distância de 22m (vinte e dois metros), até o ponto \"C\"; desse ponto, deflete à esquerda com ângulo interno de 90º00 e segue na distância de 44m (quarenta e quatro metros), até o ponto \"D\"; desse ponto, deflete à esquerda e segue pelo alinhamento predial da Rua Visconde de Cayrú, na distância de 22m (vinte e dois metros), até o ponto \"A\" inicial, encerrando área de 968m² (novecentos e sessenta e oito metros quadrados), e confrontando-se, na sua totalidade, com a Praça Matriz de Bady Bassitt.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Junior\nSecretário da justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1995.\nLEI N. 9.249, DE 14 DE DEZEMBRO DE 1995\nRetificação\nArtigo 1º....., na 9ª linha\nOnde se lê:.... 90o00.....\nLeia-se.....90°00\nNa 11.ª linha\nOnde se lê:.... 90o00.....\nLeia-se.....90°00\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09251",
+   "short": "Lei 9251/1995",
+   "title": "Lei nº 9.251, de 18/12/1995 (Dá denominação de \"Ministro Renato da Costa Lima\" à sede da Secretaria de Estado da Agricultura e Abastecimento, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/10874",
+   "first_law": "lei-1995-09251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9251-18.12.1995.html",
+     "sha256": "1833bc4f41d24fdf7e77ca3697c985a87f48305ee729d9981d67e45f49798ab1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.251, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Ministro Renato da Costa Lima\" à sede da Secretaria de Estado da Agricultura e Abastecimento, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ministro Renato da Costa Lima\" a sede da Secretaria de Estado da Agricultura e Abastecimento, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nAntonio Cabrera Mano Filho\nSecretário de Agricultura e Abastecimento\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09252",
+   "short": "Lei 9252/1995",
+   "title": "Lei nº 9.252, de 18/12/1995 (Dá  denominação de \"Edda Cardozo de Souza Marcussi\" à EEPG do Conjunto Habitacional Nosso Teto, em São Joaquim da Barra.)",
+   "url": "https://www.al.sp.gov.br/norma/10875",
+   "first_law": "lei-1995-09252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9252-18.12.1995.html",
+     "sha256": "3d82471134a0e028dbf9a5ce6452163bcded6175003d0f468f046fd460e7af09",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.252, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Edda Cardozo de Souza Marcussi\" à EEPG do Conjunto Habitacional Nosso Teto, em São Joaquim da Barra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Edda Cardozo de Souza Marcussi\" a Escola Estadual de 1.º Grau Conjunto Habitacional Nosso Teto, em São Joaquim da Barra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09253",
+   "short": "Lei 9253/1995",
+   "title": "Lei nº 9.253, de 18/12/1995 (Dá  denominação de \"Profª  Jacy Ferreira Cerqueira\" à EEPG(R) Distrito Morro Alto, em Itapetininga.)",
+   "url": "https://www.al.sp.gov.br/norma/10876",
+   "first_law": "lei-1995-09253",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9253-18.12.1995.html",
+     "sha256": "768e4b045dc5a3f599288a7e63cf4a6913316b20af49d3cdd1d27ebec3956688",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.253, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Profª Jacy Ferreira Cerqueira\" à EEPG(R) Distrito Morro Alto, em Itapetininga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Jacy Ferreira Cerqueira\" a Escola Estadual de 1.º Grau (Rural) Distrito Morro Alto, em Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09254",
+   "short": "Lei 9254/1995",
+   "title": "Lei nº 9.254, de 18/12/1995 (Dá  denominação de \"Rosimares Camargo Benitez\" à EEPG Jardim Morumbi, em Santa Fé do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/10877",
+   "first_law": "lei-1995-09254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9254-18.12.1995.html",
+     "sha256": "ef80fefaa55fc1fa7a4c44fe7cdd4bdf7665de0b8e2b5cd4c93191680457f725",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.254, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Rosimares Camargo Benitez\" à EEPG Jardim Morumbi, em Santa Fé do Sul.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Rosimares Camargo Benitez\" a Escola Estadual de 1.º Grau Jardim Morumbi, em Santa Fé do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária de Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09255",
+   "short": "Lei 9255/1995",
+   "title": "Lei nº 9.255, de 18/12/1995 (Declara de utilidade pública a \"Criando - Promoções Sociais\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/10878",
+   "first_law": "lei-1995-09255",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9255-18.12.1995.html",
+     "sha256": "c2f0861751b8b61b808dff1077547c80af0f02bfcb86b5382b7ae5df52d5ae50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.255, DE 18 DE DEZEMBRO DE 1995\nDeclara de utilidade pública a \"Criando - Promoções Sociais\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Criando - Promoções Sociais, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 18 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Tecnico-Legislativa, aos 18 de dezembro de 1995\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09256",
+   "short": "Lei 9256/1995",
+   "title": "Lei nº 9.256, de 18/12/1995 (Dá  denominação de \"Dr. Expedito Shizuo Kuroce\" ao Centro de Saúde II, de Mirante do Paranapanema\")",
+   "url": "https://www.al.sp.gov.br/norma/10879",
+   "first_law": "lei-1995-09256",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9256-18.12.1995.html",
+     "sha256": "74ecc8894b0304fd45f893246d1634077f57872d174d3837e01eb1d13a04a7b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.256, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Dr. Expedito Shizuo Kuroce\" ao Centro de Saúde II, de Mirante do Paranapanema\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Expedito Shizuo Kuroce\" o Centro de Saúde II de Mirante do Paranapanema, em Mirante do Paranapanema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nJosé da Silva Guedes\nSecretário da Saúde\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09257",
+   "short": "Lei 9257/1995",
+   "title": "Lei nº 9.257, de 18/12/1995 (Dá denominação à Rodovia SP-316)",
+   "url": "https://www.al.sp.gov.br/norma/10880",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1995-09257"
+   ],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9257-18.12.1995.html",
+     "sha256": "3dbf7d70f1a431d988c3eef03b6db7f4b3cbde5766dba64067cf604c9f2184e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 9.257, DE 18 DE DEZEMBRO DE 1995\n(Projeto de lei n° 552/94, do deputado Nelson Salomé)\nDá denominação à Rodovia SP-316\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Constante Peruchi\" a Rodovia SP-316, no trecho da SP-330 - Cordeirópolis - Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 9.257, de 18/12/1995) was altered 1 time(s) by the dates the portal cites, the latest on 1995-12-23."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09258",
+   "short": "Lei 9258/1995",
+   "title": "Lei nº 9.258, de 18/12/1995 (Dá  denominação de \"Profª  Silvia Aparecida dos Santos\" à EEPG Jardim das Margaridas, em Taboão da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/10881",
+   "first_law": "lei-1995-09258",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9258-18.12.1995.html",
+     "sha256": "479eec5882d681520b0429c53a637c0abce68973631820ba03987c00d2764f9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.258, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Profª Silvia Aparecida dos Santos\" à EEPG Jardim das Margaridas, em Taboão da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Silvia Aparecida dos Santos\" a Escola Estadual de 1.º Grau Jardim das Margaridas, em Taboão da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09259",
+   "short": "Lei 9259/1995",
+   "title": "Lei nº 9.259, de 18/12/1995 (Dá  denominação de \"Profª  Carolina Mendes Thame\" à EEPG Bairro São Francisco, em Piracicaba.)",
+   "url": "https://www.al.sp.gov.br/norma/10882",
+   "first_law": "lei-1995-09259",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9259-18.12.1995.html",
+     "sha256": "d45261a6f329261429da929e6bc5085d61934689daac24874cd3f70f39571972",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.259, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Profª Carolina Mendes Thame\" à EEPG Bairro São Francisco, em Piracicaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Carolina Mendes Thame\" a Escola Estadual de 1.º Grau Bairro São Francisco, em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária de Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09260",
+   "short": "Lei 9260/1995",
+   "title": "Lei nº 9.260, de 18/12/1995 (Dá  denominação de \"Prof. Jorge Augusto de Camargo\" à EEPSG Engenho Novo II, em Barueri.)",
+   "url": "https://www.al.sp.gov.br/norma/10883",
+   "first_law": "lei-1995-09260",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9260-18.12.1995.html",
+     "sha256": "e36f9ddb91d2dfb36e94da90118a5e595f41adfa568866aeee7b9f31ea6cfb7b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.260, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Prof. Jorge Augusto de Camargo\" à EEPSG Engenho Novo II, em Barueri.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Jorge Augusto de Camargo a Escola Estadual de 1.º e 2.º Graus Engenho Novo II, em Barueri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria de Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09261",
+   "short": "Lei 9261/1995",
+   "title": "Lei nº 9.261, de 18/12/1995 (Dá  denominação  de \"Luiz de Oliveira Machado\" à EEPG(A) do Bairro do Barroso, em Mogi da Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/10884",
+   "first_law": "lei-1995-09261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9261-18.12.1995.html",
+     "sha256": "f6a5134f9d172257d1aa0fb8a022e9ab86f28feb0bdba7061d20e6914a803761",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.261, DE 18 DE DEZEMBRO DE 1995\n(Projeto de lei n. 248/95, do deputado Junji Abe - PFL)\nDá denominação de \"Luiz de Oliveira Machado\" à EEPG(A) do Bairro do Barroso, em Mogi da Cruzes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 6.335. de 28 de dezembro de 1988, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Luiz de Oliveira Machado\" a Escola Estadual de 1.º Grau (Agrupada) Bairro do Barroso, em Mogi das Cruzes.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\nLEI N. 9.261, DE 18 DE DEZEMBRO DE 1995\n(Projeto da lei n. 248/95, do deputado Junji Abe - PFL)\nAltera a Lei n. 6.335, de 28 de dezembro de 1988\nLeia-se como segue e não como foi publicado\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09262",
+   "short": "Lei 9262/1995",
+   "title": "Lei nº 9.262, de 18/12/1995 (Dá denominação de \"Prof. Renato Fiuza Teles\" à EEPG do Jardim Conceição, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/10857",
+   "first_law": "lei-1995-09262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9262-18.12.1995.html",
+     "sha256": "688b0d1632728d9af4ba1641cdfdb23dc5863690387fb1c452e2e282c111b1c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.262, DE 18 DE DEZEMBRO DE 1995\nDá denominação de \"Prof. Renato Fiuza Teles\" à EEPG do Jardim Conceição, em Osasco.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Renato Fiuza Teles\" a Escola Estadual de 1.º Grau do Jardim Conceição, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09263",
+   "short": "Lei 9263/1995",
+   "title": "Lei nº 9.263, de 18/12/1995 (Autoriza a Fazenda do Estado a doar ao município de Capão Bonito, faixas de terra destinadas ao alargamento da malha viária local)",
+   "url": "https://www.al.sp.gov.br/norma/10821",
+   "first_law": "lei-1995-09263",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9263-18.12.1995.html",
+     "sha256": "1137d71905c217c2f0e079ffa8189de34c0e73cb68cf1fa6a99a060b22b08fe1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.263, DE 18 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a doar ao município de Capão Bonito, faixas de terra destinadas ao alargamento da malha viária local\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Capão Bonito, quatro faixas de terra com 243,60m², 256,78m², 869,28m² e 222,56m², destinadas a serem utilizadas como vias públicas, caracterizadas na planta constante do Processo n.º 1.316/79 - PR4/PGE, assim descritas e confrontadas:\nGleba \"A\":\ninicia no ponto \"a\" situado na interseção dos alinhamentos das Ruas Nove de Julho com Benjamin Constant; desse ponto, segue pela Rua Benjamin Constant com o rumo de 07º25'SW e distância de 81,20m (oitenta e um metros e vinte centímetros), até atingir o ponto \"b\", situado na Rua Bernardino de Campos; desse ponto, deflete à direita e segue com o rumo de 84º08'NW e distância de 3m (três metros), até atingir o ponto \"c\", situado no muro da Escola; desse ponto, deflete à direita e segue pelo muro que divide a Escola com o rumo de 07º25'NE e distância de 81,20m (oitenta e um metros e vinte centímetros), até atingir o ponto \"d\", situado na Rua Nove de Julho; desse ponto, deflete à direita e segue com o rumo de 84º05SE e distância de 3m (três metros). até atingir o ponto \"a\", início da descrição, encerrando área de 243,60m² (duzentos e quarenta e três metros quadrados e sessenta decímetros quadrados).\nGleba \"B\":\ninicia no ponto \"I\", situado na interseção dos alinhamentos das Ruas Benjamin Constant e Bernardino de Campos; desse ponto, segue com rumo de 07º25'SW e distância de 3,48m (três metros e quarenta e oito centímetros), até o ponto \"2\", situado na Rua Bernardino de Campos; desse ponto, segue com o rumo de 83º32'NW e distância de 82,32m (oitenta e dois metros e trinta e dois centímetros), até atingir o ponto \"3\", situado na Rua Treze de Maio; desse ponto, deflete à direita e segue com o rumo de 10º45'NE e distância de 2,49m (dois metros e quarenta e nove centímetros), até o ponto \"4\"; desse ponto, deflete à direita e segue pelo muro que divide a Escola com o rumo de 84º08'SE e distância de 82,32m (oitenta e dois metros e trinta e dois centímetros), até o ponto \"I\", início da presente descrição, encerrando área de 256,78m² (duzentos e cinquenta e seis metros quadrados e setenta e oito decímetros quadrados).\nGleba \"C\":\ninicia no ponto \"W\", situado na interseção dos alinhamentos das Ruas Bernardino de Campos e Treze de Maio; desse ponto, segue pelo alinhamento predial da Rua Treze de Maio com o rumo de 10º45'NE e distância de 82m (oitenta e dois metros), até o ponto \"X\", situado na Rua Nove de julho; desse ponto, deflete à direita e segue com o rumo de 84º05'SE e distância de 9,80m (nove metros e oitenta centímetros), até o ponto \"T, situado no muro da Escola; desse ponto, deflete à direita e segue pelo muro que divide a Escola, com o rumo de 10º15'SW e distância de 81,44m (oitenta e um metros e quarenta e quatro centímetros), até o ponto \"Z\", situado na Rua Bernardino de Campos; desse ponto, deflete à direita e segue com o rumo de 84º08'NW e distância de 10,80m (dez metros e oitenta centímetros). até atingir o ponto \"W\", início da presente descrição, encerrando área de 869,28m² (oitocentos e sessenta e nove metros quadrados e vinte e oito decímetros quadrados).\nGleba \"D\":\nInicia no ponto \"I\", situado na interseção dos alinhamentos das Ruas Nove de Julho e Benjamin Constant; desse ponto, segue o rumo de 07º25'SW e distância de 2,88m (dois metros e oitenta e oito centímetros), até o ponto \"II\", situado na Rua Benjamin Constant; desse ponto deflete à direita e segue pelo muro que divide a Escola com o rumo de 84º05'NW e distância de 77,28m (setenta e sete metros e vinte e oito centímetros), até o ponto \"III\", situado na Rua Treze de Maio; desse ponto deflete à direita e segue com o rumo de 10º45'NE e distância de 2,88m (dois metros e oitenta e oito centímetros), até o ponto \"IV\" situado na Rua Nove de Julho; desse ponto, deflete à direita e segue pelo alinhamento predial da Rua Nove de Julho com o rumo de 84º05'SE e distância de 77,28m (setenta e sete metros e vinte e oito centímetros), até o ponto \"I\", inicio da presente descrição, encerrando área de 222,56m² (duzentos e vinte e dois metros quadrados e cinquenta e seis decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1995.\nMARIO COVAS\nYoshiaki Nakano\nSecretário da Fazenda\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação.\nFernando Gomez Carmona\nSecretário da Administração e Modernização do Serviço Público\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica.\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1995.\nLEI N. 9.263, DE 18 DE DEZEMBRO DE 1995\nRetificações do DO, de 19-12-95\nArtigo 1.º...\nGleba \"A\":..., na 3.ªlinha\nOnde se lê:...07º25'SW...\nLeia-se:...07º25SW...\nna 5.ª linha\nOnde se lê...84º08NW...\nLeia-se:...84º08NW...\nna 8.ª linha\nOnde se lê:...07º25\"NE...\nLeia-se:...07º25'NE...\nGleba \"B\":..., na 8.ª linha\nOnde se lê:...ponto \"4\" ...\nLeia-se: ... ponto .... \"4\";\nGleba \"D\":.... na 2.ª linha\nOnde se lê:...07º25'SW...\nLeia-se:...07º25'SW...\nna 5.ª linha\nOnde se lê:...84º05,NW...\nLeia-se:...84º05'NW...\nna 7.ª linha\nOnde se lê:...10º45'NE...\nLeia-se:...10º45NE...\nna 10.ª linha\nOnde se lê:...84º05'SE...\nLeia-se:...84º05'SE...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09264",
+   "short": "Lei 9264/1995",
+   "title": "Lei nº 9.264, de 19/12/1995 (Dá  denominação de \"Olavo Amaral Ferraz\" à Estação Ecológica dos Caetetus, em Gália.)",
+   "url": "https://www.al.sp.gov.br/norma/10836",
+   "first_law": "lei-1995-09264",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9264-19.12.1995.html",
+     "sha256": "96e12c983b88bd52fe133924b34d3667f708280a04599e83312f9f68a56e245b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.264, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Olavo Amaral Ferraz\" à Estação Ecológica dos Caetetus, em Gália.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Olavo Amaral Ferraz\" a Estação Ecológica dos Caetetus, em Gália.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nFábio José Feldmann\nSecretário do Meio Ambiente\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nLEI N. 9.264, DE 19 DE DEZEMBRO DE 1995\nRetificação do D.O. do 20-12-95\nLeia-se como segue e não como foi publicado:\n(Projeto do lei n. 435/93, do deputado Júlio Marcondes de Moura)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09265",
+   "short": "Lei 9265/1995",
+   "title": "Lei nº 9.265, de 19/12/1995 (Dá denominação a sede da Sucen, em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/10837",
+   "first_law": "lei-1995-09265",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9265-19.12.1995.html",
+     "sha256": "bc458e7d614721003a563619366b587ecf1efca410a403f04351db09f6b50435",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.265, DE 19 DE DEZEMBRO DE 1995\n(Projeto de lei nº 148/94, do deputado Israel Zekcer - PTB)\nDá denominação a sede da Sucen, em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Moisés Libermam\" a sede da Sucen, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nJosé da Silva Guedes\nSecretário da Saúde\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nRetificação - Diário Oficial Executivo I 28/12/1995, p. 9\nLEI N. 9.265, DE 19 DE DEZEMBRO DE 1995\n(Projeto de lei nº 148/94, do deputado Israel Zekcer - PTB)\nDá denominação a sede da Sucen, em Campinas.\nRetificação do D.O. da 20-12-95\nArtigo 1.º ..., na 1.ª linha\nOnde se lê:... \"Dr. Moisés Libermam\" ...\nLeia-se:... \"Dr. Moisés Liberman\"....\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09266",
+   "short": "Lei 9266/1995",
+   "title": "Lei nº 9.266, de 19/12/1995",
+   "url": "https://www.al.sp.gov.br/norma/10838",
+   "first_law": "lei-1995-09266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9266-19.12.1995.html",
+     "sha256": "c9d4b9fc76b1e97766e9047448b3e19bb376be3e9b47437f8a686fd72ad83d82",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.266, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Ida de Almeida Guimarães (Dona Mora)\" à ponte sobre o Rio Tietê, no km 63 da Rodovia Eliezer Monteiro Magalhães, divisa dos Municípios de Araçatuba e Santo Antonio do Aracanguá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ida de Almeida Guimarães (Dona Mora)\" a ponte sobre o Rio Tiete, no km 63 da Rodovia \"Eliezer Monteiro Magalhães\", divisa dos Municípios de Araçatuba e Santo Antonio do Aracanguá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nLEI N. 9.266, DE 19 DE DEZEMBRO DE 1995\nRetificação do D.O. da 20-12-95\nArtigo 1.º - .... na 3.ª linha..\nOnde se lê:... \"Eliezer Monteiro Magalhães, ...\nLeia-se:... \"Eliezer Monteiro Magalhães\",...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09267",
+   "short": "Lei 9267/1995",
+   "title": "Lei nº 9.267, de 19/12/1995 (Dá denominação de \"Profª  Maria Evanilda Gomes\" à EEPG(R) do Itororó do Paranapanema, em Pirapozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/10839",
+   "first_law": "lei-1995-09267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9267-19.12.1995.html",
+     "sha256": "18be35e565816a28ef2425699dc83f53c73e82b45509ceb1702820ffd2b384c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.267, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Profª Maria Evanilda Gomes\" à EEPG(R) do Itororó do Paranapanema, em Pirapozinho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Evanilda Gomes\" a Escola Estadual de 1.º Grau (Rural) do Itororó do Paranapanema, em Pirapozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09268",
+   "short": "Lei 9268/1995",
+   "title": "Lei nº 9.268, de 19/12/1995",
+   "url": "https://www.al.sp.gov.br/norma/10840",
+   "first_law": "lei-1995-09268",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9268-19.12.1995.html",
+     "sha256": "586d449f3064728294618dd973537c116727622eb86776744f3063b395f06b98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.268, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Profª Jeanette de Andrade Godoy Aguila Martins\" ao Centro Estadual de Educação Supletiva no Conjunto Habitacional da Vila Costa e Silva, COHAB, em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Jeanette de Andrade Godoy Aguila Martins\" o Centro Estadual de Educação Supletiva no Conjunto Habitacional da Vila Costa e Silva, COHAB, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09269",
+   "short": "Lei 9269/1995",
+   "title": "Lei nº 9.269, de 19/12/1995 (Dá denominação de \"Hafiz Abi Chedid\" à EEPG do Bairro Uberaba, em Bragança Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/10841",
+   "first_law": "lei-1995-09269",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9269-19.12.1995.html",
+     "sha256": "48dcf05f8bf0286a922433089da2eae361b36602c5c1f627a5d495bd8f0e9de1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.269, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Hafiz Abi Chedid\" à EEPG do Bairro Uberaba, em Bragança Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Hafiz Abi Chedid\" a Escola Estadual de 1.º Grau Bairro Uberaba, em Bragança Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 19 de dezembro de 1995.\nMARIO COVAS\nTeresa Roserley Neubeuer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nLEI N. 9.269, DE 19 DE DEZEMBRO DE 1995\nRatificação do D.O. da 20-12-95\nLeia-se como segue e não como foi publicado:\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09270",
+   "short": "Lei 9270/1995",
+   "title": "Lei nº 9.270, de 19/12/1995 (Dá denominação de \"Ayrton Senna da Silva\" à EEPG Bairro Terra Nova II, em São Bernardo do Campo)",
+   "url": "https://www.al.sp.gov.br/norma/10842",
+   "first_law": "lei-1995-09270",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9270-19.12.1995.html",
+     "sha256": "4d1960371d9b0bc5690a749b0f833621adf2cb4a55116b1497f2a94f989383b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.270, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Ayrton Senna da Silva\" à EEPG Bairro Terra Nova II, em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar se \"Ayrton Senna da Silva\" a Escola Estadual de 1.° Grau Bairro Terra Nova II, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09271",
+   "short": "Lei 9271/1995",
+   "title": "Lei nº 9.271, de 19/12/1995 (Autoriza a Fazenda do Estado a doar imóvel situado no Município de Santa Cruz das Palmeiras)",
+   "url": "https://www.al.sp.gov.br/norma/10843",
+   "first_law": "lei-1995-09271",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9271-19.12.1995.html",
+     "sha256": "2ee849228796642a41dfb0e43335d6fe9ddccd1ae9f02d6fbd1a264f409834ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.271, DE 19 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a doar imóvel situado no Município de Santa Cruz das Palmeiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Santa Cruz das Palmeiras, terreno ali situado, com a área de 486,58m², o qual, devidamente caracterizado na Planta n.º 211/81 constante do Processo n.º 79.891/81-PPI da Procuradoria Geral do Estado, assim se descreve e confronta:\nlnicia no ponto \"0\", situado no cruzamento dos alinhamentos das Ruas Tiradentes e Crispim de Abreu; desse ponto, segue, pelo alinhamento da primeira rua citada, numa distância de 19,53m (dezenove metros e cinquenta e três centímetros), até encontrar o ponto \"1\", situado no cruzamento do alinhamento da Rua Tiradentes com o de uma Travessa sem denominação; desse ponto, deflete à direita e segue, pelo alinhamento da Travessa citada, numa distância de 25,59m (vinte e cinco metros e cinquenta e nove centímetros), até encontrar o ponto \"2\"; desse ponto, deflete à direita e segue, em linha reta, numa distância de 17,70m (dezessete metros e setenta centímetros), até encontrar o ponto \"3\", desse ponto, deflete à direita e segue, em linha reta, numa distância de 4,38m (quatro metros e trinta e oito centímetros) até encontrar o ponto \"4\"; desse ponto, deflete à esquerda e segue em linha reta, numa distância de 2,90m (dois metros e noventa centímetros), até encontrar o ponto \"5\", situado no alinhamento da Rua Crispim de Abreu, confrontando, nestes dois últimos alinhamentos, com próprio da municipalidade - Praça Coronel Queiroz Ferreira Cardim; desse ponto, deflete à direita e segue, pelo alinhamento da Rua Crispim de Abreu. numa distância de 16,73m (dezesseis metros e setenta e três centímetros), até encontrar o ponto \"6\"; desse ponto, deflete à direita e segue, em linha reta, numa distância de 0,44m (quarenta e quatro centímetros), até encontrar o ponto \"7\"; desse ponto, deflete à esquerda e segue ainda pelo alinhamento da Rua Crispim de Abreu, numa distância de 1.77m (um metre e setenta e sete centímetros). até encontrar o ponto \"0\", onde teve inicio a presente descrição, encerrando este perímetro a área de 486,58m² (quatrocentos e oitenta e seis metros quadrados e cinquenta e oito decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMARIO COVAS\nYoshiaki Nakano\nSecretário da Fazenda\nJosé Afonso da Silva\nSecretário da Segurança Pública\nFernando Gomez Carmona\nSecretário da Administração e Modernização do Serviço Pública\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica.\nPublicada na Assessoria Técnico-Legislativa. aos 19 de dezembro de 1995.\nLEI N. 9.271, DE 19 DE DEZEMBRO DE 1995\nRetificação do D.O. de 20-12-95\nArtigo 1.º - , na 5.º linha\nOnde se lê: e confronta: inicia\nLeia-se: e confronta:\ninicia...\nNa 19.ª linha\nOnde se lê: ...Praça Manoel...\nLeia-se: ...Praça Coronel...\n(*)LEI N. 9.271, DE 19 DE DEZEMBRO DE 1995\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação ao Município de Santa Cruz das Palmeiras, terreno ali situado, com a área de 486,58m², o qual, devidamente caracterizado na Planta n.º 211/81 constante do Processo n.º 79.891/81-PPI da Procuradoria Geral do Estado, assim se descreve e confronta:\nInicia no ponto \"0\", situado no cruzamento dos alinhamentos das Ruas Tiradentes e Crispim de Abreu; desse ponto, segue, pelo alinhamento da primeira rua citada, numa distância de 19,53m (dezenove metros e cinquenta e três centímetros), até encontrar o ponto \"1\", situado no cruzamento do alinhamento da Rua Tiradentes com o de uma Travessa sem denominação; desse ponto, deflete à direita, e segue, pelo alinhamento da Travessa, citada, numa distância de 25,59 (vinte e cinco metros e cinquenta e nove centímetros), até encontrar o ponto \"2\"; desse ponto, deflete à direita e segue, em linha reta, numa distância de 17,70m (dezessete metros e setenta centímetros) até encontrar o ponto \"4\"; desse ponto, deflete à esquerda e segue em linha reta, numa distância de 2,90m (dois metros e noventa centímetros), até encontrar o ponto \"5\", situado no alinhamento da Rua Crispim de Abreu, confrontando, nestes dois últimos alinhamentos, com próprio da municipalidade - Praça Coronel Queiroz Ferreira Cardim; desse ponto deflete à direita e segue, pelo alinhamento da Rua Crispim de Abreu, numa distância de 16,73m (dezesseis metros e setenta e três centímetros), até encontra o ponto \"6\", desse ponto, deflete à direita e segue, em linha reta, numa distância de 0,44m (quarenta e quatro centímetros), até encontrar o ponto \"7\"; desse ponto, deflete à esquerda e segue ainda pelo alinhamento da Rua Crispim de Abreu, numa distância de 1,77m (um metro e setenta e sete centímetros), até encontrar o ponto \"0\", onde teve início a presente descrição, encerrando este perímetro a área de 486,58m² (quatrocentos e oitenta e seis metros quadrados e cinquenta e oito decímetros quadrados).\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nYashiaki Nakano\nSecretário da Fazenda\nJosé Afonso da Silva\nSecretário da Segurança Pública\nFernando Gomez Camona\nSecretário da Administração e Modernização do Serviço Público.\nRobson Marinho\nSecretário do Governo e Gestão Estratégica.\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n*Republicado por ter saído com incorreção.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09272",
+   "short": "Lei 9272/1995",
+   "title": "Lei nº 9.272, de 19/12/1995 (Dá denominação de \"Prefeito Francisco Ribeiro Nogueira\" à  SP-102 que liga os Municípios de Mogi das Cruzes e Taiaçupeba.)",
+   "url": "https://www.al.sp.gov.br/norma/10844",
+   "first_law": "lei-1995-09272",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9272-19.12.1995.html",
+     "sha256": "cb0bb8518e307b2372f2d547a91d54f0dc813cf2ceb3790586d3dac760051bb9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.272, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Prefeito Francisco Ribeiro Nogueira\" à SP-102 que liga os Municípios de Mogi das Cruzes e Taiaçupeba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Francisco Ribeiro Nogueira\" a estrada estadual SP-102 que liga os Municípios de Mogi das Cruzes e Taiaçupeba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09273",
+   "short": "Lei 9273/1995",
+   "title": "Lei nº 9.273, de 19/12/1995 (Dá denominação de \"Delegado de Polícia Dr. João Roberto Costa\" à Delegacia de Polícia de Itapevi.)",
+   "url": "https://www.al.sp.gov.br/norma/10845",
+   "first_law": "lei-1995-09273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9273-19.12.1995.html",
+     "sha256": "46bd0606d750161bac56ed9ab42115776dd382dfc1989903eb08114d243a53d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.273, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Delegado de Polícia Dr. João Roberto Costa\" à Delegacia de Polícia de Itapevi.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Delegado de Polícia Dr. João Roberto Costa\" a Delegacia de Polícia de Itapevi, em Itapevi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09274",
+   "short": "Lei 9274/1995",
+   "title": "Lei nº 9.274, de 19/12/1995 (Dá denominação a estabelecimento de ensino situado em Ocauçu.)",
+   "url": "https://www.al.sp.gov.br/norma/10846",
+   "first_law": "lei-1995-09274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/original-lei-9274-19.12.1995.html",
+     "sha256": "a4efcaf80b30509e6170c762c88507afb0233bea6a71c636fe63d00fbb235ed5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.274, DE 19 DE DEZEMBRO DE 1995\n(Projeto de lei n. 459/94, do deputado Julio Marcondes de Moura)\nDá denominação a estabelecimento de ensino situado em Ocauçu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Profª Ignes Alves de Rezende Silva a Escola Estadual de 1º Grau de Ocauçu, em Ocauçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa. aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09275",
+   "short": "Lei 9275/1995",
+   "title": "Lei nº 9.275, de 19/12/1995 (Dá denominação de \"Adolpho Berezin\" à Escola Técnica de 2º Grau de Mongaguá, em Mongaguá.)",
+   "url": "https://www.al.sp.gov.br/norma/10847",
+   "first_law": "lei-1995-09275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9275-19.12.1995.html",
+     "sha256": "d0383b889d330e1225bb2c1d425fb4194f90758af804491e8ac924ae6aa72492",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.275, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Adolpho Berezin\" à Escola Técnica de 2º Grau de Mongaguá, em Mongaguá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Adolpho Berezin\" a Escola Técnica de 2.º Grau de Mongaguá, em Mongaguá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nEmerson Kapaz\nSecretário da Ciência, Tecnologia e Desenvolvimento Econômico\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09276",
+   "short": "Lei 9276/1995",
+   "title": "Lei nº 9.276, de 19/12/1995 (Dá  denominação de \"Aladino Polon\" à EEPG Jardim Nova Era, em Caieiras.)",
+   "url": "https://www.al.sp.gov.br/norma/10848",
+   "first_law": "lei-1995-09276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9276-19.12.1995.html",
+     "sha256": "4040024a03b2016d590de7bad614f7e07808f9842f3a8e45ec36715ed88cbe63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.276, DE 19 DE DEZEMBRO DE 1995\nDá denominação de \"Aladino Polon\" à EEPG Jardim Nova Era, em Caieiras.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1. º - Passa a denominar-se \"Aladino Polon\" a Escola Estadual de 1.º Grau Jardim Nova Era, em Caieiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubeuer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nLEI N. 9.276, DE 19 DE DEZEMBRO DE 1995\nRetificação da D.O. da 20-12-95\nLeia-se como segue e não como foi publicado:\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09277",
+   "short": "Lei 9277/1995",
+   "title": "Lei nº 9.277, de 19/12/1995 (Declara de utilidade pública o Centro de Convivência da Terceira Idade \"Polvo\" de São Sebastião, com sede em São Sebastião.)",
+   "url": "https://www.al.sp.gov.br/norma/10849",
+   "first_law": "lei-1995-09277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9277-19.12.1995.html",
+     "sha256": "c9d4eb44629e942b008d0b87ba0df8c6fc4ae27867db7b58ae800bf91dd22847",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.277, DE 19 DE DEZEMBRO DE 1995\nDeclara de utilidade pública o Centro de Convivência da Terceira Idade \"Polvo\" de São Sebastião, com sede em São Sebastião.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro de Convivência da Terceira Idade \"Polvo\" de São Sebastião, com sede em São Sebastião.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nRobson Marinho, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09278",
+   "short": "Lei 9278/1995",
+   "title": "Lei nº 9.278, de 19/12/1995",
+   "url": "https://www.al.sp.gov.br/norma/10850",
+   "first_law": "lei-1995-09278",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9278-19.12.1995.html",
+     "sha256": "3ee3036bd08d0d2e5acff46cd3d7453d1dba851d1b564943eab3e270bb74a23a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.278, DE 19 DE DEZEMBRO DE 1995\nAltera a Lei n. 6.374, de 1.º março de 1989, que dispõe sobre a instituição do Imposto sobre Operações relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passam a vigorar com a seguinte redação os dispositivos, adiante enumerados, da Lei n. 6.374, de 1º de março de 1989;\nI - o item 7 do § 1º do Artigo 34, modificado pela Lei n. 8.996, de 26 de dezembro de 1994:\n\"7 - 12% (doze por cento), nas operações com implementos e tratores agrícolas, máquinas, aparelhos e equipamentos industriais e produtos da indústria de processamento eletrônico de dados, neste último caso desde que não abrangidos pelo item 11 deste dispositivo, observadas a relação dos produtos alcançados e a disciplina de controle estabelecidos pelo Poder Executivo.\";\nII - o item II do § 1º do Artigo 34, acrescentado pela Lei n. 8.996. de 26 de dezembro de 1994:\n\"II - 7% (sete por cento), nas operações com produtos da indústria de processamento eletrônico de dados, fabricados por estabelecimento industrial que atenda as disposições do artigo 4º da Lei federal n. 8.248, de 23 de outubro de 1991, e cujo produto esteja beneficiado com isenção do Imposto sobre Produtos Industrializados.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 1996.\nPalácio dos Bandeirantes, 19 de dezembro de 1995.\nMÁRIO COVAS\nYoshiaki Nakano\nSecretário da Fazenda\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\nLEI N. 9.278, DE 19 DE DEZEMBRO DE 1995\nAltera a Lei n. 6.374, de 1º de março de 1989, que dispõe sobre a instituição do Imposto sobre Operações Relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS\nRetificação do D.O. de 20-12-95\nArtigo 1º - ...\nI -...\n\"7 - .... na 4ª linha\nOnde se lê: ...a relaçào...\nLeia-se:... a relação...\nII - .... na 1ª linha\nOnde se lê: o item II do...\nLeia-se: o item 11 do...\nNa 3ª linha, ...\nOnde se lê: \"II - 7%...\nLeia-se: \"II - 7%...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09279",
+   "short": "Lei 9279/1995",
+   "title": "Lei nº 9.279, de 19/12/1995 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/10851",
+   "first_law": "lei-1995-09279",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9279-19.12.1995.html",
+     "sha256": "d11f78ecbdf71753a1c6cb8c50765531b93a50ee39fb9f49d5851a13c0485af8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.279, DE 19 DE DEZEMBRO DE 1995\nDeclara de utilidade pública à \"Associação dos Fissurados Lábio-Palatais de Sorocaba e Região - AFISSORE\", com sede em Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação dos Fissurados Lábio-Palatais de Sorocaba e Região - AFISSORE, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 19 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica s\nPublicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09280",
+   "short": "Lei 9280/1995",
+   "title": "Lei nº 9.280, de 21/12/1995 (Autoriza a Fazenda do Estado a adotar medidas para alienação e concessão de uso de hotéis e balneários e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/10790",
+   "first_law": "lei-1995-09280",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9280-21.12.1995.html",
+     "sha256": "6233199d60e484c23a2fe59b62f7a8ccbd054fadbb2a150e1073df07f44ff6aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.280, DE 21 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a adotar medidas para alienação e concessão de uso de hotéis e balneários e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a adotar, alternativa, cumulativa ou sucessivamente, de forma isolada ou agrupada, as providências adiante enumeradas, com relação aos hotéis e balneários de propriedade do Estado, identificados no anexo desta lei:\nI - alienação onerosa: e\nII - concessão remunerada de uso.\n§ 1.º - As providências autorizadas neste artigo, precedidas de avaliação para a apuração do valor de mercado, serão adotadas primeiramente com os municípios interessados, em cuja área se situem os hotéis e balneários de que trata esta lei, no prazo a ser definido pela Comissão Especial a que se refere o Artigo 2.º, respeitada sempre a finalidade social e pública da doação ou da autorização de uso da área, desde que esta seja oriunda de ato formal.\n§ 2.º - Na ausência de manifestação expressa de interesse do município, dentro do prazo estipulado, as providências a que se refere o \"caput\" serão adotadas mediante licitação, nos termos e nas condições fixadas na lei.\n§ 3.º - Será contratada uma empresa especializada para fins de análise documental, vistoria e avaliação econômico-financeira e patrimonial e outra empresa especializada, para fins exclusivamente de avaliação econômico-financeira e patrimonial, ambas através de procedimento licitatório.\n§ 4.º - Valor mínimo da alienação ou concessão será determinado pela Comissão Especial e não poderá ser inferior ao apurado nos laudos de avaliação mencionados nos parágrafos anteriores.\n§ 5.º - Os hotéis de Cananéia e Nuporanga contantes do anexo, inciso II, n. 2 e 4, respectivamente, não poderão, em nenhuma hipótese alterar sua finalidade.\n§ 6.º - Excluem-se das providências previstas neste artigo as áreas de balneários e hotéis identificadas no anexo desta lei que estejam sendo utilizadas para uso comum do povo, apuradas por meio de vistoria no imóvel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Com a finalidade de promover a privatização de hotéis e balneários de propriedade do Estado. será instituída. junto ao Gabinete do Governador do Estado, Comissão Especial com a seguinte composição:\nI - O Vice-Governador. como Presidente;\nII - O Secretário de Economia e Planejamento. como Secretário Executivo;\nIII - O Secretário do Governo e Gestão Estratégica;\nIV - O Secretário da Ciência, Tecnologia e Desenvolvimento Econômico;\nV - O Secretário de Esportes e Turismo.\n§ 1.º - Na ausência do Vice-Governador, as reuniões da Comissão Especial serão presididas pelo Secretário de Economia e Planejamento.\n§ 2.º - Na primeira reunião da Comissão Especial, as autoridades mencionadas nos incisos I a V deste artigo indicarão os respectivos suplentes.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - À Comissão Especial referida no Artigo 2.º desta lei, é atribuída competência para:\nI - orientar providências preparatórias, junto às administrações dos hotéis e balneários, coordenar, supervisionar e fiscalizar o processo de privatização;\nII - fixar critérios para determinação do valor mínimo dos imóveis e instalações e fiscalizar o processo de privatização;\nIII - homologar laudos e balancetes;\nIV - fixar critérios específicos de pré-qualificação de candidatos às licitações;\nV - aprovar previamente editais e informações, de forma a garantir ampla publicidade nas alienações e concessões;\nVI - homologar as propostas vencedoras nas licitações;\nVII - encaminhar ao Governador do Estado proposta de encerramento do processo de privatização;\nVIII - expedir normas e resoluções necessárias ao exercício de sua competência, instituir grupos auxiliares de trabalho e tomar outras providências compatíveis com suas atribuições; e\nIX - adotar as providências cabíveis visando possibilitar o uso, para as prefeituras, dos hotéis e balneários edificados em áreas doadas pela municipalidade. ficando, neste caso. dispensada a licitação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas resultantes da aplicação desta lei serão cobertas com as dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 21 de dezembro de 1995.\nMÁRIO COVAS\nJoão Marcelo Fiorezi Gonçalves\nSecretário de Esportes e Turismo\nAndré Franco Montoro Filho\nSecretário de Economia e Planejamento\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa. aos 21 de dezembro de 1995.\nANEXO ÚNICO\nI - Balneários\n1 - Balneário de Amparo\nLocalização: Rodovia Amparo - Monte Alegre do Sul - Bairro de Bocaina - Amparo\nÁrea Total: 85.937m²\nÁrea Construída: 423m²\nRegistro Imobiliário: Transcrição nº 25.676. livro 3-AF. fls. 26. do Cartório de Registro de Imóveis de Amparo (13/4/72)\n2 - Balneário de Atibaia\nLocalização: Parque das Águas s/n - Atibaia\nÁrea Total: 45.323m²\nÁrea Construída: 1.141 m²\nDocumentação Imobiliária: Pendente de providências do Município de Atibaia com vistas à doação do imóvel ao Estado\n3 - Balneário \"Evaristo Mendes de Seixas\"\nLocalização: Parques das Termas de Ibirá s/n - Ibirá\nÁrea Total: 522.678m²\nÁrea Construída: 7.631 m²\nRegistro Imobiliário: Cf. Decreto n. 39.881. de 29-12-94 (copia anexa) .\n4 - Balneário de Lindóia\nLocalização: Av. Rio do Peixe s.n - Lindóia\nÁrea Total: 22.151,15 m²\nÁrea Construída: 746,79 m²\nDocumentação Imobiliária: Pendente de providências do Município de Lindóia com vistas à doação do imóvel ao Estado\n5 - Balneário \"Mizael Marques Sobrinho\"\nLocalização: Rua Marquês do Vale s/n - Águas de Santa Bárbara\nÁrea Total: 156.185 m²\nÁrea Construída: 3.210 m²\nRegistro Imobiliário: Transcrição nº 2401. livro 3D, fls. 151, do Cartório de Registro de Imóveis de Cerqueira César (9-11-73)\n6 - Balneário de Monte Alegre do Sul\nLocalização: Praça Dr. Reinaldo Borgiani s/n - Monte Alegre do Sul\nÁrea Total: 33.280m²\nÁrea Construída: 487,40m²\nRegistro Imobiliário: Transcrição n? 24.704. livro 3-AE. fls. 119, do Cartório de Registro de Imóveis de Amparo (25-3-71)\n7 - Balneário \"Dr. Otávio de Oliveira Santos\"\nLocalização: Fontes da Pompéia s/n - Socorro\nÁrea Total: 314.190m²\nÁrea Construída: 2.218m²\nRegistro Imobiliário: Transcrição nº 591. livro 3-A, do Cartório de Registro de Imóveis de Socorro (29-3-71)\n8 - Balneário \"Teotônio Vilela\"\nLocalização: Av. Washington Luiz s/n - Águas da Prata\nÁrea Total: 16.270m²\nÁrea Construída: 8.708m².\nRegistro Imobiliário: Transcrição nº 52.390. livro 3-DB. do Cartório de Registro de Imóveis e Anexos de São Paulo da Boa Vista (12/10/73).\n9 - Balneário \"Vicente Leporace\".\nLocalização: Rua Castro Alves nº 50, Fonte Áurea - Poá.\nÁrea Total: 11.100m².\nÁrea Construída: 733m².\nDocumentação Imobiliária: Pendente de providências do Município de Poá com vistas à doação do imóvel ao Estado.\n10 - Balneário \"Termas Prof. João de Aguiar Pupo\".\nLocalização: Praça Dr. Francisco Tozzi. s/nº - Águas de Lindóia.\nÁrea Total: 92.870m².\nÁrea Construída: 7.474,24m².\nRegistro Imobiliário: Transcrição nº 4.412, livro 3-0, fls. 133. de 2.5.47. e averbação nº 01. de 3.4.72. do Cartório de Registro de Imóveis de Serra Negra.\nll - Hotéis\n1 - Hotel do Lago (Plaza Inn)\nLocalização: Av. Projetada s/n. Bairro do Tabão, Jardim do Lago, Bragança Paulista.\nÁrea Total: 13.867 m²\nÁrea Construída: 4267 m²\nRegistro Imobiliário: Matrículas 0ºs 20.567 a 20.573. livro 2. Registro I. do Cartório de Registro de Imóveis de Bragança Paulista (25/7/83) .\n2 - Cananéia Gloria Hotel\nLocalização: Av. Luiz Wilson Barbosa s/n. Cananéia.\nÁrea Total: 22.587.25 m²\nÁrea Construída: 4.301.30 m²\nRegistro Imobiliário: Transcrição nº 1059. livro 3-B. do Cartório de Registro de Imóveis de Jacupiranga (30/3/73)\n3 - Hotel Glória\nLocalização: Rua Pernambuco n.º 512 - Águas de Lindóia.\nÁrea Total: 64.337 m²\nÁrea Construída: 7.281.50 m²\nRegistro Imobiliário: Transcrição n.º 6737. livro 3-S. fls. 77 (20/7/53) e Averbação nº 1 (3/4/72). do Cartório de Registro de Imóveis de Serra Negra\n4 - Nuporanga Glória Hotel\nLcalização: Av. Padre Geraldo Trossel, s/nº - Nuporanga\nÁrea Total: 15.282.14 m²\nÁrea Construída: 2.004 m²\nRegistro Imobiliário: Transcrição nº 1.240. livro 3-A. fls. 113. do Cartório de Registro de Imóveis de Nuporanga (17/7/74)\n5 - Peruíbe Glória Hotel\nLocalização: Peruíbe\nÁrea Total: 34.046 m²\nRegistro Imobiliário: Matricula nº 16.478. livro 2. registro n.º 1, fls. 1 Cartório de Registro de Imóveis de Itanhaém\n6 - Hotel da Pompéia\nLocalização: Fontes da Pompéia, s/n.º - Socorro\nÁrea Total: 52.987 m²\nRegistro Imobiliário: Transcrição n.º 591, livro 3-A. do Cartório de Registro de Imóveis de Socorro (29/3/71)\n7 - Hotel Estância São Bento do Sapucaí\nLocalização: Estrada de São Bento do Sapucaí, s/n.º. Paiol Grande - São Bento do Sapucaí\nárea Total: 31.262m²\nÁrea Construída: 1.172m²\nRegistro Imobiliário: Transcrição nº 11.188. livro 3-CN, fls. 5. do Cartório de Registro de Imóveis de São Bento do Sapucaí (12/7/71)\nLEI N. 9.280, DE 21 DE DEZEMBRO DE 1995\nRetificação do D.O. de 22-12-95\nArtigo 1.º - ...\n§ 4.º - ... na 3.ª linha\nOnde se lê:... anterioes.\nLeia-se:... anteriores.\n§ 5.º - ..., na 1.ª linha\nOnde se lê: ...contantes do...\nLeia-se: ...constantes do...\nArtigo 3.º - ...\nVIII -.... na 1.ª linha\nOnde se lê: ... ao exercío...\nLeia-se: ... ao exercício...\nNa 2.ª linha\nOnde se lê: ...institurir...\nLeia-se: ...instituir...\nNo Anexo Único...\nII - Hotéis...\n1 - .... na 7.ª linha\nOnde se lê: ...Brangança...\nLeia-se: ...Bragança..\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09281",
+   "short": "Lei 9281/1995",
+   "title": "Lei nº 9.281, de 22/12/1995 (Proíbe nas escolas públicas ou particulares, qualquer discriminação a portadores de AIDS)",
+   "url": "https://www.al.sp.gov.br/norma/10795",
+   "first_law": "lei-1995-09281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9281-22.12.1995.html",
+     "sha256": "f8998d324b236aeb219c612849f58da9057e9e845f96d559bafc8824082ee048",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.281, DE 22 DE DEZEMBRO DE 1995\nProíbe nas escolas públicas ou particulares, qualquer discriminação a portadores de AIDS\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica proibido, em todas as escolas da rede de ensino público ou privado, qualquer tipo de discriminação às pessoas portadoras de AIDS - Síndrome de Imunodeficiência Adquirida.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- As Secretarias de Estado da Saúde e da Educação, bem como o Conselho Estadual de Educação, auxiliados pelas entidades de apoio à luta e a prevenção da AIDS, em todo o Estado de São Paulo, ficarão incumbidos de fiscalizar a aplicação e cumprimento da presente lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 22 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva - Secretária da Educação\nJosé da Silva Guedes - Secretário da Saúde\nRobson Marinho - Secretário-Chefe da Casa Civil\nAntonio Angarita - Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09282",
+   "short": "Lei 9282/1995",
+   "title": "Lei nº 9.282, de 22/12/1995 (Dá denominação à Delegacia de Ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/10796",
+   "first_law": "lei-1995-09282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9282-22.12.1995.html",
+     "sha256": "301f70395e67d271400d96bd0983ece7608796f8cc1c9f9b4b18642aa2d6f526",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.282, DE 22 DE DEZEMBRO DE 1995\nDá denominação à Delegacia de Ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Nelson Benedito de Camargo\" a 1.ª Delegacia de Ensino de Guarulhos, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\nLEI Nº 9.282, DE 22 DE DEZEMBRO DE 1995\nRetificação do D.O. de 23-12-95\nLeia-se como segue e não como foi publicado\nDá denominação a Delegacia de ensino que especifica\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09283",
+   "short": "Lei 9283/1995",
+   "title": "Lei nº 9.283, de 22/12/1995 (Dá denominação de \"Joaquim Pereira\" à Delegacia de Polícia de Defesa da Mulher, em Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/10797",
+   "first_law": "lei-1995-09283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9283-22.12.1995.html",
+     "sha256": "00fca7c0738feb801ff2bdade218eb4866ad7cf3d7da5d010f9eae6b635f5e01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.283, DE 22 DE DEZEMBRO DE 1995\nDá denominação de \"Joaquim Pereira\" à Delegacia de Polícia de Defesa da Mulher, em Araras.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Pereira\" a Delegacia de Policia de Defesa da Mulher, em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09284",
+   "short": "Lei 9284/1995",
+   "title": "Lei nº 9.284, de 22/12/1995",
+   "url": "https://www.al.sp.gov.br/norma/10798",
+   "first_law": "lei-1995-09284",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9284-22.12.1995.html",
+     "sha256": "f97f013bc5ab443560e3c01fed31eba7776f3ee675a8a149f8599fb34afb1abb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.284, DE 22 DE DEZEMBRO DE 1995\nDá denominação de \"Isamu Yuba\" ao viaduto e trevo de acesso ao Bairro Primeira, Segunda e Terceira Aliança, no km 608 da Rodovia Marechal Rondon, em Mirandópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Isamu Yuba\" o viaduto e trevo de acesso ao Bairro Primeira, Segunda e Terceira Aliança, no km 608 da Rodovia \"Marechal Rondon\", em Mirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09285",
+   "short": "Lei 9285/1995",
+   "title": "Lei nº 9.285, de 22/12/1995 (Autoriza a Fazenda do Estado a receber, em doação, imóvel situado em Barretos)",
+   "url": "https://www.al.sp.gov.br/norma/10799",
+   "first_law": "lei-1995-09285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9285-22.12.1995.html",
+     "sha256": "fd10cd6a46c6f42993f8002480ba2d5b41bec9f5cb35235b94663c848f096d20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.285, DE 22 DE DEZEMBRO DE 1995\nAutoriza a Fazenda do Estado a receber, em doação, imóvel situado em Barretos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a receber, por doação, do Município de Barretos, terreno destinado à construção do edifício-sede do Fórum da Comarca, caracterizado em planta constante do Processo PR-6 n.° 4.122/94-PGE, que assim se descreve e confronta:\nSituado no alinhamento predial da Av. II, afastado 45m (quarenta e cinco metros) da intersecção desta avenida com a Rua Argentina, confrontando com propriedade de Constantino Ferreira na distância de 149m (cento e quarenta e nove metros); deflete à direita e segue pelo alinhamento predial da Av. Centenário da Abolição, em curva na distância de 93m (noventa e três metros); deflete à direita e segue reto, confrontando com propriedade de José da Rocha Lintz na distância de 84m (oitenta e quatro metros): deflete à direita e segue pelo alinhamento predial da Av. 11 confrontando com a mesma na distância de 105m (cento e cinco metros), encerrando área de 11.388m² (onze mil, trezentos e oitenta e oito metros quadrados).\nParágrafo único - A doação será recebida com encargo consistente na imposição de prazo para a realização da obra, nos termos da Lei Municipal n. 2.852, de 20 de abril de 1994, alterada pela Lei Municipal n. 2.899, de 6 de setembro de 1994.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09286",
+   "short": "Lei 9286/1995",
+   "title": "Lei nº 9.286, de 22/12/1995 (Confere personalidade jurídica ao Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/10800",
+   "first_law": "lei-1995-09286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/original-lei-9286-22.12.1995.html",
+     "sha256": "fddcddc56f3c0b7eabf0777e6a9b69af7aeb4769204221a68e96c306ef1b1461",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.286, DE 22 DE DEZEMBRO DE 1995\nConfere personalidade jurídica ao Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O Instituto de Pesos e Medidas do Estado de São Paulo IPEM/SP, órgão criado pelo Decreto n. 47.927, de 24 de abril de 1967, passa a ter personalidade jurídica de direito público, como entidade autárquica dotada de autonomia administrativa, financeira e patrimonial, com sede e foro na capital do Estado, privilégios e isenções da Fazenda Estadual.\nParágrafo único - A Autarquia vincular-se-á à Secretaria da Justiça e da Defesa da Cidadania.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A Autarquia terá a atribuição de exercer as atividades relacionadas com a metrologia, bem como com a normalização, a qualidade e a certificação de produtos e serviços, respeitados a legislação federal e os termos da delegação que lhe for conferida.\nParágrafo único - Poderá ainda a Autarquia:\n1 - manter cursos de preparação, treinamento e reciclagem para formação e aperfeiçoamento técnico do seu quadro de pessoal;\n2 - realizar, diretamente ou através de terceiros, seminários, congressos, treinamentos e cursos, na área de sua atuação;\n3 - fiscalizar produtos e serviços, na área de sua atuação, tendo em vista a constatação de defeitos e irregularidades que prejudiquem o consumidor, nos termos da Lei Federal n. 8.078, de 11 de setembro de 1990; e\n4 - fixar e cobrar o preço dos serviços prestados.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Cabe ao IPEM/SP apurar as faltas cometidas no campo de sua atuação, lavrar os respectivos autos de infração e de aplicação de penalidades, decidindo os procedimentos administrativos correspondentes.\n§ 1º - Das decisões proferidas pelo IPEM/SP caberá recurso ao Secretário da Justiça e da Defesa da Cidadania.\n§ 2º - Tratando-se de atividade delegada, as competências previstas neste artigo caberão à autoridades indicadas no instrumento de delegação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Constituirão recursos do IPEM/SP:\nI - as dotações orçamentárias e os créditos adicionais originários do Tesouro do Estado;\nII - a receita decorrente da prestação de serviços;\nIII - as transferências feitas pela União, nos termos da delegação;\nIV - os recursos oriundos de ajustes celebrados com instituições governamentais ou empresas privadas;\nV - as subvenções, as doações e os legados;\nVI - o resultado da cobrança de juros e de atualização monetária, bem como das aplicações financeiras;\nVII - o produto da venda de publicações técnicas; e\nVIII - outras receitas e eventuais.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O patrimônio do IPEM/SP será constituído:\nI - pelo acervo dos bens móveis e imóveis estaduais que estiverem sob administração do órgão Instituto de Pesos e Medidas do Estado de São Paulo IPEM/SP, na data da publicação desta lei;\nII - pelos bens e direitos que lhes sejam doados ou cedidos por entidades públicas ou privadas;\nIII - pelos bens e direitos que vier a adquirir, a qualquer titulo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - O IPEM/SP terá a seguinte estrutura básica:\nI - Superintendência;\nII - Conselho Consultivo; e\nIII - órgãos técnicos e administrativos.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - A Autarquia será dirigida por um Superintendente, nomeado, em comissão, pelo Governador do Estado.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - O Conselho Consultivo será composto por 6 (seis) membros, na seguinte conformidade:\nI - um representante da Secretaria da Justiça e da Defesa da Cidadania, indicado pelo titular da Pasta;\nII - um representante da Secretaria da Fazenda, indicado pelo titular da Pasta;\nIII - um representante de entidade civil de defesa do consumidor;\nIV - um representante do Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO, indicado por essa entidade, mediante convite:\nV - um representante dos servidores da Autarquia, eleito nos termos do inciso V do artigo 19 do Decreto-lei Complementar n. 7, de 6 de novembro de 1969, com a redação dada pela Lei Complementar n. 417, de 22 de outubro de 1985; e\nVI - um representante da Fundação de Proteção e Defesa do Consumidor - PROCON.\nParágrafo único - Os membros do Conselho Consultivo deverão possuir conhecimentos técnicos na área de atuação da Autarquia.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Os membros do Conselho Consultivo serão designados pelo Governador do Estado e terão mandato de 4 (quatro) anos.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - A estrutura básica do IPEM/SP será estabelecida no Regulamento da Autarquia, a ser expedido por decreto do Poder Executivo.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - O pessoal do Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, será admitido mediante concurso público, na forma da legislação em vigor, salvo quando se tratar de cargo ou função de provimento em comissão.\nParágrafo único - Os cargos de direção, de técnicos e de fiscalização somente poderão ser exercidos por agentes que tenham escolaridade, nível e formação compatíveis, conforme definido em regulamentos.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - O Poder Executivo submeterá à Assembléia Legislativa a criação do Quadro de Pessoal da Autarquia, no prazo de 120 (cento e vinte) dias, a contar da publicação desta lei.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Ficam transferidos para a Autarquia os servidores que se encontrem prestando serviços ao órgão Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, mantidos todos os direitos e obrigações decorrentes do contrato de trabalho.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Para atender à despesa de que trata o inciso I do artigo 4° desta lei, fica o Poder Executivo autorizado a abrir, na Secretaria da Justiça e da Defesa da Cidadania, crédito especial até o limite de R$ 50.000,00 (cinquenta mil reais) a ser coberto com recursos de que trata o artigo 43, § 1°, da Lei Federal n. 4.320, de 17 de março de 1964.\nartigo 15 - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "adt-0001": {
+       "label": "ADT Artigo 1º",
+       "kind": "article",
+       "text": "## DISPOSIÇÕES TRANSITÓRIAS\nArtigo 1º - Para atender ao disposto nesta lei, fica o Poder Executivo autorizado a promover a transferência ou o remanejamento de recursos orçamentários da Secretaria da Justiça e da Defesa da Cidadania consignados ao órgão Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP.\n"
+      },
+      "adt-0002": {
+       "label": "ADT Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º- Enquanto não for estabelecido, para o pessoal do Estado, o regime jurídico único, os servidores da Autarquia serão regidos pela Consolidação das Leis do Trabalho - CLT.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMARIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nRobson Marinho, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      },
+      "adt-0004": {
+       "label": "ADT Artigo 4º",
+       "kind": "article",
+       "text": "## LEI N. 9.286, DE 22 DE DEZEMBRO DE 1995\n## Confere personalidade jurídica ao Instituto de Pesos e Medidas do Estado de São Paulo - IPEM/SP, e dá proviências correlatas\n## Retificação do D.O. de 23-12-95\n## Artigo 1º - ...\n## Parágrafo único - .... na 1º linha\n## Onde se lê:...vincular-se-à...\n## Leia-se:...vincular-se-á à...\n## Artigo 2º - ...\n## Parágrafo único - ...\n## 3 - .... na 3ª linha\n## Onde se lê:...Lei Federal...\n## Leia-se:...Lei federal...\nArtigo 4º - ...\nVIII-.... na 1ª linha\nOnde se lê:...receitas e eventuais.\nLeia-se:...receitas eventuais.\n"
+      },
+      "adt-0008": {
+       "label": "ADT Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - ...\n.VI - ..., na 1ª linha\nOnde se lê:... Defesa do consumidor...\nLeia-se:... Defesa do Consumidor...\n"
+      },
+      "adt-0014": {
+       "label": "ADT Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - .... na 4ª linha\nOnde se lê:...Lei Federal...\nLeia-se:...Lei federal...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09287",
+   "short": "Lei 9287/1995",
+   "title": "Lei nº 9.287, de 22/12/1995 (Altera a redação do Artigo 2.º, da <a target='_blank' class='anotacao-link' href='/norma/26664'>Lei n. 5.261, de 26 de agosto de 1986</a>)",
+   "url": "https://www.al.sp.gov.br/norma/10801",
+   "first_law": "lei-1995-09287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9287-22.12.1995.html",
+     "sha256": "d5ef7afd383133b04e6606a62096542a8a5ed56769d6d8a6bd2ff95a5c537ba1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.287, DE 22 DE DEZEMBRO DE 1995\nAltera a redação do Artigo 2.º, da Lei n. 5.261, de 26 de agosto de 1986\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Cicarelli\" a Rodovia SP-251 que liga o Município de São Manuel à Rodovia SP-255.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica.\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09288",
+   "short": "Lei 9288/1995",
+   "title": "Lei nº 9.288, de 22/12/1995 (Dá denominação à Rodovia Estadual SP-251 que liga o Município de São Manuel à Rodovia SP-255.)",
+   "url": "https://www.al.sp.gov.br/norma/10802",
+   "first_law": "lei-1995-09288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9288-22.12.1995.html",
+     "sha256": "24b32211077d30585632c9a91b0b95fe85af41d090dafa4c3b1f3daaa092c9a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.288, DE 22 DE DEZEMBRO DE 1995\n(Projeto de lei nº 509/95, do deputado Milton Monti - PMDB)\nDá denominação à Rodovia Estadual SP-251 que liga o Município de São Manuel à Rodovia SP-255.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Cicarelli\" a Rodovia SP-251 que liga o Município de São Manuel à Rodovia SP-255.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1995.\nMÁRIO COVAS\nPlínio Oswaldo Assmann\nSecretário dos Transportes\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica.\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1995.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1995-09289",
+   "short": "Lei 9289/1995",
+   "title": "Lei nº 9.289, de 26/12/1995 (Dispõe sobre a criação e a extinção dos cargos e das funções-atividades que especifica e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/10805",
+   "first_law": "lei-1995-09289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1995-12-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1995/lei-9289-26.12.1995.html",
+     "sha256": "cd46f07aca9d6caa206a85e7ed70804cb7aa0731b877c82e697b7248726b2af3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.289, DE 26 DE DEZEMBRO DE 1995\nDispõe sobre a criação e a extinção dos cargos e das funções-atividades que especifica e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica criada na Tabela I do Subquadro de Cargos Públicos (SQC-I) do Quadro da Secretaria da Administração Penitenciária, I (um) cargo de Secretário Adjunto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam extintos, nos Quadros das Secretarias de Estado e da Procuradoria Geral do Estado, 7.877 (sete mil, oitocentos e setenta e sete ) cargos de provimento efetivo, vagos, e 4.668 (quatro mil, seiscentos e sessenta e oito) funções-atividades de natureza permanente, não preenchidas, pertencentes às classes constantes do Anexo I desta lei, na forma nele prevista.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ficam extintos nos Quadros da Secretaria de Agricultura e Abastecimento, da Secretaria da Criança, Família e Bem-Estar Social, da Secretaria da Fazenda e da Secretaria do Governo e Gestão Estratégica, 342 (trezentos quarenta e dois) cargos de provimento em comissão, vagos, pertencentes às classes constantes do Anexo II desta lei, na forma nele prevista.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Os órgãos setoriais de recurso humanos, dentro do prazo de 30 (trinta) dias, contados do publicação desta lei, encaminharão ao órgão central de recursos humanos a relação dos cargos e das funções-atividades extintos nos termos dos Artigos 2.º e 3.º, contendo a denominação da classe, o nome do último ocupante, a data e o motivo da vacância.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Ficam extintos, na vacância, no Quadro da Secretária da Educação, 882 (oitocentos e oitenta) cargos de provimento efetivo e 793 (setecentos e noventa e três) funções-atividades de natureza permanente, pertencentes às classes constantes do Anexo III desta lei, na forma nele prevista.\nParágrafo único - O órgão setorial de recursos humanos da Secretaria da Educação encaminhará ao órgão central de recursos humanos, por ocasião da respectiva vacância, relação dos cargos e das funções-atividades extintos nos termos deste artigo, contendo a denominação da classe, o nome do ultimo ocupante, da data e o motivo da vacância.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - As despesas resultantes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de dezembro de 1995.\nMÁRIO COVAS\nYoshiaki Nakuno\nSecretário da Fazenda\nFernando Gomez Carmona\nSecretário da Administração e modernização do Serviço Público\nRobson Marinho\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 26 de dezembro de 1995.\nLEI N. 9.289, 26 DE DEZEMBRO DE 1995\nDispõe sobre a criação e a extinção dos cargos e das funções-atividades que especifica e dá providências correlatas.\nRetificação do D.O. de 27-12-95\nArtigo 3.° - .... na 3.ª linha\nOnde se lê:...Gestão Estratégia....\nLeia-se:...Gestão Estratégica...\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

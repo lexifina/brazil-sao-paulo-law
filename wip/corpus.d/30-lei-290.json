@@ -1,0 +1,2402 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2005-12129": {
+   "label": "Lei nº 12.129, de 11/10/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-10-11",
+   "published": "2005-10-12",
+   "url": "https://www.al.sp.gov.br/norma/58416",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12130": {
+   "label": "Lei nº 12.130, de 11/10/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-10-11",
+   "published": "2005-10-12",
+   "url": "https://www.al.sp.gov.br/norma/58417",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12131": {
+   "label": "Lei nº 12.131, de 11/10/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-10-11",
+   "published": "2005-10-12",
+   "url": "https://www.al.sp.gov.br/norma/58418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12132": {
+   "label": "Lei nº 12.132, de 11/10/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-10-11",
+   "published": "2005-10-12",
+   "url": "https://www.al.sp.gov.br/norma/58419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12133": {
+   "label": "Lei nº 12.133, de 24/10/2005",
+   "title": "Institui o \"Dia do Acemista\".",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58668",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12134": {
+   "label": "Lei nº 12.134, de 24/10/2005",
+   "title": "Institui o \"Dia do Cristão\".",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58669",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12135": {
+   "label": "Lei nº 12.135, de 24/10/2005",
+   "title": "Institui o \"Dia do Adhonepeano\"",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12136": {
+   "label": "Lei nº 12.136, de 24/10/2005",
+   "title": "Institui o \"Dia Sem Carros\".",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12137": {
+   "label": "Lei nº 12.137, de 24/10/2005",
+   "title": "Dá denominação a posto de pedágio que especifica.",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58672",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12138": {
+   "label": "Lei nº 12.138, de 24/10/2005",
+   "title": "Dá denominação ao Comando de Policiamento do Interior - CPI-8, em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58673",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12139": {
+   "label": "Lei nº 12.139, de 24/10/2005",
+   "title": "Institui o \"Dia do Samba\". ",
+   "kind": "law",
+   "enacted": "2005-10-24",
+   "published": "2005-10-25",
+   "url": "https://www.al.sp.gov.br/norma/58674",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12140": {
+   "label": "Lei nº 12.140, de 31/10/2005",
+   "title": "Altera a redação da <a target='_blank' class='anotacao-link' href='/norma/4088'>Lei n. 10.510, de 2000</a>, alterada pela <a target='_blank' class='anotacao-link' href='/norma/50927'>Lei n. 11.689, de 2004</a>, que autorizou a Universidade Estadual Paulista \"Julio de Mesquita Filho\" - UNESP a contratar operações de crédito.",
+   "kind": "law",
+   "enacted": "2005-10-31",
+   "published": "2005-11-01",
+   "url": "https://www.al.sp.gov.br/norma/58691",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12141": {
+   "label": "Lei nº 12.141, de 08/12/2005",
+   "title": "Autoriza o Departamento de Estradas de Rodagem do Estado - DER a doar o imóvel que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-08",
+   "published": "2005-12-09",
+   "url": "https://www.al.sp.gov.br/norma/59287",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12142": {
+   "label": "Lei nº 12.142, de 08/12/2005",
+   "title": "Estabelece períodos para a realização de concursos ou processos seletivos para provimento de cargos públicos e de exames vestibulares no âmbito do Estado e dá outras providências.",
+   "kind": "law",
+   "enacted": "2005-12-08",
+   "published": "2005-12-09",
+   "url": "https://www.al.sp.gov.br/norma/59298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12143": {
+   "label": "Lei nº 12.143, de 08/12/2005",
+   "title": "Dá denominação de Prof. Jorge Narciso de Matos à passarela de pedestres localizada no km 92 da Rodovia Raposo Tavares, em Sorocaba.",
+   "kind": "law",
+   "enacted": "2005-12-08",
+   "published": "2005-12-09",
+   "url": "https://www.al.sp.gov.br/norma/59299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12144": {
+   "label": "Lei nº 12.144, de 08/12/2005",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/25597'>Lei nº 6.095, de 4 de maio de 1988</a>, que dispõe sobre a denominação do trecho da Rodovia SP 36 que liga o município de Nazaré Paulista à Rodovia Presidente Dutra.",
+   "kind": "law",
+   "enacted": "2005-12-08",
+   "published": "2005-12-09",
+   "url": "https://www.al.sp.gov.br/norma/59300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12145": {
+   "label": "Lei nº 12.145, de 09/12/2005",
+   "title": "Institui a Semana de Esclarecimento e Incentivo à Doação de Órgãos, nas escolas de ensino fundamental e médio, no âmbito do Estado de São Paulo.",
+   "kind": "law",
+   "enacted": "2005-12-09",
+   "published": "2005-12-10",
+   "url": "https://www.al.sp.gov.br/norma/59301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12147": {
+   "label": "Lei nº 12.147, de 12/12/2005",
+   "title": "Dispõe sobre a isenção, ao doador de sangue, do pagamento de taxas de inscrição em concursos públicos e adota outras providências",
+   "kind": "law",
+   "enacted": "2005-12-12",
+   "published": "2005-12-13",
+   "url": "https://www.al.sp.gov.br/norma/59313",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12148": {
+   "label": "Lei nº 12.148, de 12/12/2005",
+   "title": "Institui a Política de Incentivo e Apoio à Ação Comunitária em Condomínios e Conjuntos Habitacionais do Estado de São Paulo.",
+   "kind": "law",
+   "enacted": "2005-12-12",
+   "published": "2005-12-13",
+   "url": "https://www.al.sp.gov.br/norma/59314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12149": {
+   "label": "Lei nº 12.149, de 12/12/2005",
+   "title": "Cria o Banco de Material Placentário e Cordões Umbilicais para fins de Transplante, Pesquisa e Clonagem Terapêutica, no âmbito do Estado de São Paulo, e fixa outras providências.",
+   "kind": "law",
+   "enacted": "2005-12-12",
+   "published": "2005-12-13",
+   "url": "https://www.al.sp.gov.br/norma/59315",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12150": {
+   "label": "Lei nº 12.150, de 12/12/2005",
+   "title": "Dispõe sobre a criação do Programa \"Papelaria Popular\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2005-12-12",
+   "published": "2005-12-13",
+   "url": "https://www.al.sp.gov.br/norma/59316",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12152": {
+   "label": "Lei nº 12.152, de 13/12/2005",
+   "title": "Fixa os subsídios mensais do Governador e do Vice-Governador do Estado no exercício de 2005",
+   "kind": "law",
+   "enacted": "2005-12-13",
+   "published": "2005-12-14",
+   "url": "https://www.al.sp.gov.br/norma/59319",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12153": {
+   "label": "Lei nº 12.153, de 16/12/2005",
+   "title": "Dispõe sobre a obrigatoriedade do uso de copos descartáveis em restaurantes, bares e estabelecimentos congêneres.",
+   "kind": "law",
+   "enacted": "2005-12-16",
+   "published": "2005-12-20",
+   "url": "https://www.al.sp.gov.br/norma/59345",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12156": {
+   "label": "Lei nº 12.156, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59396",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12157": {
+   "label": "Lei nº 12.157, de 20/12/2005",
+   "title": "Dá denominação ao viaduto que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59398",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12158": {
+   "label": "Lei nº 12.158, de 20/12/2005",
+   "title": "Dá denominação a estabelecimento de ensino que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12159": {
+   "label": "Lei nº 12.159, de 20/12/2005",
+   "title": "Dá denominação à Delegacia de Polícia de Ituverava.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59405",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12160": {
+   "label": "Lei nº 12.160, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59406",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12161": {
+   "label": "Lei nº 12.161, de 20/12/2005",
+   "title": "Dá denominação ao viaduto que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12162": {
+   "label": "Lei nº 12.162, de 20/12/2005",
+   "title": "Dá denominação à Chefia Geral dos Escrivães da Assistência Policial Administrativa da Delegacia Geral de Polícia Adjunta APA - DGPAD.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12163": {
+   "label": "Lei nº 12.163, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59421",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12164": {
+   "label": "Lei nº 12.164, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12165": {
+   "label": "Lei nº 12.165, de 20/12/2005",
+   "title": "Dá denominação ao viaduto que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59430",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12166": {
+   "label": "Lei nº 12.166, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59431",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12167": {
+   "label": "Lei nº 12.167, de 20/12/2005",
+   "title": "Dá denominação a passarela que especifica",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12168": {
+   "label": "Lei nº 12.168, de 20/12/2005",
+   "title": "Dá denominação ao Distrito Policial que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12169": {
+   "label": "Lei nº 12.169, de 20/12/2005",
+   "title": "Dá denominação à sede do Departamento de Inteligência da Polícia Civil - DIPOL, na Capital.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12170": {
+   "label": "Lei nº 12.170, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12171": {
+   "label": "Lei nº 12.171, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12172": {
+   "label": "Lei nº 12.172, de 20/12/2005",
+   "title": "Dá denominação ao complexo viário que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12173": {
+   "label": "Lei nº 12.173, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12174": {
+   "label": "Lei nº 12.174, de 20/12/2005",
+   "title": "Dá denominação ao Hospital de Base que especifica, situado em Bauru.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12175": {
+   "label": "Lei nº 12.175, de 20/12/2005",
+   "title": "Declara de utilidade pública a entidade que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12176": {
+   "label": "Lei nº 12.176, de 20/12/2005",
+   "title": "Dá denominação à Delegacia de Polícia de Cajuru.",
+   "kind": "law",
+   "enacted": "2005-12-20",
+   "published": "2005-12-21",
+   "url": "https://www.al.sp.gov.br/norma/59457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12177": {
+   "label": "Lei nº 12.177, de 21/12/2005",
+   "title": "Dispõe sobre a revisão anual dos  vencimentos e proventos dos servidores públicos do Poder Judiciário.",
+   "kind": "law",
+   "enacted": "2005-12-21",
+   "published": "2005-12-22",
+   "url": "https://www.al.sp.gov.br/norma/59547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12178": {
+   "label": "Lei nº 12.178, de 21/12/2005",
+   "title": "Dá denominação ao \"campus\" da Faculdade de Tecnologia de Mococa.",
+   "kind": "law",
+   "enacted": "2005-12-21",
+   "published": "2005-12-22",
+   "url": "https://www.al.sp.gov.br/norma/59548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12179": {
+   "label": "Lei nº 12.179, de 21/12/2005",
+   "title": "Dá denominação ao Centro de Manejo de Animais Silvestres - CEMAS.",
+   "kind": "law",
+   "enacted": "2005-12-21",
+   "published": "2005-12-22",
+   "url": "https://www.al.sp.gov.br/norma/59549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12180": {
+   "label": "Lei nº 12.180, de 27/12/2005",
+   "title": "Dispõe sobre a remuneração dos Deputados Estaduais no exercício de 2005.",
+   "kind": "law",
+   "enacted": "2005-12-27",
+   "published": "2005-12-28",
+   "url": "https://www.al.sp.gov.br/norma/59670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12181": {
+   "label": "Lei nº 12.181, de 29/12/2005",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/23709'>Lei n. 6.606, de 1989</a>, que dispõe a respeito do Imposto sobre Propriedade de Veículos Automotores - IPVA, e cancela débitos fiscais.",
+   "kind": "law",
+   "enacted": "2005-12-29",
+   "published": "2005-12-30",
+   "url": "https://www.al.sp.gov.br/norma/59742",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2005-12182": {
+   "label": "Lei nº 12.182, de 29/12/2005",
+   "title": "Prorroga disposição da <a target='_blank' class='anotacao-link' href='/norma/49150'>Lei n. 11.601, de 19 de dezembro de 2003</a>, que fixa a alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, na forma que especifica.",
+   "kind": "law",
+   "enacted": "2005-12-29",
+   "published": "2005-12-30",
+   "url": "https://www.al.sp.gov.br/norma/59743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2005-12129",
+   "short": "Lei 12129/2005",
+   "title": "Lei nº 12.129, de 11/10/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/58416",
+   "first_law": "lei-2005-12129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12129-11.10.2005.html",
+     "sha256": "a81cd136543bdc83a1706b1df2379ea6162f3da740ca3726bd87f7a5d73c2e7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.129, DE 11 DE OUTUBRO DE 2005\n(PL 315/2005 - Ricardo Trípoli)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação da Melhor Idade \"Viva Vida\" - AMIVV, com sede em Porangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 11 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 11 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12130",
+   "short": "Lei 12130/2005",
+   "title": "Lei nº 12.130, de 11/10/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/58417",
+   "first_law": "lei-2005-12130",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12130-11.10.2005.html",
+     "sha256": "d9020f6e132d27062d7d5071466ea35d433a33efdf34e0337e8b7a690a3f6e42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.130, DE 11 DE OUTUBRO DE 2005\n( PL 381/2005 - Afonso Lobato)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Fundação Ecológica Vale do Paraíba - FUNDEVAP, com sede em Caçapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 11 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 11 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12131",
+   "short": "Lei 12131/2005",
+   "title": "Lei nº 12.131, de 11/10/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/58418",
+   "first_law": "lei-2005-12131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12131-11.10.2005.html",
+     "sha256": "3f630bcf080786c65b6b2e650bd1a43a2e36e6e3c5c8d4ebc76e6d976b445c3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.131, DE 11 DE OUTUBRO DE 2005\n( PL 401/2005 - Romeu Tuma)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Instituição Beneficente Evangélica Maanaim - IBEM, com sede em Ibirá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 11 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 11 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12132",
+   "short": "Lei 12132/2005",
+   "title": "Lei nº 12.132, de 11/10/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/58419",
+   "first_law": "lei-2005-12132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12132-11.10.2005.html",
+     "sha256": "f48e3e0e2cf4768d52f6e75d6bb677f6fc969de1ec8c06721216bf595412e568",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.132, DE 11 DE OUTUBRO DE 2005\n( PL 461/2005 - Afonso Lobato)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Lar Vicentino de Paraibuna, com sede em Paraibuna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 11 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 11 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12133",
+   "short": "Lei 12133/2005",
+   "title": "Lei nº 12.133, de 24/10/2005 (Institui o \"Dia do Acemista\".)",
+   "url": "https://www.al.sp.gov.br/norma/58668",
+   "first_law": "lei-2005-12133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12133-24.10.2005.html",
+     "sha256": "22a9c97f980839ca89ee76546d50bc2396fdf9126845b21b4f9a21d283c43b91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.133, DE 24 DE OUTUBRO DE 2005\n( PL 145/2005 - Paulo Sergio)\nInstitui o \"Dia do Acemista\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Acemista\", a ser comemorado, anualmente, no dia 6 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O dia instituído nesta lei fará parte do Calendário Oficial de Eventos do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nFernando Longo\nSecretário de Turismo\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12134",
+   "short": "Lei 12134/2005",
+   "title": "Lei nº 12.134, de 24/10/2005 (Institui o \"Dia do Cristão\".)",
+   "url": "https://www.al.sp.gov.br/norma/58669",
+   "first_law": "lei-2005-12134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12134-24.10.2005.html",
+     "sha256": "b5b642437aa10ae305eeb90773d51fa510969ab5e4064c6faa491325b80c7081",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.134, DE 24 DE OUTUBRO DE 2005\n( PL 568/2003 - Adilson Barroso)\nInstitui o \"Dia do Cristão\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Cristão\", a ser comemorado, anualmente, no segundo domingo de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12135",
+   "short": "Lei 12135/2005",
+   "title": "Lei nº 12.135, de 24/10/2005 (Institui o \"Dia do Adhonepeano\")",
+   "url": "https://www.al.sp.gov.br/norma/58670",
+   "first_law": "lei-2005-12135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12135-24.10.2005.html",
+     "sha256": "160aaea0b08873ae03076364985d188256d4bb55c396074fb9dc51abe7d71452",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.135, DE 24 DE OUTUBRO DE 2005\n( PL 326/2003 - Caldini Crespo)\nInstitui o \"Dia do Adhonepeano\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Adhonepeano\", a ser comemorado, anualmente, no dia 15 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12136",
+   "short": "Lei 12136/2005",
+   "title": "Lei nº 12.136, de 24/10/2005 (Institui o \"Dia Sem Carros\".)",
+   "url": "https://www.al.sp.gov.br/norma/58671",
+   "first_law": "lei-2005-12136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12136-24.10.2005.html",
+     "sha256": "42d68415e5a33d4765dc66908b1206a33bdaef92fafb49009e1e07394edf4b55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.136, DE 24 DE OUTUBRO DE 2005\n(PL 919/2003 - Enio Tatto)\nInstitui o \"Dia Sem Carros\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Sem Carros\", a ser realizado anualmente no dia 22 de setembro no Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - São objetivos desta lei:\nI - conscientizar o público, gerando instrumentos de informação e debate sobre a questão da mobilidade urbana (congestionamento, poluição, segurança) e soluções para os atuais problemas neste domínio;\nII - encorajar o desenvolvimento de atitudes compatíveis com o desenvolvimento sustentável e, em particular, com a proteção da qualidade do ar e a prevenção do efeito estufa;\nIII - promover uma oportunidade para as pessoas utilizarem um transporte alternativo ao seu carro;\nIV - estimular o uso do transporte público e coletivo, contribuindo para a redução nos níveis de congestionamento das cidades;\nV - criar uma oportunidade para as autoridades locais introduzirem e/ou testarem novos meios de transporte e novas medidas de gestão do tráfego urbano, em um contexto favorável do ponto de vista da opinião pública;\nVI - proporcionar aos cidadãos uma oportunidade para redescobrirem a sua cidade, os seus habitantes e o seu patrimônio.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Poderão ser realizadas parcerias com governos municipais, empresas, associações, ONGs, escolas e entidades afins, com o propósito de atender ao disposto nesta lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - O Poder Público será responsável por avaliar os impactos no trânsito, a qualidade do ar, os níveis de ruído e o impacto gerado pela iniciativa junto à opinião pública.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O \"Dia Sem Carros\" não importará em qualquer penalidade aos condutores que não desejem aderir à campanha.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nJosé Goldemberg\nSecretário do Meio Ambiente\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12137",
+   "short": "Lei 12137/2005",
+   "title": "Lei nº 12.137, de 24/10/2005 (Dá denominação a posto de pedágio que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/58672",
+   "first_law": "lei-2005-12137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12137-24.10.2005.html",
+     "sha256": "30b1032f9ed3b16cd1185d8c7b17879c09929f75b7fe3f73159f06b96017e5e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.137, DE 24 DE OUTUBRO DE 2005\n( PL 164/2005 - Célia Leão)\nDá denominação a posto de pedágio que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Engenheiro Raul Arthur Rocha\" o posto de pedágio da DERSA - Desenvolvimento Rodoviário S.A. situado na Rodovia Dom Pedro I, na confluência dos Municípios de Campinas, Valinhos e Itatiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12138",
+   "short": "Lei 12138/2005",
+   "title": "Lei nº 12.138, de 24/10/2005 (Dá denominação ao Comando de Policiamento do Interior - CPI-8, em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/58673",
+   "first_law": "lei-2005-12138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12138-24.10.2005.html",
+     "sha256": "778fce1b492f56971a6d4fa1a391e824f8845159a9b8d5d2e2d502fd79e6b3be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.138, DE 24 DE OUTUBRO DE 2005\n( PL 245/2005 - Mauro Bragato)\nDá denominação ao Comando de Policiamento do Interior - CPI-8, em Presidente Prudente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Cel. João Ferreira de Souza Filho\" o Comando de Policiamento do Interior 8 - CPI-8, em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos de de 2005.\nGeraldo Alckmin\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12139",
+   "short": "Lei 12139/2005",
+   "title": "Lei nº 12.139, de 24/10/2005 (Institui o \"Dia do Samba\". )",
+   "url": "https://www.al.sp.gov.br/norma/58674",
+   "first_law": "lei-2005-12139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12139-24.10.2005.html",
+     "sha256": "6837d578931271f984e560f09c211a002d40c14fcf6bd91abb3143e2f889fc54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.139, DE 24 DE OUTUBRO DE 2005\n( PL 1232/2003 - Nivaldo Santana, Ana Martins)\nInstitui o \"Dia do Samba\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Samba\" a ser celebrado anualmente no mês de dezembro, com o objetivo de mobilizar a sociedade e os poderes públicos para a celebração do dia do samba e a reflexão da importância deste dia na formação cultural da nacionalidade.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da execução desta lei correrão à conta de verbas próprias, consignadas no orçamento e suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de outubro de 2005.\nGeraldo Alckmin\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nCláudia Maria Costin\nSecretária da Cultura\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12140",
+   "short": "Lei 12140/2005",
+   "title": "Lei nº 12.140, de 31/10/2005",
+   "url": "https://www.al.sp.gov.br/norma/58691",
+   "first_law": "lei-2005-12140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-11-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12140-31.10.2005.html",
+     "sha256": "6904d3b7aac56ea8a2fdc03db38976c2edf95f9cefd6987d8f6f06d45203aaa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.140, DE 31 DE OUTUBRO DE 2005\nAltera a redação da Lei n. 10.510, de 2000, alterada pela Lei n. 11.689, de 2004, que autorizou a UNESP a contratar operações de crédito\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O § 3º do artigo 1º da Lei nº 10.510, de 15 de março de 2000, alterado pela Lei nº 11.689, de 20 de maio de 2004, passa a ter a seguinte redação:\n\"§ 3º - Os recursos assegurados no Contrato de Abertura de Crédito - Contrato BNDES nº 1975/2004, firmado em 09 de junho de 2004, poderão ser utilizados até o exercício de 2007.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de outubro de 2005.\nGERALDO ALCKMIN\nEduardo Refinetti Guardia\nSecretário da Fazenda\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 31 de outubro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12141",
+   "short": "Lei 12141/2005",
+   "title": "Lei nº 12.141, de 08/12/2005 (Autoriza o Departamento de Estradas de Rodagem do Estado - DER a doar o imóvel que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59287",
+   "first_law": "lei-2005-12141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12141-08.12.2005.html",
+     "sha256": "9aff8c1a873a348fa699050d75f718afb77e2afb004efb6745c7e7df9ee17dc1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.141, DE 08 DE DEZEMBRO DE 2005\n(PL 502/2005 - Governador)\nAutoriza o Departamento de Estradas de Rodagem do Estado - DER a doar o imóvel que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Departamento de Estradas de Rodagem - DER autorizado a alienar, por doação, ao Município de Nova Aliança, faixa de terreno com benfeitorias de terraplenagem e pavimentação, pertinente a trecho da Rodovia SP-355, entre o km 13 e o km 14+474,96m, com área total de 45.751,20m², destinada à utilização como via pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O imóvel de que trata o artigo 1º, caracterizado no Desenho nº CDT.9/6.819, constante do Processo nº 228.918, de 2000-DER, assim se descreve e confronta:\ncomeça no ponto 0, junto a cerca de Sidnei Floriano; daí segue em curva com raio de 1.143,80m (um mil, cento e quarenta e três metros e oitenta centímetros) e desenvolvimento de 481,56m (quatrocentos e oitenta e um metros e cinqüenta e seis centímetros) até o ponto 1, confrontando do ponto 0 ao ponto 1 com Sidnei Floriano, Carlos Basílio Ayruth e parte de Cardovino Luis Bispo; daí segue com rumo de 16º22'39''SW e distância de 463,17m (quatrocentos e sessenta e três metros e dezessete centímetros) até o ponto 2, confrontando, do ponto 1 ao ponto 2, com parte de Cardovino Luis Bispo, Odécio Salioni, Mauricio José Honivati Zequim e parte de Julio Gabarrão Ruiz; daí segue em curva com raio de 836,08m (oitocentos e trinta e seis metros e oito centímetros) e desenvolvimento de 314,71m (trezentos e quatorze metros e setenta e um centímetros) até o ponto 3; daí segue com rumo de 37º56'40''SW e distância de 217,26m (duzentos e dezessete metros e vinte e seis centímetros) até o ponto 4, confrontando, do ponto 2 ao ponto 4 com Julio Gabarrão Ruiz; daí segue com rumo de 52º03'20''SE e distância de 30m (trinta metros) até o ponto 5, confrontando, do ponto 4 ao ponto 5, com o perímetro urbano de Nova Aliança (Rua do Comércio); daí segue com rumo de 37º56'40''NE e distância de 217,26m (duzentos e dezessete metros e vinte e seis centímetros) até o ponto 6, confrontando, do ponto 5 ao ponto 6, com Área de Preservação, Jardim Primavera e parte de João Rosa Vitoriano; daí segue em curva com raio de 866,08m (oitocentos e sessenta e seis metros e oito centímetros) e desenvolvimento de 326m (trezentos e vinte e seis metros) até o ponto 7, confrontando, do ponto 6 ao ponto 7, com parte de João Rosa Vitoriano, Olívio Mendicino e parte de Noel Carlos Holland; daí segue com rumo de 16º22'39''NE e distância de 463,17m (quatrocentos e sessenta e três metros e dezessete centímetros) até o ponto 8, confrontando, do ponto 7 ao ponto 8 com parte de Noel Carlos Holland, Antonio Marconi, Paulo Sergio Borega e parte de José Antonio Macagnani; daí segue em curva com raio de 1.113,80m (um mil, cento e treze metros e oitenta centímetros) e desenvolvimento de 468,93m (quatrocentos e sessenta e oito metros e noventa e três centímetros) até o ponto 9, confrontando, do ponto 8 ao ponto 9, com parte de Jose Antonio Macagnani, Maria Inês Osti Salomão e Jorge Carneiro Damiani; daí segue com rumo de 49º30'00''NW e distância de 30m (trinta metros) até o ponto 0, onde iniciou o referido perímetro, confrontando, do ponto 9 ao ponto 0, com o Departamento de Estradas de Rodagem - DER, encerrando área de 45.751,20m² (quarenta e cinco mil, setecentos e cinqüenta e um metros quadrados e vinte decímetros quadrados).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 08 de dezembro de 2005.\nGeraldo Alckmin\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 08 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12142",
+   "short": "Lei 12142/2005",
+   "title": "Lei nº 12.142, de 08/12/2005",
+   "url": "https://www.al.sp.gov.br/norma/59298",
+   "first_law": "lei-2005-12142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12142-08.12.2005.html",
+     "sha256": "2c29ba7b7cdd6d9d7745324b57536b598d22c268b17c7ab391aabb2366679073",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.142, DE 08 DE DEZEMBRO DE 2005\n(PL 590/2001 - Campos Machado)\nEstabelece períodos para a realização de concursos ou processos seletivos para provimento de cargos públicos e de exames vestibulares no âmbito do Estado e dá outras providências.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - As provas de concurso público ou processo seletivo para provimento de cargos públicos e os exames vestibulares das universidades públicas e privadas serão realizados no período de domingo a sexta-feira, no horário compreendido entre as 8h e as 18h.\n§ 1º - Quando inviável a promoção de certames em conformidade com o \"caput\", a entidade organizadora poderá realiza-los no sábado, devendo permitir ao candidato que alegar motivo de crença religiosa a possibilidade de faze-los após as 18h.\n§ 2º - A permissão de que trata o parágrafo anterior deverá ser precedida de requerimento, assinado pelo próprio interessado, dirigido à entidade organizadora, até 72 (setenta e duas) horas antes do horário de início certame.\n§ 3º - Na hipótese do § 1º, o candidato ficará incomunicável desde o horário regular previsto para os exames até o início do horário alternativo para ele estabelecido previamente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - É assegurado ao aluno, devidamente matriculado nos estabelecimentos de ensino público ou privado, de ensino fundamental, médio ou superior, a aplicação de provas em dias não coincidentes com o período de guarda religiosa previsto no \"caput\" do artigo 1º.\n§ 1º - Poderá o aluno, pelos mesmos motivos previstos neste artigo, requerer à escola que, em substituição à sua presença na sala de aula, e para fins de obtenção de freqüência, seja-lhe assegurada, alternativamente, a apresentação de trabalho escrito ou qualquer outra atividade de pesquisa acadêmica, determinados pelo estabelecimento de ensino, observados os parâmetros curriculares e plano de aula do dia de sua ausência.\n§ 2º - Os requerimentos de que trata este artigo serão obrigatoriamente deferidos pelo estabelecimento de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas decorrentes da execução desta lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12143",
+   "short": "Lei 12143/2005",
+   "title": "Lei nº 12.143, de 08/12/2005 (Dá denominação de Prof. Jorge Narciso de Matos à passarela de pedestres localizada no km 92 da Rodovia Raposo Tavares, em Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/59299",
+   "first_law": "lei-2005-12143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12143-08.12.2005.html",
+     "sha256": "2446ccb3edc21aad7bda9154fa84c95f217649f3c4033bc9633437809420674c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.143, DE 08 DE DEZEMBRO DE 2005\n( PL 1159/2003 - Maria Lúcia Amary)\nDá denominação de Prof. Jorge Narciso de Matos à passarela de pedestres localizada no km 92 da Rodovia Raposo Tavares, em Sorocaba.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof. Jorge Narciso de Matos\" a passarela de pedestres localizada no km 92 da Rodovia Raposo Tavares, no Município de Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12144",
+   "short": "Lei 12144/2005",
+   "title": "Lei nº 12.144, de 08/12/2005",
+   "url": "https://www.al.sp.gov.br/norma/59300",
+   "first_law": "lei-2005-12144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12144-08.12.2005.html",
+     "sha256": "357490308d5e82b3303639f6380b97a16dab1186ec95316e2da8913349bc73c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.144, DE 08 DE DEZEMBRO DE 2005\n(PL 8/2004 - Eli Corrêa Filho)\nAltera a Lei nº 6.095, de 4 de maio de 1988, que dispõe sobre a denominação do trecho da Rodovia SP 36 que liga o município de Nazaré Paulista à Rodovia Presidente Dutra.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O artigo 1º da Lei nº 6.095, de 4 de maio de 1988, passa a vigorar com a seguinte redação:\n\"Artigo 1º - Passa a denominar-se \"Vereador Francisco de Almeida\" o trecho da Rodovia SP-36 que liga o Município de Nazaré Paulista à Rodovia Presidente Dutra, no perímetro do Município de Guarulhos.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12145",
+   "short": "Lei 12145/2005",
+   "title": "Lei nº 12.145, de 09/12/2005 (Institui a Semana de Esclarecimento e Incentivo à Doação de Órgãos, nas escolas de ensino fundamental e médio, no âmbito do Estado de São Paulo.)",
+   "url": "https://www.al.sp.gov.br/norma/59301",
+   "first_law": "lei-2005-12145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12145-09.12.2005.html",
+     "sha256": "e5b74ea67b907be7c9a888b1e6b4131701111b6c2340d0dc1ae9d4ec400210fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.145, DE 09 DE DEZEMBRO DE 2005\n(PL 521/2003 - Said Mourad)\nInstitui a Semana de Esclarecimento e Incentivo à Doação de Órgãos, nas escolas de ensino fundamental e médio, no âmbito do Estado de São Paulo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 7º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída, nas escolas de ensino fundamental e médio, a \"Semana de Esclarecimento e Incentivo à Doação de Órgãos\".\n§ 1º - Vetado.\n§ 2º - Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Poder Executivo regulamentará esta lei, respeitando-se as disposições orçamentárias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação\nPalácio dos Bandeirantes, 9 de dezembro de 2005.\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12147",
+   "short": "Lei 12147/2005",
+   "title": "Lei nº 12.147, de 12/12/2005 (Dispõe sobre a isenção, ao doador de sangue, do pagamento de taxas de inscrição em concursos públicos e adota outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/59313",
+   "first_law": "lei-2005-12147",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12147-12.12.2005.html",
+     "sha256": "cf1b9aef043b64b29041d8b576ec9844020b432bd4db4ac51424859068afae53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.147, DE 12 DE DEZEMBRO DE 2005\n( PL 769/2003 - Sebastião Almeida)\nDispõe sobre a isenção, ao doador de sangue, do pagamento de taxas de inscrição em concursos públicos e adota outras providências.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a isentar o doador de sangue do pagamento de taxas de inscrição nos concursos públicos realizados pela Administração Direta, Indireta, Fundações Públicas e Universidades Públicas do Estado.\n§ 1º - Para ter direito à isenção, o doador terá que comprovar a doação de sangue, que não poderá ser inferior a 3 (três) vezes em um período de 12 (doze) meses.\n§ 2º - Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Considera-se, para enquadramento ao beneficio previsto por esta lei, somente a doação de sangue promovida a órgão oficial ou a entidade credenciada pela União, pelo Estado ou por Município.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A comprovação da qualidade de doador de sangue será efetuada através da apresentação de documento expedido pela entidade coletora, que deverá ser juntado no ato de inscrição.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da presente lei correrão à conta das dotações próprias, consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação, devendo ser regulamentada pelo Poder Executivo.\nAssembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12148",
+   "short": "Lei 12148/2005",
+   "title": "Lei nº 12.148, de 12/12/2005 (Institui a Política de Incentivo e Apoio à Ação Comunitária em Condomínios e Conjuntos Habitacionais do Estado de São Paulo.)",
+   "url": "https://www.al.sp.gov.br/norma/59314",
+   "first_law": "lei-2005-12148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12148-12.12.2005.html",
+     "sha256": "6b1e6b8d161464fc127aabb1bbf8e02573ae7a3833de5b3ccfb32eef638b75d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.148, DE 12 DE DEZEMBRO DE 2005\n(PL 908/2003 - Paulo Sergio)\nInstitui a Política de Incentivo e Apoio à Ação Comunitária em Condomínios e Conjuntos Habitacionais do Estado de São Paulo.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituída, no âmbito do Estado de São Paulo, a Política de Incentivo à Ação Comunitária em Condomínios e Conjuntos Habitacionais Populares do Estado de São Paulo.\nParágrafo único - Vetado:\n1 - vetado;\n2 - vetado;\n3 - vetado;\n4 - vetado;\n5 - vetado;\n6 - vetado;\n7 - vetado;\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado:\nI - vetado;\nII - vetado;\nIII - vetado;\nIV - vetado;\nParágrafo único - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O Poder Executivo regulamentará esta lei, indicando órgãos e as unidades que serão responsáveis pela execução, devendo envidar esforços para adaptar-se às suas diretrizes.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12149",
+   "short": "Lei 12149/2005",
+   "title": "Lei nº 12.149, de 12/12/2005",
+   "url": "https://www.al.sp.gov.br/norma/59315",
+   "first_law": "lei-2005-12149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12149-12.12.2005.html",
+     "sha256": "09d00c527d29e2dbe606b1bd9c2612ad60a8656dfe84d72e4cac3ff815aa3d63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.149, DE 12 DE DEZEMBRO DE 2005\n(PL 959/2003 - Valdomiro Lopes)\nCria o Banco de Material Placentário e Cordões Umbilicais para fins de Transplante, Pesquisa e Clonagem Terapêutica, no âmbito do Estado de São Paulo, e fixa outras providências.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica criado o Banco Estadual de Material Placentário e Cordões Umbilicais para fins de Transplante, Pesquisa e Clonagem Terapêutica.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O Banco Estadual de Material Placentário e Cordões Umbilicais para fins de Transplante, Pesquisa e Clonagem Terapêutica, entre outras que se fizerem necessárias, as seguintes funções:\nI - coletar material placentário e cordões umbilicais para guarda e congelamento apropriado;\nII - aplicar os exames necessários no material colhido para a verificação de possível contaminação por vírus, bactérias ou outros agentes patológicos;\nIII - cadastrar as doadoras, com a identificação adequada de quais materiais coletados lhes pertencem;\nIV - arquivar os termos legais de doações dos materiais;\nV - desenvolver pesquisas terapêuticas a partir do material coletado;\nVI - disponibilizar o material coletado para os receptores compatíveis, quando da necessidade em cirurgias ou procedimentos terapêuticos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Vetado.\n§ 1º - Vetado.\n§ 2º - Vetado.\n§ 3º - Vetado.\n§ 4º - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Vetado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Em caso de necessidade simultânea do material coletado e guardado, terá preferência na utilização a doadora desse material ou seus filhos.\n§ 1º - Entende-se por necessidade simultânea a eventual necessidade que o portador de alguma moléstia venha a ter simultaneamente com a mesma necessidade da doadora, ou de seus filhos, sobre o mesmo material doado por ela.\n§ 2º - A preferência da doadora e de seus filhos resume-se, tão-somente, ao material por ela doado e restritamente aos casos simultâneos de doenças dela ou de seus filhos com outros necessitados sobre aquele material.\n§ 3º - A doadora ou seus filhos não poderão reclamar o material doado no futuro se anteriormente já foi utilizado para outro enfermo.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - No ato da doação, a doadora, ou seu responsável, será devidamente orientada sobre a importância do ato que esta realizando, bem como dos seus direitos sobre o material coletado nos casos de necessidade simultânea, em conformidade com o artigo 6º, assinando, caso concorde com a doação, o termo legal respectivo para tal finalidade.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Vetado.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - O Poder Executivo regulamentará esta lei no prazo de 120 (cento e vinte) dias, a contar de sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12150",
+   "short": "Lei 12150/2005",
+   "title": "Lei nº 12.150, de 12/12/2005 (Dispõe sobre a criação do Programa \"Papelaria Popular\" e dá outras providências.)",
+   "url": "https://www.al.sp.gov.br/norma/59316",
+   "first_law": "lei-2005-12150",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12150-12.12.2005.html",
+     "sha256": "9d2e0e48cb13e10149bc79734dc2bbba4b5e0f751e09426fd7d100e6996502d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.150, DE 12 DE DEZEMBRO DE 2005\n( PL 1249/2003 - Souza Santos)\nDispõe sobre a criação do Programa \"Papelaria Popular\" e dá outras providências.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a implantar, através da Secretaria da Educação, o programa \"Papelaria Popular\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) RODRIGO GARCIA - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 12 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12152",
+   "short": "Lei 12152/2005",
+   "title": "Lei nº 12.152, de 13/12/2005 (Fixa os subsídios mensais do Governador e do Vice-Governador do Estado no exercício de 2005)",
+   "url": "https://www.al.sp.gov.br/norma/59319",
+   "first_law": "lei-2005-12152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12152-13.12.2005.html",
+     "sha256": "ba0d8d552f7b1106a4d1b5127cb5c6da0a16b1059df5247016aadd08b902f92e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.152, DE 13 DE DEZEMBRO DE 2005\n( PL 413/2005 - Mesa)\nFixa os subsídios mensais do Governador e do Vice-Governador do Estado no exercício de 2005\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam fixados, no exercício de 2005, os subsídios mensais do Governador e do Vice-Governador do Estado, nos valores constantes do artigo 1° da Lei n° 10.176, de 30 de dezembro de 1998, respectivamente de R$ 14.850,00 (quatorze mil, oitocentos e cinqüenta reais) e R$ 14.110,00 (quatorze mil, cento e dez reais) e os subsídios dos Secretários de Estado, nos termos determinados pela Lei Complementar n° 802, de 07 de dezembro de 1995.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Fica facultado ao Governador e ao Vice-Governador do Estado o direito à renúncia pessoal quanto à percepção da diferença entre o valor dos subsídios mensais ora fixados no artigo 1º desta lei e o dos anteriormente determinados pelo artigo 1º da Lei nº 10.176, de 30 de dezembro de 1998, respectivamente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas decorrentes da execução desta lei correrão à conta de dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 1º de setembro de 2005.\nPalácio dos Bandeirantes, aos 13 de dezembro de 2005.\nGeraldo Alckmin\nEduardo Refinetti Guardia\nSecretário da Fazenda\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 13 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12153",
+   "short": "Lei 12153/2005",
+   "title": "Lei nº 12.153, de 16/12/2005 (Dispõe sobre a obrigatoriedade do uso de copos descartáveis em restaurantes, bares e estabelecimentos congêneres.)",
+   "url": "https://www.al.sp.gov.br/norma/59345",
+   "first_law": "lei-2005-12153",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12153-16.12.2005.html",
+     "sha256": "77e19e39811758e7030ffd070693d1a468a8d45fade36655b1c6a93ee8f4f8e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.153, DE 16 DE DEZEMBRO DE 2005\n( PL 1107/1991 - Antonio Salim Curiati)\nDispõe sobre a obrigatoriedade do uso de copos descartáveis em restaurantes, bares e estabelecimentos congêneres.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os restaurantes, bares e estabelecimentos congêneres são obrigados ao uso de copos descartáveis de papel, papelão, plástico ou material similar, a serem utilizados, uma única vez, em balcão, no consumo de café, leite, sucos, refrigerantes e outras bebidas não alcoólicas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Compete à Secretaria da Saúde fiscalizar o cumprimento da exigência estabelecida nesta lei, ficando o infrator sujeito a pena de multa a ser fixada em regulamento, em quantia nunca inferior a 5 (cinco) vezes a Unidade Fiscal do Estado de São Paulo - UFESP vigente.\nParágrafo único - A mesma Secretaria promoverá, pelos meios a serem previstos em regulamento, a difusão, entre os consumidores, de informações sobre os riscos a que se sujeitamna utilização de material não descartável e não convenientemente esterilizado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 16 de dezembro de 2005.\na) RODRIGO GARCIA\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 16 de dezembro de 2005.\na) Marco Antonio Hatem Beneton - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12156",
+   "short": "Lei 12156/2005",
+   "title": "Lei nº 12.156, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59396",
+   "first_law": "lei-2005-12156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12156-20.12.2005.html",
+     "sha256": "297cdad8c22be29340fb441208cb664999cd5e24129a630af496ecffe2648564",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.156, DE 20 DE DEZEMBRO DE 2005\n( PL 466/2003 - Jorge Caruso)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Círculo de Amigos do Menor Patrulheiro de Itanhaém - CAMP, com sede em Itanhaém.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12157",
+   "short": "Lei 12157/2005",
+   "title": "Lei nº 12.157, de 20/12/2005 (Dá denominação ao viaduto que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59398",
+   "first_law": "lei-2005-12157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12157-20.12.2005.html",
+     "sha256": "560308c48af34c45ee693b524004902c5a60026ca2f195a92055453c1b9d160c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.157, DE 20 DE DEZEMBRO DE 2005\n( PL 328/2004 - João Caramez)\nDá denominação ao viaduto que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Luiz de Campos Paladini\" o viaduto localizado no km 86,246 da Rodovia Antonio Romano Schincariol - SP 127, no Município de Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12158",
+   "short": "Lei 12158/2005",
+   "title": "Lei nº 12.158, de 20/12/2005 (Dá denominação a estabelecimento de ensino que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59403",
+   "first_law": "lei-2005-12158",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12158-20.12.2005.html",
+     "sha256": "e847099e9373a1ab48fcab942a18a897be5bb430e6d8bcd55d4c8e2267db96f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.158, DE 20 DE DEZEMBRO DE 2005\n( PL 501/2004 - Celino Cardoso)\nDá denominação a estabelecimento de ensino que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Profª Elizabeth Aparecida Simões Mesquita\" a Escola Estadual Jardim do Tiro III, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12159",
+   "short": "Lei 12159/2005",
+   "title": "Lei nº 12.159, de 20/12/2005 (Dá denominação à Delegacia de Polícia de Ituverava.)",
+   "url": "https://www.al.sp.gov.br/norma/59405",
+   "first_law": "lei-2005-12159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12159-20.12.2005.html",
+     "sha256": "929e6ba4cb662556e382cff0a779f360d9d2121c9e4b8a926bb6ab884c9a838a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.159, DE 20 DE DEZEMBRO DE 2005\n(PL 554/2004 - Roberto Engler)\nDá denominação à Delegacia de Polícia de Ituverava.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"José Amauri de Sousa\" a Delegacia de Polícia do Município de Ituverava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12160",
+   "short": "Lei 12160/2005",
+   "title": "Lei nº 12.160, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59406",
+   "first_law": "lei-2005-12160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12160-20.12.2005.html",
+     "sha256": "7b14294d7bc7a7be9ceb1f662321961c6448499ac79f51a207e61144c7fff21f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.160, DE 20 DE DEZEMBRO DE 2005\n( PL 691/2004 - José Bittencourt)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade a Associação Beneficente e Cultural Assembléia de Deus em Taboão - SOBADE, com sede em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12161",
+   "short": "Lei 12161/2005",
+   "title": "Lei nº 12.161, de 20/12/2005 (Dá denominação ao viaduto que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59418",
+   "first_law": "lei-2005-12161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12161-20.12.2005.html",
+     "sha256": "09163f7070df7a953b50f859bb8e0b8988cfb86ca3af97961175aa391b73e3ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.161, DE 20 DE DEZEMBRO DE 2005\n(PL 776/2004 - Caldini Crespo)\nDá denominação ao viaduto que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Jornalista José Carlos Tallarico\" o viaduto situado no km 171,5 da Rodovia Prof. Francisco da Silva Pontes - SP 127, no Município de Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12162",
+   "short": "Lei 12162/2005",
+   "title": "Lei nº 12.162, de 20/12/2005 (Dá denominação à Chefia Geral dos Escrivães da Assistência Policial Administrativa da Delegacia Geral de Polícia Adjunta APA - DGPAD.)",
+   "url": "https://www.al.sp.gov.br/norma/59419",
+   "first_law": "lei-2005-12162",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12162-20.12.2005.html",
+     "sha256": "5a311e751380dd1334027f5b39a80a34d9995f3b370b4aabe6d3c1d99149f401",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N� 12.162, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei n� 778/2004, da Deputada Rosmary Corr�a - PSDB)\nD� denomina��o � Chefia Geral dos Escriv�es da Assist�ncia Policial Administrativa da Delegacia Geral de Pol�cia Adjunta APA - DGPAD\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFa�o saber que a Assembl�ia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1� - Passa a denominar-se \"Escriv�o Wanderley Serpa Desgualdo\" a Chefia Geral dos Escriv�es da Assist�ncia Policial Administrativa da Delegacia Geral de Pol�cia Adjunta APA - DGPAD\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2� - Esta lei entra em vigor na data de sua publica��o.\nPal�cio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecret�rio da Seguran�a P�blica\nArnaldo Madeira\nSecret�rio-Chefe da Casa Civil\nPublicada na Assessoria T�cnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12163",
+   "short": "Lei 12163/2005",
+   "title": "Lei nº 12.163, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59421",
+   "first_law": "lei-2005-12163",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12163-20.12.2005.html",
+     "sha256": "facaf76582858009fd6ae8ba19911d6bbd1751cad7f87db70cde72210ee12f0e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N� 12.163, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei n� 800/2004, do Deputado Roberto Engler - PSDB)\nDeclara de utilidade p�blica a entidade que especifica\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFa�o saber que a Assembl�ia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1� - � declarada de utilidade p�blica o IVVI - Instituto de Valoriza��o da Vida de Ituverava, com sede em Ituverava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2� - Esta lei entra em vigor na data de sua publica��o.\nPal�cio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nH�dio Silva J�nior\nSecret�rio da Justi�a e da Defesa da Cidadania\nArnaldo Madeira\nSecret�rio-Chefe da Casa Civil\nPublicada na Assessoria T�cnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12164",
+   "short": "Lei 12164/2005",
+   "title": "Lei nº 12.164, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59426",
+   "first_law": "lei-2005-12164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12164-20.12.2005.html",
+     "sha256": "3b30efc3874d1967783410bdf87428617a2677ef870fb12e38035ce49f1eb982",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N� 12.164, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei n� 37/2005, do Deputado Rodolfo Costa e Silva - PSDB)\nDeclara de utilidade p�blica a entidade que especifica\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFa�o saber que a Assembl�ia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1� - � declarado de utilidade p�blica o Instituto de Assist�ncia ao Menor de Adamantina \"Santo Cheraria\", com sede em Adamantina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2� - Esta lei entra em vigor na data de sua publica��o.\nPal�cio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nH�dio Silva J�nior\nSecret�rio da Justi�a e da Defesa da Cidadania\nArnaldo Madeira\nSecret�rio-Chefe da Casa Civil\nPublicada na Assessoria T�cnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12165",
+   "short": "Lei 12165/2005",
+   "title": "Lei nº 12.165, de 20/12/2005 (Dá denominação ao viaduto que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59430",
+   "first_law": "lei-2005-12165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12165-20.12.2005.html",
+     "sha256": "a0bdacb1a87a6cde0f726c992d4c5f3d8b55d4217cb0af0137bb236cdca4ef6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N� 12.165, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei n� 42/2005, da Deputada Rosmary Corr�a - PSDB)\nD� denomina��o ao viaduto que especifica\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFa�o saber que a Assembl�ia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1� - Passa a denominar-se \"Prof. Aluisio Fran�a Barbosa\" o viaduto localizado no km 110 da Rodovia Carvalho Pinto, no Munic�pio de Ca�apava.�����\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2� - Esta lei entra em vigor na data de sua publica��o.\nPal�cio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nDario Rais Lopes\nSecret�rio dos Transportes\nArnaldo Madeira\nSecret�rio-Chefe da Casa Civil\nPublicada na Assessoria T�cnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12166",
+   "short": "Lei 12166/2005",
+   "title": "Lei nº 12.166, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59431",
+   "first_law": "lei-2005-12166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12166-20.12.2005.html",
+     "sha256": "0fe95940fbb06b0b489991799b09049298a7b7a445aeecbd19d8cdb14765e2c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N� 12.166, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei n� 52/2005, do Deputado Arthur Alves Pinto - PL)\nDeclara de utilidade p�blica a entidade que especifica\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFa�o saber que a Assembl�ia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1� - � declarada de utilidade p�blica a Corpora��o Musical Saltense, com sede em Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2� - Esta lei entra em vigor na data de sua publica��o.\nPal�cio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nH�dio Silva J�nior\nSecret�rio da Justi�a e da Defesa da Cidadania\nArnaldo Madeira\nSecret�rio-Chefe da Casa Civil\nPublicada na Assessoria T�cnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12167",
+   "short": "Lei 12167/2005",
+   "title": "Lei nº 12.167, de 20/12/2005 (Dá denominação a passarela que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/59434",
+   "first_law": "lei-2005-12167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12167-20.12.2005.html",
+     "sha256": "799a10bdbc35ff4254ba632c79a95dec2c9ae0c815e983e6cc0c9c6ee4bbb219",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.167, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 95/2005, do Deputado Antonio Salim Curiati - PP)\nDá denominação a passarela que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Belmiro Scudeler\" a passarela localizada no km 172 da Rodovia SP-127, no Município de Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12168",
+   "short": "Lei 12168/2005",
+   "title": "Lei nº 12.168, de 20/12/2005 (Dá denominação ao Distrito Policial que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59437",
+   "first_law": "lei-2005-12168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12168-20.12.2005.html",
+     "sha256": "db346b8ddec7b58f87cf01bf42c1c08ea69eb6a83be5c3dd4a348eed523a7da7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.168, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 98/2005, do Deputado Vitor Sapienza - PPS)\nDá denominação ao Distrito Policial que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Lauro dos Santos Lima Junior\" o 97º Distrito Policial, localizado na Rodovia dos Imigrantes, km 11,5, no bairro de Americanópolis, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12169",
+   "short": "Lei 12169/2005",
+   "title": "Lei nº 12.169, de 20/12/2005 (Dá denominação à sede do Departamento de Inteligência da Polícia Civil - DIPOL, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/59440",
+   "first_law": "lei-2005-12169",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12169-20.12.2005.html",
+     "sha256": "84ed0aa8104c2849025d70cd4a9c459c5ffcdc7d218b24830250174eb66341f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.169, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 185/2005, do Deputado Afanasio Jazadji - PFL)\nDá denominação à sede do Departamento de Inteligência da Polícia Civil - DIPOL, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Francisco Guimarães do Nascimento\" a sede do Departamento de Inteligência da Polícia Civil - DIPOL, na Capital\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12170",
+   "short": "Lei 12170/2005",
+   "title": "Lei nº 12.170, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59442",
+   "first_law": "lei-2005-12170",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12170-20.12.2005.html",
+     "sha256": "adce9c6bd52db9bad038eed3804d6d06f2ce3cd5c28a16b5a19714deb6532b5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.170, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 217/2005, da Deputada Célia Leão - PSDB)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Nazarena Assistencial Beneficente - ANA, com sede em Campinas\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12171",
+   "short": "Lei 12171/2005",
+   "title": "Lei nº 12.171, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59445",
+   "first_law": "lei-2005-12171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12171-20.12.2005.html",
+     "sha256": "2b0142503c031332c86da1f807f0fb0a3c98f876f956997b661b996fd65b4d76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.171, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 246/2005, do Deputado Rafael Silva - PL)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Fundação de Ribeirão Preto Apoiando a Recuperação de Vidas - R.A.R.E.V., com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12172",
+   "short": "Lei 12172/2005",
+   "title": "Lei nº 12.172, de 20/12/2005 (Dá denominação ao complexo viário que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59447",
+   "first_law": "lei-2005-12172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12172-20.12.2005.html",
+     "sha256": "873c6dd138e5d861096358e448babaee3b392f01ea6256c3c93dec109643f427",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.172, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 273/2005, do Deputado Renato Simões - PT)\nDá denominação ao complexo viário que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Luigi Zamparini\" o complexo viário sobre a Rodovia SP-318, que interliga a Universidade Federal de São Carlos - UFSCar e a empresa Tecumseh do Brasil, no Município de São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12173",
+   "short": "Lei 12173/2005",
+   "title": "Lei nº 12.173, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59449",
+   "first_law": "lei-2005-12173",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12173-20.12.2005.html",
+     "sha256": "0850bc2191b0debecab412b9ad24b8f39754b39b995f841be1617b960e5c91da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.173, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 331/2005, do Deputado João Caramez - PSDB)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Beneficente à Criança Desamparada \"Nossa Casa\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12174",
+   "short": "Lei 12174/2005",
+   "title": "Lei nº 12.174, de 20/12/2005 (Dá denominação ao Hospital de Base que especifica, situado em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/59452",
+   "first_law": "lei-2005-12174",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12174-20.12.2005.html",
+     "sha256": "0904419c1f9c7d33b62e8eef79eaa5a078622433c4c0e55a6084e5ed347126f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.174, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 353/2005, do Deputado Pedro Tobias - PSDB)\nDá denominação ao Hospital de Base que especifica, situado em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Diltor Vladimir Araújo Opromolla\" o Hospital de Base da 7ª Região Administrativa, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nLuiz Roberto Barradas Barata\nSecretário da Saúde\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12175",
+   "short": "Lei 12175/2005",
+   "title": "Lei nº 12.175, de 20/12/2005 (Declara de utilidade pública a entidade que especifica.)",
+   "url": "https://www.al.sp.gov.br/norma/59455",
+   "first_law": "lei-2005-12175",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12175-20.12.2005.html",
+     "sha256": "cc082ba21bca85a797a0f88a0624b072a1a4f428ea822c9240de54a943645c96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.175, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 382/2005, do Deputado José Bittencourt - PTB)\nDeclara de utilidade pública a entidade que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Assistência Social O Bom Samaritano, com sede em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nHédio Silva Júnior\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12176",
+   "short": "Lei 12176/2005",
+   "title": "Lei nº 12.176, de 20/12/2005 (Dá denominação à Delegacia de Polícia de Cajuru.)",
+   "url": "https://www.al.sp.gov.br/norma/59457",
+   "first_law": "lei-2005-12176",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12176-20.12.2005.html",
+     "sha256": "55d2c3584fec4ce677558941f35d4cff23d3d0b18b004dcf9f69b0e7b3cd4a0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.176, DE 20 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 473/2005, do Deputado Baleia Rossi - PMDB)\nDá denominação à Delegacia de Polícia de Cajuru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Investigador José Roberto do Nascimento\" a Delegacia de Polícia de Cajuru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 2005.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12177",
+   "short": "Lei 12177/2005",
+   "title": "Lei nº 12.177, de 21/12/2005 (Dispõe sobre a revisão anual dos  vencimentos e proventos dos servidores públicos do Poder Judiciário.)",
+   "url": "https://www.al.sp.gov.br/norma/59547",
+   "first_law": "lei-2005-12177",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12177-21.12.2005.html",
+     "sha256": "9c952e388fb3aff82f7feae8dd2e2394352de2d1650501c861e95343b7907b0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.177, DE 21 DE DEZEMBRO DE 2005\nDispõe sobre a revisão anual dos vencimentos e proventos dos servidores públicos do Poder Judiciário.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É fixada em 1º de março de cada ano a data-base para revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Poder Judiciário do Estado de São Paulo, nos termos do artigo 37, inciso X, da Constituição Federal, bem como para deliberação sobre o conjunto de reivindicações desses servidores.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de março de 2004.\nPalácio dos Bandeirantes, aos 21 de dezembro de 2005.\nGeraldo Alckmin\nEduardo Refinetti Guardia\nSecretário da Fazenda\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12178",
+   "short": "Lei 12178/2005",
+   "title": "Lei nº 12.178, de 21/12/2005 (Dá denominação ao \"campus\" da Faculdade de Tecnologia de Mococa.)",
+   "url": "https://www.al.sp.gov.br/norma/59548",
+   "first_law": "lei-2005-12178",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12178-21.12.2005.html",
+     "sha256": "fdd882c83e2ab49dd404d60764fd4e1066434753c939027d9f4d133bee93c51f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.178, DE 21 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 6, de 2004, do Deputado Edmir Chedid - PFL)\nDá denominação ao \"campus\" da Faculdade de Tecnologia de Mococa.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Mario Robertson de Sylos Filho\" o \"campus\" da Faculdade de Tecnologia de Mococa - Unidade de Ensino do Centro Estadual Tecnológico \"Paula Souza\" - CEETEPS, em Mococa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 2005.\nGERALDO ALCKMIN\nJoão Carlos de Souza Meirelles\nSecretário de Ciência, Tecnologia e Desenvolvimento Econômico\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12179",
+   "short": "Lei 12179/2005",
+   "title": "Lei nº 12.179, de 21/12/2005 (Dá denominação ao Centro de Manejo de Animais Silvestres - CEMAS.)",
+   "url": "https://www.al.sp.gov.br/norma/59549",
+   "first_law": "lei-2005-12179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12179-21.12.2005.html",
+     "sha256": "6e222ccff091e301ade9dde7bdcf7969d89f718f67d740a138f2bbfbfe6d2582",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.179, DE 21 DE DEZEMBRO DE 2005\n(Projeto de Lei nº 47, de 2004, do Deputado Ricardo Trípoli - PSDB)\nDá denominação ao Centro de Manejo de Animais Silvestres - CEMAS.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Emílio Miguel Abellá\" o Centro de Manejo de Animais Silvestres - CEMAS, pertencente à Fundação Florestal, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 2005.\nGERALDO ALCKMIN\nJosé Goldemberg\nSecretário do Meio Ambiente\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12180",
+   "short": "Lei 12180/2005",
+   "title": "Lei nº 12.180, de 27/12/2005 (Dispõe sobre a remuneração dos Deputados Estaduais no exercício de 2005.)",
+   "url": "https://www.al.sp.gov.br/norma/59670",
+   "first_law": "lei-2005-12180",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12180-27.12.2005.html",
+     "sha256": "0c62c72791afd3f59dbd4ed01f9000f62eec00b3d7fd5e2f6ae679a6135ba68f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.180, DE 27 DE DEZEMBRO DE 2005\nDispõe sobre a remuneração dos Deputados Estaduais no exercício de 2005.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam mantidos, no exercício de 2005, os termos da fixação da remuneração dos Deputados Estaduais, determinados pela Lei n.º 11.328, de 26 de dezembro de 2002.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As despesas decorrentes da execução desta lei correrão à conta das dotações orçamentárias próprias, consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 27 de dezembro de 2005.\nGeraldo Alckmin\nEduardo Refinetti Guardia\nSecretário da Fazenda\nFábio Lepique\nSecretário-Adjunto respondendo pelo expediente da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 2005.\nLEI Nº 12.180, DE 27 DE DEZEMBRO DE 2005\nDispõe sobre a remuneração dos Deputados Estaduais no exercício de 2005\nRetificação do D.O. de 28-12-2005\nLeia-se como segue e não como constou:\nFábio Augusto Martins Lepique\nSecretário-Adjunto, Respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 28 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12181",
+   "short": "Lei 12181/2005",
+   "title": "Lei nº 12.181, de 29/12/2005",
+   "url": "https://www.al.sp.gov.br/norma/59742",
+   "first_law": "lei-2005-12181",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12181-29.12.2005.html",
+     "sha256": "72ae67b0342c17d0292c0da9c19f6c41dace815b15eedf83ffd2b1ee14c18dad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.181, DE 29 DE DEZEMBRO DE 2005\nAltera a Lei n. 6.606, de 1989, que dispõe a respeito do IPVA, e cancela débitos fiscais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a vigorar com a seguinte redação o parágrafo único do artigo 10 da Lei nº 6.606, de 20 de dezembro de 1989:\n\"Parágrafo único - Verificado pelo Fisco ou pelas autoridades responsáveis pelo registro e licenciamento, inscrição ou matrícula do veículo que o requerente não preenchia ou deixou de preencher as condições exigidas para a imunidade ou isenção, o interessado será notificado a recolher o imposto devido, nos termos do artigo 13-A, sem prejuízo das penalidades aplicáveis.\" (NR).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Fica acrescentado à Lei nº 6.606, de 20 de dezembro de 1989 o artigo 13-A:\n\"Artigo 13-A - Verificado que o débito fiscal relativo ao imposto não foi recolhido, ou que o seu recolhimento tenha sido efetuado com inobservância das disposições estabelecidas nesta lei, será o contribuinte ou responsável notificado a recolher o imposto ou a diferença apurada de ofício, com os acréscimos legais estabelecidos nesta lei, no prazo de 30 (trinta) dias contados da data do recebimento da notificação, sob pena de inscrição do débito na dívida ativa, reservado o direito de contestação.\n§ 1º - Para os fins previstos no \"caput\", diferença é o valor do imposto ou multa que restar devido após a imputação de que trata o § 2º deste artigo, acrescido de juros e multa moratória.\n§ 2º - A imputação deverá ser efetuada mediante distribuição proporcional do valor recolhido entre os componentes do débito, assim entendidos: o imposto, os juros e a multa de mora devidos na data do recolhimento do imposto.\n§ 3º - A notificação a que se refere o \"caput\" poderá ser efetuada por meio de publicação no Diário Oficial do Estado, devendo o contribuinte ou o interessado ser cientificado da publicação mediante comunicação expedida por registro postal para o endereço constante no cadastro de veículos do órgão competente, aplicando-se, no que couber, a disciplina estabelecida para o procedimento administrativo não-contencioso, inserta na legislação correspondente ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.\n§ 4º - Na hipótese de o veículo não se encontrar regularmente registrado, matriculado ou inscrito no órgão competente, ou de não estar sujeito a cadastramento, a comunicação a que se refere o § 3º será remetida para o domicílio do contribuinte ou do interessado apurado pelo Fisco.\n§ 5º - A forma de apresentação e o procedimento relativo à apreciação da contestação do contribuinte ou responsável serão disciplinados pela Secretaria da Fazenda.\"\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O disposto no artigo 13-A da Lei nº 6.606, de 20 de dezembro de 1989, acrescentado por esta lei, poderá ser aplicado em relação a fatos geradores ocorridos antes da sua vigência, a critério da Secretaria da Fazenda.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Ficam cancelados os débitos fiscais do Imposto sobre a Propriedade de Veículos Automotores - IPVA decorrentes de fatos geradores ocorridos até 31 de dezembro de 2000, desde que o valor original do imposto, integral ou parcial, seja igual ou inferior a R$ 500,00 (quinhentos reais).\n§ 1 º - Para fins do cancelamento previsto no \"caput\", considera-se débito fiscal a soma do imposto, das multas e dos demais encargos moratórios correspondentes a cada fato gerador.\n§ 2º - A extinção das execuções fiscais relativas aos débitos cancelados nos termos do \"caput\" será requerida pelo interessado, ficando dispensado o recolhimento das custas judiciais e honorários advocatícios.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O disposto no artigo 4º não autoriza a restituição de importância já recolhida ou depositada em juízo, esta relativamente à situação em que haja decisão transitada em julgado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - A regulamentação dos procedimentos relativos ao cancelamento de débitos de IPVA de que trata o artigo 4º será efetuada por meio de atos complementares da Secretaria da Fazenda e da Procuradoria Geral do Estado.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Fica revogado o inciso I do artigo 18 da Lei nº 6.606, de 20 de dezembro de 1989.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Esta lei entra em vigor na data de sua publicação. Palácio dos Bandeirantes, 29 de dezembro de 2005.\nGERALDO ALCKMIN\nEduardo Refinetti Guardia\nSecretário da Fazenda\nFábio Augusto Martins Lepique\nSecretário-Adjunto, Respondendo pelo Expediente da Casa Civil Publicada na Assessoria Técnico-Legislativa, aos 29 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2005-12182",
+   "short": "Lei 12182/2005",
+   "title": "Lei nº 12.182, de 29/12/2005",
+   "url": "https://www.al.sp.gov.br/norma/59743",
+   "first_law": "lei-2005-12182",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2005-12-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2005/lei-12182-29.12.2005.html",
+     "sha256": "1eaa6ba076de54da0a0d6696b2c7040df48ffc6510d89995211e17c90f012558",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 12.182, DE 29 DE DEZEMBRO DE 2005\nProrroga disposição da Lei n. 11.601, de 19 de dezembro de 2003, que fixa a alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, na forma que especifica.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica prorrogado até 31 de dezembro de 2006 o disposto na Lei nº 11.601, de 19 de dezembro de 2003, que estabelece que a alíquota de 17% (dezessete por cento) prevista no inciso I do artigo 34 da Lei nº 6.374, de 1º de março de 1989, fica elevada em 1 (um) ponto percentual, passando para 18% (dezoito por cento).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Poder Executivo publicará, mensalmente, no Diário Oficial do Estado, a aplicação dos recursos provenientes da elevação da alíquota de que trata o artigo 1º.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2006.\nPalácio dos Bandeirantes, 29 de dezembro de 2005.\nGERALDO ALCKMIN\nEduardo Refinetti Guardia\nSecretário da Fazenda\nFábio Augusto Martins Lepique\nSecretário-Adjunto, Respondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 29 de dezembro de 2005.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

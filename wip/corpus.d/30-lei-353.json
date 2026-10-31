@@ -1,0 +1,2382 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2014-15376": {
+   "label": "Lei nº 15.376, de 27/03/2014",
+   "title": "Institui o \"Dia Estadual em Memória dos Brasileiros Mortos no Exterior\"",
+   "kind": "law",
+   "enacted": "2014-03-27",
+   "published": "2014-03-28",
+   "url": "https://www.al.sp.gov.br/norma/172632",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15377": {
+   "label": "Lei nº 15.377, de 07/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172695",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15378": {
+   "label": "Lei nº 15.378, de 07/04/2014",
+   "title": "Dá denominação ao Ambulatório Médico que especifica",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172696",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15379": {
+   "label": "Lei nº 15.379, de 07/04/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172697",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15380": {
+   "label": "Lei nº 15.380, de 07/04/2014",
+   "title": "Dá denominação ao túnel que especifica",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172698",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15381": {
+   "label": "Lei nº 15.381, de 07/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172710",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15382": {
+   "label": "Lei nº 15.382, de 07/04/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15383": {
+   "label": "Lei nº 15.383, de 07/04/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15384": {
+   "label": "Lei nº 15.384, de 07/04/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172702",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15385": {
+   "label": "Lei nº 15.385, de 07/04/2014",
+   "title": "Institui o \"Dia do Perdão\"",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15386": {
+   "label": "Lei nº 15.386, de 07/04/2014",
+   "title": "Inclui evento no Calendário Turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-07",
+   "published": "2014-04-08",
+   "url": "https://www.al.sp.gov.br/norma/172704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15387": {
+   "label": "Lei nº 15.387, de 16/04/2014",
+   "title": "Institui o Programa de Parcelamento de Débitos - PPD no Estado de São Paulo",
+   "kind": "law",
+   "enacted": "2014-04-16",
+   "published": "2014-04-17",
+   "url": "https://www.al.sp.gov.br/norma/172748",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15388": {
+   "label": "Lei nº 15.388, de 22/04/2014",
+   "title": "Autoriza o Poder Executivo a realizar operação de crédito com o BNDES, a Caixa Econômica Federal, o Banco do Brasil, ou com outras instituições financeiras internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais e internacionais, agência multilateral de garantia de financiamentos, altera as <a target='_blank' class='anotacao-link' href='/norma/161672'>Leis n. 14.477, de 2011</a>, e <a target='_blank' class='anotacao-link' href='/norma/169992'>n. 14.987, de 2013</a>, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "2014-04-22",
+   "published": "2014-04-23",
+   "url": "https://www.al.sp.gov.br/norma/172766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15389": {
+   "label": "Lei nº 15.389, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15390": {
+   "label": "Lei nº 15.390, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172778",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15391": {
+   "label": "Lei nº 15.391, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172779",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15392": {
+   "label": "Lei nº 15.392, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172780",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15393": {
+   "label": "Lei nº 15.393, de 23/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado ",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15394": {
+   "label": "Lei nº 15.394, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15395": {
+   "label": "Lei nº 15.395, de 23/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado ",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15396": {
+   "label": "Lei nº 15.396, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15397": {
+   "label": "Lei nº 15.397, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15398": {
+   "label": "Lei nº 15.398, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172786",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15399": {
+   "label": "Lei nº 15.399, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15400": {
+   "label": "Lei nº 15.400, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172788",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15401": {
+   "label": "Lei nº 15.401, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15402": {
+   "label": "Lei nº 15.402, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172790",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15403": {
+   "label": "Lei nº 15.403, de 23/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15404": {
+   "label": "Lei nº 15.404, de 23/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172792",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15405": {
+   "label": "Lei nº 15.405, de 23/04/2014",
+   "title": "Inclui evento no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15406": {
+   "label": "Lei nº 15.406, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15407": {
+   "label": "Lei nº 15.407, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15408": {
+   "label": "Lei nº 15.408, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172796",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15409": {
+   "label": "Lei nº 15.409, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15410": {
+   "label": "Lei nº 15.410, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15411": {
+   "label": "Lei nº 15.411, de 23/04/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://www.al.sp.gov.br/norma/172799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15412": {
+   "label": "Lei nº 15.412, de 06/05/2014",
+   "title": "Autoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica",
+   "kind": "law",
+   "enacted": "2014-05-06",
+   "published": "2014-05-07",
+   "url": "https://www.al.sp.gov.br/norma/172836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15413": {
+   "label": "Lei nº 15.413, de 09/05/2014",
+   "title": "Dispõe sobre o tratamento térmico por cremação de animais mortos provenientes de estabelecimentos de ensino e pesquisa e de assistência à saúde veterinária sediados no Estado de São Paulo",
+   "kind": "law",
+   "enacted": "2014-05-09",
+   "published": "2014-05-10",
+   "url": "https://www.al.sp.gov.br/norma/172868",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15414": {
+   "label": "Lei nº 15.414, de 12/05/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172869",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15415": {
+   "label": "Lei nº 15.415, de 12/05/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172870",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15416": {
+   "label": "Lei nº 15.416, de 12/05/2014",
+   "title": "Inclui evento no calendário oficial do Estado",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172871",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15417": {
+   "label": "Lei nº 15.417, de 12/05/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172872",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15418": {
+   "label": "Lei nº 15.418, de 12/05/2014",
+   "title": "Dá denominação ao estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172873",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15419": {
+   "label": "Lei nº 15.419, de 12/05/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172874",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15420": {
+   "label": "Lei nº 15.420, de 12/05/2014",
+   "title": "Institui o \"Dia Estadual da Miscigenação do Povo Brasileiro\"",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15421": {
+   "label": "Lei nº 15.421, de 12/05/2014",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15422": {
+   "label": "Lei nº 15.422, de 12/05/2014",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/76453'>Lei nº 12.811, de 2008</a>, que altera a <a target='_blank' class='anotacao-link' href='/norma/22743'>Lei nº 6.856, de 1990</a>, e autoriza a Fazenda do Estado a alienar, mediante doação, ao Município de Itu, o imóvel que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15423": {
+   "label": "Lei nº 15.423, de 12/05/2014",
+   "title": "Autoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica",
+   "kind": "law",
+   "enacted": "2014-05-12",
+   "published": "2014-05-13",
+   "url": "https://www.al.sp.gov.br/norma/172878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15424": {
+   "label": "Lei nº 15.424, de 16/05/2014",
+   "title": "Inclui evento no calendário oficial do Estado",
+   "kind": "law",
+   "enacted": "2014-05-16",
+   "published": "2014-05-17",
+   "url": "https://www.al.sp.gov.br/norma/172905",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-15425": {
+   "label": "Lei nº 15.425, de 16/05/2014",
+   "title": "Institui o procedimento de inserção, nos sistemas de informação da Secretaria da Segurança Pública, das medidas protetivas de urgência previstas na Lei Federal nº 11.340, de 2006, expedidas pelo Poder Judiciário do Estado",
+   "kind": "law",
+   "enacted": "2014-05-16",
+   "published": "2014-05-17",
+   "url": "https://www.al.sp.gov.br/norma/172906",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-15376",
+   "short": "Lei 15376/2014",
+   "title": "Lei nº 15.376, de 27/03/2014 (Institui o \"Dia Estadual em Memória dos Brasileiros Mortos no Exterior\")",
+   "url": "https://www.al.sp.gov.br/norma/172632",
+   "first_law": "lei-2014-15376",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-03-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15376-27.03.2014.html",
+     "sha256": "1796f5beddbb92f04ff8ed69895b8a766446f95202f695974fe34c7fb96d674c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.376, DE 27 DE MARÇO DE 2014\n(Projeto de lei nº 816/13, do Deputado André Soares - DEM)\nInstitui o \"Dia Estadual em Memória dos Brasileiros Mortos no Exterior\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual em Memória dos Brasileiros Mortos no Exterior\", a ser comemorado, anualmente, no dia 22 de julho.\nParágrafo único - O \"Dia Estadual em Memória dos Brasileiros Mortos no Exterior\" passa a integrar o Calendário Oficial do Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de março de 2014\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 27 de março de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15377",
+   "short": "Lei 15377/2014",
+   "title": "Lei nº 15.377, de 07/04/2014 (Inclui evento no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172695",
+   "first_law": "lei-2014-15377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15377-07.04.2014.html",
+     "sha256": "17f73cf9ad1d85c45ad003b7507c42f50cbbe516fc26cb22f1cc23033e0d5c49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.377, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 388/13, do Deputado Itamar Borges - PMDB)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o Encontro Nacional de Pick-Ups e Autos Antigos, que se realiza, anualmente, no mês de setembro, em Águas de São Pedro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15378",
+   "short": "Lei 15378/2014",
+   "title": "Lei nº 15.378, de 07/04/2014 (Dá denominação ao Ambulatório Médico que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172696",
+   "first_law": "lei-2014-15378",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15378-07.04.2014.html",
+     "sha256": "581851838ee9c6e7c7f38b1dfe24f6141e7cb4e422333be65f34f18000a95e14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.378, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 400/13, do Deputado Mauro Bragato - PSDB)\nDá denominação ao Ambulatório Médico que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. Elyseu Salotti\" o Ambulatório Médico de Especialidades de Assis (AME Assis).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nDavid Everson Uip\nSecretário da Saúde\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15379",
+   "short": "Lei 15379/2014",
+   "title": "Lei nº 15.379, de 07/04/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172697",
+   "first_law": "lei-2014-15379",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15379-07.04.2014.html",
+     "sha256": "fbaecb886371d856c1e98687c69eb640c45e8bf0b8eb71003e39c2c194f61ac8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.379, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 436/13, do Deputado Ed Thomas - PSB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o evento Mirante Folia, que se realiza, anualmente, na segunda semana no mês de novembro, em Mirante do Paranapanema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15380",
+   "short": "Lei 15380/2014",
+   "title": "Lei nº 15.380, de 07/04/2014 (Dá denominação ao túnel que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172698",
+   "first_law": "lei-2014-15380",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15380-07.04.2014.html",
+     "sha256": "ef6704dca4306d899c1b8f243d349ecc822b23aaae7a16274edfe08e28e40a66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.380, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 490/13, do Deputado Antonio Salim Curiati - PP)\nDá denominação ao túnel que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Firmino Rocha de Freitas\" o túnel (TA 5) localizado no km 48,366 da pista ascendente da Rodovia dos Imigrantes - SP 160, com 370 metros de comprimento, no Município de São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário de Logística e Transportes\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15381",
+   "short": "Lei 15381/2014",
+   "title": "Lei nº 15.381, de 07/04/2014 (Inclui evento no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172710",
+   "first_law": "lei-2014-15381",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15381-07.04.2014.html",
+     "sha256": "43bd3f385ed7308168b8935da2927f152f5260ff67ad942ab5c8c7a106ee1067",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.381, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 495/13, da Deputada Heroilma Soares - PTB)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Festa do Divino Espírito Santo de Biritiba Mirim, que se realiza, anualmente, no mês de julho, naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15382",
+   "short": "Lei 15382/2014",
+   "title": "Lei nº 15.382, de 07/04/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172700",
+   "first_law": "lei-2014-15382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15382-07.04.2014.html",
+     "sha256": "798dd281dd24ba511b5c84c4a84da5dfa9b88286c30aa29e2ca45b3e999fd9cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.382, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 544/13, do Deputado Edmir Chedid - DEM)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Festa do Peão de Júlio Mesquita, que se realiza, anualmente, no mês de outubro, naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15383",
+   "short": "Lei 15383/2014",
+   "title": "Lei nº 15.383, de 07/04/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172701",
+   "first_law": "lei-2014-15383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15383-07.04.2014.html",
+     "sha256": "4ac38c9ec8092cd0e4722a1a21fac3b148388047ac20f75e62f04e7af22e96cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.383, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 568/13, da Deputada Célia Leão - PSDB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o Desfile de Cavaleiros e Amazonas, que se realiza, anualmente, no mês de abril, em Santo Antônio do Jardim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15384",
+   "short": "Lei 15384/2014",
+   "title": "Lei nº 15.384, de 07/04/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172702",
+   "first_law": "lei-2014-15384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15384-07.04.2014.html",
+     "sha256": "3ef2f68fe5f509cfab8ad072bdf7262eb3602951945fae5c6ba71d4a05bc865f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.384, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 646/13, do Deputado Fernando Capez - PSDB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o evento Dia do Mutirão de Natal da Igreja Adventista do Sétimo Dia, que se realiza, anualmente, no segundo domingo do mês de dezembro, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15385",
+   "short": "Lei 15385/2014",
+   "title": "Lei nº 15.385, de 07/04/2014 (Institui o \"Dia do Perdão\")",
+   "url": "https://www.al.sp.gov.br/norma/172703",
+   "first_law": "lei-2014-15385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15385-07.04.2014.html",
+     "sha256": "d539411331b3e8a01f97401ebc778a2ce5dc00fca9dee37368705673cca46518",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.385, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 674/13, do Deputado José Bittencourt - PSD)\nInstitui o \"Dia do Perdão\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia do Perdão\", a ser comemorado, anualmente, no dia 30 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15386",
+   "short": "Lei 15386/2014",
+   "title": "Lei nº 15.386, de 07/04/2014 (Inclui evento no Calendário Turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172704",
+   "first_law": "lei-2014-15386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15386-07.04.2014.html",
+     "sha256": "3b3e5051779a0c901071c7a84fe3739ceebc79f09302d8e7adbca502e6359aaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.386, DE 07 DE ABRIL DE 2014\n(Projeto de lei nº 764/13, do Deputado Roberto Engler - PSDB)\nInclui evento no Calendário Turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Festa do Calçado de Franca, que se realiza, anualmente, naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15387",
+   "short": "Lei 15387/2014",
+   "title": "Lei nº 15.387, de 16/04/2014 (Institui o Programa de Parcelamento de Débitos - PPD no Estado de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/172748",
+   "first_law": "lei-2014-15387",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15387-16.04.2014.html",
+     "sha256": "6b188dd0876305a4cc54a7dd78684a762ccca579c16c9fea6e3d3a44dbaadec3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.387, DE 16 DE ABRIL DE 2014\nInstitui o Programa de Parcelamento de Débitos - PPD no Estado de S.Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o Programa de Parcelamento de Débitos - PPD, para a liquidação de débitos referidos nesta lei, inscritos em Dívida Ativa, ajuizados ou não, desde que o valor do débito, atualizado nos termos da legislação vigente, seja recolhido em moeda corrente, com os descontos a seguir indicados:\nI - relativamente ao débito tributário:\na) redução de 75% (setenta e cinco por cento) do valor atualizado das multas punitiva e moratória e de 60% (sessenta por cento) do valor dos juros incidentes sobre o tributo e sobre a multa punitiva, na hipótese de recolhimento em uma única vez;\nb) redução de 50% (cinquenta por cento) do valor atualizado das multas punitiva e moratória e 40% (quarenta por cento) do valor dos juros incidentes sobre o tributo e sobre a multa punitiva, na hipótese de parcelamento;\nII - relativamente ao débito não-tributário e à multa penal:\na) redução de 75% (setenta e cinco por cento) do valor atualizado dos encargos moratórios incidentes sobre o débito principal, na hipótese de recolhimento em uma única vez;\nb) redução de 50% (cinquenta por cento) do valor atualizado dos encargos moratórios incidentes sobre o débito principal, nas hipóteses de parcelamento.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O benefício concedido por esta lei aplica-se aos débitos de natureza tributária decorrentes de fatos geradores ocorridos até 30 de novembro de 2013 e aos de natureza nãotributária vencidos até 30 de novembro de 2013, referentes:\nI - ao Imposto Sobre Propriedade de Veículos Automotores - IPVA;\nII - ao Imposto sobre a Transmissão \"Causa Mortis\" e Doação de Quaisquer Bens e Direitos - ITCMD;\nIII - ao Imposto sobre Transmissão \"Causa Mortis\", anterior à vigência da Lei nº 10.705, de 28 de dezembro de 2000;\nIV - ao Imposto sobre doação, anterior à vigência da Lei nº 10.705, de 28 de dezembro de 2000;\nV - a taxas de qualquer espécie e origem;\nVI - à taxa judiciária;\nVII - a multas administrativas de natureza não-tributária de qualquer origem;\nVIII - a multas contratuais de qualquer espécie e origem;\nIX - a multas penais;\nX - à reposição de vencimentos de servidores de qualquer categoria funcional;\nXI - a ressarcimentos ou restituições de qualquer espécie e origem.\nParágrafo único - Poderão também ser incluídos no PPD débitos que se encontrarem nas seguintes situações:\n1 - saldo de parcelamento rompido;\n2 - saldo de parcelamento em andamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O beneficiário do PPD poderá recolher o débito consolidado, com os descontos de que trata o artigo 1º desta lei:\nI - em uma única vez;\nII - em até 24 (vinte e quatro) parcelas mensais e consecutivas, incidindo acréscimo financeiro de 0,64% (sessenta e quatro centésimos por cento) ao mês.\n§ 1º - Para fins do parcelamento a que se refere o inciso II deste artigo, o valor de cada parcela não poderá ser inferior a:\n1 - R$ 200,00 (duzentos reais), para pessoas físicas;\n2 - R$ 500,00 (quinhentos reais), para pessoas jurídicas.\n§ 2º - Consolidado o débito, será aplicado o percentual de acréscimo financeiro previsto no inciso II deste artigo, de modo a se obter o valor da parcela mensal, que permanecerá constante da primeira até a última, desde que recolhidas nos respectivos vencimentos.\n§ 3º - A parcela inicial ou parcela única será recolhida observando-se as condições estabelecidas em ato conjunto do Secretário da Fazenda e do Procurador Geral do Estado, podendo ser exigida autorização de débito automático do valor correspondente às parcelas subsequentes à primeira, em conta corrente mantida em instituição bancária contratada pela Secretaria da Fazenda.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Para efeito desta lei, considera-se débito:\nI - tributário, a soma do tributo, das multas, da atualização monetária, dos juros de mora e dos demais acréscimos previstos na legislação;\nII - não-tributário, a soma do débito principal, das multas, da atualização monetária, dos juros de mora e dos demais acréscimos previstos na legislação;\nIII - consolidado, o somatório dos débitos, quer tributários ou não-tributários, selecionados pelo beneficiário para inclusão no PPD.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O beneficiário poderá aderir ao PPD até o último dia útil do terceiro mês subsequente ao da publicação da regulamentação desta lei.\n§ 1º - O vencimento da primeira parcela ou da parcela única será:\n1 - no dia 25 do mês corrente, para as adesões ocorridas entre os dias 1º e 15;\n2 - no dia 10 do mês subsequente, para as adesões ocorridas entre o dia 16 e o último dia do mês.\n§ 2º - Na hipótese de parcelamento, o vencimento das parcelas subsequentes à primeira ocorrerá na mesma data dos meses seguintes ao do vencimento da primeira parcela.\n§ 3º - O Poder Executivo poderá prorrogar uma única vez, em até 60 (sessenta) dias, o prazo fixado no \"caput\" deste artigo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - O parcelamento ou o pagamento em parcela única, relativamente aos componentes tributários ou nãotributários do débito consolidado, implica:\nI - expressa confissão irrevogável e irretratável;\nII - renúncia a qualquer defesa ou recurso administrativo ou judicial, bem como desistência dos já interpostos.\n§ 1º - A desistência das ações judiciais e dos embargos à execução fiscal deverá ser comprovada, no prazo de 60 (sessenta) dias, contados da data do recolhimento da primeira parcela ou da parcela única, mediante a apresentação de cópia das respectivas petições, devidamente protocolizadas, à Procuradoria responsável pelo acompanhamento das respectivas ações.\n§ 2º - O recolhimento efetuado, integral ou parcial, embora autorizado pelo Fisco, não importa em presunção de correção dos cálculos efetuados, ficando resguardado o direito do Fisco de exigir eventuais diferenças apuradas posteriormente.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - O parcelamento previsto nesta lei será considerado:\nI - celebrado, após a adesão ao programa, com o recolhimento da primeira parcela no prazo fixado nesta lei;\nII - rompido, na hipótese de:\na) inobservância de qualquer das condições estabelecidas nesta lei;\nb) falta de pagamento de 4 (quatro) ou mais parcelas, consecutivas ou não, excetuada a primeira;\nc) falta de pagamento de até 3 (três) parcelas, excetuada a primeira, após 90 (noventa) dias do vencimento da última prestação do parcelamento;\nd) não comprovação da desistência e do recolhimento das custas e encargos de eventuais ações, embargos à execução fiscal, impugnações, defesas e recursos apresentados no âmbito judicial;\ne) descumprimento de outras condições a serem estabelecidas em resolução conjunta pela Secretaria da Fazenda e pela Procuradoria Geral do Estado.\nParágrafo único - O rompimento do parcelamento:\n1 - implica imediato cancelamento dos descontos previstos no artigo 1º desta lei, reincorporando-se integralmente ao débito objeto da liquidação os valores reduzidos, tornando-se imediatamente exigível o débito com os acréscimos legais regularmente previstos na legislação;\n2 - acarretará o imediato prosseguimento da execução fiscal dos débitos ajuizados.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Na hipótese de recolhimento de parcela em atraso, serão aplicados, além dos acréscimos financeiros referentes ao parcelamento, juros de 0,1% (um décimo por cento) ao dia sobre o valor da parcela em atraso.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - A concessão dos benefícios previstos nesta lei:\nI - não dispensa, na hipótese de débitos ajuizados, a efetivação de garantia integral da execução fiscal, bem como o pagamento das custas, das despesas judiciais e dos honorários advocatícios, ficando estes reduzidos para 5% (cinco por cento) do valor do débito;\nII - não autoriza a restituição, no todo ou em parte, de importância recolhida anteriormente à data da regulamentaçãodesta lei.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - No caso de liquidação de débito de IPVA, o Poder Executivo estabelecerá disciplina específica para a transferênciado produto arrecadado aos Municípios.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Esta lei entra em vigor na data de sua publicação, produzindo efeitos a partir de sua regulamentação.\nPalácio dos Bandeirantes, 16 de abril de 2014.\nGERALDO ALCKMIN\nAndrea Sandro Calabi\nSecretário da Fazenda\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15388",
+   "short": "Lei 15388/2014",
+   "title": "Lei nº 15.388, de 22/04/2014",
+   "url": "https://www.al.sp.gov.br/norma/172766",
+   "first_law": "lei-2014-15388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15388-22.04.2014.html",
+     "sha256": "1cfe38b6d14f21a0260a3a6de44119cdeba29d572dcd06ac498c79c0ff55e53c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.388, DE 22 DE ABRIL DE 2014\nAutoriza o Poder Executivo a realizar operação de crédito com o BNDES, a Caixa Econômica Federal, o Banco do Brasil, ou com outras instituições financeiras internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais e internacionais, agência multilateral de garantia de financiamentos, altera ss Leis nº 14.477, de 2011, e nº 14.987, de 2013, e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a realizar operações de crédito em moeda nacional e estrangeira com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES, a Caixa Econômica Federal - CEF, o Banco do Brasil - BB, ou com outras instituições financeiras internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais e internacionais, agência multilateral de garantia de financiamentos, cujos recursos serão aplicados, obrigatoriamente, na execução dos seguintes projetos:\nI - \"Programa de Fomento à Habitação de Interesse Social\", até o valor de R$ 200.000.000,00 (duzentos milhões de reais);\nII - \"Complexos Hospitalares\", até o valor equivalente a R$ 475.989.894,47 (quatrocentos e setenta e cinco milhões, novecentos e oitenta e nove mil, oitocentos e noventa e quatro reais e quarenta e sete centavos);\nIII - \"Programa de Transportes do Estado de São Paulo - Etapa II\", a cargo do Departamento de Estradas de Rodagem - DER-SP, até o valor de R$ 500.000.000,00 (quinhentos milhões de reais).\n§ 1º - Os valores contratados poderão ser utilizados pelo Estado, a título de investimento direto ou como aporte em contrato de parceira público-privada, na forma prevista no § 2º do artigo 6º da Lei Federal nº 11.079, de 30 de dezembro de 2004, que institui normas gerais sobre a contratação de parcerias público-privadas, com a redação dada pela Lei Federal nº 12.766, de 27 de dezembro de 2012.\n§ 2º - As taxas de câmbio, os juros, os prazos, as comissões e os demais encargos serão os vigentes à época das contratações dos respectivos empréstimos, admitidos pelo Banco Central do Brasil, para registro de operações da espécie, obedecidas as demais prescrições e normas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para assegurar o pagamento integral das operações de crédito contratadas nos termos desta lei, fica o Poder Executivo autorizado a ceder ou a dar em garantia, por qualquer forma em direito admitida:\nI - os direitos e créditos relativos ou resultantes das cotas ou parcelas da participação do Estado na arrecadação da União, na forma do disposto no artigo 159, inciso I, alínea \"a\", e incisos II e III, da Constituição Federal;\nII - a compensação da União ao Estado pelos incentivos à exportação, na forma do artigo 155, § 2º, inciso X, alínea \"a\", da Constituição Federal;\nIII - a participação do Estado no resultado da exploração de recursos naturais no seu território e a compensação financeira por essa exploração, nos termos do artigo 20, § 1º, da Constituição Federal.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O negócio jurídico de cessão ou constituição de garantia celebrado pelo Estado deverá atender às condições usualmente praticadas pela instituição financeira credora, podendo prever, entre outras, as seguintes disposições:\nI - caráter irrevogável e irretratável;\nII - cessão dos direitos e créditos a título \"pro solvendo\", ficando a quitação condicionada ao efetivo recebimento dos valores cedidos pelo credor;\nIII - sub-rogação automática da vinculação em garantia ou da cessão sobre os direitos e créditos que venham a substituir os impostos previstos no artigo 159, inciso I, alínea \"a\", e inciso II, da Constituição Federal, no caso de sua extinção, assim como em relação aos novos fundos que sejam criados em substituição;\nIV - outorga de poderes ao credor para cobrar e receber, diretamente da União ou do banco centralizador que faça as vezes de seu agente financeiro, os direitos e créditos dados em garantia, até o montante necessário ao pagamento integral das parcelas da dívida vencidas e não pagas, incluindo os respectivos acessórios, no caso de inadimplemento do Estado;\nV - outorga de poderes ao credor para cobrar e receber, diretamente da União ou do banco centralizador que faça as vezes de seu agente financeiro, os direitos e créditos que tenham sido objeto de cessão, na data de vencimento das parcelas da dívida de responsabilidade do Estado, até o limite do valor devido, incluindo os respectivos acessórios.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As operações de crédito internas e externas poderão ser garantidas pela República Federativa do Brasil.\n§ 1º - Para obter as garantias da União com vistas às contratações de operações de crédito internas e externas de que trata esta lei, fica o Poder Executivo autorizado a prestar contragarantias ao Tesouro Nacional.\n§ 2º - As contragarantias de que trata o § 1º deste artigo compreendem:\n1 - a cessão de direitos e créditos relativos ou resultantes das cotas ou parcelas da participação do Estado na arrecadação da União, na forma do disposto no artigo 159, inciso I, alínea \"a\", e incisos II e III, da Constituição Federal;\n2 - a compensação da União ao Estado pelos incentivos à exportação na forma do artigo 155, § 2º , inciso X, alínea \"a\", da Constituição Federal;\n3 - receitas próprias do Estado, a que se referem os artigos 155 e 157 da Constituição Federal, nos termos do § 4º do artigo 167, acrescentado pela Emenda Constitucional nº 3, de 17 de março de 1993.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Os recursos provenientes das operações de crédito serão consignados como receita no orçamento do Estado, ficando a Secretaria de Planejamento e Desenvolvimento Regional autorizada a adotar as providências que se façam necessárias.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Os orçamentos do Estado consignarão, anualmente, os recursos necessários ao atendimento das despesas relativas a amortização, juros e demais encargos decorrentes das operações de crédito autorizadas por esta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Fica o Poder Executivo autorizado, na forma do artigo 6º, § 2º, da Lei Federal nº 11.079, de 30 de dezembro de 2004 (com redação dada pela Lei Federal nº 12.766, de 27 de dezembro 2012), a aportar recursos em favor do parceiro privado, com destinação específica à construção ou aquisição de bens reversíveis que comporão a infraestrutura vinculada ao projeto mencionado no \"caput\" do artigo 1º desta lei, na forma do que dispuserem o Edital, a proposta vencedora, o contrato de concessão e a Lei Orçamentária Anual.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Passam a vigorar com as seguintes redações os dispositivos adiante indicados:\nI - o inciso II do artigo 1º da Lei no 14.477, de 6 de julho de 2011:\n\"Artigo 1º - ...................................................\nII - Linha 18 - Bronze - Tamanduateí - Djalma Dutra, até o valor de R$ 1.704.000.000,00 (um bilhão, setecentos e quatro milhões de reais).\"(NR)\nII - o \"caput\" do artigo 1º da Lei nº 14.987, de 17 de abril de 2013:\n\"Artigo 1º - Fica o Poder Executivo autorizado a realizar operações de crédito em moeda nacional e estrangeira junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, a Caixa Econômica Federal - CEF, o Banco do Brasil - BB, o Banco Interamericano de Desenvolvimento - BID,o Banco Internacional para Reconstrução e Desenvolvimento - BIRD, ou outras instituições financeiras internacionais, organismos multilaterais e bilaterais de crédito, agências de fomento, bancos privados nacionais e internacionais, agênciamultilateral de garantia de financiamentos, cujos recursos serão aplicados, obrigatoriamente, na execução do projeto \"Linha 6 - Laranja do Metrô de São Paulo\", até o valor equivalente a R$ 4.569.000.000,00 (quatro bilhões quinhentos e sessenta e nove milhões de reais).\" (NR).\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Fica acrescentado § 1º ao artigo 1º da Lei no 14.477, de 6 de julho de 2011, com a redação que segue, renumerado o atual parágrafo único para § 2º:\n\"Artigo 1º - ...................................................\n§ 1º - Os projetos referidos neste artigo também poderão, a critério do Poder Executivo, serem executados na modalidade de parceria público-privada, a que se refere a Lei Federal nº 11.079, de 30 de dezembro de 2004, inclusive com destinação do financiamento contratado para pagamento de aporte de recursos previsto no artigo 6º, § 2º, da mesma Lei Federal.\"\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de abril de 2014.\nGERALDO ALCKMIN\nAndrea Sandro Calabi\nSecretário da Fazenda\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 22 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15389",
+   "short": "Lei 15389/2014",
+   "title": "Lei nº 15.389, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172777",
+   "first_law": "lei-2014-15389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15389-23.04.2014.html",
+     "sha256": "7574ad76d3b765a494d352d142c661f3f3117176e094d09da0213206f14c69e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.389, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 1103/11, do Deputado Marcos Zerbini - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a União Social Camiliana, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15390",
+   "short": "Lei 15390/2014",
+   "title": "Lei nº 15.390, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172778",
+   "first_law": "lei-2014-15390",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15390-23.04.2014.html",
+     "sha256": "4b17f488b42cabbceb49ef80648e211fd724c4cf79d0344c68cee59b7b5f14c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.390, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 456/12, do Deputado Feliciano Filho - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Instituto Jacarandá de Educação Infantil, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15391",
+   "short": "Lei 15391/2014",
+   "title": "Lei nº 15.391, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172779",
+   "first_law": "lei-2014-15391",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15391-23.04.2014.html",
+     "sha256": "3d40bc2b377f24581288959cb79ea4aa64f460a3dfc49019d0e65a5c3f55ec8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.391, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 722/12, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Hospital e Santa Casa de Misericórdia de Álvares Machado, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15392",
+   "short": "Lei 15392/2014",
+   "title": "Lei nº 15.392, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172780",
+   "first_law": "lei-2014-15392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15392-23.04.2014.html",
+     "sha256": "d038da0a0da4501bf5ed4826d1f08dd1b3f640ed3791442bef40ed7c4cdd3ba2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.392, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 275/13, do Deputado Rafael Silva - PDT)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a associação civil Serviço de Aprendizagem Rural ao Adolescente - SARA, com sede em Cravinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15393",
+   "short": "Lei 15393/2014",
+   "title": "Lei nº 15.393, de 23/04/2014 (Inclui evento no calendário turístico do Estado )",
+   "url": "https://www.al.sp.gov.br/norma/172781",
+   "first_law": "lei-2014-15393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15393-23.04.2014.html",
+     "sha256": "ab8dd55a675bc2b0c1bb509158a62c50f789b91b22e1a6258b94fb830a5948d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.393, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 440/13, do Deputado Carlos Giannazi - PSOL)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Feira de Artes Santa Tereza, que se realiza, anualmente, no mês de novembro, em Embu das Artes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15394",
+   "short": "Lei 15394/2014",
+   "title": "Lei nº 15.394, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172782",
+   "first_law": "lei-2014-15394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15394-23.04.2014.html",
+     "sha256": "f786ca63cf86978e7231ef465a9f2bfc5c47caef747017fe277e6fc2a140e48e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.394, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 541/13, do Deputado Carlos Giannazi - PSOL)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a associação civil denominada Grupo Obreiros da Luz Divina, com sede em Itanhaém.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15395",
+   "short": "Lei 15395/2014",
+   "title": "Lei nº 15.395, de 23/04/2014 (Inclui evento no calendário turístico do Estado )",
+   "url": "https://www.al.sp.gov.br/norma/172783",
+   "first_law": "lei-2014-15395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15395-23.04.2014.html",
+     "sha256": "515899eaacc26b9272add2cfe8229e1f5b14d4f1552fff0445cb8ce4798c4b03",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.395, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 560/13, do Deputado Marcos Neves - PSB)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o \"Bourbon Street Festival\", que se realiza, anualmente, no mês de agosto, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15396",
+   "short": "Lei 15396/2014",
+   "title": "Lei nº 15.396, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172784",
+   "first_law": "lei-2014-15396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15396-23.04.2014.html",
+     "sha256": "7b68eee7e9d22eeade522059611e7635884ed6758c843997c7bc704c5e2c5ef6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.396, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 565/13, do Deputado Roberto Engler - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Encontro com a Vida, com sede em Cristais Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15397",
+   "short": "Lei 15397/2014",
+   "title": "Lei nº 15.397, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172785",
+   "first_law": "lei-2014-15397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15397-23.04.2014.html",
+     "sha256": "68a171d16039d1d09818623b84d15b55669faf54d97ec58a3109af9fd7cf292c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.397, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 588/13, do Deputado Fernando Capez - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Protetora dos Animais de Cotia (APAC), com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15398",
+   "short": "Lei 15398/2014",
+   "title": "Lei nº 15.398, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172786",
+   "first_law": "lei-2014-15398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15398-23.04.2014.html",
+     "sha256": "0bbf2f9323d4d3e67c820211fb3c02fe63d739b7675bf10ad9035dc6a2706873",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.398, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 596/13, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Fundação Futuro, com sede em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15399",
+   "short": "Lei 15399/2014",
+   "title": "Lei nº 15.399, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172787",
+   "first_law": "lei-2014-15399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15399-23.04.2014.html",
+     "sha256": "9f84c30a0c16e54840d8626a479607c799ca8c78118321a0f3e4cbcac470305d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.399, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 606/13, do Deputado Luiz Moura - PT)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Instituto deAção Social de Praia Grande - PG Social, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15400",
+   "short": "Lei 15400/2014",
+   "title": "Lei nº 15.400, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172788",
+   "first_law": "lei-2014-15400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15400-23.04.2014.html",
+     "sha256": "239b79a6ad556307e313cf027da78fd990746e578c48015867178488c3eb81d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.400, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 651/13, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação de Proteção e Assistência aos Condenados (APAC), com sede em Ourinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15401",
+   "short": "Lei 15401/2014",
+   "title": "Lei nº 15.401, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172789",
+   "first_law": "lei-2014-15401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15401-23.04.2014.html",
+     "sha256": "2e863d40c3b6d1a117094ca5e53b82a56327972c288d2e9c565c7f9a30a51d81",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.401, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 652/13, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Comitiva Cascudo, com sede em Ribeirão do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15402",
+   "short": "Lei 15402/2014",
+   "title": "Lei nº 15.402, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172790",
+   "first_law": "lei-2014-15402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15402-23.04.2014.html",
+     "sha256": "4a0531f9a068619159f7a35cf94aca2d733621ea82c3c0f1e6e81732c75df5ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.402, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 715/13, do Deputado Pedro Tobias - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Feminina de Marília Maternidade e Gota de Leite, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15403",
+   "short": "Lei 15403/2014",
+   "title": "Lei nº 15.403, de 23/04/2014 (Inclui evento no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172791",
+   "first_law": "lei-2014-15403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15403-23.04.2014.html",
+     "sha256": "bbd9c8f9bc0a3d73831f2aea5a54ae52b55f1883dc41c377e22c1d36980ff463",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.403, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 830/13, do Deputado José Bittencourt - PSD)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Semana Evangélica, que se realiza, anualmente, na última semana do mês de novembro, em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15404",
+   "short": "Lei 15404/2014",
+   "title": "Lei nº 15.404, de 23/04/2014 (Inclui evento no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172792",
+   "first_law": "lei-2014-15404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15404-23.04.2014.html",
+     "sha256": "a8905cfcb45b4b0ba14661c5562fe3f316e295553eb74196ffd1ac07ecbd9d45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.404, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 886/13, da Deputada Leci Brandão - PC do B)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o Baile do Carmo, que se realiza, anualmente, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15405",
+   "short": "Lei 15405/2014",
+   "title": "Lei nº 15.405, de 23/04/2014 (Inclui evento no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172793",
+   "first_law": "lei-2014-15405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15405-23.04.2014.html",
+     "sha256": "d833101f476bea71f53ab9776c6b052a704b12dc839ffb4987a6c795a4843818",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.405, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 912/13, do Deputado Edmir Chedid - DEM)\nInclui evento no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a Festa de São João Batista, que se realiza, anualmente, no mês de junho, em Joanópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nCláudio Valverde\nSecretário Adjunto respondendo pelo Expediente da Secretaria do Turismo\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15406",
+   "short": "Lei 15406/2014",
+   "title": "Lei nº 15.406, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172794",
+   "first_law": "lei-2014-15406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15406-23.04.2014.html",
+     "sha256": "a73fda3bb97f5e37cd6d6e11f5778bf8725db2276d4a52c53e92ec4c6b61fc2b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.406, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 928/13, do Deputado Mauro Bragato - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Pro Menor - Associação Pro Menor de Teodoro Sampaio, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15407",
+   "short": "Lei 15407/2014",
+   "title": "Lei nº 15.407, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172795",
+   "first_law": "lei-2014-15407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15407-23.04.2014.html",
+     "sha256": "3125782fd4e391feb5e1addb2eadc5ab3fc2a5454fe4bca0698d22422dc26bd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.407, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 962/13, da Deputada Regina Gonçalves - PV)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Rede Cultural Beija-Flor, com sede em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15408",
+   "short": "Lei 15408/2014",
+   "title": "Lei nº 15.408, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172796",
+   "first_law": "lei-2014-15408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15408-23.04.2014.html",
+     "sha256": "9cfb0c35122e2de5c5fc0a2babfb0016924328a8979529dc49929bd9b90723da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.408, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 965/13, do Deputado Carlão Pignatari - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Lar Beneficente Viver Bem, com sede em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15409",
+   "short": "Lei 15409/2014",
+   "title": "Lei nº 15.409, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172797",
+   "first_law": "lei-2014-15409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15409-23.04.2014.html",
+     "sha256": "084299fd18f3290eb5812548c226f2d3a4a80f33915b2cbe1fd2a578c1463632",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.409, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 1017/13, do Deputado Carlão Pignatari - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Irmandade Santa Casa de Misericórdia de Estrela d'Oeste, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15410",
+   "short": "Lei 15410/2014",
+   "title": "Lei nº 15.410, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172798",
+   "first_law": "lei-2014-15410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15410-23.04.2014.html",
+     "sha256": "afca1705e704b9ab4ad298ccec4db188b2e3ad7bbf2659aa6372c743a1e2aad4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.410, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 3/14, do Deputado Baleia Rossi - PMDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Beneficente de Tabapuã, com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15411",
+   "short": "Lei 15411/2014",
+   "title": "Lei nº 15.411, de 23/04/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172799",
+   "first_law": "lei-2014-15411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15411-23.04.2014.html",
+     "sha256": "6c8a4f08da9aad4fa01dc139fa9525380a74e5655e7b3f919d9747f68ac49e21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.411, DE 23 DE ABRIL DE 2014\n(Projeto de lei nº 42/14, do Deputado Gilson de Souza - DEM)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a \"Santa Casa de Misericórdia de Pedregulho\", com sede naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de abril de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 23 de abril de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15412",
+   "short": "Lei 15412/2014",
+   "title": "Lei nº 15.412, de 06/05/2014 (Autoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172836",
+   "first_law": "lei-2014-15412",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15412-06.05.2014.html",
+     "sha256": "dc09b29f251109377f05114d702c592e0fa47709843b073f0e337de85a7ce921",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.412, DE 06 DE MAIO DE 2014\nAutoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a alienar, mediante permuta pura e simples, imóvel situado na Rua Manoel Gaspar, lotes 8 e 9, da quadra \"A\", do loteamento Jardim Santo Antonio, com área de 795,00 m² (setecentos e noventa e cinco metros quadrados), por outro, pertencente à empresa S.S. Comércio de Alimentos Ltda, localizado na Rua Ambrosina do Carmo Buonaguide nº 438, com 840,75m² (oitocentos e quarenta metros e setenta e cinco decímetros quadrados) de terreno e 390,75m² (trezentos e noventa metros e setenta e cinco decímetros quadrados) de área construída, ambos localizados no Município de Caieiras, respeitado o direito de preferência do expropriado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Os imóveis de que trata o artigo 1º desta lei encontram-se descritos e identificados nos trabalhos técnicos que compõem o Processo SSP nº 0087/2010.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Caberá à empresa a responsabilidade pelas providências e ônus necessários à construção e reforma no imóvel situado na Rua Ambrosina do Carmo Buonaguide nº 438, a fim de viabilizar a instalação de Unidade Policial Militar no local.\nParágrafo único - As providências previstas neste artigo deverão estar concluídas no prazo máximo de 90 (noventa) dias, a partir da data da assinatura da escritura.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Da escritura de permuta deverão constar cláusulas, termos e condições que assegurem o cumprimento dos requisitos legais pertinentes e a renúncia das partes a eventual direito de receber qualquer quantia, a título de torna ou reposição, estipulando-se, ainda, que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização pelas benfeitorias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de maio de 2014.\nGERALDO ALCKMIN\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 6 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15413",
+   "short": "Lei 15413/2014",
+   "title": "Lei nº 15.413, de 09/05/2014",
+   "url": "https://www.al.sp.gov.br/norma/172868",
+   "first_law": "lei-2014-15413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15413-09.05.2014.html",
+     "sha256": "4fc2b0378ce7633382cee25891f56c844df6e15c0063bcdddf968283be622ccc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.413, DE 09 DE MAIO DE 2014\n(Projeto de lei nº 572, de 2013 do Deputado Campos Machado - PTB)\nDispõe sobre o tratamento térmico por cremação de animais mortos provenientes de estabelecimentos de ensino e pesquisa e de assistência à saúde veterinária sediados no Estado de S.Paulo\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "## TÍTULO I\n## DOS PRINCÍPIOS GERAIS\nArtigo 1º - Esta lei dispõe sobre o tratamento térmico por cremação de animais mortos provenientes de estabelecimentos de ensino e pesquisa, e de assistência à saúde veterinária e outros resíduos provenientes de procedimentos cirúrgicos do ser humano, produto de fecundação sem sinais vitais, com peso menor que 500g (quinhentos gramas) ou estatura menor que 25cm (vinte e cinco centímetros) ou idade gestacional menor que 20 (vinte) semanas, que não tenham valor científico ou legal, e não tenha havido requisição pelo paciente ou familiares, provenientes de estabelecimento de assistência à saúde, de ensino e pesquisa, sediados no Estado de São Paulo, e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - São princípios desta lei:\nI - a prevenção e a precaução enquanto medidas aplicáveis ao gerenciamento de resíduos de serviços de saúde, enquanto instrumento de reconhecimento e controle do inerente potencial de risco biológico, químico, radioativo de acidentes causados por materiais perfurantes e cortantes destes resíduos;\nII - a minimização de riscos ocupacionais, ambientais e de saúde pública derivados do manuseio de resíduos dos Grupos A2, A3 e A4;\nIII - a correção dos procedimentos de manuseio de resíduos de serviços de saúde e dos materiais, equipamentos e instalações utilizados tanto intra quanto extra estabelecimento;\nIV - a adoção do tratamento prévio, por cremação, de:\na) animais mortos (carcaças, peças anatômicas, vísceras, camas e forrações), enquanto instrumento de prevenção, precaução e minimização de riscos;\nb) peças anatômicas (membros, órgão e tecidos) e outros resíduos provenientes de procedimentos cirúrgicos do ser humano, produto de fecundação sem sinais vitais, com peso menor que 500g (quinhentos gramas) ou estatura menor que 25cm (vinte e cinco centímetros) ou idade gestacional menor que 20 (vinte) semanas, que não tenham valor científico ou legal, e não tenha havido requisição pelo paciente e familiares;\nV - vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "## TÍTULO II\n## DAS DEFINIÇÕES\nArtigo 3º - Para efeitos desta lei, definem-se como:\nI - animais mortos: resíduos de serviços de saúde classificados pelas resoluções do Conselho Nacional do Meio Ambiente - CONAMA nº 358/2005 e RDC Agência Nacional de Vigilância Sanitária - ANVISA 306/2004 e suas atualizações, como pertencentes aos Grupos:\na) A2 (\"Carcaças, peças anatômicas, vísceras e outros resíduos provenientes de animais submetidos a processos de experimentação com inoculação de microorganismos, bem como suas forrações, e os cadáveres de animais suspeitos de serem portadores de microorganismos de relevância epidemiológica e com risco de disseminação, que foram submetidos ou não a estudo anátomo-patológico ou confirmação diagnóstica.\");\nb) A4 (\"Carcaças, peças anatômicas, vísceras e outros resíduos provenientes de animais não submetidos a processos de experimentação com inoculação de microorganismos, bem como suas forrações.\");\nII - cremação: processo de tratamento térmico de redução de restos mortais por desidratação e combustão, ao fim do qual a matéria orgânica constitutiva dos corpos é integralmente consumida, eliminando qualquer risco de contaminação ou propagação de agentes etiológicos efetiva ou potencialmente presentes na matéria de origem. As cinzas resultantes do processo - ossos calcinados - são absolutamente inertes, uma vez constituídas da matriz mineral;\nIII - disposição final: descarte de resíduos no solo, em aterro sanitário ou industrial, conforme definidos nos incisos VII e VIII do artigo 5º da Lei Estadual nº 12.300, de 16 de março de 2006:\na) aterro sanitário: local utilizado para disposição final de resíduos urbanos, onde são aplicados critérios de engenharia e normas operacionais especiais para confinar esses resíduos com segurança, do ponto de vista de controle da poluição ambiental e proteção à saúde pública;\nb) aterro industrial: técnica de disposição final de resíduos sólidos perigosos ou não perigosos, que utiliza princípios específicos de engenharia para seu seguro confinamento, sem causar danos ou riscos à saúde pública e à segurança, e que evita a contaminação de águas superficiais, pluviais e subterrâneas, e minimiza os impactos ambientais;\nIV - coleta externa: operação de recolhimento dos resíduos de serviços de saúde definidos no artigo 3º desta lei, desde o estabelecimento gerador até o sistema crematório ou, quando couber, até a instalação de transbordo;\nV - forno crematório: equipamento onde, pelas características de construção e operação, se dá, efetivamente, o processo de cremação, devendo observar:\na) sistema de câmaras múltiplas, dispostas em retorta com grelha (soleira) fixa;\nb) no mínimo duas câmaras, a primeira destinada à queima de resíduos e a segunda à queima dos gases, sendo desejável uma terceira para pós combustão;\nc) temperatura de operação de 850ºC (oitocentos e cinquenta graus Celsius) na câmara primária, 950ºC (novecentos e cinquenta graus Celsius) na câmara secundária e 1000º C (mil graus Celsius) na câmara terciária;\nd) tempo de retenção na câmara primária maior ou igual a 60min (sessenta minutos) e na secundária maior ou igual a 0,8s (oito décimos de segundo);\ne) injeção controlada de ar a fim de assegurar operação sob atmosfera saturada (excesso de ar);\nf) cremadores dispostos de sorte a possibilitar incidência direta da chama provocando a exposição dos restos a cremar a elevadas temperaturas acelerando assim sua redução;\ng) monitoramento contínuo do processo;\nVI - instalação de transbordo - edificação que abriga equipamento de armazenamento de resíduos definidos no artigo 3º desta lei, sob refrigeração a temperaturas iguais ou inferiores a -4ºC (quatro graus Celsius negativos), no aguardo do encaminhamento ao sistema crematório;\nVII - sistema crematório - conjunto de instalações, recursos e serviços necessários à operação do forno em si de apoio tais como: administrativo, controle operacional, saúde e segurança ocupacional, e desinfecção de instalações e equipamentos;\nVIII - tratamento - aplicação de técnica destinada a eliminar, com eficiência e eficácia, as características de risco presentes num resíduo, por meio de processos físicos, químicos ou biológicos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "## TÍTULO III\n## DO SISTEMA CREMATÓRIO\nArtigo 4º - Toda instalação destinada à cremação de animais deverá ser projetada, implantada e operada conforme a legislação vigente do Conselho Nacional do Meio Ambiente - CONAMA e dos órgãos competentes de controle ambiental e de saúde pública.\nParágrafo único - Os aspectos relativos à saúde e segurança ocupacional deverão observar as determinações da Norma Regulamentadora NR 32, do Ministério do Trabalho e Emprego - MTE, e suas atualizações.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O forno crematório é objeto de licenciamento ambiental conforme estabelecido na Lei Estadual nº 997, de 31 de maio de 1976, e no Decreto nº 8.468, de 8 de setembro de 1976, observadas suas atualizações.\nParágrafo único - São exigíveis, igualmente, os critérios estabelecidos na Norma Técnica CETESB E15.011 e suas atualizações.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - São requisitos exigíveis para as instalações constitutivas do sistema crematório:\nI - área de recepção:\na) vetado;\nb) vetado;\nII - área de estocagem pré-cremação:\na) vetado;\nb) vetado;\nc) vetado;\nd) vetado;\ne) vetado;\nIII - área de estocagem de cinzas:\na) vetado;\nb) vetado;\nc) vetado;\nIV - área de higienização:\na) vetado;\nb) vetado;\nc) vetado;\nd) vetado;\ne) vetado;\nf) vetado.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - O sistema crematório, por sua administração, deverá elaborar e manter atualizado o Plano de Manejo de Resíduos, constante de:\nI - plano de procedimentos operacionais (POP);\nII - plano de monitoramento ambiental;\nIII - plano de contingências;\nIV - plano de atuação em emergências;\nV - plano de encerramento de atividades.\nParágrafo único - A elaboração destes planos deverá observar tanto as determinações emanadas da Resolução CONAMA 316/2002 e suas atualizações, quanto as definidas pela Companhia Ambiental do Estado de São Paulo - CETESB.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Os sistemas crematórios poderão prestar serviços de cremação dos resíduos definidos no artigo 3º desta lei sob os regimes de contratação direta, concessão, empreitada, conforme as peculiaridades locais do município onde estejam instalados.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "## TÍTULO IV\n## DOS SERVIÇOS, INSTALAÇÕES E ATIVIDADES COMPLEMENTARES\nArtigo 9º - Vetado.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Os estabelecimentos de serviços de saúde geradores dos resíduos definidos no artigo 3º desta lei deverão:\nI - ser cadastrados junto aos órgãos locais de limpeza urbana e saúde pública;\nII - acondicionar os resíduos em sacos plásticos conforme Norma ABNT NBR 9191, a serem mantidos sob refrigeração a temperaturas iguais ou inferiores a -4ºC (quatro graus Celsius negativos) até o momento da coleta externa;\nIII - elaborar e entregar, no momento da coleta externa, documentação de transporte conforme determinações da Resolução ANTT/ 420/2004.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Os veículos de coleta e transporte de resíduos de serviços de saúde, definidos no artigo 3º desta lei, devem:\nI - observar as determinações da Norma ABNT NBR 12810;\nII - possuir sistema de refrigeração operando a temperaturas iguais ou inferiores a -4ºC (quatro graus Celsius negativos);\nIII - ser identificados com a simbologia de substância infectante, conforme Norma ABNT NBR 7500 e com o número de risco dos resíduos;\nIV - possuir identificação da municipalidade e da empresa coletora.\n§ 1º - A acomodação da carga no interior do veículo poderá se realizar em contêineres conforme a Norma ABNT NBR 12810.\n§ 2º - O veículo poderá operar com sistema de plataforma elevatória para a carga e descarga dos contêineres.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - A depender das condições locais, das quantidades a serem coletadas e da logística própria da coleta, desde o estabelecimento gerador até o transporte para o sistema crematório, uma estação de transbordo poderá ser construída e operada, observando-se:\nI - área com acesso restrito às operações de carga e descarga da coleta externa e do transporte ao sistema crematório, com estrutura em alvenaria e laje de cobertura, piso, paredes e teto de material liso, resistente, lavável e impermeável;\nII - ponto de água, iluminação natural e artificial, ralo sifonado ligado à rede de esgoto, com tampa dotada de dispositivo de fechamento;\nIII - sistema de armazenamento temporário da carga, operando com temperatura igual ou inferior a -4ºC (quatro graus Celsius negativos);\nIV - acomodação da carga de resíduos definidos no artigo 3º desta lei em contêineres conforme Norma ABNT NBR 12810, a serem dispostos no interior do sistema de armazenamento;\nV - identificação de simbologia de substância infectante, conforme Norma ABNT NBR 7500;\nVI - limpeza e desinfecção simultâneas do sistema de armazenamento temporário e da área onde se encontra, com solução bactericida associada a detergente, e água, preferencialmente quente, e sob pressão;\nVII - instalação de apoio à higienização das mãos dos funcionários responsáveis pelas operações, conforme preconizado pela Norma Regulamentadora NR32 do Ministério do Trabalho e Emprego - MTE;\nVIII - registro de entrada e saída da carcaça.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "## TÍTULO IV\n## DAS DISPOSIÇÕES FINAIS\nArtigo 13 - Vetado.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - O Poder Executivo, no prazo de 90 (noventa) dias, regulamentará esta lei.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Esta lei entra em vigor na data de sua publicação.\nAssembleia Legislativa do Estado de São Paulo, aos 9 de maio de 2014.\na) Samuel Moreira - Presidente\nPublicada na Secretaria da Assembleia Legislativa do Estado de São Paulo, aos 9 de maio de 2014.\na) Rodrigo Del Nero - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15414",
+   "short": "Lei 15414/2014",
+   "title": "Lei nº 15.414, de 12/05/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172869",
+   "first_law": "lei-2014-15414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15414-12.05.2014.html",
+     "sha256": "d46ac9ac8afe15994c6b6e70e42daff50db7bb68f063e993f0e12743baf40578",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 15.414, DE 12 DE MAIO DE 2014\n(Projeto de lei n° 658/11, do Deputado Celso Giglio - PSDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Associação Dehoniana Brasil Meridional (ADBM), com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15415",
+   "short": "Lei 15415/2014",
+   "title": "Lei nº 15.415, de 12/05/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172870",
+   "first_law": "lei-2014-15415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15415-12.05.2014.html",
+     "sha256": "aa8d12bce45a33e92a12f5b90efbefc893e118694ecfdb3f1d4a1237ea96e9ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.415, DE 12 DE MAIO DE 2014\n(Projeto de lei nº 112/12, do Deputado Olímpio Gomes - PDT)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Instituto Sorrir Para Vida, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15416",
+   "short": "Lei 15416/2014",
+   "title": "Lei nº 15.416, de 12/05/2014 (Inclui evento no calendário oficial do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172871",
+   "first_law": "lei-2014-15416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15416-12.05.2014.html",
+     "sha256": "409072525fc83e0600e36841c4ea59dc02084ae31237c20dc3594f2fcc83f0e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.416, DE 12 DE MAIO DE 2014\n(Projeto de lei nº 623/13, do Deputado José Bittencourt - PSD)\nInclui evento no calendário oficial do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Oficial do Estado o Encontro Café com Leite de Torrinha, que se realiza, anualmente, no mês de outubro, naquele Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nMônika Carneiro Meira Bergamaschi\nSecretária de Agricultura e Abastecimento\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15417",
+   "short": "Lei 15417/2014",
+   "title": "Lei nº 15.417, de 12/05/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172872",
+   "first_law": "lei-2014-15417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15417-12.05.2014.html",
+     "sha256": "4b1fd3231d31e2898140f007e12f3070911310163f7b6982152b861c174a0db3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.417, DE 12 DE MAIO DE 2014\n(Projeto de lei nº 709/13, do Deputado José Bittencourt - PSD)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Instituto Usina de Sonhos, com sede em Dois Córregos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15418",
+   "short": "Lei 15418/2014",
+   "title": "Lei nº 15.418, de 12/05/2014 (Dá denominação ao estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172873",
+   "first_law": "lei-2014-15418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15418-12.05.2014.html",
+     "sha256": "bf8822ac2a1fdd905707bd0213e9b5ad5aff9d450193cdd8f47eadec3b3d557e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.418, DE 12 DE MAIO DE 2014\n(Projeto de lei nº 917/13, da Deputada Ana Perugini - PT)\nDá denominação ao estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Professor Attilio Vidal Lafrata\" a Escola Estadual Jardim Costa Rica, em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nHerman Jacobus Cornelis Voordwald\nSecretário da Educação\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15419",
+   "short": "Lei 15419/2014",
+   "title": "Lei nº 15.419, de 12/05/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172874",
+   "first_law": "lei-2014-15419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15419-12.05.2014.html",
+     "sha256": "d64df132d710f0d25251c6010602e6a9525ef2279957855d52d1177a3203d4c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.419, DE 12 DE MAIO DE 2014\n(Projeto de lei nº 957/13, do Deputado Rafael Silva - PDT)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Alvorada Associação Amigos de Boa Vontade, com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15420",
+   "short": "Lei 15420/2014",
+   "title": "Lei nº 15.420, de 12/05/2014 (Institui o \"Dia Estadual da Miscigenação do Povo Brasileiro\")",
+   "url": "https://www.al.sp.gov.br/norma/172875",
+   "first_law": "lei-2014-15420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15420-12.05.2014.html",
+     "sha256": "451970a73b3630cb4ce8aea2fce1c71b70814994407f0d8a3b3bc3bcded0412d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.420, DE 12 DE MAIO DE 2014\nInstitui o \"Dia Estadual da Miscigenação do Povo Brasileiro\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica instituído o \"Dia Estadual da Miscigenação do Povo Brasileiro\", a ser celebrado, anualmente, em 20 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15421",
+   "short": "Lei 15421/2014",
+   "title": "Lei nº 15.421, de 12/05/2014 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172876",
+   "first_law": "lei-2014-15421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15421-12.05.2014.html",
+     "sha256": "dcd56f5f4cd317eb42f8142066b6736979a0c515b3b457ba562a0772e1ab0c5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 15.421, DE 12 DE MAIO DE 2014\n(Projeto de lei n° 132/14, dos Deputados Rafael Silva - PDT e Baleia Rossi - PMDB)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de utilidade pública a Unidade de Retaguarda Hospitalar Francisco de Assis, também conhecida pelo nome de fantasia Hospital de Retaguarda Francisco de Assis, com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15422",
+   "short": "Lei 15422/2014",
+   "title": "Lei nº 15.422, de 12/05/2014",
+   "url": "https://www.al.sp.gov.br/norma/172877",
+   "first_law": "lei-2014-15422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15422-12.05.2014.html",
+     "sha256": "e44aa5fc17b54d0585ad76d1b96508a7a50c15dd627d239f51c0f78b5000c12d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 15.422, DE 12 DE MAIO DE 2014\nAltera a Lei nº 12.811, de 2008, que altera a Lei nº 6.856, de 1990, e autoriza a Fazenda do Estado a alienar, mediante doação, ao Município de Itu, o imóvel que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O artigo 4º da Lei nº 12.811, de 28 de fevereiro de 2008, passa a ter a seguinte redação:\n\"Artigo 4º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim estabelecido no artigo 2º desta lei e impeçam sua transferência para outra finalidade, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15423",
+   "short": "Lei 15423/2014",
+   "title": "Lei nº 15.423, de 12/05/2014 (Autoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/172878",
+   "first_law": "lei-2014-15423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15423-12.05.2014.html",
+     "sha256": "9c7581971822ec9995381db1c68423a23016827a5a836622de663ee126971a60",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 15.423, DE 12 DE MAIO DE 2014\nAutoriza a Fazenda do Estado a alienar, mediante permuta, o imóvel que especifica\nO Governador do Estado de São Paulo:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica a Fazenda do Estado autorizada a alienar, mediante permuta pura e simples, imóvel de sua propriedade, situado na Rua Ulysses Jamil Cury n° 715, com 64,688ha de terreno e 444,55m² (quatrocentos e quarenta e quatro metros quadrados e cinquenta e cinco decímetros quadrados) de área construída, por outro, pertencente à Irmandade Santa Casa de Misericórdia de São José do Rio Preto, localizado na Avenida Brigadeiro Faria Lima n° 5.544, com área de 36.957,77m² (trinta e seis mil, novecentos e cinquenta e sete metros quadrados e setenta e sete decímetros quadrados) de terreno e 55.546,55m² (cinquenta e cinco mil, quinhentos e quarenta e seis metros quadrados e cinquenta e cinco decímetros quadrados) de benfeitorias, ambos localizados no Município de São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Os imóveis de que trata o artigo 1° desta lei encontram-se descritos e identificados nos trabalhos técnicos que compõem o Processo SMA n° 6.706/2011.\nParágrafo único - O imóvel a que se refere o artigo 1° desta lei, de propriedade da Irmandade Santa Casa de Misericórdia, é objeto da matrícula n° 142.597, do 1° Oficial de Registro de Imóveis de São José do Rio Preto, com transcrição anterior n° 25.891.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Da escritura de permuta deverão constar cláusulas, termos e condições que assegurem o cumprimento dos requisitos legais pertinentes e a renúncia das partes ao direito de receber qualquer quantia, inclusive a título de torna ou reposição, bem como a renúncia e desistência pela Irmandade Santa Casa de Misericórdia de quaisquer direitos e ações judiciais contra a Fundação Regional de Ensino Superior da Araquarense - FUNFARME ou a Fazenda do Estado que tenham por objeto o imóvel ocupado pela FUNFARME, estipulando-se, ainda, que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização pelas benfeitorias.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de maio de 2014.\nGERALDO ALCKMIN\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 12 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15424",
+   "short": "Lei 15424/2014",
+   "title": "Lei nº 15.424, de 16/05/2014 (Inclui evento no calendário oficial do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/172905",
+   "first_law": "lei-2014-15424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15424-16.05.2014.html",
+     "sha256": "11edfc6fee0d9b8fbe92d80332337404d018ee8ec630d7d6d931a9a1b38a7517",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 15.424, DE 16 DE MAIO DE 2014\n(Projeto de lei n° 742/12, do Deputado José Bittencourt - PSD)\nInclui evento no calendário oficial do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica incluída no Calendário Turístico do Estado a \"Virada Cultural Inclusiva\", que acontece anualmente na primeira semana de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de maio de 2014.\nGERALDO ALCKMIN\nMarcelo Mattos Araújo\nSecretário da Cultura\nLinamara Rizzo Battistella\nSecretária dos Direitos da Pessoa com Deficiência\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-15425",
+   "short": "Lei 15425/2014",
+   "title": "Lei nº 15.425, de 16/05/2014",
+   "url": "https://www.al.sp.gov.br/norma/172906",
+   "first_law": "lei-2014-15425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2014/lei-15425-16.05.2014.html",
+     "sha256": "d4348f12bc1609d53cb42b824b1f602f6b0bf44990b544ab2a122e901aff2881",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 15.425, DE 16 DE MAIO DE 2014\n(Projeto de lei n° 924/13, da Deputada Analice Fernandes - PSDB)\nInstitui o procedimento de inserção, nos sistemas de informação da Secretaria da Segurança Pública, das medidas protetivas de urgência previstas na Lei Federal n° 11.340, de 2006, expedidas pelo Poder Judiciário do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 7°, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Para efeito do disposto no artigo 22 e incisos da Lei federal n° 11.340, de 7 de agosto de 2006, fica instituído o procedimento de inserção, nos sistemas de informação da Secretaria da Segurança Pública, das medidas protetivas de urgência aplicadas pelo Poder Judiciário contra o agressor.\nParágrafo único - As informações descritas no \"caput\" deverão estar à disposição para fácil consulta das polícias civil e militar, no intuito da efetivação das medidas protetivas prescritas no artigo 22 e incisos da Lei federal n° 11.340, de 7 de agosto de 2006.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias, contado a partir de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de maio de 2014.\nGERALDO ALCKMIN\nFernando Grella Vieira\nSecretário da Segurança Pública\nEloisa de Sousa Arruda\nSecretária da Justiça e da Defesa da Cidadania\nEdson Aparecido dos Santos\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de maio de 2014.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

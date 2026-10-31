@@ -1,0 +1,2415 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1992-07675": {
+   "label": "Lei nº 7.675, de 10/01/1992",
+   "title": "Dá denominação de \"Via Rondon\" à SP-300, no trecho compreendido entre Itu e Bauru.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18753",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07676": {
+   "label": "Lei nº 7.676, de 10/01/1992",
+   "title": "Dá denominação de \"Prefeito Antonio Baldusco\" à EEPG(A) do Bairro do Despézio, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18754",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07677": {
+   "label": "Lei nº 7.677, de 10/01/1992",
+   "title": "Dá denominação de \"Profª. Lúcia Maria Donato Garcia\" à 3ª EEPG de Ilha Solteira, em Pereira Barreto.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07678": {
+   "label": "Lei nº 7.678, de 10/01/1992",
+   "title": "Dá denominação de \"Prof. Ruy Ferreira Guimarães\" à EEPG do Jardim São Bernardino, em Suzano.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07679": {
+   "label": "Lei nº 7.679, de 10/01/1992",
+   "title": "Dá denominação de \"Juventino Patriarca\" à Rodovia que liga Itaporanga a Barão de Antonina.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07680": {
+   "label": "Lei nº 7.680, de 10/01/1992",
+   "title": "Dá denominação de \"Prof. Maurício César Alves Pereira\" à EEPG Jardim Leonor, em Olímpia.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18758",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07681": {
+   "label": "Lei nº 7.681, de 10/01/1992",
+   "title": "Dá denominação de \"João Bernardi\" à EEPG de Monte Castelo, em Monte Castelo.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18759",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07682": {
+   "label": "Lei nº 7.682, de 10/01/1992",
+   "title": "Dá denominação a estabelecimento de ensino situado em Caiabu.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18760",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07683": {
+   "label": "Lei nº 7.683, de 10/01/1992",
+   "title": "Dá denominação de \"Dr. Franklin de Toledo Piza Filho\" à EEPG do Bairro da Roseira, em Jaguariúna",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18761",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07684": {
+   "label": "Lei nº 7.684, de 10/01/1992",
+   "title": "Dá denominação de \"Profª Valisnéria Laguna Araújo\" à Delegacia de Ensino de Monte Aprazível, em Monte Aprazível.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18762",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07685": {
+   "label": "Lei nº 7.685, de 10/01/1992",
+   "title": "Dá denominação de \"Eng. Edgar Mello Mattos de Castro\" à EEPG Jardim Colonial II, em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18763",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07686": {
+   "label": "Lei nº 7.686, de 10/01/1992",
+   "title": "Dá denominação de \"Profª Orane Avelino de Souza\" à EEPG Jardim dos Eucaliptos, em Garça.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18764",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07687": {
+   "label": "Lei nº 7.687, de 10/01/1992",
+   "title": "Dá denominação de \"Prof. Uacury Ribeiro de Assis Bastos\" à EEPG(R) do Bairro Carlos Gomes, em Campinas.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18765",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07688": {
+   "label": "Lei nº 7.688, de 10/01/1992",
+   "title": "Dá denominação de \"Paulo Sérgio Dourado\" ao Viaduto da Rodovia Euclides Figueiredo, em Andradina",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07689": {
+   "label": "Lei nº 7.689, de 10/01/1992",
+   "title": "Dá denominação de \"Ricardo Barsuglia\" à EEPG(A) Jardim Olímpia, em Jaú.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18767",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07690": {
+   "label": "Lei nº 7.690, de 10/01/1992",
+   "title": "Dá denominação de \"Prof. Edvard Rodrigues de Oliveira\" à EEPG do Jardim Montesano, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18768",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07691": {
+   "label": "Lei nº 7.691, de 10/01/1992",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18769",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07692": {
+   "label": "Lei nº 7.692, de 10/01/1992",
+   "title": "Dá denominação de \"Giusfredo Santini\" à EEPG(A) do Jardim Albatroz, em Santos.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18770",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07693": {
+   "label": "Lei nº 7.693, de 10/01/1992",
+   "title": "Dá denominação de \"Profª. Geraldina Coelho Monteiro\" à EEPG do Jardim Nova Michigan, em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18771",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07694": {
+   "label": "Lei nº 7.694, de 10/01/1992",
+   "title": "Dá denominação de \"Profª Carmem Lúcia Blanco Carvalho de Brito\" à EEPG(A) do Jardim Conceição, em São Roque.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18772",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07695": {
+   "label": "Lei nº 7.695, de 10/01/1992",
+   "title": "Dá denominação de \"Profª. Carlinda Gomes Rolim\" à EEPG Jardim Grajaú, em Itapeva",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18773",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07696": {
+   "label": "Lei nº 7.696, de 10/01/1992",
+   "title": "Dá denominação de \"Cícero Barcala Júnior\" à EEPG de Vila Olivina, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18774",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07697": {
+   "label": "Lei nº 7.697, de 10/01/1992",
+   "title": "Dá denominação de \"Fritz Gruninger\" ao prédio que abriga o CEFAM, em Pirassununga.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18775",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07698": {
+   "label": "Lei nº 7.698, de 10/01/1992",
+   "title": "Cria na Secretaria da Educação, o Quadro de Apoio Escolar e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18776",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07699": {
+   "label": "Lei nº 7.699, de 10/01/1992",
+   "title": "Dá denominação de \"Prefeito José de Carvalho\" ao Centro de Desenvolvimento Agrícola do Vale do Ribeira-Cedaval, em Pariquera-Açu.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07700": {
+   "label": "Lei nº 7.700, de 10/01/1992",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18778",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07701": {
+   "label": "Lei nº 7.701, de 10/01/1992",
+   "title": "Dá denominação de \"Profª Lydia Scalet Walker\" à EEPG Batista Genari, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18779",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07702": {
+   "label": "Lei nº 7.702, de 10/01/1992",
+   "title": "Dispõe sobre o direito de livre associação sindical dos servidores públicos",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07703": {
+   "label": "Lei nº 7.703, de 10/01/1992",
+   "title": "Proíbe a utilização do Bromato de Potássio na fabricação de pães e outros produtos similares de consumo alimentar, no Estado",
+   "kind": "law",
+   "enacted": "1992-01-10",
+   "published": "1992-01-11",
+   "url": "https://www.al.sp.gov.br/norma/18782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07704": {
+   "label": "Lei nº 7.704, de 14/01/1992",
+   "title": "Dá denominação de \"Profª. Lucilia Ferrari\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1992-01-14",
+   "published": "1992-01-15",
+   "url": "https://www.al.sp.gov.br/norma/18784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07705": {
+   "label": "Lei nº 7.705, de 19/02/1992",
+   "title": "Estabelece normas para abate de animais destinados ao consumo e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1992-02-19",
+   "published": "1992-02-20",
+   "url": "https://www.al.sp.gov.br/norma/18680",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07706": {
+   "label": "Lei nº 7.706, de 11/03/1992",
+   "title": "Autoriza a Fazenda do Estado a doar terreno situado no Município da Estância Climática de Santa Rita do Passa Quatro",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07707": {
+   "label": "Lei nº 7.707, de 11/03/1992",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel situado em Marília",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18564",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07708": {
+   "label": "Lei nº 7.708, de 11/03/1992",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18565",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07709": {
+   "label": "Lei nº 7.709, de 11/03/1992",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18566",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07710": {
+   "label": "Lei nº 7.710, de 11/03/1992",
+   "title": "Dá denominação de \"Jornalista Washington Luiz de Andrade\" à EEPG Jardim Ferrarezi, em Pirassununga.",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18567",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07711": {
+   "label": "Lei nº 7.711, de 11/03/1992",
+   "title": "Dá denominação de \"Prof. Fábio Hacl Pínola\" à EEPG do Bairro Vicente Nunes, em Nazaré Paulista.",
+   "kind": "law",
+   "enacted": "1992-03-11",
+   "published": "1992-03-12",
+   "url": "https://www.al.sp.gov.br/norma/18568",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07712": {
+   "label": "Lei nº 7.712, de 16/03/1992",
+   "title": "Autoriza a Fazenda do Estado a suprimir encargos atinentes à doação que especifica e dá outras providências",
+   "kind": "law",
+   "enacted": "1992-03-16",
+   "published": "1992-03-17",
+   "url": "https://www.al.sp.gov.br/norma/18577",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07713": {
+   "label": "Lei nº 7.713, de 16/03/1992",
+   "title": "Dá denominação de \"Prof. Edevaldo Perassi\" à EEPG Jardim Santo André, em Santo André.",
+   "kind": "law",
+   "enacted": "1992-03-16",
+   "published": "1992-03-17",
+   "url": "https://www.al.sp.gov.br/norma/18578",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07714": {
+   "label": "Lei nº 7.714, de 16/03/1992",
+   "title": "Dá denominação de \"Profª  Maria de Oliveira\" à EEPG do Bairro de Serrinha, em Tabapuã.",
+   "kind": "law",
+   "enacted": "1992-03-16",
+   "published": "1992-03-17",
+   "url": "https://www.al.sp.gov.br/norma/18579",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07715": {
+   "label": "Lei nº 7.715, de 19/03/1992",
+   "title": "Dá denominação de \"Prof. José Machado Neto\" à EEPG Jardim São José, em Araçatuba.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18582",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07716": {
+   "label": "Lei nº 7.716, de 19/03/1992",
+   "title": "Dá denominação de \"Profª. Joanna Di Felippe\" à EEPG(R) do Bairro Santa Luzia, em Espírito Santo.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18583",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07717": {
+   "label": "Lei nº 7.717, de 19/03/1992",
+   "title": "Dá denominação de \"Prof. João de Marins Peixoto Filho\", à EEPG (R) do Bairro São Bernardo, em Rafard.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07718": {
+   "label": "Lei nº 7.718, de 19/03/1992",
+   "title": "Dá denominação de \"Profª Doracy Baptista de Campos Pereira\", à EEPG da Vila Brasileira, no Distrito de Brás Cubas, em Mogi das Cruzes.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18585",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07719": {
+   "label": "Lei nº 7.719, de 19/03/1992",
+   "title": "Dá denominação de \"Crianças de Cotia\" à EEPG(A) do Parque Mirizzola, em Cotia.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07720": {
+   "label": "Lei nº 7.720, de 19/03/1992",
+   "title": "Dá denominação de \"Dr. Walter Pimentel\" ao Centro de Saúde I, em Tupã.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18587",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07721": {
+   "label": "Lei nº 7.721, de 19/03/1992",
+   "title": "Dá denominação de \"Juvenal Alves de Oliveira\" à Casa da Agricultura de Nipoã, em Nipoã.",
+   "kind": "law",
+   "enacted": "1992-03-19",
+   "published": "1992-03-20",
+   "url": "https://www.al.sp.gov.br/norma/18588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07722": {
+   "label": "Lei nº 7.722, de 30/03/1992",
+   "title": "Dá denominação de \"Profª. Solange de Andrade Godoy Fermoselli\" à EEPG(R) do Bairro Gerivá, em São João da Boa Vista.",
+   "kind": "law",
+   "enacted": "1992-03-30",
+   "published": "1992-03-31",
+   "url": "https://www.al.sp.gov.br/norma/18553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07723": {
+   "label": "Lei nº 7.723, de 30/03/1992",
+   "title": "Dá denominação de \"Argemiro Custódio Alexandre\" ao Viaduto da Rodovia SP-344, situado no km 204, em Aguaí",
+   "kind": "law",
+   "enacted": "1992-03-30",
+   "published": "1992-03-31",
+   "url": "https://www.al.sp.gov.br/norma/18554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1992-07724": {
+   "label": "Lei nº 7.724, de 30/03/1992",
+   "title": "Dá denominação de \"Vasco Pigozzi\" à via de acesso que liga Osvaldo Cruz à SP-294 - Rodovia Comandante João Ribeiro de Passos.",
+   "kind": "law",
+   "enacted": "1992-03-30",
+   "published": "1992-03-31",
+   "url": "https://www.al.sp.gov.br/norma/18555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1992-07675",
+   "short": "Lei 7675/1992",
+   "title": "Lei nº 7.675, de 10/01/1992 (Dá denominação de \"Via Rondon\" à SP-300, no trecho compreendido entre Itu e Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/18753",
+   "first_law": "lei-1992-07675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7675-10.01.1992.html",
+     "sha256": "c2861eb5dc15b01163b4de8abf1a229eecef9cdd36e70c4e6ac6d9c7f8ed9193",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.675, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Via Rondon\" à SP-300, no trecho compreendido entre Itu e Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Via Rondon\" a SP-300 no trecho compreendido entre Itu e Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nSalvador Cesar Carletto\nRespondendo pelo expediente da Secretaria da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07676",
+   "short": "Lei 7676/1992",
+   "title": "Lei nº 7.676, de 10/01/1992 (Dá denominação de \"Prefeito Antonio Baldusco\" à EEPG(A) do Bairro do Despézio, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/18754",
+   "first_law": "lei-1992-07676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7676-10.01.1992.html",
+     "sha256": "534b5f20abdb24f8eeb79ce6903819f83d8dfdffe03da9bad463d12789018a5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.676, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prefeito Antonio Baldusco\" à EEPG(A) do Bairro do Despézio, em Itapecerica da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Antonio Baldusco\" a Escola Estadual de 1.º Grau (Agrupada) do Bairro do Despézio, em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.676, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07677",
+   "short": "Lei 7677/1992",
+   "title": "Lei nº 7.677, de 10/01/1992 (Dá denominação de \"Profª. Lúcia Maria Donato Garcia\" à 3ª EEPG de Ilha Solteira, em Pereira Barreto.)",
+   "url": "https://www.al.sp.gov.br/norma/18755",
+   "first_law": "lei-1992-07677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7677-10.01.1992.html",
+     "sha256": "984b126963ecc481f59eff15c8418d0762c56f976f114fb16d12afb7f2da5842",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.677, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª. Lúcia Maria Donato Garcia\" à 3ª EEPG de Ilha Solteira, em Pereira Barreto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lúcia Maria Donato Garcia\" a 3.ª Escola Estadual de 1.º Grau de Ilha Solteira, em Pereira Barreto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.677, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07678",
+   "short": "Lei 7678/1992",
+   "title": "Lei nº 7.678, de 10/01/1992 (Dá denominação de \"Prof. Ruy Ferreira Guimarães\" à EEPG do Jardim São Bernardino, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/18756",
+   "first_law": "lei-1992-07678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7678-10.01.1992.html",
+     "sha256": "3dfce721f08edc97966aa4886660162dea419ff6401d3a4161f06182a4032319",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.678, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prof. Ruy Ferreira Guimarães\" à EEPG do Jardim São Bernardino, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Ruy Ferreira Guimarães\" a Escola Estadual de 1.º Grau do Jardim São Bernardino, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretária da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.678, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07679",
+   "short": "Lei 7679/1992",
+   "title": "Lei nº 7.679, de 10/01/1992 (Dá denominação de \"Juventino Patriarca\" à Rodovia que liga Itaporanga a Barão de Antonina.)",
+   "url": "https://www.al.sp.gov.br/norma/18757",
+   "first_law": "lei-1992-07679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7679-10.01.1992.html",
+     "sha256": "4a82e226726acb8a3dbfd2aeda84e4b3162aa6874677ec3fbf94cbf2fe7e3357",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.679, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Juventino Patriarca\" à Rodovia que liga Itaporanga a Barão de Antonina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Juventino Patriarca\" a rodovia que liga Itaporanga a Barão de Antonina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nSalvador Cesar Carletto\nRespondendo pelo Expediente da Secretária da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07680",
+   "short": "Lei 7680/1992",
+   "title": "Lei nº 7.680, de 10/01/1992 (Dá denominação de \"Prof. Maurício César Alves Pereira\" à EEPG Jardim Leonor, em Olímpia.)",
+   "url": "https://www.al.sp.gov.br/norma/18758",
+   "first_law": "lei-1992-07680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7680-10.01.1992.html",
+     "sha256": "a972f8ffa7398ae1c2dbd5f0149b7960cd51c3cb7dd26b00a847178e9bbcd011",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.680, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prof. Maurício César Alves Pereira\" à EEPG Jardim Leonor, em Olímpia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Maurício Cesar Alves Pereira\" a Escola Estadual de 1.º Grau Jardim Leonor, em Olímpia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretário da Educação\nCláudio Ferraz de Alvarenga\nSecretaria do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.680, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07681",
+   "short": "Lei 7681/1992",
+   "title": "Lei nº 7.681, de 10/01/1992 (Dá denominação de \"João Bernardi\" à EEPG de Monte Castelo, em Monte Castelo.)",
+   "url": "https://www.al.sp.gov.br/norma/18759",
+   "first_law": "lei-1992-07681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7681-10.01.1992.html",
+     "sha256": "478e8efae65fa8cef2291e048c91abeceaf5273259c640e8cddec0f9675ba08c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.681, DE 10 DE JANEIRO DE 1992\nDá denominação de \"João Bernardi\" à EEPG de Monte Castelo, em Monte Castelo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Bernardi\" a Escola Estadual de 1.º Grau de Monte Castelo, em Monte Castelo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.681, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07682",
+   "short": "Lei 7682/1992",
+   "title": "Lei nº 7.682, de 10/01/1992 (Dá denominação a estabelecimento de ensino situado em Caiabu.)",
+   "url": "https://www.al.sp.gov.br/norma/18760",
+   "first_law": "lei-1992-07682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7682-10.01.1992.html",
+     "sha256": "a8edc2eb9107b43e372e0f263e5c0d61a1c5320e956e51b03809a22ac9f43edf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.682, DE 10 DE JANEIRO DE 1992\n(Projeto de lei nº 598/91, do deputado Mauro Bragato)\nDá denominação a estabelecimento de ensino situado em Caiabu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Nelson Cirilo de Souza\" a Escola Estadual de 1.º Grau (Agrupada) de Ouro Branco, no Distrito de Iubatinga, em Caiabu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nRetificação - Diário Oficial Executivo I 16/01/1992, p. 1\nLEI Nº 7.682, DE 10 DE JANEIRO DE 1992\n(Projeto de lei nº 598/91, do deputado Mauro Bragato)\nDá denominação a estabelecimento de ensino situado em Caiabu.\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07683",
+   "short": "Lei 7683/1992",
+   "title": "Lei nº 7.683, de 10/01/1992 (Dá denominação de \"Dr. Franklin de Toledo Piza Filho\" à EEPG do Bairro da Roseira, em Jaguariúna)",
+   "url": "https://www.al.sp.gov.br/norma/18761",
+   "first_law": "lei-1992-07683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7683-10.01.1992.html",
+     "sha256": "2f1e3fb66f4cdddd2d7d33d41cc1f775b9f91ca4cc72d7effb1e180d1e8605ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.683, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Dr. Franklin de Toledo Piza Filho\" à EEPG do Bairro da Roseira, em Jaguariúna\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Franklin de Toledo Piza Filho\" a Escola Estadual de 1.º Grau do Bairro da Roseira, em Jaguariúna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.683, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07684",
+   "short": "Lei 7684/1992",
+   "title": "Lei nº 7.684, de 10/01/1992 (Dá denominação de \"Profª Valisnéria Laguna Araújo\" à Delegacia de Ensino de Monte Aprazível, em Monte Aprazível.)",
+   "url": "https://www.al.sp.gov.br/norma/18762",
+   "first_law": "lei-1992-07684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7684-10.01.1992.html",
+     "sha256": "1dcaf1a5f11e3d11c5daea9289c1cb2faef99763dbf3ee84520a28a83d4fcd82",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.684, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª Valisnéria Laguna Araújo\" à Delegacia de Ensino de Monte Aprazível, em Monte Aprazível.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Valisnéria Laguna Araújo\" a Delegacia de Ensino de Monte Aprazível em Monte Aprazível.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.684, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07685",
+   "short": "Lei 7685/1992",
+   "title": "Lei nº 7.685, de 10/01/1992 (Dá denominação de \"Eng. Edgar Mello Mattos de Castro\" à EEPG Jardim Colonial II, em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/18763",
+   "first_law": "lei-1992-07685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7685-10.01.1992.html",
+     "sha256": "93a491aa6387715d4d4b4ae6ebba31d245629f2db806ff62bbafb95dc33d519d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.685, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Eng. Edgar Mello Mattos de Castro\" à EEPG Jardim Colonial II, em São José dos Campos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng.º Edgar Mello Mattos de Castro\" a Escola Estadual de 1.º Grau Jardim Colonial II, em São José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de Janeiro de 1992.\nLEI N. 7.685, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07686",
+   "short": "Lei 7686/1992",
+   "title": "Lei nº 7.686, de 10/01/1992 (Dá denominação de \"Profª Orane Avelino de Souza\" à EEPG Jardim dos Eucaliptos, em Garça.)",
+   "url": "https://www.al.sp.gov.br/norma/18764",
+   "first_law": "lei-1992-07686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7686-10.01.1992.html",
+     "sha256": "62eb9a009da3aae70bb760e2d8c5751b0c7ea62ad76eef514dae2b39cee6c09d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.686, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª Orane Avelino de Souza\" à EEPG Jardim dos Eucaliptos, em Garça.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Orane Avelino de Souza\" a Escola Estadual de 1.º Grau Jardim dos Eucaliptos, em Garça.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.686, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07687",
+   "short": "Lei 7687/1992",
+   "title": "Lei nº 7.687, de 10/01/1992 (Dá denominação de \"Prof. Uacury Ribeiro de Assis Bastos\" à EEPG(R) do Bairro Carlos Gomes, em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/18765",
+   "first_law": "lei-1992-07687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7687-10.01.1992.html",
+     "sha256": "7844236df4d0d0fae162ca7b98dedb8c70cc4163950f88cc12dab0e90f5abf34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.687, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prof. Uacury Ribeiro de Assis Bastos\" à EEPG(R) do Bairro Carlos Gomes, em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Uacury Ribeiro de Assis Bastos\" a Escola Estadual de 1.º Grau (Rural), do Bairro Carlos Gomes, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.687, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07688",
+   "short": "Lei 7688/1992",
+   "title": "Lei nº 7.688, de 10/01/1992 (Dá denominação de \"Paulo Sérgio Dourado\" ao Viaduto da Rodovia Euclides Figueiredo, em Andradina)",
+   "url": "https://www.al.sp.gov.br/norma/18766",
+   "first_law": "lei-1992-07688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7688-10.01.1992.html",
+     "sha256": "54bd3111a06f15eae51a6a1df09053c695ad6d44893a605e13863b4ddc76c528",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.688, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Paulo Sérgio Dourado\" ao Viaduto da Rodovia Euclides Figueiredo, em Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Paulo Sérgio Dourado\" o viaduto da Rodovia \"Euclides Figueiredo\", que dá acesso ao Bairro Santa Cecília, em Andradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nSalvador Cesar Carletto\nRespondendo pelo expediente da Secretaria da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07689",
+   "short": "Lei 7689/1992",
+   "title": "Lei nº 7.689, de 10/01/1992 (Dá denominação de \"Ricardo Barsuglia\" à EEPG(A) Jardim Olímpia, em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/18767",
+   "first_law": "lei-1992-07689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7689-10.01.1992.html",
+     "sha256": "ac34eaf2e0637d7496a40e7d1380c6d6cedf3e4a5e0e447b11ad83f8d57bd3d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.689, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Ricardo Barsuglia\" à EEPG(A) Jardim Olímpia, em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ricardo Barsuglia\" a Escola Estadual de 1.º Grau (Agrupada) Jardim Olímpia, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.689, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07690",
+   "short": "Lei 7690/1992",
+   "title": "Lei nº 7.690, de 10/01/1992 (Dá denominação de \"Prof. Edvard Rodrigues de Oliveira\" à EEPG do Jardim Montesano, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/18768",
+   "first_law": "lei-1992-07690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7690-10.01.1992.html",
+     "sha256": "636884d04e09c55d943adabd76d69a504701789b979978d44279dad8094c9993",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.690, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prof. Edvard Rodrigues de Oliveira\" à EEPG do Jardim Montesano, em Itapecerica da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Edvard Rodrigues de Oliveira\" a Escola Estadual de 1.º Grau do Jardim Montesano, em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.690, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07691",
+   "short": "Lei 7691/1992",
+   "title": "Lei nº 7.691, de 10/01/1992 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/18769",
+   "first_law": "lei-1992-07691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7691-10.01.1992.html",
+     "sha256": "c5cf406b5bb730206141b3217740376dd09967baa2de83f3d4d53a08cc9a1b6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.691, DE 10 DE JANEIRO DE 1992\nDeclara de utilidade pública a \"Sociedade Amigos do Jardim Nossa Senhora da Aparecida\", com sede em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sociedade Amigos do Jardim Nossa Senhora da Aparecida\", com sede em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07692",
+   "short": "Lei 7692/1992",
+   "title": "Lei nº 7.692, de 10/01/1992 (Dá denominação de \"Giusfredo Santini\" à EEPG(A) do Jardim Albatroz, em Santos.)",
+   "url": "https://www.al.sp.gov.br/norma/18770",
+   "first_law": "lei-1992-07692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7692-10.01.1992.html",
+     "sha256": "7838b8c0bfc98a26eb38de6fcf6c67276ffd74945765b6040671ed0a49f63b89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.692, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Giusfredo Santini\" à EEPG(A) do Jardim Albatroz, em Santos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Giusfredo Santini\" a Escola Estadual de 1.º Grau (Agrupada) do Jardim Albatroz, em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.692, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07693",
+   "short": "Lei 7693/1992",
+   "title": "Lei nº 7.693, de 10/01/1992 (Dá denominação de \"Profª. Geraldina Coelho Monteiro\" à EEPG do Jardim Nova Michigan, em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/18771",
+   "first_law": "lei-1992-07693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7693-10.01.1992.html",
+     "sha256": "4587e7be33265e72b08a5f336347fd17ad5925acbfe84d27dc76e962d9932545",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.693, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª. Geraldina Coelho Monteiro\" à EEPG do Jardim Nova Michigan, em São José dos Campos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Geraldina Coelho Monteiro\" a Escola Estadual de 1.º Grau do Jardim Nova Michigan, em São José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.693, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07694",
+   "short": "Lei 7694/1992",
+   "title": "Lei nº 7.694, de 10/01/1992 (Dá denominação de \"Profª Carmem Lúcia Blanco Carvalho de Brito\" à EEPG(A) do Jardim Conceição, em São Roque.)",
+   "url": "https://www.al.sp.gov.br/norma/18772",
+   "first_law": "lei-1992-07694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7694-10.01.1992.html",
+     "sha256": "658d697f6b0d6f27521ad06b86d1d882d6f6b661e73b6260cf413caba3689823",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.694, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª Carmem Lúcia Blanco Carvalho de Brito\" à EEPG(A) do Jardim Conceição, em São Roque.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Carmem Lúcia Blanco Carvalho de Brito\" a Escola Estadual de 1.º Grau (Agrupada) do Jardim Conceição, em São Roque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.694, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07695",
+   "short": "Lei 7695/1992",
+   "title": "Lei nº 7.695, de 10/01/1992 (Dá denominação de \"Profª. Carlinda Gomes Rolim\" à EEPG Jardim Grajaú, em Itapeva)",
+   "url": "https://www.al.sp.gov.br/norma/18773",
+   "first_law": "lei-1992-07695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7695-10.01.1992.html",
+     "sha256": "19e4272bba5d1e85abf296581c00aedcbbe308e2344cf9bc5292255e799f53d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.695, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª. Carlinda Gomes Rolim\" à EEPG Jardim Grajaú, em Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Carlinda Gomes Rolim\" a Escola Estadual de 1.º Grau Jardim Grajaú, em Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.695, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07696",
+   "short": "Lei 7696/1992",
+   "title": "Lei nº 7.696, de 10/01/1992 (Dá denominação de \"Cícero Barcala Júnior\" à EEPG de Vila Olivina, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/18774",
+   "first_law": "lei-1992-07696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7696-10.01.1992.html",
+     "sha256": "fd834665179c3264a9c4c29ea90c22268273ac24b1a12df086aae014ac6f1606",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.696, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Cícero Barcala Júnior\" à EEPG de Vila Olivina, em Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cícero Barcala Júnior\" a Escola Estadual de 1.º Grau de Vila Olivina, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.696, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07697",
+   "short": "Lei 7697/1992",
+   "title": "Lei nº 7.697, de 10/01/1992 (Dá denominação de \"Fritz Gruninger\" ao prédio que abriga o CEFAM, em Pirassununga.)",
+   "url": "https://www.al.sp.gov.br/norma/18775",
+   "first_law": "lei-1992-07697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7697-10.01.1992.html",
+     "sha256": "28749ca8dc78bf2cf91a4d0c5472abbff73c2e453fcf3bec7a05e9f0ba6862a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.697, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Fritz Gruninger\" ao prédio que abriga o CEFAM, em Pirassununga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Fritz Grüninger\" o prédio que abriga o CEFAM - Centro Específico de Formação e Aperfeiçoamento do Magistério, em Pirassununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo Expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.697, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07698",
+   "short": "Lei 7698/1992",
+   "title": "Lei nº 7.698, de 10/01/1992 (Cria na Secretaria da Educação, o Quadro de Apoio Escolar e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/18776",
+   "first_law": "lei-1992-07698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7698-10.01.1992.html",
+     "sha256": "ac567dd07fce0d99a8e24ed66141b2d52266d55ce5b2597cb382d6e16f647f9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.698, DE 10 DE JANEIRO DE 1992\nCria na Secretaria da Educação, o Quadro de Apoio Escolar e dá providências correlatas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica criado na Secretaria da Educação o Quadro de Apoio Escolar, constituído das classes constantes do Anexo I, destinadas às unidades escolares.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam criados, no Subquadro de Cargos Públicos do Quadro de Apoio Escolar da Secretaria da Educação, os seguintes cargos:\nI - na Tabela II (SQC - II): 2.000 (dois mil) de Secretário de Escola;\nII - na Tabela III (SQC - III):\na) 29.000 (vinte e nove mil) de Servente de Escola;\nb) 8.000 (oito mil) de Inspetor de Alunos:\nc) 24.000 (vinte e quatro mil) de Oficial de Escola;\nd) 5.000 (cinco mil) de Assistente de Administração Escolar.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os cargos de que tratam as alíneas \"a\", \"c\" e \"d\" do inciso II do artigo anterior ficam incluídos na Jornada Completa de Trabalho a que se refere o inciso I do Artigo 70 da Lei Complementar n. 180, de 12 de maio de 1978.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O provimento dos cargos correspondentes às classes a que se refere o artigo anterior far-se-á sempre do Nível I, mediante concurso público de provas ou de provas de títulos, obedecidos os seguintes requisitos:\nI - para o de Servente de Escola, certificado de conclusão de 1.º grau ou equivalente, ou prova de ter cursado ou estar cursando, no mínimo, a 4.ª série do 1.º grau;\nII - para o de Oficial de Escola, certificado de conclusão de 1.º grau ou equivalente; e\nIII - para o de Assistente de Administração Escolar, diploma de conclusão do Curso de Nível Superior.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Aos integrantes das classes adiante mencionadas compete:\nI - Servente de Escola: atividades de execução simples, mas que exigem capacitação elementar adquirida em situação de trabalho e supervisão freqüente, tais como:\na) executar tarefas de:\n1. limpeza interna e externa da escola, especialmente, salas de aula, banheiros, bibliotecas, laboratórios, bem como móveis e utensílio;\n2. preparo e distribuição de café;\n3. preparo e distribuição de merenda aos alunos;\nb) pequenos reparos em instalações, mobiliário, utensílios e similares;\nII - Oficial de Escola: atividades de apoio de mediana complexidade e que requerem supervisão periódica, tais como:\na) quanto à documentação e escrituração escolar:\n1. organizar e manter atualizados prontuários de documentos de alunos, procedendo ao registro e escrituração relativos à vida escolar, especialmente no que se refere à matrícula, freqüência e histórico escolar;\n2. expedir certificados de conclusão de séries e de cursos de outros documentos relativos à vida escola dos alunos;\n3. preparar e afixar, em locais próprios, quadros de horários de aulas e controlar o cumprimento de carga horária anual;\n4. manter registros de resultados anuais dos processos de avaliação e promoção, de reuniões administrativas, de termos de visitas de Supervisores de Ensino e outras autoridades do ensino;\n5. incinerar os documentos considerados inservíveis;\n6. manter registros de levantamento de dados estatísticos e informações educacionais;\n7. preparar relatórios, comunicados e editais relativos à matrícula, exames e demais atividades escolares;\nb) quanto à administração geral:\n1. receber, registrar, distribuir e expedir correspondência, processos e papéis em geral que tramitem na escola, organizando e mantendo o protocolo e arquivo escolar;\n2. registrar e controlar a freqüência do pessoal docente, técnico e administrativo da escola;\n3. preparar e expedir atestados ou boletins relativos à freqüência do pessoal docente, técnico e administrativo;\n4. organizar e manter atualizados assentamentos dos servidores em exercício na escola;\n5. preparar folhas de pagamentos de vencimentos e salários do pessoal da escola;\n6. preparar escola de férias anuais dos servidores em exercício na Escola;\n7. requisitar, receber e controlar o material de consumo;\n8. organizar e encaminhar à Delegacia de Ensino os documentos de prestação de contas de despesas miúdas e de pronto pagamento;\n9. manter registros do material permanente recebido pela escola e do que lhe for dado ou cedido, bem como elaborar inventário anual dos bens patrimoniais;\n10. organizar e manter atualizados textos de leis, decretos, regulamentos, resoluções e comunicados de interesse da escola;\n11. atender aos servidores da escola e aos alunos, prestando-lhes esclarecimentos relativos à escrituração e legislação.\n12. atender pessoas que tenham assuntos e tratar na escola;\n13. colaborar para que a entrada e a saída dos alunos se dêem disciplinadamente;\nIII - Assistente de Administração Escolar: atividades de apoio técnico-administrativo de alta complexidade, que não requerem supervisão, tais como:\na) prestar assistência ao Diretor da Escola nas questões referentes à Associação de Pais e Mestre, Caixa de Custeio e Merenda Escolar;\nb) manter registros necessários à demonstração das disponibilidades, dos recursos financeiros e dos estoques da merenda escolar;\nc) emitir cheques e ordens de pagamento;\nd) organizar e manter atualizado o cadastro de fornecedores de materiais e serviços;\ne) preparar expedientes relativos à aquisição de materiais e à prestação de serviços, analisar as propostas recebidas, bem como elaborar os respectivos contratos;\nf) prestar contas dos gastos efetuados na escola;\ng) promover medidas administrativas necessárias à conservação e preservação dos bens patrimoniais;\nh) controlar e manter registros dos cargos e funções da unidades escolar, vagos e providos.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - O integrante do Quadro de Apoio Escolar não poderá ser afastado do exercício de seu cargo ou função-atividade para exercer suas funções fora do âmbito da sua unidade escolar.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - A retribuição pecuniária dos funcionários e servidores abrangidos por esta Lei compreende, vencimentos, cujos valores são os fixados no Anexo II, correspondente à Escola de Vencimentos - Quadro de Apoio Escolar, bem como as vantagens pecuniárias a seguir enumeradas:\nI - adicional por tempo de serviço de que trata o Artigo 129 da Constituição Estadual, que será calculado na base de 5% (cinco por cento) por qüinqüênio de serviço, sobre o valor dos vencimentos, não poderão ser computado nem acumulado para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento, nos termos do inciso XVI do Artigo 115 da mesma Constituição;\nII - sexta-parte;\nIII - décimo terceiro salário;\nIV - salário-família e salário-esposa;\nV - ajuda de custo;\nVI - diárias; e\nVII - outras vantagens pecuniárias previstas em Lei, inclusive gratificações.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - As classes de Inspetor de Alunos e de Secretário de Escola ficam integradas na Escala de Vencimentos - Quadro de Apoio Escolar, a que se refere o Artigo 7.º desta lei.\nParágrafo único - Em decorrência do disposto no \"caput\", as mencionadas classes ficam excluídas dos Anexos de Enquadramento das Classes - Escalas de Vencimentos Nível Básico e Escala de Vencimentos Nível Médio, respectivamente, de que trata o Artigo 1.º da Lei Complementar n. 585, de 21 de dezembro de 1988.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Para os integrantes das classes de que trata esta Lei, promoção é a passagem do funcionários ou servidor de um nível ao imediatamente superior.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Os processos seletivos especiais para fins de promoção serão realizados anualmente, alternando-se promoção por antigüidade e por merecimento.\n§ 1.º - Os interstícios mínimos para fins de promoção serão 4 (quatro) anos de efetivo exercício no primeiro, segundo e terceiro níveis e 5 (cinco) no quarto nível, para as classes constantes desta Lei.\n§ 2.º - Obedecidos os interstícios e as demais exigências estabelecidas em decreto, poderão ser beneficiados, anualmente, com a promoção, até 15% (quinze por cento) do contingente de cada nível, existente na data de abertura do respectivo processo.\n§ 3.º - Interromper-se-á o interstício quando o funcionário ou servidor público estiver afastado na mesma escola, para ter exercício em cargo ou função de natureza diversa daquele que exerce, exceto quando:\n1 - estiver afastado nos termos dos Artigos 67, 78, 79, 80 e 82 de Lei n. 10.261, de 28 de outubro de 1968;\n2 - estiver afastado nos termos da Lei Complementar n. 343, de 6 de janeiro de 1984.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - A antigüidade será apurada pelo tempo de efetivo exercício no nível.\nParágrafo único - Para desempate na classificação por antigüidade, observar-se-ão, pela ordem, os seguintes fatores:\n1 - tempo de serviço na classe;\n2 - tempo de serviço público estadual;\n3 - encargos de família;\n4 - idade.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - A promoção por merecimento far-se-á mediante avaliação de provas e de títulos na forma a ser estabelecida em decreto.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Fica autorizada a Secretaria da Educação, em caráter excepcional, a admitir, nos termos da Lei n. 500, de 13 de novembro de 1974, servidores para o exercício temporário das atribuições correspondentes às de cargos do Quadro de Apoio Escolar, exceto para as de Secretária de Escola, quando seus titulares se afastarem em decorrência de licença para tratamento de saúde, licença a gestante, licença prêmio e adoção, ou na vacância dos cargos.\n§ 1.º - Sempre que ocorrerem as hipóteses de afastamento ou de vacância previstas neste artigo, ficarão automaticamente criadas as funções-atividades necessárias ao exercício, em caráter temporário, das atribuições correspondentes às dos cargos do Quadro de Apoio Escolar, na forma do disposto no mesmo artigo.\n§ 2.º - As admissões de que trata este artigo far-se-ão sempre na inicial da classe e cessarão automaticamente quando ao retorno do ocupante do cargo.\n§ 3.º - Na hipótese de licença para tratamento de saúde, a admissão far-se-á somente se o período for superior a 30 (trinta) dias.\n§ 4.º - Tratando-se de cargo vago a admissão far-se-á pelo período máximo de 12 (doze) meses.\n§ 5.º - Findo do período da admissão, ficará automaticamente extinta a respectiva funções-atividades.\n§ 6.º - Para a admissão de que trata este artigo, deverão ser obrigatoriamente aproveitados candidatos remanescentes aprovados em concurso público, observada a ordem de classificação.\n§ 7.º - O ato de admissão será de competência do Delegado de Ensino.\n§ 8.º - O disposto neste artigo poderá ser disciplinado por decreto.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Ficam extintos os cargos e funções-atividades de Inspetor de Alunos e de Secretário de Escola constantes dos Anexos III e IV, respectivamente, na seguinte conformidade:\nI - os vagos, na data da publicação desta Lei; e\nII - os demais, na vacância.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Os cargos e funções-atividades de Auxiliar de Serviços, Escriturário e Agente Administrativo, classificados nas unidades escolares da Secretaria da Educação, ficam extintos na seguinte conformidade:\nI - os vagos, na data da publicação desta Lei, e\nII - os demais, na vacância.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - A Secretaria da Educação encaminhará ao órgão Central de Recursos Humanos, para publicação, relação dos cargos e funções-atividades, de que tratam os Artigos 14 e 15, da qual constarão denominação, nome do último ocupante e motivo da vacância.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - O disposto no Artigo 8.º desta Lei e no Artigo 1.º de suas Disposições Transitórias aplica-se aos inativos.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - Os títulos dos funcionários e servidores abrangidos por esta Lei serão apostilados pelas autoridades competentes.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - Fica assegurado ao funcionário do Quadro de Apoio Escola o direito de remoção para unidade escola onde houver vaga, através de concurso de títulos, ou união de cônjuges, realizado, anualmente, na forma a ser regularizada.\nParágrafo único - O Poder Executivo regulamentará o disposto neste artigo no prazo de 180 (cento e oitenta) dias.\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20 - As despesas decorrentes da aplicação desta Lei serão cobertas com as dotações próprias do Orçamento vigente, ficando o Poder Executivo autorizado a abrir, para o corrente exercício, créditos suplementares até o limite de Cr$ 9.500.000.000,00 (nove bilhões e quinhentos milhões de cruzeiros), mediante a utilização de recursos nos termos do § 1.º da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - Esta Lei e suas Disposições Transitórias entrarão em vigor na data de sua publicação.\n"
+      },
+      "adt-0001": {
+       "label": "ADT Artigo 1",
+       "kind": "article",
+       "text": "## Disposições Transitórias\nArtigo 1.º - Os atuais funcionários e servidores ocupantes de cargos e funções-atividades de Inspetor de Alunos e de Secretário de Escola, do Quadro da Secretaria da Educação, ficam com os respectivos cargos e funções-atividades enquadrados na Escala de Vencimentos - Quadro de Apoio Escolar, a que se refere o Artigo 7.º desta Lei, mantido o nível em que se encontravam em 31 de julho de 1991.\n"
+      },
+      "adt-0002": {
+       "label": "ADT Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Para os atuais funcionários e servidores em exercício nas unidades escolares da Secretaria da Educação, a exigência de escolaridade prevista nos incisos I e II do Artigo 4.º desta Lei poderá ser substituída por prova de experiência de trabalho.\n"
+      },
+      "adt-0003": {
+       "label": "ADT Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O disposto no Artigo 1.º destas Disposições Transitórias aplica-se aos integrantes das classes de idêntica denominação pertencentes aos Quadros das demais Secretarias de Estado.\n"
+      },
+      "adt-0004": {
+       "label": "ADT Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O provimento dos cargos abrangidos por esta Lei não poderá exceder o módulo fixado na legislação vigente para cada unidade escolar.\n"
+      },
+      "adt-0005": {
+       "label": "ADT Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - O primeiro concurso para provimento das classes de Servente de Escola e Oficial de Escola será realizado no prazo máximo de 90 (noventa) dias, a contar da data de publicação desta Lei.\nParágrafo único - O concurso a que alude o \"caput\" deste artigo, deverá ser realizado, em todas as suas fases, nas unidades escolares da Secretaria da Educação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFrederico Mathias Mazzucchelli\nSecretário da Fazenda\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nMiguel Tebar Barrionuevo\nSecretário da Administração e Modernização do Serviço Público\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nRetificação do D.O. de 11-1-92\nLEI N. 7.698, DE 10 DE JANEIRO DE 1992\nCria na Secretaria da Educação o Quadro de Apoio Escolar e dá outras providências correlatas\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07699",
+   "short": "Lei 7699/1992",
+   "title": "Lei nº 7.699, de 10/01/1992 (Dá denominação de \"Prefeito José de Carvalho\" ao Centro de Desenvolvimento Agrícola do Vale do Ribeira-Cedaval, em Pariquera-Açu.)",
+   "url": "https://www.al.sp.gov.br/norma/18777",
+   "first_law": "lei-1992-07699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7699-10.01.1992.html",
+     "sha256": "4bbe365309e3a3c065b20427fe3ee21c3688537fd28964e20b2968b3502688c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.699, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Prefeito José de Carvalho\" ao Centro de Desenvolvimento Agrícola do Vale do Ribeira-Cedaval, em Pariquera-Açu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito José de Carvalho\" o Centro de Desenvolvimento Agrícola do Vale do Ribeira - Cedaval -, em Pariquera Açu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nJosé Antonio Barros Munhoz\nSecretário de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 9 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07700",
+   "short": "Lei 7700/1992",
+   "title": "Lei nº 7.700, de 10/01/1992 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/18778",
+   "first_law": "lei-1992-07700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7700-10.01.1992.html",
+     "sha256": "2052be9ecc90ea371cdccd059bdbeed64fc82c51ab356c1b642c0aee2e9f2f28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.700, DE 10 DE JANEIRO DE 1992\nDeclara de utilidade pública a \"SABAC - Sociedade de Moradores e Amigos do Bairro Alto do Cardoso\", com sede em Pindamonhangaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sabac - Sociedade de Moradores e Amigos do Bairro Alto do Cardoso\", com sede em Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 9 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07701",
+   "short": "Lei 7701/1992",
+   "title": "Lei nº 7.701, de 10/01/1992 (Dá denominação de \"Profª Lydia Scalet Walker\" à EEPG Batista Genari, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/18779",
+   "first_law": "lei-1992-07701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7701-10.01.1992.html",
+     "sha256": "cf0e31ad87dff4170a50ce0cd3ede667cbbefa5d6c5cea69a992b7d6b85dbbf4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.701, DE 10 DE JANEIRO DE 1992\nDá denominação de \"Profª Lydia Scalet Walker\" à EEPG Batista Genari, em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lydia Scalet Walker\" a Escola Estadual de 1.º Grau Batista Genari, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\nLEI N. 7.701, DE 10 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07702",
+   "short": "Lei 7702/1992",
+   "title": "Lei nº 7.702, de 10/01/1992 (Dispõe sobre o direito de livre associação sindical dos servidores públicos)",
+   "url": "https://www.al.sp.gov.br/norma/18781",
+   "first_law": "lei-1992-07702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7702-10.01.1992.html",
+     "sha256": "1c336fb11d4a71426e3c27ab589923f20b288ef200de07c5fd93f75a514440af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.702, DE 10 DE JANEIRO DE 1992\nDispõe sobre o direito de livre associação sindical dos servidores públicos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É assegurado aos servidores públicos estaduais o direito de livre associação sindical, observados os princípios estabelecidos pela Constituição da República.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Nenhuma autorização do Poder Público será necessária para a fundação de associação sindical, devendo esta, para sua legitimidade de representação, cumprir disposto na Constituição da República.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O servidor sindicalizado não poderá ser desligado, a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, até um ano após o final do mandato, conforme inciso VIII do Artigo 8.º da Constituição Federal.\n§ 1.º - Não se aplica o disposto neste artigo ao servidor que cometer falta grave, devidamente apurada em procedimento disciplinar, ou no caso de exoneração ou dispensa a pedido do próprio servidor.\n§ 2.º - Não se aplica o \"caput\" deste artigo ao servidor contratado, por tempo determinado, para atender necessidade temporária de excepcional interesse público.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Serão descontados em folha de pagamento dos servidores:\nI - as contribuições obrigatórias por lei;\nII - as contribuições facultativas de Associação Sindical.\nParágrafo único - Os descontos de que trata este artigo obedecerão às normas fazendárias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nMiguel Tebar Barrionuevo\nSecretário da Administração e Modernização do Serviço Público\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07703",
+   "short": "Lei 7703/1992",
+   "title": "Lei nº 7.703, de 10/01/1992 (Proíbe a utilização do Bromato de Potássio na fabricação de pães e outros produtos similares de consumo alimentar, no Estado)",
+   "url": "https://www.al.sp.gov.br/norma/18782",
+   "first_law": "lei-1992-07703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7703-10.01.1992.html",
+     "sha256": "53c1719ebfeeecf600d0045d92b7832b4f94e6ae390286617fd891cd111d7abe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.703, DE 10 DE JANEIRO DE 1992\nProíbe a utilização do Bromato de Potássio na fabricação de pães e outros produtos similares de consumo alimentar, no Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É proibida a utilização do Bromato de Potássio na fabricação de pães e outros produtos similares de consumo alimentar, no Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Entendem-se por produtos similares os biscoitos, bolachas e demais alimentos fabricados nas panificadoras e indústrias do ramo.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nJosé Antonio Barros Munhoz\nSecretário de Agricultura e Abastecimento\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de janeiro de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07704",
+   "short": "Lei 7704/1992",
+   "title": "Lei nº 7.704, de 14/01/1992 (Dá denominação de \"Profª. Lucilia Ferrari\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/18784",
+   "first_law": "lei-1992-07704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-01-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7704-14.01.1992.html",
+     "sha256": "d37933a4b4649817940d7476be4d67c7072e2a086288d05108b5d19246fbb239",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.704, DE 14 DE JANEIRO DE 1992\nDá denominação de \"Profª. Lucilia Ferrari\" ao Centro Específico de Formação e Aperfeiçoamento do Magistério - CEFAM, em São José do Rio Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lucilia Ferrari\" o Centro Específico de Formação e Aperfeiçoamento do Magistério (CEFAM), em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de janeiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Patrício Cintra do Prado Filho\nRespondendo pelo expediente da Secretaria da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 14 de janeiro de 1992.\nLEI N. 7.704, DE 14 DE JANEIRO DE 1992\nRetificação do D.O. de 11-1-92\nLeia-se como segue e não como foi publicado\nFernando Gomes de Morais\nSecretário da Educação\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07705",
+   "short": "Lei 7705/1992",
+   "title": "Lei nº 7.705, de 19/02/1992 (Estabelece normas para abate de animais destinados ao consumo e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/18680",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1992-07705"
+   ],
+   "versions": [
+    {
+     "from": "1999-12-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7705-19.02.1992.html",
+     "sha256": "38f6aa8005ad996980000c8f0ce5ef8e81775c82dbaac63c9f9badc2b0c477b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.705, DE 19 DE FEVEREIRO DE 1992\n(Projeto de Lei nº 297, de 1990, do Deputado Oswaldo Bettio)\nEstabelece normas para abate de animais destinados ao consumo e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Revogado.\n§ 1º - Revogado.\n- Artigo 1º e § 1º revogados pela Lei nº 11.977, de 25/08/2005, a partir de 10/10/2005.\n§ 2º - Nos casos em que se utilizar tanque de escaldagem a velocidade no trilho aéreo será regulada de forma a impedir a queda de animais ainda vivos nestes recipientes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O boxe deverá ser adequado para uso do equipamento do abate de método científico, visando à contenção de um animal por vez.\n§ 1º - O fechamento da comporta do boxe somente será efetuado após a entrada total do animal naquele compartimento, evitando-se assim que a comporta venha atingir e ferir parte do corpo do animal.\n§ 2º - O choque elétrico, para mover animais no corredor de abate, terá a menor carga possível, usado com o máximo critério e não será aplicado, em qualquer circunstância, sobre as partes sensíveis do animal, como mucosa, vulva, ânus, nariz e olhos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - É vedado o abate de fêmeas com mais de dois terços do tempo normal de gestação ou em parto recente, ou ainda, de animais caquéticos ou que padeçam de qualquer enfermidade, que torne a carne imprópria para o consumo.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - É vedado o abate de qualquer animal que não tenha permanecido pelo menos 24 horas em descanso em dependências adequadas do estabelecimento.\n§ 1º - O período de repouso poderá ser reduzido quando o tempo de viagem não for superior a duas horas e os animais forem procedentes de campos, mercados ou feiras, sob controle sanitário e permanente.\n§ 2º - O repouso, em qualquer circunstância, não será inferior a seis horas.\n§ 3º - Durante o período de repouso o animal será alimentado somente com água.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - O corredor de abate será adequado à espécie do animal a que se destina, visando facilitar seu deslocamento, sem provocar ferimentos ou contusões.\nParágrafo único - O animal que cair no corredor de abate será insensibilizado no local onde tombou antes de ser arrastado para o boxe.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Os animais quando estiverem aguardando o abate, não poderão ser alvo de maus tratos, provocações ou outras formas de falsa diversão pública, ou ainda, sujeitos a qualquer condição que provoque estresse ou sofrimento físico e psíquico.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Os animais doentes, agonizantes, com fraturas, contusões generalizadas ou hemorragias, deverão ser abatidos, de forma emergente, no local e com métodos científicos.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Não será permitida a presença de menores de idade no local de abate nem de pessoas estranhas ao serviço, salvo funcionários autorizados, representantes de órgãos governamentais e membros de associações protetoras de animais, mediante autorização dos Serviços de Inspeção, desde que estejam devidamente uniformizados.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Para efeito desta lei, são aplicáveis as seguintes definições:\nI - \"Matadouro-Frigorífico\" - é o estabelecimento dotado de instalações completas para o abate de várias espécies vendidas em açougue com o aproveitamento dos subprodutos não comestíveis, possuindo instalações de frio industrial;\nII - \"Matadouro\" - é o estabelecimento dotado de instalações adequadas para o abate de quaisquer espécies vendidas em açougue com ou sem dependências para a industrialização;\nIII - \"Abatedouro\" - é o estabelecimento dotado de instalações para o abate de aves, suínos com peso máximo de 60 quilos, coelhos, ovinos e caprinos;\nIV - \"Animais de consumo\" - diz-se dos animais de qualquer espécie destinados à alimentação humana ou de outros animais;\nV - \"Métodos científicos\" - são todos aqueles processos que provoquem a perda total da consciência e da sensibilidade previamente à sangria;\nVI - \"Métodos mecânicos\" - são aqueles que se utilizam de pistolas mecânicas de penetração ou concussão que provocam coma cerebral imediato;\nVII - \"Métodos elétricos\" - são os que se utilizam de aparelhos com eletrodos que provocam uma passagem de corrente elétrica pelo cérebro do animal, tornando-o inconsciente e insensível (eletronarcose);\nVIII - \"Métodos químicos\" - é o caso do emprego do \"CO2\" (dióxido de carbono) em mistura adequada com o ar ambiental, que provoque a perda de consciência nos animais.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Sem prejuízo das penalidades definidas pela legislação federal, estadual e municipal, o não cumprimento do estabelecido nesta lei sujeitará o infrator às seguintes sanções:\nI - multa simples ou diária, nos valores correspondentes, no mínimo, a 10 (dez) e, no máximo, a 1.000 (mil) Unidades Fiscais do Estado de São Paulo - UFESPs ou por outro índice que a venha substituir, vigente na data da infração ou no dia imediatamente posterior, agravada em casos de reincidência específica, vedada a sua cobrança pelo Estado, se já tiver sido aplicada pela União ou Município multa pela mesma infração;\nII - perda ou restrição de incentivos e benefícios fiscais concedidos pelo Estado;\nIII - perda ou suspensão de participação em linhas de financiamento em estabelecimentos oficiais de crédito, instituídos pelo Poder Público Estadual;\nIV - suspensão temporária de sua atividade, até 60 (sessenta) dias, por ato do Secretário de Estado competente; e\nV - suspensão definitiva de sua atividade, por ato do Governador do Estado, desde que ocorra qualquer das seguintes hipóteses:\na) reincidência continuada, caracterizada pela ação ou omissão inicialmente punida;\nb) dolo, mesmo eventual;\nc) infração reiterada no período noturno, em domingo feriado e dia declarado ponto facultativo estadual;\nd) danos permanentes à saúde humana; e\ne) emprego reiterado de métodos cruéis na morte de animais.\n§ 1º - O valor das multas referidas no inciso I deste artigo será cobrado em dobro, se a infração tiver sido praticada no período noturno, em domingo, feriado ou dia declarado ponto facultativo estadual.\n§ 2º - Nos casos previstos nos incisos II e III deste artigo, o ato declaratório da perda, restrição ou suspensão caberá à autoridade administrativa ou financeira que concedeu os benefícios, incentivos ou financiamentos, mediante a respectiva comunicação, de responsabilidade da autoridade competente.\n§ 3º - A suspensão temporária referida no inciso IV poderá ser interrompida por ato do Secretário de Estado, no caso de comprovada a reparação do fato motivador da sanção.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Os órgãos e instituições públicos responsáveis pela aplicação desta lei deverão comunicar ao Ministério Público, de imediato, a inobservância de suas exigências e de seu regulamento.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - O disposto no artigo 1º e no \"caput\" do artigo 2º desta lei será exigido a partir do décimo segundo mês de sua vigência.\nParágrafo único - O prazo referido neste artigo poderá ser prorrogado por até doze meses, a juízo da autoridade competente e mediante requerimento do interessado, desde que devidamente comprovada a impossibilidade técnica de adaptação de suas instalações e equipamentos às exigências contidas no artigo 1º e no \"caput\" do artigo 2º desta lei.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - O Poder Executivo regulamentará o disposto nesta lei no prazo de 90 (noventa) dias, contados de sua publicação, e estabelecerá o procedimento administrativo e os agentes públicos para sua aplicação, bem como o valor das multas e o prazo de suspensão temporária de atividade, referidos nos incisos I e IV do seu artigo 10, de acordo com a gravidade da infração.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de fevereiro de 1992.\nLUIZ ANTONIO FLEURY FILHO\nJosé Antonio Barros Munhoz\nSecretário de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de fevereiro de 1992.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 7.705, de 19/02/1992) was altered 1 time(s) by the dates the portal cites, the latest on 1999-12-20."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07706",
+   "short": "Lei 7706/1992",
+   "title": "Lei nº 7.706, de 11/03/1992 (Autoriza a Fazenda do Estado a doar terreno situado no Município da Estância Climática de Santa Rita do Passa Quatro)",
+   "url": "https://www.al.sp.gov.br/norma/18563",
+   "first_law": "lei-1992-07706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7706-11.03.1992.html",
+     "sha256": "752c3f21a8595f1368ed896bdf47dab31514ffbca3e4d7d6164c5270ab7174f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.706, DE 11 DE MARÇO DE 1992\nAutoriza a Fazenda do Estado a doar terreno situado no Município da Estância Climática de Santa Rita do Passa Quatro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município da Estância Climática de Santa Rita do Passa Quatro, terreno, com 27.943,71m², destinado à construção de matadouro, caracterizado na Planta n.º 721, constante do Processo n.º 25.890/89-7-SS, que assim se descreve e confronta:\ninicia no ponto \"A\", situado à margem direita da Rodovia SP-328, sentido Ribeirão Preto/Santa Rita do Passa Quatro e margem esquerda do Córrego Capituva, afluente do Rio Mogi; deste ponto segue confrontando com a SP-328 numa distância de 318,83m (trezentos e dezoito metros e oitenta e três centímetros), até o ponto \"B\"; daí deflete à direita, segue confrontando com a Horta do Hospital, na distância de 125,59m (cento e vinte e cinco metros e cinqüenta e nove centímetros), até o ponto \"C\"; daí deflete à direita, segue 45,87m (quarenta e cinco metros e oitenta e sete centímetros), até o ponto \"D\"; daí deflete à direita e desce o Córrego Capituva sempre confrontando com este pela margem esquerda, numa distância de 317,50m (trezentos e dezessete metros e cinqüenta centímetros), até o ponto inicial \"A\", encerrando a área de 27.943,71m² (vinte e sete mil, novecentos e quarenta e três metros quadrados e setenta e um decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do terreno para o fim a que se destina, observada a legislação atinente à espécie, e impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplmento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFrederico Mathias Mazzucchelli\nSecretário da Fazenda\nNader Wafae\nSecretário da Saúde\nEduardo Maia de Castro Ferraz\nSecretário de Planejamento e Gestão\nAlaor Caffé Alves\nSecretário do Meio Ambiente\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1992.\nLEI N. 7.706, DE 11 DE MARÇO DE 1992\nRetificação\nArtigo 1.º - na 21.ª linha\nonde se lê: ... de 317,50m (trezentos e dezessete metros e cinqüenta centmetros)\nleia-se..... 317,50m (trezentos e dezessete metros e cinqüenta centímetros).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07707",
+   "short": "Lei 7707/1992",
+   "title": "Lei nº 7.707, de 11/03/1992 (Autoriza a Fazenda do Estado a doar imóvel situado em Marília)",
+   "url": "https://www.al.sp.gov.br/norma/18564",
+   "first_law": "lei-1992-07707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7707-11.03.1992.html",
+     "sha256": "d1d20ada53b76d410d76623b17beadbd637287758d3c43c84ecb3d3fb1b0e3b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.707, DE 11 DE MARÇO DE 1992\nAutoriza a Fazenda do Estado a doar imóvel situado em Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Departamento Nacional de Estradas de Rodagem - DNER, faixa de terra, com 18.809m², da Estação Experimental de Marília, do Instituto Florestal, destinada à travessia da BR-153, caracterizada na Planta n.º 0146-B1, constante do Processo n.º 201/82-PR-ll/PGE, que assim se descreve e confronta:\ntem início no ponto \"1\", situado na interseção da cerca de divisa da Estação Experimental de Marília do Instituto Florestal da Secretaria do Meio Ambiente com a cerca de divisa do lote 99 do loteamento \"Núcleo Fazenda Santa Helena\", e ainda distante 35m (trinta e cinco metros) do eixo da rodovia em normal a estaca 1447 + 9,38m (nove metros e trinta e oito centímetros) ou km 222 + 516m (quinhentos e dezesseis metros); desse ponto, segue confrontando com o lote 99, na distância de 72,47m (setenta e dois metros e quarenta e sete centímetros), até o ponto \"2\"; desse ponto, deflete à direita e segue confrontando com a Estação Experimental de Marília, na distância de 284,25m (duzentos e oitenta e quatro metros e vinte e cinco centímetros), até o ponto \"3\"; desse ponto, deflete à direita e segue confrontando com o lote 112, na distância de 71,08m (setenta e um metros e oito centímetros), até o ponto \"4\"; desse ponto, deflete à direita e segue confrontando com a Estação Experimental de Marília, na distância de 253,15m (duzentos e cinqüenta e três metros e quinze centímetros), até o ponto inicial \"1\", perfazendo esses alinhamentos e distâncias a superfície de 18.809m2 (dezoito mil, oitocentos e nove metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do terreno para o fim a que se destina, observada a legislação atinente à espécie, e impeçam a sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAlaor Caffé Alves\nSecretário do Meio Ambiente\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico Legislativa, aos 11 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07708",
+   "short": "Lei 7708/1992",
+   "title": "Lei nº 7.708, de 11/03/1992 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/18565",
+   "first_law": "lei-1992-07708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7708-11.03.1992.html",
+     "sha256": "e6e2de9df876ce5c64be02292ad0e4709a36186fad4606fd48c326b38e546501",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.708, DE 11 DE MARÇO DE 1992\nDeclara de utilidade pública a \"Associação de Pais e Amigos Excepcionais de Presidente Epitácio - APAE\", com sede em Presidente Epitácio.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Presidente Epitácio\" - APAE -, com sede em Presidente Epitácio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nNader Wafae\nSecretário da Saúde\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07709",
+   "short": "Lei 7709/1992",
+   "title": "Lei nº 7.709, de 11/03/1992 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/18566",
+   "first_law": "lei-1992-07709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7709-11.03.1992.html",
+     "sha256": "3f5d7d58258323f8bfb5075fa9e8b882d0a9bbacdfd6b5283d46dcaff3cdf947",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.709, DE 11 DE MARÇO DE 1992\nDeclara de utilidade pública o \"Lar São Francisco de Assis\", com sede em Mogi Mirim.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar \"São Francisco de Assis\", com sede em Mogi Mirim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07710",
+   "short": "Lei 7710/1992",
+   "title": "Lei nº 7.710, de 11/03/1992 (Dá denominação de \"Jornalista Washington Luiz de Andrade\" à EEPG Jardim Ferrarezi, em Pirassununga.)",
+   "url": "https://www.al.sp.gov.br/norma/18567",
+   "first_law": "lei-1992-07710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7710-11.03.1992.html",
+     "sha256": "c99540bc822cee3f12275282617e675b799f35aeb84a42a4d355de3773ba3e30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.710, DE 11 DE MARÇO DE 1992\nDá denominação de \"Jornalista Washington Luiz de Andrade\" à EEPG Jardim Ferrarezi, em Pirassununga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jornalista Washington Luiz de Andrade\" a Escola Estadual de 1.º Grau Jardim Ferrarezi, em Piraçununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07711",
+   "short": "Lei 7711/1992",
+   "title": "Lei nº 7.711, de 11/03/1992 (Dá denominação de \"Prof. Fábio Hacl Pínola\" à EEPG do Bairro Vicente Nunes, em Nazaré Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/18568",
+   "first_law": "lei-1992-07711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7711-11.03.1992.html",
+     "sha256": "9d5a8a85fda2a2814ac7216a323c3f7fd0c895e7e99673aa54afc4ad0d8c2c04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.711, DE 11 DE MARÇO DE 1992\nDá denominação de \"Prof. Fábio Hacl Pínola\" à EEPG do Bairro Vicente Nunes, em Nazaré Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Fábio Hacl Pínola\" a Escola Estadual de 1.º Grau do Bairro Vicente Nunes, em Nazaré Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07712",
+   "short": "Lei 7712/1992",
+   "title": "Lei nº 7.712, de 16/03/1992 (Autoriza a Fazenda do Estado a suprimir encargos atinentes à doação que especifica e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/18577",
+   "first_law": "lei-1992-07712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7712-16.03.1992.html",
+     "sha256": "d010d50917f53d3dae46a24fd28dfea8dc1d7f1f0c2dfcb6830181228e2c34c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.712, DE 16 DE MARÇO DE 1992\nAutoriza a Fazenda do Estado a suprimir encargos atinentes à doação que especifica e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a suprimir os encargos previstos na Lei n. 3.442, de 14 de agosto de 1956, que trata da doação de imóvel à Irmandade de Misericórdia de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A escritura deverá consignar que o imóvel será utilizado exclusivamente para fins de interesse público, devendo dela constar, também, cláusula pela qual a Irmandade de Misericórdia de Campinas se obriga a outorgar a Universidade Estadual de Campinas - Unicamp, plena, geral e irrevogável quitação de todo e qualquer débito referente à ocupação pela Unicamp do prédio situado à Rua Benjamin Constant n.º 1.657, naquela cidade.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07713",
+   "short": "Lei 7713/1992",
+   "title": "Lei nº 7.713, de 16/03/1992 (Dá denominação de \"Prof. Edevaldo Perassi\" à EEPG Jardim Santo André, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/18578",
+   "first_law": "lei-1992-07713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7713-16.03.1992.html",
+     "sha256": "2d9fa170221b61487466d53dc85f3f668ab72476ea9c0a52e62c72175efbf4a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.713, DE 16 DE MARÇO DE 1992\nDá denominação de \"Prof. Edevaldo Perassi\" à EEPG Jardim Santo André, em Santo André.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Edevaldo Perassi\" a Escola Estadual de 1.º Grau Jardim Santo André, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretario da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 16 de março de 1992.\nLEI N. 7.713, DE 16 DE MARÇO DE 1992\nRetificação\nOnde se lê:... (Projeto de Lei n.83/91, do deputado Israel Zekcer)\nleia-se: ... (Projeto de Lei n.º 783/91, do Deputado Israel Zekcer)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07714",
+   "short": "Lei 7714/1992",
+   "title": "Lei nº 7.714, de 16/03/1992 (Dá denominação de \"Profª  Maria de Oliveira\" à EEPG do Bairro de Serrinha, em Tabapuã.)",
+   "url": "https://www.al.sp.gov.br/norma/18579",
+   "first_law": "lei-1992-07714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7714-16.03.1992.html",
+     "sha256": "b7d5186f5dab80f2d25d0261e1d7ed9e973b2c5536660096a26ec400370be845",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.714, DE 16 DE MARÇO DE 1992\nDá denominação de \"Profª Maria de Oliveira\" à EEPG do Bairro de Serrinha, em Tabapuã.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria de Oliveira\" a Escola Estadual de 1.º Grau do Bairro da Serrinha, em Tabapuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 16 de março de 1992.\nLEI N. 7.714, DE 16 DE MARÇO DE 1992\nRetificações\nOnde se lê:... (Projeto de Lei n. 853/91, do deputado Arthur Alves Pinto)\nleia-se:... (Projeto de lei n.º 853/91, do Deputado Arthur Alves Pinto)\nArtigo 1.º - na 2.º linha\nOnde se lê: ... do Bairro de Serrinha, ...\nLeia-se: ... do Bairro da Serrinha, ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07715",
+   "short": "Lei 7715/1992",
+   "title": "Lei nº 7.715, de 19/03/1992 (Dá denominação de \"Prof. José Machado Neto\" à EEPG Jardim São José, em Araçatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/18582",
+   "first_law": "lei-1992-07715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7715-19.03.1992.html",
+     "sha256": "d8e10f5d0eb7dc4b7d33454acc9dc0f8be3fdacc6d5f676ae54b6e8f617bb9e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.715, DE 19 DE MARÇO DE 1992\nDá denominação de \"Prof. José Machado Neto\" à EEPG Jardim São José, em Araçatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Machado Neto\" a Escola Estadual de 1.º Grau Jardim São José, em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07716",
+   "short": "Lei 7716/1992",
+   "title": "Lei nº 7.716, de 19/03/1992 (Dá denominação de \"Profª. Joanna Di Felippe\" à EEPG(R) do Bairro Santa Luzia, em Espírito Santo.)",
+   "url": "https://www.al.sp.gov.br/norma/18583",
+   "first_law": "lei-1992-07716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7716-19.03.1992.html",
+     "sha256": "d0e55d0ba86f50dfe3bf9aec9589fc23c98a68da4ee23ce02543d8a57a5e0dff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.716, DE 19 DE MARÇO DE 1992\nDá denominação de \"Profª. Joanna Di Felippe\" à EEPG(R) do Bairro Santa Luzia , em Espírito Santo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Joanna Di Felippe\" a Escola Estadual de 1.º Grau (Rural) do Bairro Santa Luzia, em Espírito Santo do Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07717",
+   "short": "Lei 7717/1992",
+   "title": "Lei nº 7.717, de 19/03/1992 (Dá denominação de \"Prof. João de Marins Peixoto Filho\", à EEPG (R) do Bairro São Bernardo, em Rafard.)",
+   "url": "https://www.al.sp.gov.br/norma/18584",
+   "first_law": "lei-1992-07717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7717-19.03.1992.html",
+     "sha256": "ff2fbc9ee8f0221bdb47b4809079e849ba2e4b2a6f42d66a3bd969453f2319bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.717, DE 19 DE MARÇO DE 1992\nDá denominação de \"Prof. João de Marins Peixoto Filho\", à EEPG (R) do Bairro São Bernardo, em Rafard.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. João de Marins Peixoto Filho\" a Escola Estadual de 1.º Grau (Rural) do Bairro São Bernardo, em Rafard.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07718",
+   "short": "Lei 7718/1992",
+   "title": "Lei nº 7.718, de 19/03/1992 (Dá denominação de \"Profª Doracy Baptista de Campos Pereira\", à EEPG da Vila Brasileira, no Distrito de Brás Cubas, em Mogi das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/18585",
+   "first_law": "lei-1992-07718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7718-19.03.1992.html",
+     "sha256": "c0e0d3820992b86b21f8f1b660896c95ff70d2fa337748c23461c3e08109f0b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.718, DE 19 DE MARÇO DE 1992\nDá denominação de \"Profª Doracy Baptista de Campos Pereira\", à EEPG da Vila Brasileira, no Distrito de Brás Cubas, em Mogi das Cruzes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Doracy Baptista de Campos Pereira\" a Escola Estadual de 1.º Grau da Vila Brasileira, no Distrito de Brás Cubas, em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07719",
+   "short": "Lei 7719/1992",
+   "title": "Lei nº 7.719, de 19/03/1992 (Dá denominação de \"Crianças de Cotia\" à EEPG(A) do Parque Mirizzola, em Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/18586",
+   "first_law": "lei-1992-07719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/original-lei-7719-19.03.1992.html",
+     "sha256": "924368180ce21131434fc16133c8d7619395dc32696dd9562f71cb232a4c603a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.719, DE 19 DE MARÇO DE 1992\n(Projeto de lei n. 557/91, do deputado Campos Machado)\nDá denominação de \"Crianças de Cotia\" à EEPG(A) do Parque Mirizzola, em Cotia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Crianças de Cotia\" a Escola Estadual de 1º Grau (Agrupada) do Parque Mirizzola, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07720",
+   "short": "Lei 7720/1992",
+   "title": "Lei nº 7.720, de 19/03/1992 (Dá denominação de \"Dr. Walter Pimentel\" ao Centro de Saúde I, em Tupã.)",
+   "url": "https://www.al.sp.gov.br/norma/18587",
+   "first_law": "lei-1992-07720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7720-19.03.1992.html",
+     "sha256": "5009f2306c0435e713b9dbe8d4120e28cfa595a7fd3bece135e5ac1168a82b0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.720, DE 19 DE MARÇO DE 1992\nDá denominação de \"Dr. Walter Pimentel\" ao Centro de Saúde I, em Tupã.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Walter Pimentel\" o Centro de Saúde I, em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07721",
+   "short": "Lei 7721/1992",
+   "title": "Lei nº 7.721, de 19/03/1992 (Dá denominação de \"Juvenal Alves de Oliveira\" à Casa da Agricultura de Nipoã, em Nipoã.)",
+   "url": "https://www.al.sp.gov.br/norma/18588",
+   "first_law": "lei-1992-07721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7721-19.03.1992.html",
+     "sha256": "07e0f7a79f9b563df74b8e6bcbf1af06e7d0b04ff895cde259520ab1cd48feec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.721, DE 19 DE MARÇO DE 1992\nDá denominação de \"Juvenal Alves de Oliveira\" à Casa da Agricultura de Nipoã, em Nipoã.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Juvenal Alves de Oliveira\" a Casa da Agricultura de Nipoã, em Nipoã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nJosé Antonio Barros Munhoz\nSecretário de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07722",
+   "short": "Lei 7722/1992",
+   "title": "Lei nº 7.722, de 30/03/1992 (Dá denominação de \"Profª. Solange de Andrade Godoy Fermoselli\" à EEPG(R) do Bairro Gerivá, em São João da Boa Vista.)",
+   "url": "https://www.al.sp.gov.br/norma/18553",
+   "first_law": "lei-1992-07722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7722-30.03.1992.html",
+     "sha256": "dec1e34d439014caef425f96f7e9bd9019c8145f561c9da1c10f2752e05874c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.722, DE 30 DE MARÇO DE 1992\nDá denominação de \"Profª. Solange de Andrade Godoy Fermoselli\" à EEPG(R) do Bairro Gerivá, em São João da Boa Vista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Solange de Andrade Godoy Fermoselli\" a Escola Estadual de 1.° Grau (Rural) do Bairro Gerivá, em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Artigo 1.° da Lei n.7.260, de 10 de maio de 1991, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Pedro Vaz de Lima\" a Escola Estadual de 1.° Grau (Rural) da Fazenda São Pedro, em São João da Boa Vista.\"\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 30 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07723",
+   "short": "Lei 7723/1992",
+   "title": "Lei nº 7.723, de 30/03/1992 (Dá denominação de \"Argemiro Custódio Alexandre\" ao Viaduto da Rodovia SP-344, situado no km 204, em Aguaí)",
+   "url": "https://www.al.sp.gov.br/norma/18554",
+   "first_law": "lei-1992-07723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7723-30.03.1992.html",
+     "sha256": "c073d67fa41d992135a1f9b5a4ef50b1f3d671facbb3283a7856fb5160648581",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.723, DE 30 DE MARÇO DE 1992\nDá denominação de \"Argemiro Custódio Alexandre\" ao Viaduto da Rodovia SP-344, situado no km 204, em Aguaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador Argemiro Custódio Alexandre\" o viaduto sobre os trilhos da Fepasa, situado no km 204 da Rodovia SP-344, em Aguaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 30 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1992-07724",
+   "short": "Lei 7724/1992",
+   "title": "Lei nº 7.724, de 30/03/1992 (Dá denominação de \"Vasco Pigozzi\" à via de acesso que liga Osvaldo Cruz à SP-294 - Rodovia Comandante João Ribeiro de Passos.)",
+   "url": "https://www.al.sp.gov.br/norma/18555",
+   "first_law": "lei-1992-07724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1992-03-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1992/lei-7724-30.03.1992.html",
+     "sha256": "6c8e402345b3da54e612575604fd572a1ce1c7a774bbd5cd9a75eb54aefe59f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.724, DE 30 DE MARÇO DE 1992\nDá denominação de \"Vasco Pigozzi\" à via de acesso que liga Osvaldo Cruz à SP-294 - Rodovia Comandante João Ribeiro de Passos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vasco Pigozzi\" a via de acesso que liga Osvaldo Cruz à SP-294 - Rodovia Comandante João Ribeiro de Passos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de março de 1992.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 30 de março de 1992.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

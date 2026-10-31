@@ -1,0 +1,2322 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-2004-11719": {
+   "label": "Lei nº 11.719, de 24/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-24",
+   "published": "2004-05-25",
+   "url": "https://www.al.sp.gov.br/norma/51002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11720": {
+   "label": "Lei nº 11.720, de 24/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-24",
+   "published": "2004-05-25",
+   "url": "https://www.al.sp.gov.br/norma/51003",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11721": {
+   "label": "Lei nº 11.721, de 24/05/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2004-05-24",
+   "published": "2004-05-25",
+   "url": "https://www.al.sp.gov.br/norma/51004",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11725": {
+   "label": "Lei nº 11.725, de 24/05/2004",
+   "title": "Dá denominação a passarela que especifica",
+   "kind": "law",
+   "enacted": "2004-05-24",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51043",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11722": {
+   "label": "Lei nº 11.722, de 25/05/2004",
+   "title": "Dá denominação a trevo de acesso que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51040",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11723": {
+   "label": "Lei nº 11.723, de 25/05/2004",
+   "title": "Dá denominação a viaduto que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11724": {
+   "label": "Lei nº 11.724, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51042",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11726": {
+   "label": "Lei nº 11.726, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51044",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11727": {
+   "label": "Lei nº 11.727, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51045",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11728": {
+   "label": "Lei nº 11.728, de 25/05/2004",
+   "title": "Dá denominação a viaduto que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11729": {
+   "label": "Lei nº 11.729, de 25/05/2004",
+   "title": "Dá denominação a viaduto que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11730": {
+   "label": "Lei nº 11.730, de 25/05/2004",
+   "title": "Dá denominação ao auditório principal do Parque Estadual Fernando Costa, em São Paulo ",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11731": {
+   "label": "Lei nº 11.731, de 25/05/2004",
+   "title": "Dá denominação a Rodovia que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51049",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11732": {
+   "label": "Lei nº 11.732, de 25/05/2004",
+   "title": "Dá denominação à ponte sobre o rio Sorocaba, no Município de Tatuí",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51050",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11733": {
+   "label": "Lei nº 11.733, de 25/05/2004",
+   "title": "Dá denominação a rodovia que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51051",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11734": {
+   "label": "Lei nº 11.734, de 25/05/2004",
+   "title": "Dá denominação a passagem que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51052",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11735": {
+   "label": "Lei nº 11.735, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51053",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11736": {
+   "label": "Lei nº 11.736, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11737": {
+   "label": "Lei nº 11.737, de 25/05/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-05-25",
+   "published": "2004-05-26",
+   "url": "https://www.al.sp.gov.br/norma/51055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11738": {
+   "label": "Lei nº 11.738, de 28/05/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica\r\n",
+   "kind": "law",
+   "enacted": "2004-05-28",
+   "published": "2004-05-29",
+   "url": "https://www.al.sp.gov.br/norma/51102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11739": {
+   "label": "Lei nº 11.739, de 03/06/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2004-06-03",
+   "published": "2004-06-04",
+   "url": "https://www.al.sp.gov.br/norma/51119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11740": {
+   "label": "Lei nº 11.740, de 03/06/2004",
+   "title": "Dá denominação a conjunto habitacional que especifica",
+   "kind": "law",
+   "enacted": "2004-06-03",
+   "published": "2004-06-04",
+   "url": "https://www.al.sp.gov.br/norma/51120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11741": {
+   "label": "Lei nº 11.741, de 03/06/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2004-06-03",
+   "published": "2004-06-04",
+   "url": "https://www.al.sp.gov.br/norma/51121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11742": {
+   "label": "Lei nº 11.742, de 03/06/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2004-06-03",
+   "published": "2004-06-04",
+   "url": "https://www.al.sp.gov.br/norma/51122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11743": {
+   "label": "Lei nº 11.743, de 15/06/2004",
+   "title": "Dá denominação a Grupamento de Bombeiros que especifica",
+   "kind": "law",
+   "enacted": "2004-06-15",
+   "published": "2004-06-16",
+   "url": "https://www.al.sp.gov.br/norma/51143",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11744": {
+   "label": "Lei nº 11.744, de 16/06/2004",
+   "title": "Dá denominação a próprio estadual que especifica",
+   "kind": "law",
+   "enacted": "2004-06-16",
+   "published": "2004-06-17",
+   "url": "https://www.al.sp.gov.br/norma/51150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11745": {
+   "label": "Lei nº 11.745, de 16/06/2004",
+   "title": "Dá denominação a estabelecimento de ensino que especifica",
+   "kind": "law",
+   "enacted": "2004-06-16",
+   "published": "2004-06-17",
+   "url": "https://www.al.sp.gov.br/norma/51151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11746": {
+   "label": "Lei nº 11.746, de 16/06/2004",
+   "title": "Dá denominação à Unidade Mista de Saúde que especifica",
+   "kind": "law",
+   "enacted": "2004-06-16",
+   "published": "2004-06-17",
+   "url": "https://www.al.sp.gov.br/norma/51152",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11747": {
+   "label": "Lei nº 11.747, de 24/06/2004",
+   "title": "Autoriza o Instituto de Previdência do Estado de São Paulo - IPESP a alienar, mediante venda, imóvel situado na Capital",
+   "kind": "law",
+   "enacted": "2004-06-24",
+   "published": "2004-06-25",
+   "url": "https://www.al.sp.gov.br/norma/51186",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11748": {
+   "label": "Lei nº 11.748, de 25/06/2004",
+   "title": "Autoriza o DER a transmitir, por cessão gratuita, ao Município de Mira Estrela, os direitos possessórios de faixa de terra que especifica",
+   "kind": "law",
+   "enacted": "2004-06-25",
+   "published": "2004-06-26",
+   "url": "https://www.al.sp.gov.br/norma/51195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11749": {
+   "label": "Lei nº 11.749, de 25/06/2004",
+   "title": "Autoriza o DER a transmitir, por cessão gratuita, ao Município de Tabapuã, os direitos possessórios de faixa de terra que especifica",
+   "kind": "law",
+   "enacted": "2004-06-25",
+   "published": "2004-06-26",
+   "url": "https://www.al.sp.gov.br/norma/51196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11750": {
+   "label": "Lei nº 11.750, de 25/06/2004",
+   "title": "Autoriza o DER a transmitir, por cessão gratuita, ao Município de Ibirá, os direitos possessórios de faixa de terra que especifica",
+   "kind": "law",
+   "enacted": "2004-06-25",
+   "published": "2004-06-26",
+   "url": "https://www.al.sp.gov.br/norma/51197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11751": {
+   "label": "Lei nº 11.751, de 25/06/2004",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER a transmitir, por cessão gratuita, ao Município de Adolfo, os direitos possessórios que detém sobre faixa de terreno que especifica",
+   "kind": "law",
+   "enacted": "2004-06-25",
+   "published": "2004-06-26",
+   "url": "https://www.al.sp.gov.br/norma/51198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11752": {
+   "label": "Lei nº 11.752, de 01/07/2004",
+   "title": "Obriga a inclusão de advertência quanto aos meios de transmissão e de prevenção de doenças sexualmente transmissíveis nos locais que especifica",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11753": {
+   "label": "Lei nº 11.753, de 01/07/2004",
+   "title": "Cria o Certificado de Propriedade de Máquinas Agrícolas",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11754": {
+   "label": "Lei nº 11.754, de 01/07/2004",
+   "title": "Proíbe a industrialização e a comercialização de produtos e artefatos provenientes, direta ou indiretamente, da extração do xaxim \"Dicksonia sellowiana\", no Estado de São Paulo",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11755": {
+   "label": "Lei nº 11.755, de 01/07/2004",
+   "title": "Institui a Semana da Tradição Nordestina",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11756": {
+   "label": "Lei nº 11.756, de 01/07/2004",
+   "title": "Dispõe sobre a criação e comercialização de Achatina fulica no Estado de São Paulo e dá outras providências",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11758": {
+   "label": "Lei nº 11.758, de 01/07/2004",
+   "title": "Dá denominação a estabelecimento de ensino situado em Indaiatuba",
+   "kind": "law",
+   "enacted": "2004-07-01",
+   "published": "2004-07-02",
+   "url": "https://www.al.sp.gov.br/norma/51223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11760": {
+   "label": "Lei nº 11.760, de 07/07/2004",
+   "title": "Dá denominação a viaduto que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51238",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11761": {
+   "label": "Lei nº 11.761, de 07/07/2004",
+   "title": "Dá denominação a viaduto que especifica\r\n",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11762": {
+   "label": "Lei nº 11.762, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11763": {
+   "label": "Lei nº 11.763, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11764": {
+   "label": "Lei nº 11.764, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11765": {
+   "label": "Lei nº 11.765, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11766": {
+   "label": "Lei nº 11.766, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11767": {
+   "label": "Lei nº 11.767, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11768": {
+   "label": "Lei nº 11.768, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11769": {
+   "label": "Lei nº 11.769, de 07/07/2004",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2004-11770": {
+   "label": "Lei nº 11.770, de 07/07/2004",
+   "title": "Dá denominação a Delegacia de Polícia que especifica",
+   "kind": "law",
+   "enacted": "2004-07-07",
+   "published": "2004-07-08",
+   "url": "https://www.al.sp.gov.br/norma/51248",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2004-11719",
+   "short": "Lei 11719/2004",
+   "title": "Lei nº 11.719, de 24/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51002",
+   "first_law": "lei-2004-11719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11719-24.05.2004.html",
+     "sha256": "4150dd7d077d29705dde8dae501b8eb1b446da21bf68ee859f473ac94b0b39f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.719, DE 24 DE MAIO DE 2004\n(PL 1304/2003 - Beth Sahão)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Programa Beneficente \"Criança, Cidadão do Futuro\", com sede em Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11720",
+   "short": "Lei 11720/2004",
+   "title": "Lei nº 11.720, de 24/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51003",
+   "first_law": "lei-2004-11720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11720-24.05.2004.html",
+     "sha256": "5d7814e9a92e117f9592a16a4b24297a255af20fce2035c11079bdd798276b6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.720, DE 24 DE MAIO DE 2004\n(PL 1313/2003 - Vitor Sapienza)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Lar da Criança Renascer, com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11721",
+   "short": "Lei 11721/2004",
+   "title": "Lei nº 11.721, de 24/05/2004 (Dá denominação a estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51004",
+   "first_law": "lei-2004-11721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11721-24.05.2004.html",
+     "sha256": "a2e0b434002061c2c18bff279bb155b516e04eb34e6888b3bc9c6d51af36e075",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.721, DE 24 DE MAIO DE 2004\n(PL 44/2004 - Alberto 'Turco Loco' Hiar)\nDá denominação a estabelecimento de ensino que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Profª Dirce Leopoldina Cintra Villas Boas\" a Escola Estadual Terra dos Ipês II, em Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 2004\nCLÁUDIO LEMBO\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11725",
+   "short": "Lei 11725/2004",
+   "title": "Lei nº 11.725, de 24/05/2004 (Dá denominação a passarela que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51043",
+   "first_law": "lei-2004-11725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11725-24.05.2004.html",
+     "sha256": "3f96928fd265696da273526c13339aeafade0bbc8ff3d940be16bdead475f812",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.725, DE 24 DE MAIO DE 2004\n( PL 264/2003 - Luiz Gonzaga Vieira)\nDá denominação a passarela que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"João Francisco Fior\" a passarela localizada no km 189,42 da Rodovia Anhanguera - SP 330, no Município de Leme.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11722",
+   "short": "Lei 11722/2004",
+   "title": "Lei nº 11.722, de 25/05/2004 (Dá denominação a trevo de acesso que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51040",
+   "first_law": "lei-2004-11722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11722-25.05.2004.html",
+     "sha256": "566d54faddae7c2ad64743d276db95923a269a1f2b0f11711e4dea135f033eea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.722, DE 25 DE MAIO DE 2004\n(PL 816/2001 - Célia Leão)\nDá denominação a trevo de acesso que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Renato Righetto\" o trevo de acesso localizado no km 137 da Rodovia Dom Pedro I - SP 065, no Município de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11723",
+   "short": "Lei 11723/2004",
+   "title": "Lei nº 11.723, de 25/05/2004 (Dá denominação a viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51041",
+   "first_law": "lei-2004-11723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11723-25.05.2004.html",
+     "sha256": "8534d439917d349ce91b97117dc3123701abbd560f20b9798fffbfa7b1448403",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.723, DE 25 DE MAIO DE 2004\n(PL 592/2002 - Sidney Beraldo)\nDá denominação a viaduto que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Joaquim Leite de Souza Junior\" o viaduto localizado no km 188,416 da Rodovia SP-342, no Município de Espírito Santo do Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11724",
+   "short": "Lei 11724/2004",
+   "title": "Lei nº 11.724, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51042",
+   "first_law": "lei-2004-11724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11724-25.05.2004.html",
+     "sha256": "27f53f25f8ad886ab09fa96f89937c511655d2a4cb44fad6761f6d82372303ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.724, DE 25 DE MAIO DE 2004\n( PL 142/2003 - Pedro Tobias)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Sociedade Creche Berçário \"Rodrigues de Abreu\", com sede em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11726",
+   "short": "Lei 11726/2004",
+   "title": "Lei nº 11.726, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51044",
+   "first_law": "lei-2004-11726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11726-25.05.2004.html",
+     "sha256": "9804f3e9af7659dfc0f41a206bbfd1fc405ce74dfd1bb3ca5a2fc892723e3157",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.726, DE 25 DE MAIO DE 2004\n( PL 437/2003 - Rodolfo Costa e Silva)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Lar São Vicente de Paulo de Lucélia, com sede em Lucélia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11727",
+   "short": "Lei 11727/2004",
+   "title": "Lei nº 11.727, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51045",
+   "first_law": "lei-2004-11727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11727-25.05.2004.html",
+     "sha256": "19a70d307f124246ce34ba0e236aa3582996408f8d071266c62e7ddf448b204a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.727, DE 25 DE MAIO DE 2004\n(PL 500/2003 - Vitor Sapienza)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Aliança Pela Vida - ALIVI, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11728",
+   "short": "Lei 11728/2004",
+   "title": "Lei nº 11.728, de 25/05/2004 (Dá denominação a viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51046",
+   "first_law": "lei-2004-11728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11728-25.05.2004.html",
+     "sha256": "9298b5e69ac798fd77c89542260410ce6790936206819dc6b5cdfef82a946573",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.728, DE 25 DE MAIO DE 2004\n(PL 600/2003 - Arnaldo Jardim)\nDá denominação a viaduto que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dirce Dalben\" o viaduto localizado no km 110,500 da Rodovia SP-330, no Município de Sumaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11729",
+   "short": "Lei 11729/2004",
+   "title": "Lei nº 11.729, de 25/05/2004 (Dá denominação a viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51047",
+   "first_law": "lei-2004-11729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11729-25.05.2004.html",
+     "sha256": "5093606d8e7f09f8c86344572915117b23444e7847c5c2c8afb00e8ae746bce2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.729, DE 25 DE MAIO DE 2004\n( PL 732/2003 - Edson Aparecido)\nDá denominação a viaduto que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr.Raul Franco de Mello\" o viaduto localizado na altura do km 592 da Rodovia Marechal Rondon, no Município de Lavínia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11730",
+   "short": "Lei 11730/2004",
+   "title": "Lei nº 11.730, de 25/05/2004 (Dá denominação ao auditório principal do Parque Estadual Fernando Costa, em São Paulo )",
+   "url": "https://www.al.sp.gov.br/norma/51048",
+   "first_law": "lei-2004-11730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11730-25.05.2004.html",
+     "sha256": "64f1fa51a9bbad471f4337730f637b8e179dcaab6f514f3c203f2ff2d3fc3349",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.730, DE 25 DE MAIO DE 2004\n( PL 909/2003 - Ricardo Trípoli)\nDá denominação ao auditório principal do Parque Estadual Fernando Costa, em São Paulo\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Paulinho Nogueira\" o auditório principal do Parque Estadual Fernando Costa \"Parque da Água Branca\", na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAntonio Duarte Nogueira Júnior\nSecretário de Agricultura e Abastecimento\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11731",
+   "short": "Lei 11731/2004",
+   "title": "Lei nº 11.731, de 25/05/2004 (Dá denominação a Rodovia que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51049",
+   "first_law": "lei-2004-11731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11731-25.05.2004.html",
+     "sha256": "3cd247f6e313347633ba6e55b6a6c302aa5e9b202cf3634e780ef4f844bac8de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.731, DE 25 DE MAIO DE 2004\n(PL 957/2003 - Edmir Chedid)\nDá denominação a Rodovia que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"José Nelson Schincariol\" a Rodovia SP 040/079, via expressa, que liga os Municípios de Itu e Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11732",
+   "short": "Lei 11732/2004",
+   "title": "Lei nº 11.732, de 25/05/2004 (Dá denominação à ponte sobre o rio Sorocaba, no Município de Tatuí)",
+   "url": "https://www.al.sp.gov.br/norma/51050",
+   "first_law": "lei-2004-11732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11732-25.05.2004.html",
+     "sha256": "3fad76766827575a434cad6189ac7b22b56b0dc38f5236dfb5fe84537ee9c0da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.732, DE 25 DE MAIO DE 2004\n( PL 1044/2003 - Luiz Gonzaga Vieira)\nDá denominação à ponte sobre o rio Sorocaba, no Município de Tatuí\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Engº Orlando Lisboa de Almeida\" a ponte sobre o rio Sorocaba localizada no km 125,2 da Rodovia Pres. Castello Branco - SP 280, no Município de Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11733",
+   "short": "Lei 11733/2004",
+   "title": "Lei nº 11.733, de 25/05/2004 (Dá denominação a rodovia que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51051",
+   "first_law": "lei-2004-11733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11733-25.05.2004.html",
+     "sha256": "c4212e05c731954b46ace971d51c8f28f8b83a51be0cb5699065e1fdb8beca16",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.733, DE 25 DE MAIO DE 2004\n(PL 1045/2003 - Roberto Engler)\nDá denominação a rodovia que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Vereador José Mercuri\" o trevo localizado no km 394,750 da Rodovia Cândido Portinari - SP 334, no cruzamento com a Rodovia Fábio Talarico - SP 345, no km 35,500, no Município de Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\nRetificação - LEI Nº 11.733, DE 25 DE MAIO DE 2004\n(Projeto de lei nº 1045/2003, do deputado Roberto Engler - PSDB)\nRetificação do D.O. de 26-5-2004\nNa ementa, leia-se como segue e não como constou:\nDá denominação a trevo que especifica\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11734",
+   "short": "Lei 11734/2004",
+   "title": "Lei nº 11.734, de 25/05/2004 (Dá denominação a passagem que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51052",
+   "first_law": "lei-2004-11734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11734-25.05.2004.html",
+     "sha256": "13b614cd71c4d1d6adc7e56b5c487c5e06bce52a5dd47ecb5af31f2420169632",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.734, DE 25 DE MAIO DE 2004\n(PL 1105/2003 - Aldo Demarchi)\nDá denominação a passagem que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Lazaro Lotto\" a passagem inferior localizada no km 168,580 da Rodovia Anhanguera - SP 330, no Município de Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11735",
+   "short": "Lei 11735/2004",
+   "title": "Lei nº 11.735, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51053",
+   "first_law": "lei-2004-11735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11735-25.05.2004.html",
+     "sha256": "bd2cfa6536bcdae9d037e7d247b0f73701ca3bb9138d2c5c8b3e0ab4a56cd620",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.735, DE 25 DE MAIO DE 2004\n( PL 1136/2003 - Afonso Lobato)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Instituto Santa Teresa D'Ávila, com sede em Caçapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11736",
+   "short": "Lei 11736/2004",
+   "title": "Lei nº 11.736, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51054",
+   "first_law": "lei-2004-11736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11736-25.05.2004.html",
+     "sha256": "8d45ee009b0377dc9f3b8c51a8bb7ce5a61761e224dfc6e81a62684991e9ede0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.736, DE 25 DE MAIO DE 2004\n( PL 1155/2003 - Roberto Engler)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Centro de Recuperação do Alcoólatra de Aramina - CEREA, com sede em Aramina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11737",
+   "short": "Lei 11737/2004",
+   "title": "Lei nº 11.737, de 25/05/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51055",
+   "first_law": "lei-2004-11737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11737-25.05.2004.html",
+     "sha256": "f30ad7c4cf803381982b5709837fc510d4f376829f4ee1aa69ec97a6f6439c3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.737, DE 25 DE MAIO DE 2004\n(PL 1185/2003 - Hamilton Pereira)\nDeclara de utilidade pública a entidade que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Oficina de Integração Céu Azul, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicacão.\nPalácio dos Bandeirantes, 25 de maio de 2004\nCLÁUDIO LEMBO\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11738",
+   "short": "Lei 11738/2004",
+   "title": "Lei nº 11.738, de 28/05/2004 (Dá denominação a estabelecimento de ensino que especifica\r\n)",
+   "url": "https://www.al.sp.gov.br/norma/51102",
+   "first_law": "lei-2004-11738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-05-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11738-28.05.2004.html",
+     "sha256": "79af20a283e15b3ce772bca225707169d67f4179a8ed3071f4c98e9548886e68",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.738, DE 28 DE MAIO DE 2004\n( PL 1098/2003 - Celino Cardoso)\nDá denominação a estabelecimento de ensino que especifica\nO VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Oscar Blóis\" a Escola Estadual do Conjunto Habitacional Voith, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de maio de 2004\nCLÁUDIO LEMBO\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 28 de maio de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11739",
+   "short": "Lei 11739/2004",
+   "title": "Lei nº 11.739, de 03/06/2004 (Dá denominação a estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51119",
+   "first_law": "lei-2004-11739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11739-03.06.2004.html",
+     "sha256": "6da920a82d33e39c573416502a524e4d1f4bf6ab58db0aae4c45c90a39572696",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.739, DE 03 DE JUNHO DE 2004\n(PL 1097/2003 - Celino Cardoso)\nDá denominação a estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof.ª Luiza Salette Junca de Almeida\" a Escola Estadual Vila Penteado III, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 2004\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11740",
+   "short": "Lei 11740/2004",
+   "title": "Lei nº 11.740, de 03/06/2004 (Dá denominação a conjunto habitacional que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51120",
+   "first_law": "lei-2004-11740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11740-03.06.2004.html",
+     "sha256": "797e0f18afa0460aa8e785b89847f3b136df1ad02a3242ec71d0a158021327b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.740, DE 03 DE JUNHO DE 2004\n(PL 968/2003 - Edmir Chedid)\nDá denominação a conjunto habitacional que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Yolanda Francisca Moysés Ahnert\" o conjunto habitacional \"Vargem A\", em Vargem.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 2004\nGERALDO ALCKMIN\nBarjas Negri\nSecretário da Habitação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 2004.\nRetificação - LEI Nº 11.740, DE 3 DE JUNHO DE 2004\n(Projeto de lei nº 968/2003, do deputado Edmir Chedid - PPS)\nRetificação do D.O. de 4-6-2004\nLeia-se como segue e não como constou:\nMAURO BRAGATO\nSecretário-Adjunto, respondendo pelo expediente da Secretaria da Habitação\nRetificada na Assessoria Técnico-Legislativa, aos 28 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11741",
+   "short": "Lei 11741/2004",
+   "title": "Lei nº 11.741, de 03/06/2004 (Dá denominação a estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51121",
+   "first_law": "lei-2004-11741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11741-03.06.2004.html",
+     "sha256": "287066a83c542340933d9829e8f325ab5ba80056b309ee0548db772bf7e13b14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.741, DE 03 DE JUNHO DE 2004\n( PL 1156/2003 - Ary Fossen)\nDá denominação a estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Heidi Alves Lazzarini\" a Escola Estadual Parque Cláudia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 2004\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11742",
+   "short": "Lei 11742/2004",
+   "title": "Lei nº 11.742, de 03/06/2004 (Dá denominação a estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51122",
+   "first_law": "lei-2004-11742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11742-03.06.2004.html",
+     "sha256": "08883983916e5c1ae71cc9f6711979de9554fd432d22f662f25dfa8b1a32ad6b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.742, DE 03 DE JUNHO DE 2004\n(PL 1269/2003 - Maria Lúcia Amary)\nDá denominação a estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Evilázio de Góes Vieira\" a Escola Estadual Jardim Bandeirantes, em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 2004\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11743",
+   "short": "Lei 11743/2004",
+   "title": "Lei nº 11.743, de 15/06/2004 (Dá denominação a Grupamento de Bombeiros que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51143",
+   "first_law": "lei-2004-11743",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11743-15.06.2004.html",
+     "sha256": "f4721c9c844f42c26e43dceba94a4e46b3fbfc3ffdf18f40a1bb3423096bb6a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.743, DE 15 DE JUNHO DE 2004\n( PL 1113/2003 - Ubiratan Guimarães)\nDá denominação a Grupamento de Bombeiros que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Cel PM Luiz Sebastião Malvasio\" o 6º G. B. - Bombeiros, em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de junho de 2004\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 15 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11744",
+   "short": "Lei 11744/2004",
+   "title": "Lei nº 11.744, de 16/06/2004 (Dá denominação a próprio estadual que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51150",
+   "first_law": "lei-2004-11744",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11744-16.06.2004.html",
+     "sha256": "f66a5ad2b9a5dfaa6519b687eec93752dbee3d3b4b8af51abf505bfee9150410",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.744, DE 16 DE JUNHO DE 2004\n( PL 538/2003 - Orlando Morando)\nDá denominação a próprio estadual que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Rubens Ítalo Setti\" o próprio estadual localizado na Avenida Marechal Deodoro da Fonseca nº 1.737, Centro, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de junho de 2004\nGERALDO ALCKMIN\nLuiz Roberto Barradas Baratas\nSecretário da Saúde\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11745",
+   "short": "Lei 11745/2004",
+   "title": "Lei nº 11.745, de 16/06/2004 (Dá denominação a estabelecimento de ensino que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51151",
+   "first_law": "lei-2004-11745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11745-16.06.2004.html",
+     "sha256": "c49e38801986e92146ea7318786307db9f1b203217f3b67ab35d2a085bb02561",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.745, DE 16 DE JUNHO DE 2004\n( PL 1011/2003 - José Carlos Stangarlini)\nDá denominação a estabelecimento de ensino que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dom Agnelo Cardeal Rossi\" a Escola Estadual Jardim Vera Cruz II, no Distrito de Jardim Ângela, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de junho de 2004\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11746",
+   "short": "Lei 11746/2004",
+   "title": "Lei nº 11.746, de 16/06/2004 (Dá denominação à Unidade Mista de Saúde que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51152",
+   "first_law": "lei-2004-11746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11746-16.06.2004.html",
+     "sha256": "125bebbc2845925e92125b5b3132cdbaf25528b2ab8035ab9105a6f0dcd8a1c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.746, DE 16 DE JUNHO DE 2004\n( PL 1229/2003 - Giba Marson)\nDá denominação à Unidade Mista de Saúde que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dr. José Orlando Siqueira Borgato\" a Unidade Mista de Saúde, em Bom Jesus dos Perdões.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de junho de 2004\nGERALDO ALCKMIN\nLuiz Roberto Barradas Baratas\nSecretário da Saúde\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 16 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11747",
+   "short": "Lei 11747/2004",
+   "title": "Lei nº 11.747, de 24/06/2004 (Autoriza o Instituto de Previdência do Estado de São Paulo - IPESP a alienar, mediante venda, imóvel situado na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/51186",
+   "first_law": "lei-2004-11747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11747-24.06.2004.html",
+     "sha256": "5306733d4a7512a63de10a762252948676e962c3910d9db4d8a83ca8585c2686",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.747, DE 24 DE JUNHO DE 2004\nAutoriza o Instituto de Previdência do Estado de São Paulo - IPESP a alienar, mediante venda, imóvel situado na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Instituto de Previdência do Estado de São Paulo - IPESP - autorizado a alienar, mediante venda, precedida de certame licitatório e por preço não inferior ao da avaliação atualizada, imóvel de sua propriedade situado na Rua Bráulio Gomes nº 125/139, na Capital, com área de terreno de 551,10m², e respectiva edificação com área total construída de 7.485,00m².\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O preço pago pelo imóvel indicado no artigo 1º desta lei será revertido integralmente ao Instituto de Previdência do Estado de São Paulo - IPESP, constando em rubrica orçamentária própria.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 24 de junho de 2004.\nGeraldo Alckmin\nEduardo Refinetti Guardia\nSecretário da Fazenda\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 24 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11748",
+   "short": "Lei 11748/2004",
+   "title": "Lei nº 11.748, de 25/06/2004 (Autoriza o DER a transmitir, por cessão gratuita, ao Município de Mira Estrela, os direitos possessórios de faixa de terra que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51195",
+   "first_law": "lei-2004-11748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11748-25.06.2004.html",
+     "sha256": "a391d5a21f5c378fbdd22260954fea841dad61d832832cb113de8259e5a9da90",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.748, DE 25 DE JUNHO DE 2004\nAutoriza o DER a transmitir, por cessão gratuita, ao Município de Mira Estrela, os direitos possessórios de faixa de terra que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Departamento de Estradas de Rodagem - DER autorizado a transmitir, por cessão gratuita, ao Município de Mira Estrela, os direitos possessórios que detém sobre faixa de terra, com benfeitorias de terraplanagem e pavimentação, integrante da SP-527 (Rodovia Cândido Brasil Estrela), trecho compreendido do km 32+415m ao km 32+992,10m, com área de 28.855m², para fins de utilização como via pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O imóvel a que se refere o artigo 1º, caracterizado em desenho constante do Processo n° 234.482-01/2003-DER assim se descreve e confronta:\ninicia no marco 1 (um), cravado na divisa da Rua Antônio Spedaniero com a projeção da cerca da SP-527 - Rodovia Cândido Brasil Estrela, daí segue com rumo de 82°03'56\"SE e distância de 50m (cinqüenta metros) até o marco 2 (dois); confrontando do marco 1 (um) ao marco 2 (dois) com a Rua Antônio Spedaniero, perímetro urbano de Mira Estrela, daí segue pela projeção da cerca da SP-527 com rumo de 7º56'04\"SW e distância de 577,10m (quinhentos e setenta e sete metros e dez centímetros) até o marco 3 (três); confrontando do marco 2 (dois) ao marco 3 (três) com Severino Magalhães de Melo, Marco Ant. Castrequini Borges, Romildo Batista Nunes, Cristiano R. da Mata Castrequini, Vitor Fernandes Bergamini, Luiz Carlos Monteiro Perdigão, Milton Gonçalves, Neusa Ap. de Souza Almeida, Reginaldo José Barbosa, Rivaldo Estrela Magnoler, Rua José Monteiro Perdigão, Olaerte Monteiro Perdigão, Pedro Civitelli, Marco Ant. Castrequini Borges, Angela Maria de Almeida, Aparecido Fernandes dos Santos, Aparecido Sabino de S. Lopes, Marcos Fabiano Mamede, Hélio Peniza, Roberval Pinto da Silva, Miguel Migoranci, Antonio de Jesus M. Fernandes, Prefeitura Municipal de Mira Estrela, Rua Manoel Valentim Gonçalves, Orestes Soares da Costa, daí segue com rumo de 82°03'56\"NW e distância de 50m (cinqüenta metros) até o marco 4 (quatro); confrontando do marco 3 (três) ao marco 4 (quatro) com a faixa de domínio do DER - SP-527, daí segue com rumo de 7º56'04\"SE e distância de 577,10m (quinhentos e setenta e sete metros e dez centímetros) até o marco 1 (um), onde iniciou o referido perímetro; confrontando do marco 4 (quatro) ao marco 1 (um) com Milton Barbosa da Cunha, Avenida Geraldo Batista Vidal, Hélio Peniza Mira Estrela ME, Prefeitura Municipal de Mira Estrela, Pré Escola Municipal, Rua Francisco Antônio Ferreira, José Cobacho, Lemes&Ribeiro, Devanir Aparecido Vilela e José Antônio Ferreira. Encerrando uma área de 28.855m² (vinte e oito mil, oitocentos e cinqüenta e cinco metros quadrados) com 577,10m (quinhentos e setenta e sete metros e dez centímetros) de extensão.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Caberá ao Município de Mira Estrela providenciar a regularização do domínio da faixa de terra de que trata o artigo 1º, sem quaisquer ônus para o DER.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11749",
+   "short": "Lei 11749/2004",
+   "title": "Lei nº 11.749, de 25/06/2004 (Autoriza o DER a transmitir, por cessão gratuita, ao Município de Tabapuã, os direitos possessórios de faixa de terra que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51196",
+   "first_law": "lei-2004-11749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11749-25.06.2004.html",
+     "sha256": "eb963ccc2682a4b9d3700840e6312fde08531e60e0a512e989454cce371850c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.749, DE 25 DE JUNHO DE 2004\nAutoriza o DER a transmitir, por cessão gratuita, ao Município de Tabapuã, os direitos possessórios de faixa de terra que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Departamento de Estradas de Rodagem - DER autorizado a transmitir, por cessão gratuita, ao Município de Tabapuã, os direitos possessórios que detém sobre faixa de terra, com benfeitorias de terraplanagem e pavimentação, no trecho de acesso à Tabapuã - SP-395/310 (Rodovia Jerônimo Ignácio da Costa), do km 13+200m ao km 15, sentido acesso à Catiguá, com área de 54.000m², para fins de utilização como via pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O imóvel a que se refere o artigo 1º, caracterizado em desenho constante do Processo nº 232.632-01/2002-DER, assim se descreve e confronta:\ninicia no marco 1 (um), cravado na divisa de propriedade de Irmãos Luciano Ltda. (Auto Posto Tangará) com a Rua João Batista da Costa, daí segue pela projeção da cerca da SP-395/310 com rumo de 27º35'15\"SW e distância de 480,079m (quatrocentos e oitenta metros e setenta e nove milímetros) até o marco 2 (dois); confrontando do marco 1 (um) ao marco 2 (dois) com a Av. Marginal, Horácio Alberto da Costa e parte da Rua Adhmar Cardoso de Oliveira, daí segue em curva com raio de 1925,916m (um mil, novecentos e vinte e cinco metros e novecentos e dezesseis milímetros) e desenvolvimento de 518m (quinhentos e dezoito metros) até o marco 3 (três); confrontando do marco 2 (dois) ao marco 3 (três) com parte da Rua Adhmar Cardoso de Oliveira e Horácio Alberto da Costa, daí segue com rumo 40º50'59\"SW e distância de 203,04m (duzentos e três metros e quatro centímetros) até o marco 4 (quatro), daí segue em curva com raio de 902,49m (novecentos e dois metros e quarenta enove centímetros) e desenvolvimento de 297,71m (duzentos e noventa e sete metros e setenta e um centímetros) até o marco 5, daí segue com rumo de 22º10'24\"SW e distância de 305,65m (trezentos e cinco metros e sessenta e cinco centímetros); confrontando do marco 3 (três) ao marco 6 (seis) com Horácio Alberto da Costa, daí deflete à esquerda e segue com rumo de 67º49'36\"SE e distância de 30m (trinta metros) até o marco 7 (sete); confrontando do marco 6 (seis) ao marco 7 (sete) com faixa de domínio do DER (SP-395/310), daí deflete a esquerda e segue com rumo de 22º10'24\"NE e distância de 305,65m (trezentos e cinco metros e sessenta e cinco centímetros) até o marco 8 (oito); confrontando do marco 7 (sete) ao marco 8 (oito) com Arthur Corredeira, daí segue em curva com raio de 872,49m (oitocentos e setenta e dois metros e quarenta e nove centímetros) e desenvolvimento de 287,71m (duzentos e oitenta e sete metros e setenta e um centímetros) até o marco 9 (nove); confrontando do marco 8 (oito) ao marco 9 (nove) comArthur Corredeira e Adilson Birolli, daí segue com rumo de 40º50'59\"NE e distância de 203,04m (duzentos e três metros e quatro centímetros) até o marco 10 (dez); confrontando do marco 9 (nove) ao marco 10 (dez) com Adilson Birolli e Benedito Augusto Porto Costa, daí segue em curva com raio de 1955,916m (um mil, novecentos e cinqüenta e cinco metros e novecentos e dezesseis milímetros) e desenvolvimento de 525,585m (quinhentos e vinte e cinco metros e quinhentos e oitenta e cinco milímetros) até o marco 11 (onze); confrontando do marco 10 (dez) ao marco 11 (onze) com Benedito Augusto Porto Costa, daí segue com rumo de 27º35'15\"NE e distância de 480,079m (quatrocentos e oitenta metros e setenta e nove milímetros) até o marco 12 (doze); confrontando do marco 11 (onze) ao marco 12 (doze) com Benedito Augusto Porto Costa, trevo de acesso a Olímpia, Prefeitura Municipal de Tabapuã (Terminal Rodoviário, Conjunto Esportivo), daí deflete a esquerda e segue com rumo 62º30'32\"NW e distância de 30m (trinta metros) até omarco 1 (um), onde iniciou este perímetro; confrontando do marco 12 (doze) ao marco 1 (um) com a Av. José do Valle Pereira e propriedade de Irmãos Luciano Ltda. (Auto Posto Tangará), encerrando uma área de 54.000m² (cinqüenta e quatro mil metros quadrados).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Caberá ao Município de Tabapuã providenciar a regularização do domínio da faixa de terra de que trata o artigo 1º, sem quaisquer ônus para o DER.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicadana Assessoria Técnico-Legislativa, aos 25 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11750",
+   "short": "Lei 11750/2004",
+   "title": "Lei nº 11.750, de 25/06/2004 (Autoriza o DER a transmitir, por cessão gratuita, ao Município de Ibirá, os direitos possessórios de faixa de terra que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51197",
+   "first_law": "lei-2004-11750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11750-25.06.2004.html",
+     "sha256": "d41fedd962fc5a53ab1b8dda4a7b696eaadd7941e34de6ecee623554b8d065d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.750, DE 25 DE JUNHO DE 2004\nAutoriza o DER a transmitir, por cessão gratuita, ao Município de Ibirá, os direitos possessórios de faixa de terra que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Departamento de Estradas de Rodagem - DER autorizado a transmitir, por cessão gratuita, ao Município de Ibirá, os direitos possessórios que detém sobre faixa de terra, com benfeitorias, integrante do trecho da SP-402/310, compreendido do acesso a Termas de Ibirá, do Km 7 ao Km 8+354m e ligação Ibirá a Termas de Ibirá, do Km 9+635m ao Km 12+919,33m = Km 13+542,50m, totalizando 4.638,33m de extensão, para fins de utilização como via pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O imóvel a que se refere o artigo 1º, caracterizado em desenho constante do Processo nº 233.341-01/2002-DER, assim se descreve e confronta:\nAcesso a Termas de Ibirá\ninicia no marco 1, cravado na projeção da cerca do DER com a área do Patrimônio do Estado de São Paulo; daí segue com rumo de 76º44'39\"NE e distância de 179,20m (cento e setenta e nove metros e vinte centímetros) até o marco 2; confrontando do marco 1 ao marco 2 com a área do Patrimônio do Estado de São Paulo e parte da Escola Municipal (área pertencente ao Patrimônio do Estado de São Paulo); daí segue em curva com raio de 743,06m (setecentos e quarenta e três metros e seis centímetros) e desenvolvimento de 176,46m (cento e setenta e seis metros e quarenta e seis centímetros) até o marco 3; confrontando do marco 2 ao marco 3 com parte da Escola Municipal (área pertencente ao Patrimônio do Estado de São Paulo) e parte da área do Patrimônio do Estado de São Paulo; daí segue em curva com raio de 1.090,78m (um mil e noventa metros e setenta e oito centímetros) e desenvolvimento de 75,12m (setenta e cinco metros e doze centímetros) até o marco 4; confrontando do marco 3 ao marco 4 com parte da área do Patrimônio do Estado e São Paulo e parte do Thermas do Ibirá Campestre Club; daí segue com rumo de 57º09'02\"NE e distância de 909,33m (novecentos e nove metros e trinta e três centímetros) até o marco 5; confrontando do marco 4 ao marco 5 com parte do Thermas do Ibirá Campestre Club e Fazenda do Cintra; daí deflete a direita e segue com rumo de 32º50'58\"SE e distância de 50m (cinqüenta metros) até o marco 6; confrontando do marco 5 ao marco 6 com a faixa de domínio do DER (SP-402/310); daí deflete a direita e segue com rumo de 57º09'02\"SW e distância de 909,33m (novecentos e nove metros e trinta e três centímetros) até o marco 7; confrontando do marco 6 ao marco 7 com Eliseu Madergan, Empresa de Águas Minerais de Ibirá e parte de Sidney D. de Ávila; daí segue em curva com raio de 1.140,78m (um mil, cento e quarenta metros e setenta e oito centímetros) e desenvolvimento de 78,78m (setenta e oito metros e setenta e oito centímetros) até o marco 8; daí segue novamente em curva com raio de 793,06m (setecentos e noventa e três metros e seis centímetros) e desenvolvimento de 189,12m (cento e oitenta e nove metros e doze centímetros) até o marco 9, daí segue com rumo de 76º44'39\"SW e distância de 179,20m (cento e setenta e nove metros e vinte centímetros) até o marco 10; confrontando do marco 7 ao marco 10 com parte de Sidney D. de Ávila e Parque Balneário Evaristo Mendes Seixas (concessão da Moden Continental Parque do Brasil Ltda.); daí segue com rumo de 13º15'21\"NW e distância de 50m (cinqüenta metros) até o marco 1, onde iniciou o referido perímetro; confrontando do marco 10 ao marco 1 com o Perímetro Urbano das Termas de Ibirá.\nLigação Ibirá - Termas de Ibirá\ninicia no marco 1, cravado na projeção da cerca do DER com a propriedade de Waldemar Donini; daí segue com rumo de 11º26'58\"NE e distância de 30m (trinta metros) até o marco 2; confrontando do marco 1 ao marco 2 com a faixa de domínio do DER (SP-402/310); daí segue com rumo de 78º33'02\"SE e distância de 2.295,07m (dois mil, duzentos e noventa e cinco metros e sete centímetros) até o marco 3; confrontando do marco 2 ao marco 3 com parte de Antonieta A. Abi Chemouni, Sérgio A. Colombo, Sérgio Colombo Júnior, Lídia de Melo Gomes, José Pinho Maia, J. A. Bergamin, Neuza Chagas Fernandes, Estrada Boiadeira e parte de Yussef Miziara; daí segue em curva com raio de 487,79m (quatrocentos e oitenta e sete metros e setenta e nove centímetros) e desenvolvimento de 413,31m (quatrocentos e treze metros e trinta e um centímetros) até o marco 4; confrontando do marco 3 ao marco 4 com parte do Yussef Miziara, Loteamento Motta e parte de Francisco Lustosa Granja; daí segue com rumo de 33º31'44\"SE e distância de 583,66m (quinhentos e oitenta e três metros e sessenta e seis centímetros) até o marco 5; confrontando do marco 4 ao marco 5 com parte de Francisco Lustosa Granja; daí deflete a direita e segue com rumo de 56°28'16\"SW e distância de 30m (trinta metros) até o marco 6; confrontando do marco 5 ao marco 6 com o Perímetro Urbano das Termas de Ibirá; daí deflete a direita e segue com rumo de 33°31'44\"NW e distância de 583,66m (quinhentos e oitenta e três metros e sessenta e seis centímetros) até o marco 7; confrontando do marco 6 ao marco 7 com Fernando Almeida Camargo e parte de Yussef Miziara; daí segue em curva com raio de 457,79m (quatrocentos e cinqüenta e sete metros e setenta e nove centímetros) e desenvolvimento de 388,93m (trezentos e oitenta e oito metros e noventa e três centímetros) até o marco 8; confrontando do marco 7 ao marco 8 com parte de Yussef Miziara, daí segue com rumo de 78º33'02\"NW e distância de 2.295,07m (dois mil, duzentos e noventa e cinco metros e sete centímetros) até o marco 1, onde teve início o referido perímetro; confrontando do marco 8 ao marco 1 com parte de Yussef Miziara, Estrada Particular, Climat Saint Vilage, Lídia de Mello Gomes e Waldemar Donini.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Caberá ao Município de Ibirá providenciar a regularização do domínio da faixa de terra de que trata o artigo 1º, sem quaisquer ônus para o DER.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11751",
+   "short": "Lei 11751/2004",
+   "title": "Lei nº 11.751, de 25/06/2004",
+   "url": "https://www.al.sp.gov.br/norma/51198",
+   "first_law": "lei-2004-11751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-06-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11751-25.06.2004.html",
+     "sha256": "a20781e3db720eef3a01860b418bc0a60cdf296aa316a5b983857f9ddd7ddfd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.751, DE 25 DE JUNHO DE 2004\nAutoriza o Departamento de Estradas de Rodagem - DER a transmitir, por cessão gratuita, ao Município de Adolfo, os direitos possessórios que detém sobre faixa de terreno que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Departamento de Estradas de Rodagem - DER autorizado a transmitir, por cessão gratuita, ao Município de Adolfo, os direitos possessórios que detém sobre faixa de terreno com benfeitorias de terraplanagem e pavimentação, pertinente ao trecho da SP-355, denominada Rodovia Maurício Goulart, compreendido entre o km 45 e o km 45+764,58m (setecentos e sessenta e quatro metros e cinqüenta e oito centímetros), sentido SP-304 (Rodovia Cássio Primiano), com área total de 22.937,40m² (vinte e dois mil, novecentos e trinta e setemetros quadrados e quarenta decímetros quadrados), destinado à utilização como via pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O imóvel de que trata o artigo anterior, caracterizado no Desenho nº CDT.9/6969, constante do Processo nº 232.999-01, de 2002-DER, assim se descreve e confronta:\ninicia no marco 1, cravado na cerca de divisa de Nelson Watanabe com a Avenida Castro Alves, daí segue com rumo 32º43'17\"NW e distância de 30m (trinta metros) até o marco 2; dividindo do marco 1 ao marco 2 com a Avenida Castro Alves e parte da Rua Thomé de Souza, daí deflete a direita e segue rumo 57º16'43\"NE e distância de 313,96m (trezentos e treze metros e noventa e seis centímetros) até o marco 3; dividindo do marco 2 ao marco 3 com a Prefeitura Municipal (praça), Rua Princesa Isabel, Prefeitura Municipal, Rua Projetada, Posto São Cristovão e parte de Manoel Hernandes e outros, daí segue em curva com raio de 1385m (um mil, trezentos e oitenta e cinco metros) e desenvolvimento de 273,98m (duzentos e setenta e três metros e noventa e oito centímetros) até o marco 4, dividindo do marco 3 ao marco 4 com parte de Manoel Hernandes e outros, Estrada Municipal e novamente parte de Manoel Hernandes e outros, daí segue com rumo de 45º56'46\"NE e distância de 173,67m (cento e setenta e três metros e sessenta e sete centímetros) até o marco 5; confrontando do marco 4 ao marco 5 com Manoel Hernandes e outros, daí deflete a direita e segue com rumo 44º03'18\"SE e distância de 30m (trinta metros) até o marco 6; confrontando do marco 5 ao marco 6 com a faixa de domínio do DER - SP-355, daí deflete a direita e segue rumo 45º56'46\"SW e distância de 173,67m (cento e setenta e três metros e sessenta e sete centímetros) até o marco 7; confrontando do marco 6 ao marco 7 com Manoel Hernandes e outros, daí segue em curva com raio de 1415m (um mil, quatrocentos e quinze metros) e distância de 279,91m (duzentos e setenta e nove metros e noventa e um centímetros) até o marco 8, confrontando do marco 7 ao marco 8 com Manoel Hernandes e outros, Estrada Municipal, AntônioVilas Boas e outros e parte do Armazém Comunitário, daí segue rumo 57º16'43\"SW e distância de 313,96m (trezentos e treze metros e noventa e seis centímetros) até o marco 1, onde iniciou o perímetro; confrontando do marco 8 ao marco 1 com parte do Armazém Comunitário, Recinto, Rua Projetada, Sub Estação, Rua Projetada e Nelson Watanabe.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O Município de Adolfo assume a responsabilidade de regularizar o domínio da área cuja posse lhe é transferida, sem quaisquer ônus para o Departamento de Estradas de Rodagem - DER.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam a sua transferência a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de junho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 25 de junho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11752",
+   "short": "Lei 11752/2004",
+   "title": "Lei nº 11.752, de 01/07/2004 (Obriga a inclusão de advertência quanto aos meios de transmissão e de prevenção de doenças sexualmente transmissíveis nos locais que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51217",
+   "first_law": "lei-2004-11752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11752-01.07.2004.html",
+     "sha256": "bc7c4f2ae86533f426fcabc08c01b8c65c99160446bc626b945db87e650afbd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.752, DE 01 DE JULHO DE 2004\n(PL 549/2000 - Luiz Carlos Gondim)\nObriga a inclusão de advertência quanto aos meios de transmissão e de prevenção de doenças sexualmente transmissíveis nos locais que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica obrigatória, como medida de proteção à saúde pública, a inclusão de advertência quanto aos meios de transmissão e de prevenção de doenças sexualmente transmissíveis - DST, inclusive da síndrome da imunodeficiência adquirida - AIDS, junto aos seguintes locais:\nI - cinemas, teatros, lojas de artigos eróticos - \"sex shops\", casas de massagem, saunas, hotéis, motéis e estabelecimentos similares, em que houver apelo erótico, sensual ou pornográfico;\nII - vetado;\nIII - vetado.\nParágrafo único - As mensagens de advertência de que trata o \"caput\" deverão ser dispostas de maneira visível ao público, assim como estampadas junto a cartazes, em dimensão proporcional a estes, na forma a ser regulamentada.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nLuiz Roberto Barradas Barata\nSecretário da Saúde\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11753",
+   "short": "Lei 11753/2004",
+   "title": "Lei nº 11.753, de 01/07/2004 (Cria o Certificado de Propriedade de Máquinas Agrícolas)",
+   "url": "https://www.al.sp.gov.br/norma/51218",
+   "first_law": "lei-2004-11753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11753-01.07.2004.html",
+     "sha256": "a3974bd631d6503c516152af476678f1523df0db9e8901ac18b778cb5904f3f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.753, DE 01 DE JULHO DE 2004\n(PL 752/2001 - Luiz Gonzaga Vieira)\nCria o Certificado de Propriedade de Máquinas Agrícolas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica criado o Certificado de Propriedade de Máquinas Agrícolas, destinado aos veículos/tratores, máquinas e equipamentos agrícolas não autorizados a transitar nas vias públicas, nos termos da legislação de trânsito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º -vetado.\nI - vetado;\nII - vetado;\nIII - vetado.\nParágrafo único - vetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - vetado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - O Poder Executivo regulamentará esta lei no prazo de 120 (cento e vinte) dias.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nAntonio Duarte Nogueira Júnior\nSecretário de Agricultura e Abastecimento\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11754",
+   "short": "Lei 11754/2004",
+   "title": "Lei nº 11.754, de 01/07/2004",
+   "url": "https://www.al.sp.gov.br/norma/51219",
+   "first_law": "lei-2004-11754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/original-lei-11754-01.07.2004.html",
+     "sha256": "83550126642ec7652fdb968fa2882651ede3d0550f7ae61a7a8ff5c089f34811",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.754, DE 01 DE JULHO DE 2004\nProibe a industrialização e a comercialização de produtos e artefatos provenientes, direta ou indiretamente, da extração do xaxim \"Dicksonia sellowiana\", no Estado de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam proibidas a industrialização e a comercialização de produtos e artefatos provenientes, direta ou indiretamente, da extração do xaxim \"Dicksonia sellowiana\", no Estado de São Paulo.\nParágrafo único - As proibições previstas no \"caput\" aplicam-se a vasos, estacas, pó, arranjos com placas e todas as formas de apresentação e utilização do xaxim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A comercialização de produtos e artefatos de xaxim \"Dicksonia sellowiana\" será permitida, exclusivamente, quando proveniente de plantas cultivadas em viveiros destinados à produção econômica, devidamente autorizados e cadastrados junto aos órgãos ambientais competentes do Município, do Estado e da União.\nParágrafo único - Das embalagens e rotulagens dos produtos e artefatos mencionados no \"caput\" devem constar, para fácil visualização e leitura, os seguintes dados:\n1. endereço completo do local da plantação, do viveiro e os respectivos números de cadastros e autorização municipal, estadual e federal;\n2. número do lote de produção;\n3. números das autorizações dos planos de manejo, cadastrados pelo produtor nos órgãos ambientais municipal, estadual e federal.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Às infrações às disposições desta lei são aplicáveis as sanções previstas na Lei federal nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e as penalidades previstas no Capítulo V da Lei estadual nº 9.509, de 20 de março de 1997, que dispõe sobre a Política Estadual do Meio Ambiente, seus fins e mecanismos de formulação e aplicação.\nParágrafo único - Responde pela infração qualquer pessoa, física ou jurídica, que participe da cadeia produtiva ou de distribuição do xaxim \"Dicksonia sellowiana\", bem como aquele que por qualquer modo a cometer, concorrer para sua prática ou dela se beneficiar.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - A fiscalização do disposto nesta lei inclui-se no âmbito do Sistema Estadual do Meio Ambiente.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entra em vigor na data de sua publicação.\nDISPOSIÇÃO TRANSITÓRIA\nArtigo único - Os estabelecimentos que industrializem ou comercializem o xaxim \"Dicksonia sellowiana\" proibidos nos termos desta lei, terão 90 (noventa) dias, contados de sua publicação, para promover a venda do estoque proveniente de outra fonte que não os viveiros mencionados no artigo 3º.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nJosé Goldemberg\nSecretário do Meio Ambiente\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11755",
+   "short": "Lei 11755/2004",
+   "title": "Lei nº 11.755, de 01/07/2004 (Institui a Semana da Tradição Nordestina)",
+   "url": "https://www.al.sp.gov.br/norma/51220",
+   "first_law": "lei-2004-11755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11755-01.07.2004.html",
+     "sha256": "223b1aacdd3bde84167042a37d91632fa65f1bfe00d586513bf30e75b6fb6941",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.755, DE 01 DE JULHO DE 2004\n( PL 564/2003 - José Dilson)\nInstitui a Semana da Tradição Nordestina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É instituída, no âmbito do Estado de São Paulo, a Semana da Tradição Nordestina, que deverá ocorrer, anualmente, a partir do dia 14 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A Semana da Tradição Nordestina contará com atividades culturais e sociais voltadas à valorização da contribuição da migração e da cultura nordestina para o desenvolvimento da região sudeste do Brasil.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nCláudia Maria Costin\nSecretária da Cultura\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11756",
+   "short": "Lei 11756/2004",
+   "title": "Lei nº 11.756, de 01/07/2004 (Dispõe sobre a criação e comercialização de Achatina fulica no Estado de São Paulo e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/51221",
+   "first_law": "lei-2004-11756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11756-01.07.2004.html",
+     "sha256": "75d9cd93d3bd152048fb4d55e691d87b5ace9f0a3308b28e7bbea862dee86b63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.756, DE 01 DE JULHO DE 2004\n(PL 623/2003 - Fausto Figueira)\nDispõe sobre a criação e comercialização de Achatina fulica no Estado de São Paulo e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica proibida, no Estado de São Paulo, a criação e comercialização de moluscos terrestres da espécie Achatina fulica, também conhecida como acatina, caracol-africano, caracol-gigante, caracol-gigante-africano, caramujo-gigante, caramujo-gigante-africano ou rainha-da-África, bem como de seus ovos.\n§ 1º - O Governo do Estado não oferecerá apoio, direto ou indireto, a qualquer entidade que promova a criação ou comercialização de Achatina fulica.\n§ 2º - A proibição prevista nesta lei se aplica também a outros moluscos exóticos, introduzidos ou que vierem a ser introduzidos sem a autorização do órgão federal competente, e não se aplica aos moluscos da espécie Helix sp, conhecidos como \"escargot\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O Governo do Estado fica autorizado a implementar um plano de controle, campanhas e planos para coleta e destruição de indivíduos de Achatina fulica asselvajados, através de seus órgãos competentes, promovendo assim o acompanhamento da atual marcha de invasão de sistemas naturais, agrícolas e urbanos pelo molusco.\n§ 1º - O plano a que se refere o \"caput\" deverá ser elaborado após ampla pesquisa sobre os efeitos sobre o impacto econômico, ecológico e sanitário da Achatina fulica, e orientado por institutos de pesquisa e universidades.\n§ 2º - Fará parte do plano de controle previsto neste artigo a fiscalização governamental dos criadouros de \"escargot\" e similares, visando orientar seus criadores e impedir sua livre proliferação, bem como os esclarecimentos sobre as diferenças existentes entre estes e os moluscos da espécie Helix sp e similares, conhecidos como \"escargot\".\n§ 3º - Todos os esclarecimentos se processarão através da divulgação de informações sobre Achatina fulica junto à opinião pública, entidades de classe, comunidade acadêmica, profissionais e órgãos da rede de saúde pública, professores do ensino básico, de agricultores e, especialmente, junto aos eventuais criadores de moluscos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nAntonio Duarte Nogueira Júnior\nSecretário de Agricultura e Abastecimento\nLuiz Roberto Barradas Barata\nSecretário da Saúde\nJosé Goldemberg\nSecretário do Meio Ambiente\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11758",
+   "short": "Lei 11758/2004",
+   "title": "Lei nº 11.758, de 01/07/2004 (Dá denominação a estabelecimento de ensino situado em Indaiatuba)",
+   "url": "https://www.al.sp.gov.br/norma/51223",
+   "first_law": "lei-2004-11758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11758-01.07.2004.html",
+     "sha256": "313cee65afec291933cb90f4085f21ff9633be640f049d3ee28073dfa0f7cdfd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.758, DE 01 DE JULHO DE 2004\n(PL 1217/2003 - Rogério Nogueira)\nDá denominação a estabelecimento de ensino situado em Indaiatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof. José de Campos\" a Escola Estadual Morada do Sol IV, em Indaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1º de julho de 2004\nGERALDO ALCKMIN\nGabriel Benedito Issaac Chalita\nSecretário da Educação\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, a 1º de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11760",
+   "short": "Lei 11760/2004",
+   "title": "Lei nº 11.760, de 07/07/2004 (Dá denominação a viaduto que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51238",
+   "first_law": "lei-2004-11760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11760-07.07.2004.html",
+     "sha256": "91f9cd0e7a257803db181fc7b0a9e070bb13bc6fa09c06ffdd5f69606719f092",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.760, DE 07 DE JULHO DE 2004\n(PL 600/2002 - Sidney Beraldo)\nDá denominação a viaduto que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Padre Teodoro Peters\" o viaduto localizado no km 200,816 da Rodovia SP-342, no Município de Espírito Santo do Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11761",
+   "short": "Lei 11761/2004",
+   "title": "Lei nº 11.761, de 07/07/2004 (Dá denominação a viaduto que especifica\r\n)",
+   "url": "https://www.al.sp.gov.br/norma/51239",
+   "first_law": "lei-2004-11761",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11761-07.07.2004.html",
+     "sha256": "1a89acba2bed93b53bc0deccd4c143ba9e4387ce0c7b51c69a2251d0ee18fae0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.761, DE 07 DE JULHO DE 2004\n( PL 609/2002 - Sidney Beraldo)\nDá denominação a viaduto que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dulce Meiriel de Souza Pinto Alborgheti\" o viaduto localizado no km 194,710 da Rodovia SP-342, no Município de Espírito Santo do Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nDario Rais Lopes\nSecretário dos Transportes\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11762",
+   "short": "Lei 11762/2004",
+   "title": "Lei nº 11.762, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51240",
+   "first_law": "lei-2004-11762",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11762-07.07.2004.html",
+     "sha256": "3d53e5bdd0a705cb65d53f255a0e0e47fcd1765e8568311971955fa38a4dab10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.762, DE 07 DE JULHO DE 2004\n(PL 81/2003 - Jorge Caruso)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Legião Mirim de Macatuba, com sede em Macatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11763",
+   "short": "Lei 11763/2004",
+   "title": "Lei nº 11.763, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51241",
+   "first_law": "lei-2004-11763",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11763-07.07.2004.html",
+     "sha256": "3a49a539635dba139c74e49316af7c014600e36289a50017bad46888f24aaa9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.763, DE 07 DE JULHO DE 2004\n(PL 182/2003 - Jorge Caruso)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Núcleo Cristão \"Os Guardiões do Amor\", com sede em São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11764",
+   "short": "Lei 11764/2004",
+   "title": "Lei nº 11.764, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51242",
+   "first_law": "lei-2004-11764",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11764-07.07.2004.html",
+     "sha256": "1cd6f673b347c405206216451cb576c114cd03376c3318a33a0fd878a0922e29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.764, DE 07 DE JULHO DE 2004\n(PL 196/2003 - Marcelo Bueno)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Manaém - Obras Sociais e Educacionais, com sede em Indaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11765",
+   "short": "Lei 11765/2004",
+   "title": "Lei nº 11.765, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51243",
+   "first_law": "lei-2004-11765",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11765-07.07.2004.html",
+     "sha256": "adc84103a7ca8ae4511658ed34b4b1be23fd2ab50e3ba47dec09abe3c108c0a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.765, DE 07 DE JULHO DE 2004\n(PL 257/2003 - Marquinho Tortorello)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Lumen - Associação ao Deficiente Neuro-Motor e/ou Mental, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\nRetificação - LEI Nº 11.765, DE 7 DE JULHO DE 2004\n(Projeto de lei nº 257/2003, do deputado Marquinho Tortorello - PPS)\nRetificação do D.O. de 8-7-2004\nleia-se como segue e não como constou:\nArtigo 1º - É declarada de utilidade pública a Lumen - Associação de Assistência ao Deficiente Neuro-Motor e/ou Mental, com sede na Capital.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11766",
+   "short": "Lei 11766/2004",
+   "title": "Lei nº 11.766, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51244",
+   "first_law": "lei-2004-11766",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11766-07.07.2004.html",
+     "sha256": "392e17ae5608a46e2facd29bfa17c22be72df32a7c032f7cd22ab3b810002955",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.766, DE 07 DE JULHO DE 2004\n(PL 506/2003 - Marquinho Tortorello)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação Lar Escola Irmão Alexandre, com sede em São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11767",
+   "short": "Lei 11767/2004",
+   "title": "Lei nº 11.767, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51245",
+   "first_law": "lei-2004-11767",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11767-07.07.2004.html",
+     "sha256": "6e8ec9fb0dc65960beecf8f8cf449fec9147b234ded58ee7c3aa3f5fb519fa94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.767, DE 07 DE JULHO DE 2004\n( PL 552/2003 - Ary Fossen)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Sociedade Itatibense para o Bem Estar Social - SIBES, com sede em Itatiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11768",
+   "short": "Lei 11768/2004",
+   "title": "Lei nº 11.768, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51246",
+   "first_law": "lei-2004-11768",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11768-07.07.2004.html",
+     "sha256": "603f665d5677928eb3a5bd1eb8d8530eae5003e0d2492be43b66d6cd26c4dd3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.768, DE 07 DE JULHO DE 2004\n(PL 634/2003 - José Carlos Stangarlini)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Casa de Apoio ao Adolescente e à Criança com Câncer e Hemopatias - CAACCH, com sede em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11769",
+   "short": "Lei 11769/2004",
+   "title": "Lei nº 11.769, de 07/07/2004 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51247",
+   "first_law": "lei-2004-11769",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11769-07.07.2004.html",
+     "sha256": "e96c84ad3a0c45370082c726ad19b3827fc51143ea1b3412bd6f3a28edadb3cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.769, DE 07 DE JULHO DE 2004\n(PL 759/2003 - Vanderlei Macris)\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a A.I.D.A.N. - Assistência aos Idosos Desamparados de Artur Nogueira, com sede em Artur Nogueira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nAlexandre de Moraes\nSecretário da Justiça e da Defesa da Cidadania\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-2004-11770",
+   "short": "Lei 11770/2004",
+   "title": "Lei nº 11.770, de 07/07/2004 (Dá denominação a Delegacia de Polícia que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/51248",
+   "first_law": "lei-2004-11770",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2004-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11770-07.07.2004.html",
+     "sha256": "77dc422ea802ce1e0eaa125a005834b76839afc0c9f4b3e4e73e393d2874862a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.770, DE 07 DE JULHO DE 2004\n( PL 1002/2003 - Edson Gomes)\nDá denominação a Delegacia de Polícia que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Carcereiro Amilton Medeiros\" a Delegacia de Polícia de Indiaporã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entra em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 2004\nGERALDO ALCKMIN\nSaulo de Castro Abreu Filho\nSecretário da Segurança Pública\nArnaldo Madeira\nSecretário-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 2004.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

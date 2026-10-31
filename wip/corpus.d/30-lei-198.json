@@ -1,0 +1,2210 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1991-07259": {
+   "label": "Lei nº 7.259, de 10/05/1991",
+   "title": "Dá denominação de \"Lívio Xavier\" à EEPG Jardim Luciana, no Distrito de Itaim Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07260": {
+   "label": "Lei nº 7.260, de 10/05/1991",
+   "title": "Dá denominação de \"Profª Solange de Andrade Godoy Fermoselli\" à EEPG(R) da Fazenda São Pedro, São João da Boa Vista.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07261": {
+   "label": "Lei nº 7.261, de 10/05/1991",
+   "title": "Dá denominação de \"João Etchebehere\" à EEPG(A) de Rifaina, em Rifaina.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07262": {
+   "label": "Lei nº 7.262, de 10/05/1991",
+   "title": "Dá denominação de \"Sebastião de Camargo Pires\" à EEPG(R) do Bairro dos Pires, em Itatiba.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20599",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07263": {
+   "label": "Lei nº 7.263, de 10/05/1991",
+   "title": "Dá denominação de \"João Silva\" à EEPG(A) da Fazenda José Garcia, em Aguaí.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07264": {
+   "label": "Lei nº 7.264, de 10/05/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Pederneiras.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20601",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07265": {
+   "label": "Lei nº 7.265, de 10/05/1991",
+   "title": "Dá denominação de \"Luiz Marcari\" à EEPG Jardim Paulista em Barrinha.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20602",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07266": {
+   "label": "Lei nº 7.266, de 10/05/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20603",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07267": {
+   "label": "Lei nº 7.267, de 10/05/1991",
+   "title": "Dá denominação de \"Prof. José Benedito Leite Bartholomei\" à EEPG do Jardim São José II, em Suzano.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20604",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07268": {
+   "label": "Lei nº 7.268, de 10/05/1991",
+   "title": "Dá denominação de \"Ivo Zanella\" ao trecho da estrada que liga Pariquera-Açu e Iguape.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20605",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07269": {
+   "label": "Lei nº 7.269, de 10/05/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07270": {
+   "label": "Lei nº 7.270, de 10/05/1991",
+   "title": "Dá denominação de \"Profª Ruth de Azevedo Silva Rodrigues\" à EEPG do Jardim São Luís, em Santana do Parnaíba.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07271": {
+   "label": "Lei nº 7.271, de 10/05/1991",
+   "title": "Dá denominação de \"Dr. Cássio de Camargo Figueiredo\" ao Centro de Saúde I Itapeva, em Itapeva.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07272": {
+   "label": "Lei nº 7.272, de 10/05/1991",
+   "title": "Dá denominação de \"Prof. José Antonio Coutinho Condino\" à EEPG(R) do Bairro do Mato Dentro, em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20571",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07273": {
+   "label": "Lei nº 7.273, de 10/05/1991",
+   "title": "Dá denominação de \"Pastor Joaquim Lopes Leão\" à EEPG Parque Bitaru, em São Vicente.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07274": {
+   "label": "Lei nº 7.274, de 10/05/1991",
+   "title": "Dá denominação de \"Irmã Maria Gertrudes Cardoso Rebello\" à EEPG do Núcleo Residencial COHAB-II, em Limeira.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07275": {
+   "label": "Lei nº 7.275, de 10/05/1991",
+   "title": "Dá denominação de \"Miguel S. Ruiz\" à EEPG do Jardim Santo Antonio de Pádua, em Santo André.",
+   "kind": "law",
+   "enacted": "1991-05-10",
+   "published": "1991-05-11",
+   "url": "https://www.al.sp.gov.br/norma/20539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07276": {
+   "label": "Lei nº 7.276, de 15/05/1991",
+   "title": "Dá denominação de \"José Rodrigues\" ao Posto de Atendimento da Secretaria de Estado do Trabalho e da Promoção Social, em Bauru.",
+   "kind": "law",
+   "enacted": "1991-05-15",
+   "published": "1991-05-16",
+   "url": "https://www.al.sp.gov.br/norma/20544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07277": {
+   "label": "Lei nº 7.277, de 15/05/1991",
+   "title": "Autoriza o pagamento de correção monetária sobre a segunda parcela do 13.° salário de que trata a <a target='_blank' class='anotacao-link' href='/norma/23602'>Lei Complementar n. 644, de 26 de dezembro de 1989</a>",
+   "kind": "law",
+   "enacted": "1991-05-15",
+   "published": "1991-05-16",
+   "url": "https://www.al.sp.gov.br/norma/20545",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07278": {
+   "label": "Lei nº 7.278, de 03/06/1991",
+   "title": "Institui a \"Semana do Saneamento Básico\" a ser comemorada, anualmente, na segunda quinzena do mês de agosto, em todas as EPSG.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07279": {
+   "label": "Lei nº 7.279, de 03/06/1991",
+   "title": "Dá denominação a estabelecimento de ensino situado em Araçoiaba da Serra.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07280": {
+   "label": "Lei nº 7.280, de 03/06/1991",
+   "title": "É incluída no Calendário Turístico do Estado, a \"Festa em Louvor a Nossa Senhora Aparecida\", realizada anualmente, no mês de setembro, em Bilac.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07281": {
+   "label": "Lei nº 7.281, de 03/06/1991",
+   "title": "É incluída no Calendário Turístico do Estado, a \"Festa do Peão de Boiadeiro de Bilac\", realizada anualmente, na segunda quinzena do mês de abril, em Bilac.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20500",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07282": {
+   "label": "Lei nº 7.282, de 03/06/1991",
+   "title": "Dá denominação de \"Jairo Furini\" o Centro Social Urbano de Guarulhos, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07283": {
+   "label": "Lei nº 7.283, de 03/06/1991",
+   "title": "Dá denominação a Delegacia de Ensino em Itararé.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07284": {
+   "label": "Lei nº 7.284, de 03/06/1991",
+   "title": "Dá denominação de \"Hélio Smidt\" à Rodovia SP-19, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07285": {
+   "label": "Lei nº 7.285, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07286": {
+   "label": "Lei nº 7.286, de 03/06/1991",
+   "title": "Dá denominação de \"Fioravante Marchiori\" ao Viaduto do km 34,7 da SP-95, em Amparo.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07287": {
+   "label": "Lei nº 7.287, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07288": {
+   "label": "Lei nº 7.288, de 03/06/1991",
+   "title": "Institui o \"Dia do Juiz de Paz\", comemorado, anualmente, no dia 03 de julho",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07289": {
+   "label": "Lei nº 7.289, de 03/06/1991",
+   "title": "É incluído no Calendário Turístico do Estado o \"Festival Amigos da Boa Música\", de Bauru a realizar-se anualmente, na última semana do mês de abril, em Bauru.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07290": {
+   "label": "Lei nº 7.290, de 03/06/1991",
+   "title": "Declara de utilidade pública o Centro Comunitário \"Ayres Araújo de Azevedo\", com sede em Bananal.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07291": {
+   "label": "Lei nº 7.291, de 03/06/1991",
+   "title": "Dá denominação de \"Prof. José de Almeida\" à EEPG(A) do Bairro Bonagúrio, em Capivari.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07292": {
+   "label": "Lei nº 7.292, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20473",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07293": {
+   "label": "Lei nº 7.293, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07294": {
+   "label": "Lei nº 7.294, de 03/06/1991",
+   "title": "Institui o \"Dia Estadual do Doador de Órgãos\", a ser comemorado no dia 06 de junho.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20475",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07295": {
+   "label": "Lei nº 7.295, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07296": {
+   "label": "Lei nº 7.296, de 03/06/1991",
+   "title": "Dá denominação \"Pastor Carlos Richard Strautmann\" à EEPG Parque Rodrigo Barreto, em Arujá.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20477",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07297": {
+   "label": "Lei nº 7.297, de 03/06/1991",
+   "title": "Dá denominação de \"Leoncio Zambel\" ao acesso rodoviário à Capela Nossa Senhora Aparecida (SP 136/215), em São Carlos.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20478",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07298": {
+   "label": "Lei nº 7.298, de 03/06/1991",
+   "title": "Dá denominação de \"Profª Margarida Maia de Almeida Vieira\" à EEPG(A) da Vila Menino Jesus, em Caçapava.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20479",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07299": {
+   "label": "Lei nº 7.299, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07300": {
+   "label": "Lei nº 7.300, de 03/06/1991",
+   "title": "Dá denominação de \"Escrivão de Polícia Herculano Borges dos Santos\" à Delegacia de Polícia de Mirante do Paranapanema.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07301": {
+   "label": "Lei nº 7.301, de 03/06/1991",
+   "title": "Dá denominação de \"Maria Benedicta Pereira Penezi\" à EEPG(R) do Bairro Santo Antonio, em Piracicaba.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07302": {
+   "label": "Lei nº 7.302, de 03/06/1991",
+   "title": "Dá denominação de \"Profª Lourdes de Araújo\" ao Centro Específico de Formação e Aperfeiçoamento para o Magistério-CEFAM, em Bauru.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20483",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07303": {
+   "label": "Lei nº 7.303, de 03/06/1991",
+   "title": "Dá denominação de \"Prof. José Jurandyr Piva\" à EEPG(A) do Jardim Marajoara, em Pedreira.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20484",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07304": {
+   "label": "Lei nº 7.304, de 03/06/1991",
+   "title": "Dá denominação de \"Jorge Julian\" à EEPSG do Jardim São Daniel, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07305": {
+   "label": "Lei nº 7.305, de 03/06/1991",
+   "title": "Dá denominação de \"Cid Mello Almada\" à EEPG(A) Casa da Criança, em Itapetininga.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20486",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07306": {
+   "label": "Lei nº 7.306, de 03/06/1991",
+   "title": "Dá denominação de \"Vincenzo Lobassi\" à EEPG do Jardim Primavera, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20487",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07307": {
+   "label": "Lei nº 7.307, de 03/06/1991",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1991-07309": {
+   "label": "Lei nº 7.309, de 03/06/1991",
+   "title": "Dá denominação de \"Prof. Dario Raphael Galli\" à 2ª Delegacia de Ensino de São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1991-06-03",
+   "published": "1991-06-04",
+   "url": "https://www.al.sp.gov.br/norma/20490",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1991-07259",
+   "short": "Lei 7259/1991",
+   "title": "Lei nº 7.259, de 10/05/1991 (Dá denominação de \"Lívio Xavier\" à EEPG Jardim Luciana, no Distrito de Itaim Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/20596",
+   "first_law": "lei-1991-07259",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7259-10.05.1991.html",
+     "sha256": "7f8af075eb7e21d61a7585fe8214b83dad5c02096de972d922750f7690e1ede9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.259, DE 10 DE MAIO DE 1991\nDá denominação de \"Lívio Xavier\" à EEPG Jardim Luciana, no Distrito de Itaim Paulista, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Lívio Xavier\" a Escola Estadual de 1° Grau Jardim Luciana, no Distrito de Itaim Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07260",
+   "short": "Lei 7260/1991",
+   "title": "Lei nº 7.260, de 10/05/1991 (Dá denominação de \"Profª Solange de Andrade Godoy Fermoselli\" à EEPG(R) da Fazenda São Pedro, São João da Boa Vista.)",
+   "url": "https://www.al.sp.gov.br/norma/20597",
+   "first_law": "lei-1991-07260",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/original-lei-7260-10.05.1991.html",
+     "sha256": "d687112623d4168c8dff2c7575b82d9fc5b33d2e60bde17b7f093dfea7c37278",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.260, DE 10 DE MAIO DE 1991\n(Projeto de lei n. 130/90, do Deputado Barros Munhoz)\nDá denominação de \"Profª Solange de Andrade Godoy Fermoselli\" à EEPG(R) da Fazenda São Pedro, São João da Boa Vista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Solange de Andarde Godoy Fermoselli\" a Escola Estadual de 1.° Grau (Rural) da Fazenda São Pedro, em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\nLEI N. 7.260, DE 10 DE MAIO DE 1991\n(Projeto de lei n. 130/90, do deputado Barros Munhos)\nDá denominação a estabelecimento de ensino situado em São João da Boa Vista\nRetificação do D.O. de 11-5-91\nArtigo 1.º - Na 2.ª linha\nOnde se lê: ... \"Prof.ª Solange de Andrade Godoy Fermolli\" a ...\nleia-se: \"Prof.ª Solange de Andrade Godoy Fermoselli\" a...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07261",
+   "short": "Lei 7261/1991",
+   "title": "Lei nº 7.261, de 10/05/1991 (Dá denominação de \"João Etchebehere\" à EEPG(A) de Rifaina, em Rifaina.)",
+   "url": "https://www.al.sp.gov.br/norma/20598",
+   "first_law": "lei-1991-07261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7261-10.05.1991.html",
+     "sha256": "fed8b1fd6d8587bcc4b1e4d0745fc368c5c60ca9d803a55ad924904e68e2567b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.261, DE 10 DE MAIO DE 1991\nDá denominação de \"João Etchebehere\" à EEPG(A) de Rifaina, em Rifaina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Etchebehere\" a Escola Estadual de 1.º Grau (Agrupada) de Rifaina, em Rifaina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07262",
+   "short": "Lei 7262/1991",
+   "title": "Lei nº 7.262, de 10/05/1991 (Dá denominação de \"Sebastião de Camargo Pires\" à EEPG(R) do Bairro dos Pires, em Itatiba.)",
+   "url": "https://www.al.sp.gov.br/norma/20599",
+   "first_law": "lei-1991-07262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7262-10.05.1991.html",
+     "sha256": "11a269dd8fd24095b4b1f6cc04f13782ccf8d462fb41faadcb05ac410895aacb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.262, DE 10 DE MAIO DE 1991\nDá denominação de \"Sebastião de Camargo Pires\" à EEPG(R) do Bairro dos Pires, em Itatiba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sebastião de Camargo Pires\" a Escola Estadual de 1.° Grau (Rural) do Bairro dos Pires, em Itatiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 10 de maio de 1091.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07263",
+   "short": "Lei 7263/1991",
+   "title": "Lei nº 7.263, de 10/05/1991 (Dá denominação de \"João Silva\" à EEPG(A) da Fazenda José Garcia, em Aguaí.)",
+   "url": "https://www.al.sp.gov.br/norma/20600",
+   "first_law": "lei-1991-07263",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7263-10.05.1991.html",
+     "sha256": "7c0ded11ec6f7361523850972e797d58dd6236e540e8ef3c7d15d5a38a0bce63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.263, DE 10 DE MAIO DE 1991\nDá denominação de \"João Silva\" à EEPG(A) da Fazenda José Garcia, em Aguaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Silva\" a Escola Estadual de 1.° Grau (Agrupada) da Fazenda José Garcia, em Aguaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07264",
+   "short": "Lei 7264/1991",
+   "title": "Lei nº 7.264, de 10/05/1991 (Dá denominação a estabelecimento de ensino situado em Pederneiras.)",
+   "url": "https://www.al.sp.gov.br/norma/20601",
+   "first_law": "lei-1991-07264",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7264-10.05.1991.html",
+     "sha256": "16c353f711f6ac8b8751a378b978fc7809dc19abd9fd17774a75e824b2b627f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.264, DE 10 DE MAIO DE 1991\n(Projeto de lei nº 212/90, do Deputado Roberto Purini)\nDá denominação a estabelecimento de ensino situado em Pederneiras.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Dináh de Moraes e Seixas\" a Escola Estadual de 1.° Grau Cidade Nova, em Pederneiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretario da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07265",
+   "short": "Lei 7265/1991",
+   "title": "Lei nº 7.265, de 10/05/1991 (Dá denominação de \"Luiz Marcari\" à EEPG Jardim Paulista em Barrinha.)",
+   "url": "https://www.al.sp.gov.br/norma/20602",
+   "first_law": "lei-1991-07265",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7265-10.05.1991.html",
+     "sha256": "163e0bf2c37fc7b014dd0d77122e9a4c97d516f1e4819d65de727ef9c5ac6ac4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.265, DE 10 DE MAIO DE 1991\nDá denominação de \"Luiz Marcari\" à EEPG Jardim Paulista em Barrinha.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Luiz Marcari\" a Escola Estadual de 1.° Grau Jardim Paulista, em Barrinha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07266",
+   "short": "Lei 7266/1991",
+   "title": "Lei nº 7.266, de 10/05/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20603",
+   "first_law": "lei-1991-07266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7266-10.05.1991.html",
+     "sha256": "0fa569e6683514e87931f39c51fcf1a47eb3293503932520b15eea495f66a84f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.266, DE 10 DE MAIO DE 1991\nDeclara de utilidade pública o \"Centro de Documentação do Movimento Operário Mário Pedrosa - CEMAP\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Centro de Documentação do Movimento Operário Mario Pedrosa - CEMAP\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAdilson Monteiro Alves\nSecretário da Cultura\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07267",
+   "short": "Lei 7267/1991",
+   "title": "Lei nº 7.267, de 10/05/1991 (Dá denominação de \"Prof. José Benedito Leite Bartholomei\" à EEPG do Jardim São José II, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/20604",
+   "first_law": "lei-1991-07267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7267-10.05.1991.html",
+     "sha256": "53cc51928e08a5a314290121257cf20a236668726cf920a26dc8ab730be56ad4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.267, DE 10 DE MAIO DE 1991\nDá denominação de \"Prof. José Benedito Leite Bartholomei\" à EEPG do Jardim São José II, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Benedito Leite Bartholomei\" a Escola Estadual de 1.° Grau do Jardim São José II, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07268",
+   "short": "Lei 7268/1991",
+   "title": "Lei nº 7.268, de 10/05/1991 (Dá denominação de \"Ivo Zanella\" ao trecho da estrada que liga Pariquera-Açu e Iguape.)",
+   "url": "https://www.al.sp.gov.br/norma/20605",
+   "first_law": "lei-1991-07268",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7268-10.05.1991.html",
+     "sha256": "fff956261bf7a28a80b59c7c512ca38e68cc6c37757bafd367ae52d063963f6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.268, DE 10 DE MAIO DE 1991\nDá denominação de \"Ivo Zanella\" ao trecho da estrada que liga Pariquera-Açu e Iguape.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ivo Zanella\" o trecho da estrada que liga Pariquera-Açu e Iguape.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07269",
+   "short": "Lei 7269/1991",
+   "title": "Lei nº 7.269, de 10/05/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20606",
+   "first_law": "lei-1991-07269",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7269-10.05.1991.html",
+     "sha256": "aa7cad08f67e6a91d9b74eec3bab57b3f9c0ef9a0494240bb8f7008e6fe08bc3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.269, DE 10 DE MAIO DE 1991\nDeclara de utilidade pública o \"Lar Hilário Silva\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lar Hilário Silva\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07270",
+   "short": "Lei 7270/1991",
+   "title": "Lei nº 7.270, de 10/05/1991 (Dá denominação de \"Profª Ruth de Azevedo Silva Rodrigues\" à EEPG do Jardim São Luís, em Santana do Parnaíba.)",
+   "url": "https://www.al.sp.gov.br/norma/20607",
+   "first_law": "lei-1991-07270",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7270-10.05.1991.html",
+     "sha256": "0ed266af287a97edf0b631293277608f38b8ed694bcd7879ad47fe98587b8163",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.270, DE 10 DE MAIO DE 1991\nDá denominação de \"Profª Ruth de Azevedo Silva Rodrigues\" à EEPG do Jardim São Luís, em Santana do Parnaíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ruth de Azevedo Silva Rodrigues\" a Escola Estadual de 1.° Grau do Jardim São Luiz, em Santana de Parnaíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07271",
+   "short": "Lei 7271/1991",
+   "title": "Lei nº 7.271, de 10/05/1991 (Dá denominação de \"Dr. Cássio de Camargo Figueiredo\" ao Centro de Saúde I Itapeva, em Itapeva.)",
+   "url": "https://www.al.sp.gov.br/norma/20608",
+   "first_law": "lei-1991-07271",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7271-10.05.1991.html",
+     "sha256": "14a1620a883e510eb93df153607fae68fb16d364efe347819ab0edcc77ac15d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.271, DE 10 DE MAIO DE 1991\nDá denominação de \"Dr. Cássio de Camargo Figueiredo\" ao Centro de Saúde I Itapeva, em Itapeva.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Cássio de Camargo Figueiredo\" o Centro de Saúde I Itapeva, em Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07272",
+   "short": "Lei 7272/1991",
+   "title": "Lei nº 7.272, de 10/05/1991 (Dá denominação de \"Prof. José Antonio Coutinho Condino\" à EEPG(R) do Bairro do Mato Dentro, em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/20571",
+   "first_law": "lei-1991-07272",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7272-10.05.1991.html",
+     "sha256": "464b7dd6675d880cbb7bbdabf1743f850805f268902a8684a0497e495af19d54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.272, DE 10 DE MAIO DE 1991\nDá denominação de \"Prof. José Antonio Coutinho Condino\" à EEPG(R) do Bairro do Mato Dentro, em São José dos Campos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Antonio Coutinho Condino\" a Escola Estadual de 1.° Grau (Rural) do Bairro do Mato Dentro, em São José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07273",
+   "short": "Lei 7273/1991",
+   "title": "Lei nº 7.273, de 10/05/1991 (Dá denominação de \"Pastor Joaquim Lopes Leão\" à EEPG Parque Bitaru, em São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/20537",
+   "first_law": "lei-1991-07273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7273-10.05.1991.html",
+     "sha256": "76ecd81601eed1f670312a6842772811c9d73cbfee24dcd1730f4861f8f32d40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.273, DE 10 DE MAIO DE 1991\nDá denominação de \"Pastor Joaquim Lopes Leão\" à EEPG Parque Bitaru, em São Vicente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pastor Joaquim Lopes Leão\" a Escola Estadual de 1.° Grau Parque Bitaru, em São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07274",
+   "short": "Lei 7274/1991",
+   "title": "Lei nº 7.274, de 10/05/1991 (Dá denominação de \"Irmã Maria Gertrudes Cardoso Rebello\" à EEPG do Núcleo Residencial COHAB-II, em Limeira.)",
+   "url": "https://www.al.sp.gov.br/norma/20538",
+   "first_law": "lei-1991-07274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7274-10.05.1991.html",
+     "sha256": "47d2389c563195f5ab0d986f1ae6dd1a0cd26d075ce5e969149ccff76ceb7fcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.274, DE 10 DE MAIO DE 1991\nDá denominação de \"Irmã Maria Gertrudes Cardoso Rebello\" à EEPG do Núcleo Residencial COHAB-II, em Limeira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Irmã Maria Gertrudes Cardoso Rebello\" a Escola Estadual de 1.° Grau do Núcleo Residencial COHAB-II, em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\nLEI N. 7.274, DE 10 DE MAIO DE 1991\nRetificação do D.O. de 11-5-91\nArtigo 1.° - Na 2ª linha\nOnde se lê: ... denominar-se \"Irmã Maria Gertrudes Cardso Rebello\" a ...\nleia-se: ... denominar-se \"Irmã Maria Gertrudes Cardoso Rebello\" a :..\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07275",
+   "short": "Lei 7275/1991",
+   "title": "Lei nº 7.275, de 10/05/1991 (Dá denominação de \"Miguel S. Ruiz\" à EEPG do Jardim Santo Antonio de Pádua, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/20539",
+   "first_law": "lei-1991-07275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7275-10.05.1991.html",
+     "sha256": "1b8f4e51c93a0eed3090797f7b31e4652a120f40eff652dfbb18efeeca8c282c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.275, DE 10 DE MAIO DE 1991\nDá denominação de \"Miguel S. Ruiz\" à EEPG do Jardim Santo Antonio de Pádua, em Santo André.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Miguel S. Ruiz\" a Escola Estadual de 1.° Grau do Jardim Santo Antonio de Pádua, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07276",
+   "short": "Lei 7276/1991",
+   "title": "Lei nº 7.276, de 15/05/1991 (Dá denominação de \"José Rodrigues\" ao Posto de Atendimento da Secretaria de Estado do Trabalho e da Promoção Social, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/20544",
+   "first_law": "lei-1991-07276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7276-15.05.1991.html",
+     "sha256": "6d63bfe188ac1c3bb1d88a370ec4008047f26a0edb483c6cd408e06cbfd75921",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.276, DE 15 DE MAIO DE 1991\nDá denominação de \"José Rodrigues\" ao Posto de Atendimento da Secretaria de Estado do Trabalho e da Promoção Social, em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Rodrigues\" o Posto de Atendimento da Secretaria de Estado do Trabalho e da Promoção Social, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de maio de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07277",
+   "short": "Lei 7277/1991",
+   "title": "Lei nº 7.277, de 15/05/1991",
+   "url": "https://www.al.sp.gov.br/norma/20545",
+   "first_law": "lei-1991-07277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-05-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7277-15.05.1991.html",
+     "sha256": "420103d246849ec449dd959c219135a400eb2d5faeffd83908d4ae2ad90c9a98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.277, DE 15 DE MAIO DE 1991\nAutoriza o pagamento de correção monetária sobre a segunda parcela do 13.° salário de que trata a Lei Complementar n. 644, de 26 de dezembro de 1989\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte a lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Poder Executivo, em caráter excepcional, autorizado a efetuar o pagamento da correção monetária incidente sobre a segunda parcela do décimo terceiro salário de que trata a Lei Complementar n. 644, de 26 de dezembro de 1989, aos servidores públicos estaduais integrantes dos quadros da Administração Direta e das Autarquias, inclusive das Universidades Estaduais, correspondente ao exercício de 1990.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A correção monetária a que se refere o artigo anterior será obtida pela aplicação do Índice de Preços ao Consumidor (IPC), fixado pela Fundação Instituto Brasileiro de Geografia e Estatística, correspondente ao mês de dezembro de 1990.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A autorização de pagamento contida no Artigo 1° desta lei estende-se ao décimo terceiro salário incidente sobre os proventos dos inativos e sobre as pensões mensais devidas pelo Instituto de Previdência do Estado de São Paulo e pela Caixa Beneficente da Polícia Militar do Estado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas resultantes da execução desta lei correrão à conta das dotações próprias do orçamento, ficando o Poder Executivo autorizado a abrir, no corrente exercício, créditos suplementares até o limite de Cr$ 8.000.000.000,00 (oito bilhões de cruzeiros), mediante a utilização de recursos, nos termos do § 1.° do Artigo 43 da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de maio de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFrederico Mathias Mazzucchelli\nSecretário da Fazenda\nMiguel Tebar Barrionuevo\nSecretário da Administração e Modernização do Serviço Público\nEduardo Maia de Castro Ferraz\nSecretário de Planejamento e Gestão\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 15 de maio de 1991.\nLEI N. 7.277, DE 15 DE MAIO DE 1991\nRetificação\nLeia-se como segue e não como foi publicado.\nArtigo 5.° - Esta lei entrará em vigor na data de sua publicação.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07278",
+   "short": "Lei 7278/1991",
+   "title": "Lei nº 7.278, de 03/06/1991 (Institui a \"Semana do Saneamento Básico\" a ser comemorada, anualmente, na segunda quinzena do mês de agosto, em todas as EPSG.)",
+   "url": "https://www.al.sp.gov.br/norma/20534",
+   "first_law": "lei-1991-07278",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7278-03.06.1991.html",
+     "sha256": "7f283a92e764843b4e225cc966968643c0d4c42c48183862eea4d3f97ac1c1e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.278, DE 03 DE JUNHO DE 1991\nInstitui a \"Semana do Saneamento Básico\" a ser comemorada, anualmente, na segunda quinzena do mês de agosto, em todas as EPSG.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituída a \"Semana do Saneamento Básico\", a ser comemorada, anualmente, na segunda quinzena do mês de agosto, em todas as escolas de 1.º e 2.° graus.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nAlaor Caffé Alves\nSecretário do Meio Ambiente\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07279",
+   "short": "Lei 7279/1991",
+   "title": "Lei nº 7.279, de 03/06/1991 (Dá denominação a estabelecimento de ensino situado em Araçoiaba da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/20535",
+   "first_law": "lei-1991-07279",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7279-03.06.1991.html",
+     "sha256": "0301be392b346a3f3a0590e658eea11618b280b4ad3b29ca56084628ff477ff2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.279, DE 03 DE JUNHO DE 1991\n(Projeto de lei nº 149/90, do Deputado Walter Mendes)\nDá denominação a estabelecimento de ensino situado em Araçoiaba da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Profa. Francisca de Souza Arruda\" a Escola Estadual de 1.° Grau (Rural) Bairro Jundiaquara, em Araçoiaba da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07280",
+   "short": "Lei 7280/1991",
+   "title": "Lei nº 7.280, de 03/06/1991 (É incluída no Calendário Turístico do Estado, a \"Festa em Louvor a Nossa Senhora Aparecida\", realizada anualmente, no mês de setembro, em Bilac.)",
+   "url": "https://www.al.sp.gov.br/norma/20536",
+   "first_law": "lei-1991-07280",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7280-03.06.1991.html",
+     "sha256": "289b758f4d2723b4b3a44b67c5e124a2ed6a47832815f39e250fd5db05eacc4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.280, DE 03 DE JUNHO DE 1991\n(Projeto de lei n. 153/90, do deputado Silvio Martini)\nÉ incluída no Calendário Turístico do Estado, a \"Festa em Louvor a Nossa Senhora Aparecida\", realizada anualmente, no mês de setembro, em Bilac.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É incluída no Calendário Turístico do Estado, a \"Festa em Louvor a Nossa Senhora Aparecida\", realizada anualmente no mês de setembro, em Bilac.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nValdemar Corauci Sobrinho\nSecretário de Esportes e Turismo\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07281",
+   "short": "Lei 7281/1991",
+   "title": "Lei nº 7.281, de 03/06/1991 (É incluída no Calendário Turístico do Estado, a \"Festa do Peão de Boiadeiro de Bilac\", realizada anualmente, na segunda quinzena do mês de abril, em Bilac.)",
+   "url": "https://www.al.sp.gov.br/norma/20500",
+   "first_law": "lei-1991-07281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7281-03.06.1991.html",
+     "sha256": "2ed3eca002fda41ed2bfb529252dffaa0dc9f56c9cb2e9a0d42bc6cc945c344d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.281, DE 03 DE JUNHO DE 1991\n(Projeto de lei n. 154/90, do Deputado Sylvio Martini)\nÉ incluída no Calendário Turístico do Estado, a \"Festa do Peão de Boiadeiro de Bilac\", realizada anualmente, na segunda quinzena do mês de abril, em Bilac.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - E incluída no Calendário Turístico do Estado a \"Festa do Peão de Boiadeiro de Bilac\", realizada, anualmente, na segunda quinzena do mês de abril, em Bilac.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nValdemar Corauci Sobrinho\nSecretário de Esportes e Turismo\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07282",
+   "short": "Lei 7282/1991",
+   "title": "Lei nº 7.282, de 03/06/1991 (Dá denominação de \"Jairo Furini\" o Centro Social Urbano de Guarulhos, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/20463",
+   "first_law": "lei-1991-07282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7282-03.06.1991.html",
+     "sha256": "95a68fd812e0ed0e4901d52690ead9345271f37c62fdf05e54fdaebbc7002a6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.282, DE 03 DE JUNHO DE 1991\nDá denominação de \"Jairo Furini\" o Centro Social Urbano de Guarulhos, em Guarulhos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jairo Furini\" o Centro Social Urbano de Guarulhos, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nValdemar Corauci Sobrinho\nSecretário de Esportes e Turismo\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07283",
+   "short": "Lei 7283/1991",
+   "title": "Lei nº 7.283, de 03/06/1991 (Dá denominação a Delegacia de Ensino em Itararé.)",
+   "url": "https://www.al.sp.gov.br/norma/20464",
+   "first_law": "lei-1991-07283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7283-03.06.1991.html",
+     "sha256": "4680bbc4594a63d3f5567a03343275325282836eccdec7b1f3836b949af594bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.283, DE 03 DE JUNHO DE 1991\n(Projeto de lei nº 180/90, do Deputado Walter Mendes)\nDá denominação a Delegacia de Ensino em Itararé.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Aracy Oliveira Mello Kovacs\" a Delegacia de Ensino de Itararé, em Irararé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\nRetificação - Diário Oficial Executivo I 22/06/1991, p. 1\nRetificação\nLeia-se como segue e não como foi publicada\nLEI Nº 7.283, DE 3 DE JUNHO DE 1991\n(Projeto de lei nº 180/90, do deputado Walter Mendes)\nRetificação - Diário Oficial Executivo I 04/06/1992, p. 1\nLEI N. 7.283, DE 3 DE JUNHO DE 1991\n(Projeto de lei nº 180/90, do Deputado Walter Mendes)\nDá denominação a Delegacia de Ensino em Itararé.\nRetificação\nArtigo 1.° - na 1.ª linha\nonde se lê: ... em Irararé.\nleia-se: ... em Itararé.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07284",
+   "short": "Lei 7284/1991",
+   "title": "Lei nº 7.284, de 03/06/1991 (Dá denominação de \"Hélio Smidt\" à Rodovia SP-19, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/20465",
+   "first_law": "lei-1991-07284",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7284-03.06.1991.html",
+     "sha256": "b226792d1483ac9d776830edf9862b90406b113f1be6de22ab5696df56f98123",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.284, DE 03 DE JUNHO DE 1991\nDá denominação de \"Hélio Smidt\" à Rodovia SP-19, em Guarulhos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Hélio Smidt\" a Rodovia SP-19, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07285",
+   "short": "Lei 7285/1991",
+   "title": "Lei nº 7.285, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20466",
+   "first_law": "lei-1991-07285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7285-03.06.1991.html",
+     "sha256": "cfa78e9416f1f962778d4b6331ca47967e4335453b836a0bb27291814b801821",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.285, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública a \"Sociedade Beneficente de Pongaí\", com sede em Pongaí.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Sociedade Beneficente de Pongaí\", com sede em Pongaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07286",
+   "short": "Lei 7286/1991",
+   "title": "Lei nº 7.286, de 03/06/1991 (Dá denominação de \"Fioravante Marchiori\" ao Viaduto do km 34,7 da SP-95, em Amparo.)",
+   "url": "https://www.al.sp.gov.br/norma/20467",
+   "first_law": "lei-1991-07286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7286-03.06.1991.html",
+     "sha256": "e2834926cc8faf1a20081f8885e419c7f2216f5ee5f8619a9181a2d72529543c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.286, DE 03 DE JUNHO DE 1991\nDá denominação de \"Fioravante Marchiori\" ao Viaduto do km 34,7 da SP-95, em Amparo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Fioravante Marchiori\" o Viaduto do km 34,7 da SP-95, em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07287",
+   "short": "Lei 7287/1991",
+   "title": "Lei nº 7.287, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20468",
+   "first_law": "lei-1991-07287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7287-03.06.1991.html",
+     "sha256": "108b852d0f2d8ce2f25813e5e95df1ecaab7cfc1bacd814436ef268932ead4ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.287, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública a \"Associação Paroquial Beneficente de Nhandeara\", com sede em Nhandeara.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Associação Paroquial Beneficente de Nhandeara\", com sede em Nhandeara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nNader Wafae\nSecretário da Saúde\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07288",
+   "short": "Lei 7288/1991",
+   "title": "Lei nº 7.288, de 03/06/1991 (Institui o \"Dia do Juiz de Paz\", comemorado, anualmente, no dia 03 de julho)",
+   "url": "https://www.al.sp.gov.br/norma/20469",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1991-07288"
+   ],
+   "versions": [
+    {
+     "from": "1997-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7288-03.06.1991.html",
+     "sha256": "8100b7e1cb386b8270e3e0a4206664f00857e15fb17b1692cf307e8f8ba4447d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.288, DE 03 DE JUNHO DE 1991\n(Projeto de Lei nº 256, de 1990, do Deputado Oswaldo Bettio)\nInstitui o \"Dia do Juiz de Paz\", comemorado, anualmente, no dia 03 de julho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituido o Dia do Juiz de Paz, a ser comemorado, anualmente, em 15 de outubro. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 7.288, de 03/06/1991) was altered 1 time(s) by the dates the portal cites, the latest on 1997-11-05."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07289",
+   "short": "Lei 7289/1991",
+   "title": "Lei nº 7.289, de 03/06/1991 (É incluído no Calendário Turístico do Estado o \"Festival Amigos da Boa Música\", de Bauru a realizar-se anualmente, na última semana do mês de abril, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/20470",
+   "first_law": "lei-1991-07289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7289-03.06.1991.html",
+     "sha256": "29e170b1170523e5a839ade94499c6595dea81ba3c41290293f9e49b08dc781e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.289, DE 03 DE JUNHO DE 1991\n(Projeto de lei n. 265/90, do deputado Osvaldo Sbeghen)\nÉ incluído no Calendário Turístico do Estado o \"Festival Amigos da Boa Música\", de Bauru a realizar-se anualmente, na última semana do mês de abril, em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É incluído no Calendário Turístico do Estado o \"Festival Amigos da Boa Música\" de Bauru, a realizar-se, anualmente, na última semana do mês de abril, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nValdemar Corauci Sobrinho\nSecretário de Esportes e Turismo\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07290",
+   "short": "Lei 7290/1991",
+   "title": "Lei nº 7.290, de 03/06/1991 (Declara de utilidade pública o Centro Comunitário \"Ayres Araújo de Azevedo\", com sede em Bananal.)",
+   "url": "https://www.al.sp.gov.br/norma/20471",
+   "first_law": "lei-1991-07290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7290-03.06.1991.html",
+     "sha256": "3e07cf249463789c799532b1773523a39c4b47f86791252fae4df357967e084c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.290, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública o Centro Comunitário \"Ayres Araújo de Azevedo\", com sede em Bananal.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública o Centro Comunitário \"Ayres Araújo de Azevedo\", com sede em Bananal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nAlda Marco Antonio\nSecretária do Menor\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07291",
+   "short": "Lei 7291/1991",
+   "title": "Lei nº 7.291, de 03/06/1991 (Dá denominação de \"Prof. José de Almeida\" à EEPG(A) do Bairro Bonagúrio, em Capivari.)",
+   "url": "https://www.al.sp.gov.br/norma/20472",
+   "first_law": "lei-1991-07291",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7291-03.06.1991.html",
+     "sha256": "2e13856a32dc4e11a86737b22282aa34c58373dadf2ab4c8f4002b2c55ef7a99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.291, DE 03 DE JUNHO DE 1991\nDá denominação de \"Prof. José de Almeida\" à EEPG(A) do Bairro Bonagúrio, em Capivari.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. José de Almeida\" a Escola Estadual de 1.° Grau (Agrupada) do Bairro Bonagúrio, em Capivari.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07292",
+   "short": "Lei 7292/1991",
+   "title": "Lei nº 7.292, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20473",
+   "first_law": "lei-1991-07292",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7292-03.06.1991.html",
+     "sha256": "b541721d7624526436320872ceb29b9b2649a985bf131b7dd06a36da1111f036",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.292, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública o \"SOS-Serviço de Obras Sociais\" de Pindamonhangaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"S.O.S. - Serviço de Obras Sociais\" de Pindamonhangaba, com sede em Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07293",
+   "short": "Lei 7293/1991",
+   "title": "Lei nº 7.293, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20474",
+   "first_law": "lei-1991-07293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7293-03.06.1991.html",
+     "sha256": "c547e2772dd3f752d0581ae93dd7b68dc6aeadcd82aec00b55fc8920f0d0bc6b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.293, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública a \"Associação Guarulhense de Amparo ao Menor\", com sede em Guarulhos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação Guarulhense de Amparo ao Menor\", com sede em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nAlda Marco Antonio\nSecretária do Menor\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07294",
+   "short": "Lei 7294/1991",
+   "title": "Lei nº 7.294, de 03/06/1991 (Institui o \"Dia Estadual do Doador de Órgãos\", a ser comemorado no dia 06 de junho.)",
+   "url": "https://www.al.sp.gov.br/norma/20475",
+   "first_law": "lei-1991-07294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7294-03.06.1991.html",
+     "sha256": "f588fa6182d491d32c249e6f6f54b3a3c3d60151579c119298f665b6ae544c74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.294, DE 03 DE JUNHO DE 1991\nInstitui o \"Dia Estadual do Doador de Órgãos\", a ser comemorado no dia 06 de junho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É instituído o \"Dia Estadual do Doador de Órgãos\", comemorado, anualmente, no dia 6 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nNader Wafae\nSecretário da Saúde\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07295",
+   "short": "Lei 7295/1991",
+   "title": "Lei nº 7.295, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20476",
+   "first_law": "lei-1991-07295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7295-03.06.1991.html",
+     "sha256": "8f91b95a08cad1f87e57f31a950caea6b2b84a8504e58219b219f305d9702c8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.295, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais\", de Cosmópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Cosmópolis\", com sede em Cosmópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nNader Wafae\nSecretário da Saúde\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nAlda Marco Antonio\nSecretária do Menor\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07296",
+   "short": "Lei 7296/1991",
+   "title": "Lei nº 7.296, de 03/06/1991 (Dá denominação \"Pastor Carlos Richard Strautmann\" à EEPG Parque Rodrigo Barreto, em Arujá.)",
+   "url": "https://www.al.sp.gov.br/norma/20477",
+   "first_law": "lei-1991-07296",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7296-03.06.1991.html",
+     "sha256": "96b9d3784952cefa8547ced0ce7782755767cda9c90307e3fac1ddd73b94622d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.296, DE 03 DE JUNHO DE 1991\nDá denominação \"Pastor Carlos Richard Strautmann\" à EEPG Parque Rodrigo Barreto, em Arujá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pastor Carlos Richard Strautmann\" a Escola Estadual de 1.º Grau Parque Rodrigo Barreto, em Arujá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07297",
+   "short": "Lei 7297/1991",
+   "title": "Lei nº 7.297, de 03/06/1991 (Dá denominação de \"Leoncio Zambel\" ao acesso rodoviário à Capela Nossa Senhora Aparecida (SP 136/215), em São Carlos.)",
+   "url": "https://www.al.sp.gov.br/norma/20478",
+   "first_law": "lei-1991-07297",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7297-03.06.1991.html",
+     "sha256": "646e388890701d34d9b2802132048ba676e9d65b0c07c84f042052262726f92f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.297, DE 03 DE JUNHO DE 1991\nDá denominação de \"Leoncio Zambel\" ao acesso rodoviário à Capela Nossa Senhora Aparecida (SP 136/215), em São Carlos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Leoncio Zambel\" o acesso rodoviário à Capela Nossa Senhora Aparecida (SP-136/215), em São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário da Infra-Estrutura Viária\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\nLEI N. 7.297, DE 3 DE JUNHO DE 1991\nOnde se lê. Publicada na Assessori Técnico-Legislativa aos 3 de junho de 1991.\nLeia-se: Publicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.L\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07298",
+   "short": "Lei 7298/1991",
+   "title": "Lei nº 7.298, de 03/06/1991 (Dá denominação de \"Profª Margarida Maia de Almeida Vieira\" à EEPG(A) da Vila Menino Jesus, em Caçapava.)",
+   "url": "https://www.al.sp.gov.br/norma/20479",
+   "first_law": "lei-1991-07298",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7298-03.06.1991.html",
+     "sha256": "01179f4d7b66dc06416758057608339de844066f36851cd0c750463facb30d2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.298, DE 03 DE JUNHO DE 1991\nDá denominação de \"Profª Margarida Maia de Almeida Vieira\" à EEPG(A) da Vila Menino Jesus, em Caçapava.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Margarida Maia de Almeida Vieira\" a Escola Estadual de 1.º Grau (Agrupada) da Vila Menino Jesus, em Caçapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2 °",
+       "kind": "article",
+       "text": "Artigo 2 ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07299",
+   "short": "Lei 7299/1991",
+   "title": "Lei nº 7.299, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20480",
+   "first_law": "lei-1991-07299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7299-03.06.1991.html",
+     "sha256": "3f55d2e8c301c0d4a48e190561e229a28669f3349655b685539f1cce70114723",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.299, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública o \"Lar dos Velhos Flamínio Maurício\", com sede em Pedreira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lar dos Velhos Flamínio Maurício\", com sede em Pedreira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07300",
+   "short": "Lei 7300/1991",
+   "title": "Lei nº 7.300, de 03/06/1991 (Dá denominação de \"Escrivão de Polícia Herculano Borges dos Santos\" à Delegacia de Polícia de Mirante do Paranapanema.)",
+   "url": "https://www.al.sp.gov.br/norma/20481",
+   "first_law": "lei-1991-07300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7300-03.06.1991.html",
+     "sha256": "e36a94133c35dda58367e6068fabae7530dea3234a9597acb9e12e7fcc4e80e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.300, DE 03 DE JUNHO DE 1991\nDá denominação de \"Escrivão de Polícia Herculano Borges dos Santos\" à Delegacia de Polícia de Mirante do Paranapanema.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Escrivão de Polícia Herculano Borges dos Santos\" a Delegacia de Polícia de Mirante do Paranapanema, em Mirante do Paranapanema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nPedro Franco de Campos\nSecretário da Segurança Pública\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07301",
+   "short": "Lei 7301/1991",
+   "title": "Lei nº 7.301, de 03/06/1991 (Dá denominação de \"Maria Benedicta Pereira Penezi\" à EEPG(R) do Bairro Santo Antonio, em Piracicaba.)",
+   "url": "https://www.al.sp.gov.br/norma/20482",
+   "first_law": "lei-1991-07301",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7301-03.06.1991.html",
+     "sha256": "ee249c35c42b80000702c858d9a671e99ee4ae8c24672fe614f738daa416e5ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.301, DE 03 DE JUNHO DE 1991\nDá denominação de \"Maria Benedicta Pereira Penezi\" à EEPG(R) do Bairro Santo Antonio, em Piracicaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Maria Benedicta Pereira Penezi\" a Escola Estadual de 1.° Grau (Rural) do Bairro Santo Antonio,em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07302",
+   "short": "Lei 7302/1991",
+   "title": "Lei nº 7.302, de 03/06/1991 (Dá denominação de \"Profª Lourdes de Araújo\" ao Centro Específico de Formação e Aperfeiçoamento para o Magistério-CEFAM, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/20483",
+   "first_law": "lei-1991-07302",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7302-03.06.1991.html",
+     "sha256": "65b7008d5722f324c3e8faf6f011e1a85e52eee90efd8dd294ddf622dc25fdaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.302, DE 03 DE JUNHO DE 1991\nDá denominação de \"Profª Lourdes de Araújo\" ao Centro Específico de Formação e Aperfeiçoamento para o Magistério-CEFAM, em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lourdes de Araújo\" o Centro Específico de Formação e Aperfeiçoamento para o Magistério - Cefam, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07303",
+   "short": "Lei 7303/1991",
+   "title": "Lei nº 7.303, de 03/06/1991 (Dá denominação de \"Prof. José Jurandyr Piva\" à EEPG(A) do Jardim Marajoara, em Pedreira.)",
+   "url": "https://www.al.sp.gov.br/norma/20484",
+   "first_law": "lei-1991-07303",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7303-03.06.1991.html",
+     "sha256": "ad62eabd27a28babfab71fdd66fa7720b1aa71a70b92626cc6a85142809277ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.303, DE 03 DE JUNHO DE 1991\nDá denominação de \"Prof. José Jurandyr Piva\" à EEPG(A) do Jardim Marajoara, em Pedreira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Jurandyr Piva\" a Escola Estadual de 1.° Grau (Agrupada) do Jardim Marajoara, em Pedreira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07304",
+   "short": "Lei 7304/1991",
+   "title": "Lei nº 7.304, de 03/06/1991 (Dá denominação de \"Jorge Julian\" à EEPSG do Jardim São Daniel, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/20485",
+   "first_law": "lei-1991-07304",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7304-03.06.1991.html",
+     "sha256": "bc1c290453d6f243ffffd07a0cb6678ecef49b156a533d8c53251c08cf4eeedd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.304, DE 03 DE JUNHO DE 1991\nDá denominação de \"Jorge Julian\" à EEPSG do Jardim São Daniel, em Carapicuíba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jorge Julian\" a Escola Estadual de 1.° e 2.° Graus do Jardim São Daniel, em Carapicuíba..\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07305",
+   "short": "Lei 7305/1991",
+   "title": "Lei nº 7.305, de 03/06/1991 (Dá denominação de \"Cid Mello Almada\" à EEPG(A) Casa da Criança, em Itapetininga.)",
+   "url": "https://www.al.sp.gov.br/norma/20486",
+   "first_law": "lei-1991-07305",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7305-03.06.1991.html",
+     "sha256": "2d8854a1f1779c300d908bbae89aec48711c5ba96e7f27c486bfd069b7081629",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.305, DE 03 DE JUNHO DE 1991\nDá denominação de \"Cid Mello Almada\" à EEPG(A) Casa da Criança, em Itapetininga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cid de Mello Almada\" a Escola Estadual de 1.º Grau (Agrupada) Casa da Criança, em Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de Junho de 1991.\nLEI N. 7.305, DE 3 DE JUNHO DE 1991\nRetificação\nArtigo 1.º - Na 3.ª linha\nOnde se lê: ... Casa da Crianç, em Itapetininga.\nLeia-se: ... Casa da Criança, em Itapetininga.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07306",
+   "short": "Lei 7306/1991",
+   "title": "Lei nº 7.306, de 03/06/1991 (Dá denominação de \"Vincenzo Lobassi\" à EEPG do Jardim Primavera, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/20487",
+   "first_law": "lei-1991-07306",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7306-03.06.1991.html",
+     "sha256": "1c5e4c10fcb5c77c4f0e6b60cfef50fa0922fd6ee9932b25de6861bb4d063dab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.306, DE 03 DE JUNHO DE 1991\nDá denominação de \"Vincenzo Lobassi\" à EEPG do Jardim Primavera, em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vincenzo Lobassi\" a Escola Estadual de 1.° Grau do Jardim Primavera, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07307",
+   "short": "Lei 7307/1991",
+   "title": "Lei nº 7.307, de 03/06/1991 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/20488",
+   "first_law": "lei-1991-07307",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7307-03.06.1991.html",
+     "sha256": "4ef342c0d13925680c40a93b8aa3c7cd028f4869435d93a63812cee4ab633347",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.307, DE 03 DE JUNHO DE 1991\nDeclara de utilidade pública a \"Creche e Centro de Educação Física e Parque Infantil Luiza Barbi Luizão\", com sede em Balbinos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Creche e Centro de Educação Física e Parque Infantil \"Luiza Barbi Luizão\", com sede em Balbinos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nFernando Gomes de Morais\nSecretário da Educação\nAntonio Adolpho Lobbe Neto\nSecretário do Trabalho e da Promoção Social\nAlda Marco Antonio\nSecretaria do Menor\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1991-07309",
+   "short": "Lei 7309/1991",
+   "title": "Lei nº 7.309, de 03/06/1991 (Dá denominação de \"Prof. Dario Raphael Galli\" à 2ª Delegacia de Ensino de São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/20490",
+   "first_law": "lei-1991-07309",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-06-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1991/lei-7309-03.06.1991.html",
+     "sha256": "c144d5a5db55d3c1408613d03671c0b06b2de9beb1021885e9f6229b5ac6c25c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.309, DE 03 DE JUNHO DE 1991\nDá denominação de \"Prof. Dario Raphael Galli\" à 2ª Delegacia de Ensino de São José do Rio Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Dario Raphael Galli\" a 2.ª Delegacia de Ensino de São José do Rio Preto, em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de junho de 1991.\nLUIZ ANTONIO FLEURY FILHO\nFernando Gomes de Morais\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de junho de 1991.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2442 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1998-10091": {
+   "label": "Lei nº 10.091, de 19/11/1998",
+   "title": "Autoriza a Fazenda do Estado a doar imóvel ao Município de Piraju",
+   "kind": "law",
+   "enacted": "1998-11-19",
+   "published": "1998-11-20",
+   "url": "https://www.al.sp.gov.br/norma/7203",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10092": {
+   "label": "Lei nº 10.092, de 19/11/1998",
+   "title": "Institui o \"Dia Estadual Contra a Violência\", a ser lembrado anualmente no dia 25 de novembro.",
+   "kind": "law",
+   "enacted": "1998-11-19",
+   "published": "1998-11-20",
+   "url": "https://www.al.sp.gov.br/norma/7204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10093": {
+   "label": "Lei nº 10.093, de 20/11/1998",
+   "title": "Dá denominação de \"Prof. Jair Toledo Xavier\" à EEPSG Jardim do Tiro, no Bairro de Brasilândia, na Capital.",
+   "kind": "law",
+   "enacted": "1998-11-20",
+   "published": "1998-11-21",
+   "url": "https://www.al.sp.gov.br/norma/7205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10094": {
+   "label": "Lei nº 10.094, de 20/11/1998",
+   "title": "Dá denominação de \"Prof. Cid Boucault\" à EEPSG de Vila Nova Jundiapeba, em Mogi das Cruzes.",
+   "kind": "law",
+   "enacted": "1998-11-20",
+   "published": "1998-11-21",
+   "url": "https://www.al.sp.gov.br/norma/7206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10095": {
+   "label": "Lei nº 10.095, de 26/11/1998",
+   "title": "Dispõe sobre o Plano Cicloviário do Estado de São Paulo e dá outras providências",
+   "kind": "law",
+   "enacted": "1998-11-26",
+   "published": "1998-11-27",
+   "url": "https://www.al.sp.gov.br/norma/7225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10096": {
+   "label": "Lei nº 10.096, de 26/11/1998",
+   "title": "Autoriza o Poder Executivo a implantar o Programa de Combate à Catarata no Estado de São Paulo",
+   "kind": "law",
+   "enacted": "1998-11-26",
+   "published": "1998-11-27",
+   "url": "https://www.al.sp.gov.br/norma/7226",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10097": {
+   "label": "Lei nº 10.097, de 26/11/1998",
+   "title": "Dispõe sobre a obrigatoriedade da impressão, nas embalagens dos produtos doados pelos órgãos públicos da Administração Direta ou Indireta, do esclarecimento de que a entrega gratuita deveu-se à arrecadação de impostos",
+   "kind": "law",
+   "enacted": "1998-11-26",
+   "published": "1998-11-27",
+   "url": "https://www.al.sp.gov.br/norma/7227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10098": {
+   "label": "Lei nº 10.098, de 26/11/1998",
+   "title": "Institui a \"Semana Paulo Freire da Educação\", no Estado de São Paulo",
+   "kind": "law",
+   "enacted": "1998-11-26",
+   "published": "1998-11-27",
+   "url": "https://www.al.sp.gov.br/norma/7228",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10100": {
+   "label": "Lei nº 10.100, de 01/12/1998",
+   "title": "Declara Área de Proteção Ambiental o entorno da represa de Itupararanga",
+   "kind": "law",
+   "enacted": "1998-12-01",
+   "published": "1998-12-02",
+   "url": "https://www.al.sp.gov.br/norma/7328",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10101": {
+   "label": "Lei nº 10.101, de 02/12/1998",
+   "title": "Inclui zona de uso predominantemente industrial - ZUPI",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7341",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10102": {
+   "label": "Lei nº 10.102, de 02/12/1998",
+   "title": "Institui o \"Dia da Sociedade Brasileira de Filosofia, Literatura e Ensino\", a ser comemorado, anualmente, no dia 03 de dezembro.",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10103": {
+   "label": "Lei nº 10.103, de 02/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7343",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10104": {
+   "label": "Lei nº 10.104, de 02/12/1998",
+   "title": "Dá denominação de \"Dr.Luís de Camargo da Fonseca e Silva\", ao trevo rodoviário do km 55, da Via Anchieta, SP-150, no município de Cubatão.",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7294",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10105": {
+   "label": "Lei nº 10.105, de 02/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7255",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10106": {
+   "label": "Lei nº 10.106, de 02/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10107": {
+   "label": "Lei nº 10.107, de 02/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-02",
+   "published": "1998-12-03",
+   "url": "https://www.al.sp.gov.br/norma/7257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10108": {
+   "label": "Lei nº 10.108, de 03/12/1998",
+   "title": "Dá denominação de \"Salomão Pavlovsky\" ao viaduto localizado no km 78,500 da Rodovia Presidente Castello Branco, no município de Sorocaba",
+   "kind": "law",
+   "enacted": "1998-12-03",
+   "published": "1998-12-04",
+   "url": "https://www.al.sp.gov.br/norma/7258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10109": {
+   "label": "Lei nº 10.109, de 04/12/1998",
+   "title": "Dispõe sobre a autorização para a alienação, pelas escolas da rede oficial de ensino, de materiais e bens móveis, considerados inservíveis",
+   "kind": "law",
+   "enacted": "1998-12-04",
+   "published": "1998-12-05",
+   "url": "https://www.al.sp.gov.br/norma/7264",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10110": {
+   "label": "Lei nº 10.110, de 04/12/1998",
+   "title": "Determina a obrigatoriedade do Estado manter ou estabelecer convênio com empresas ferroviárias, Companhia do Metropolitano de São Paulo - METRÔ, terminais rodoviários, aeroportos e parques públicos, no sentido de manterem ostensivamente, murais com fotos e qualificações de crianças e adolescentes desaparecidos, orientações sobre procedimentos no caso de localização e telefones para informações",
+   "kind": "law",
+   "enacted": "1998-12-04",
+   "published": "1998-12-05",
+   "url": "https://www.al.sp.gov.br/norma/7265",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10111": {
+   "label": "Lei nº 10.111, de 04/12/1998",
+   "title": "Declara Área de Proteção Ambiental - APA o \"Sistema Cantareira\"",
+   "kind": "law",
+   "enacted": "1998-12-04",
+   "published": "1998-12-05",
+   "url": "https://www.al.sp.gov.br/norma/7266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10112": {
+   "label": "Lei nº 10.112, de 04/12/1998",
+   "title": "Dispõe sobre a concessão de desconto de 50% sobre o valor das contas dos serviços prestados pela SABESP e pela Eletropaulo às entidades que especifica",
+   "kind": "law",
+   "enacted": "1998-12-04",
+   "published": "1998-12-05",
+   "url": "https://www.al.sp.gov.br/norma/7267",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10114": {
+   "label": "Lei nº 10.114, de 08/12/1998",
+   "title": "Institui a \"Semana do Direito à Vida Humana\" a ser comemorada, anualmente, na segunda semana do mês de dezembro, dá outras providências.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10115": {
+   "label": "Lei nº 10.115, de 08/12/1998",
+   "title": "Dá denominação de \"Prof. Paulo Gonçalves Borges\" à Delegacia de Ensino de Nhandeara.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7271",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10116": {
+   "label": "Lei nº 10.116, de 08/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7272",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10117": {
+   "label": "Lei nº 10.117, de 08/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7273",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10118": {
+   "label": "Lei nº 10.118, de 08/12/1998",
+   "title": "Dá denominação de \"Dr. Gil Mazanti Ambrogi\", ao 1º Distrito Policial de Campos de Jordão",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7274",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10119": {
+   "label": "Lei nº 10.119, de 08/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7275",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10120": {
+   "label": "Lei nº 10.120, de 08/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10121": {
+   "label": "Lei nº 10.121, de 08/12/1998",
+   "title": "Inclui no Calendário Turístico do Estado a \"Festa da Imigração Italiana de Quiririm\", que se realiza anualmente, no final de abril, em Taubaté.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7369",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10122": {
+   "label": "Lei nº 10.122, de 08/12/1998",
+   "title": "Dá denominação de \"Dr.Octávio Vicenzotto\" à Delegacia Seccional de Polícia de Tupã, em Tupã.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7370",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10124": {
+   "label": "Lei nº 10.124, de 08/12/1998",
+   "title": "Inclui no Calendário Turístico do Estado a \"Feira de Alta Tecnologia de São Carlos - FEALTEC\", que se realiza anualmente, no mês de outubro em São Carlos",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7372",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10125": {
+   "label": "Lei nº 10.125, de 08/12/1998",
+   "title": "Dá denominação de \"Dr. Nelson Fernandes\" à passarela localizada no km 80 da Rodovia SP-255 - Comandante João Ribeiro de Barros, em Araraquara.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10126": {
+   "label": "Lei nº 10.126, de 08/12/1998",
+   "title": "Dá denominação de \"Orlando Mazzer\" à ponte do Pirapora, na SP-113, Rodovia Dr. João José Rodrigues, km4,838 em Tietê.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10127": {
+   "label": "Lei nº 10.127, de 08/12/1998",
+   "title": "Dá denominação de \"Profª Luiza Hidaka\" à EEPSG Jardim São Jorge, em Suzano.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10128": {
+   "label": "Lei nº 10.128, de 08/12/1998",
+   "title": "Dá denominação de \"Anecondes Alves Ferreira\" à EEPSG Jardim União II, em Diadema",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10129": {
+   "label": "Lei nº 10.129, de 08/12/1998",
+   "title": "Dá denominação de \"Profª Natercia Crêmm de Moraes Pedro\" à EEPSG Bairro Crispim II, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1998-12-08",
+   "published": "1998-12-09",
+   "url": "https://www.al.sp.gov.br/norma/7377",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10131": {
+   "label": "Lei nº 10.131, de 22/12/1998",
+   "title": "Dá denominação de \"Prof. Caran Apparecido Gonçalves\" à EEPSG Vila das Belezas, na Capital.",
+   "kind": "law",
+   "enacted": "1998-12-22",
+   "published": "1998-12-23",
+   "url": "https://www.al.sp.gov.br/norma/7421",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10132": {
+   "label": "Lei nº 10.132, de 23/12/1998",
+   "title": "Autoriza o Poder Executivo a criar cursos superiores no Município de São Manuel",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7349",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10133": {
+   "label": "Lei nº 10.133, de 23/12/1998",
+   "title": "Autoriza o Poder Executivo a criar cursos superiores em Matão",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7350",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10134": {
+   "label": "Lei nº 10.134, de 23/12/1998",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/25030'>Lei nº 6.374, de 1º de março de 1989</a>, que institui o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10136": {
+   "label": "Lei nº 10.136, de 23/12/1998",
+   "title": "Dispõe sobre a alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e dá outras providências",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7353",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10137": {
+   "label": "Lei nº 10.137, de 23/12/1998",
+   "title": "Prorroga prazo de contrato de concessão de uso dos imóveis que especifica",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7354",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10138": {
+   "label": "Lei nº 10.138, de 23/12/1998",
+   "title": "Autoriza a Fazenda do Estado a permutar imóvel localizado em Ribeirão Preto para o fim que especifica",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10139": {
+   "label": "Lei nº 10.139, de 23/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7356",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10140": {
+   "label": "Lei nº 10.140, de 23/12/1998",
+   "title": "Dá denominação de \"Cláudio Reis\" ao viaduto localizado no km 50 da Rodovia Castello Branco, em Araçariguama.",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7357",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10141": {
+   "label": "Lei nº 10.141, de 23/12/1998",
+   "title": "Dá denominação de \"Profª Maria Aparecida Lopes\" à EEPSG Jardim Paraíso, em Osvaldo Cruz.",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7358",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10142": {
+   "label": "Lei nº 10.142, de 23/12/1998",
+   "title": "Dá denominação de \"Arquiteto Faustino Roncoroni\" ao viaduto localizado no km 54 da Rodovia Castello Branco, em Araçariguama.",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7359",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10143": {
+   "label": "Lei nº 10.143, de 23/12/1998",
+   "title": "Dá denominação de \"Ides Baptista Gatto\" ao trevo de acesso a Jaú, km 299,10, Rodovia SP-304",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7360",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10144": {
+   "label": "Lei nº 10.144, de 23/12/1998",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7361",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1998-10145": {
+   "label": "Lei nº 10.145, de 23/12/1998",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/7021'>Lei n.º 10.083, de 23 de setembro de 1998</a>, que dispõe sobre o Código Sanitário do Estado",
+   "kind": "law",
+   "enacted": "1998-12-23",
+   "published": "1998-12-24",
+   "url": "https://www.al.sp.gov.br/norma/7362",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1998-10091",
+   "short": "Lei 10091/1998",
+   "title": "Lei nº 10.091, de 19/11/1998 (Autoriza a Fazenda do Estado a doar imóvel ao Município de Piraju)",
+   "url": "https://www.al.sp.gov.br/norma/7203",
+   "first_law": "lei-1998-10091",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10091-19.11.1998.html",
+     "sha256": "9522c19c041c414bd90078dc98580bb8f175d9cacc8be074271c9fe59a42bcca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.091, DE 19 DE NOVEMBRO DE 1998\nAutoriza a Fazenda do Estado a doar imóvel ao Município de Piraju\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Piraju, imóvel com benfeitorias, situado naquela municipalidade, com a área total de 239.256,84m², destinado à instalação de complexo cultural, com finalidades públicas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O imóvel a que se refere o artigo anterior caracterizado na Planta n.° 486 da Procuradoria Geral do Estado, assim se descreve e confronta:\nI - parte da faixa do ramal (rural):\ninicia no ponto \"76\", na altura do km 442+668m (seiscentos e sessenta e oito metros); deste ponto, segue em curva à direita na distância de 32m (trinta e dois metros) até o ponto \"98\"; deste ponto, segue em reta, na distância de 459,50m (quatrocentos e cinquenta e nove metros e cinquenta centímetros) até o ponto \"99\"; deste ponto, segue em curva à esquerda, na distância de 199m (cento e noventa e nove metros) até o ponto \"100\"; deste ponto, segue em reta na distância de 117m (cento e dezessete metros) até o ponto \"101\"; deste ponto, segue em curva à direita, na distância de 130m (cento e trinta metros), até o ponto \"102\"; deste ponto, segue em reta na distância de 87m (oitenta e sete metros) até o ponto \"103\"; deste ponto, segue em curva à esquerda na distância de 232m (duzentos e trinta e dois metros) até o ponto \"104\"; deste ponto, segue em reta na distância de 103m (cento e três metros), até o ponto \"105\"; deste ponto, segue em curva à direita na distância de 135m (cento e trinta e cinco metros) até o ponto \"106\"; deste ponto, segue em reta, na distância de 165m (cento e sessenta e cinco metros) até o ponto \"107\"; deste ponto, segue em curva à esquerda, na distância de 139m (cento e trinta e nove metros) até o ponto \"108\"; deste ponto, segue em reta, na distância de 88m (oitenta e oito metros), até o ponto \"109\"; confrontando do ponto \"76\" ao ponto \"109\" com João José Bueno Ribeiro e outros; deste ponto, segue em curva à direita, confrontando com João José Bueno Ribeiro e Antonio Bueno Ribeiro, na distância de 122m (cento e vinte e dois metros) até o ponto \"110\"; deste ponto, deflete à esquerda e segue em reta, na distância de 13,50m (treze metros e cinquenta centímetros) até o ponto \"111\"; deste ponto, deflete à direita, na distância de 30m (trinta metros) até o ponto \"112\"; deste ponto, deflete à direita, na distância de 52m (cinquenta e dois metros) até o ponto \"113\"; deste ponto, deflete à direita e segue na distância de 10m (dez metros) até o ponto \"114\"; deste ponto, deflete à esquerda, na distância de 164m (cento e sessenta e quatro metros) até o ponto \"115\"; deste ponto, deflete à direita, na distância de 4m (quatro metros) até o ponto \"116\"; deste ponto, deflete à esquerda, na distância de 19m (dezenove metros) até o ponto \"117\"; deste ponto, deflete à esquerda, na distância de 7m (sete metros) até o ponto \"118\"; deste ponto, deflete à direita e segue na distância de 88m (oitenta e oito metros) até o ponto \"119\"; deste ponto, deflete à direita, na distância de 3m (três metros) até o ponto \"120\"; deste ponto, deflete à esquerda, na distância de 40m (quarenta metros) até o ponto \"121\"; deste ponto, deflete à esquerda, na distância de 40m (quarenta metros) até o ponto \"122\"; deste ponto, deflete à direita, na distância de 119m (cento e dezenove metros) até o ponto \"123\"; deste ponto, deflete à direita e segue em reta, na distância de 347,50m (trezentos e quarenta e sete metros e cinquenta centímetros) até o ponto \"124\"; deste ponto, segue em curva à direita, na distância de 95m (noventa e cinco metros) até o ponto \"125\"; confrontando do ponto \"110\" ao ponto \"125\" com Antonio Bueno Ribeiro; deste ponto, deflete à direita e segue em reta, confrontando com Antonio Bueno Ribeiro e Yzidio Varella na distância de 651m (seiscentos e cinquenta e um metros) até o ponto \"126\"; deste ponto, seguem em curva à direita na distância de 100m (cem metros) até o ponto \"127\"; deste ponto, segue em reta, na distância de 130m (cento e trinta metros) até o ponto \"128\"; deste ponto, segue em reta e deflete à direita, na distância de 148m (cento e quarenta e oito metros) até o ponto \"129\"; deste ponto, segue em curva à direita, na distância de 171m (cento e setenta e um metros) até o ponto \"130\"; deste ponto, segue em reta, na distância de 206,50m (duzentos e seis metros e cinquenta centímetros) até o ponto \"131\"; deste ponto, segue em curva à esquerda, na distância de 611m (seiscentos e onze metros) até o ponto \"132\"; deste ponto, segue em reta, na distância de 688,50m (seiscentos e oitenta e oito metros e cinquenta centímetros) até o ponto \"133\"; confrontando do ponto \"126\" ao ponto \"133\" com Yzidio Varella; deste ponto, segue em curva à direita, confrontando com Yzidio Varella e Arthur José de Carvalho, na distância de 278,80m (duzentos e setenta e oito metros e oitenta centímetros) até o ponto \"134\"; deste ponto, segue em reta na distância de 124m (cento e vinte e quatro metros) até o ponto \"I35\"; deste ponto, segue em curva à esquerda, na distância de 234,50m (duzentos e trinta e quatro metros e cinqüenta centímetros) até o ponto \"136\"; confrontando do ponto \"134\" ao ponto \"136\" com Arthur José de Carvalho; deste ponto, segue em reta, confrontando com Arthur José de Carvalho e José Carrara, na distância de 760m (setecentos e sessenta metros) até o ponto \"137\"; deste ponto, segue em curva à direita, confrontando com José Carrara e Dr. Celso Augusto do Amaral, na distância de 210,50m (duzentos e dez metros e cinqüenta centímetros) até o ponto \"138\"; deste ponto, deflete à direita na distância de 4m (quatro metros) até o ponto \"139\"; deste ponto, deflete à esquerda, e segue na distância de 262,50m (duzentos e sessenta e dois metros e cinqüenta centímetros) até o ponto \"140\"; deste ponto, segue em curva à esquerda, na distância de 109m (cento e nove metros) até o ponto \"141\"; deste ponto, segue em reta na distância de 168m (cento e sessenta e oito metros) até o ponto \"142\"; deste ponto, deflete à esquerda na distância de 30m (trinta metros) até o ponto \"143\"; deste ponto, segue em curva à esquerda na distância de 361,20m (trezentos e sessenta e um metros e vinte centímetros) até o ponto \"144\"; deste ponto, segue em reta na distância de 142,50m (cento e quarenta e dois metros e cinqüenta centímetros) até o ponto \"145\"; deste ponto, segue em curva à direita na distância de 147m (cento e quarenta e sete metros) até o ponto \"146\"; confrontando do ponto \"138\" ao ponto \"146\" com Dr. Celso Augusto do Amaral; deste ponto, segue em reta, confrontando com Dr. Celso Augusto do Amaral e Sebastião dos Santos, na distância de 573m (quinhentos e setenta e três metros) até o ponto \"147\"; deste ponto, segue em curva à direita, na distância de 120,50m (cento e vinte metros e cinqüenta centímetros) até o ponto \"148\"; deste ponto, segue em reta na distância de 232m (duzentos e trinta e dois metros) até o ponto \"149\"; deste ponto, segue em curva à esquerda, na distância de 123m (cento e vinte e três metros) até o ponto \"150\", situado em normal do km 452+195m (cento e noventa e cinco metros), confrontando do ponto \"147\" ao ponto \"150\" com Sebastião dos Santos; deste ponto, deflete à direita confrontando com a Fazenda do Estado (Pátio de Piraju), na distância de 19m (dezenove metros) até o ponto \"151\"; deste ponto, deflete à direita e segue em curva à direita, na distância de 127m (cento e vinte e sete metros) até o ponto \"152\"; deste ponto, segue em reta na distância de 251,50m (duzentos e cinqüenta e um metros e cinqüenta centímetros) até o ponto \"153\"; deste ponto, segue em curva à esquerda, na distância de 162m (cento e sessenta e dois metros), até o ponto \"154\"; deste ponto, segue em reta na distância de 524m (quinhentos e vinte e quatro metros) até o ponto \"155\"; confrontando do ponto \"151\" ao ponto \"155\" com Emilio Valesi; deste ponto, segue em curva à esquerda, confrontando com Emilio Valesi e Dr. Celso Augusto do Amaral, na distância de 143m (cento e quarenta e três metros) até o ponto \"156\"; deste ponto, segue em reta na distância de 116m (cento e dezesseis metros) até o ponto \"157\"; deste ponto, segue em curva à direita, na distância de 384,50m (trezentos e oitenta e quatro metros e cinqüenta centímetros) até o ponto \"158\"; deste ponto, segue em reta à direita, na distância de 33,80m (trinta e três metros e oitenta centímetros) até o ponto \"159\"; deste ponto, segue em reta à esquerda na distância de 207,50m (duzentos e sete metros e cinqüenta centímetros) até o ponto \"160\"; deste ponto segue em curva a direita na distância de 80,50m (oitenta metros e cinqüenta centímetros) até o ponto \"161\", confrontando do ponto \"156\" ao ponto \"161\" com Dr. Celso Augusto do Amaral; deste ponto, segue em reta confrontando com Dr. Celso Augusto do Amaral e M. Vidal, na distância de 250m (duzentos e cinqüenta metros) até o ponto \"162\"; deste ponto, segue em curva à esquerda, confrontando com M. Vidal e José Carrara, na distância de 177,50m (cento e setenta e sete metros e cinqüenta centímetros) até o ponto \"163\"; deste ponto, segue em reta confrontando com José Carrara e Maria Jordano, na distância de 764m (setecentos e sessenta e quatro metros) até o ponto \"164\"; deste ponto, segue em curva à direita na distância de 222,20m (duzentos e vinte e dois metros e vinte centímetros) até o ponto \"165\"; deste ponto, segue em reta na distância de 103,80m (cento e três metros e oitenta centímetros) até o ponto \"166\", confrontando do ponto \"164\" ao ponto \"166\" com Maria Jordano; deste ponto, segue em curva à esquerda na distância de 268m (duzentos e sessenta e oito metros) até o ponto \"167\", confrontando com Maria Jordano e Viúva Augusta; deste ponto, segue em reta confrontando com Viúva Augusta e Yzidio Varella na distância de 667,90m (seiscentos e sessenta e sete metros e noventa centímetros) até o ponto \"168\"; deste ponto, segue em curva à direita, confrontando com Yzidio Varella na distância de 667,50m (seiscentos e sessenta e sete metros e cinqüenta centímetros) até o ponto \"169\"; deste ponto, segue em reta na distância de 207,50m (duzentos e sete metros e cinquenta centímetros) até o ponto \"170\"; deste ponto, segue em curva à esquerda na distância de 155m (cento e cinquenta e cinco metros) até o ponto \"171\"; deste ponto, segue em reta na distância de 277,20m (duzentos e setenta e sete metros e vinte centímetros) até o ponto \"172\"; deste ponto, segue em curva à esquerda na distância de 135,50m (cento e trinta e cinco metros e cinquenta centímetros), até o ponto \"173\"; deste ponto, segue em reta na distância de 41m (quarenta e um metros) até o ponto \"174\"; deste ponto, deflete à esquerda e segue em reta, na distância de 45,50m (quarenta e cinco metros e cinquenta centímetros) até o ponto \"175\", confrontando do ponto \"168\" ao ponto \"175\" com Yzidio Varella; deste ponto, deflete à direita e segue confrontando com Yzidio Varella e Antonio Bueno Ribeiro, na distância de 498,50m, (quatrocentos e noventa e oito metros e cinquenta centímetros) até o ponto \"176\"; deste ponto, segue em curva à esquerda na distância de 68m (sessenta e oito metros) até o ponto \"177\"; deste ponto, deflete à esquerda e segue em reta, na distância de 349,50m (trezentos e quarenta e nove metros e cinquenta centímetros) até o ponto \"178\"; deste ponto, deflete à esquerda e segue em reta, na distância de 222,50m (duzentos e vinte e dois metros e cinquenta centímetros) até o ponto \"179\"; deste ponto, segue em curva à direita, na distância de 30m (trinta metros) até o ponto \"180\"; deste ponto, segue em reta, na distância de 275m (duzentos e setenta e cinco metros) até o ponto \"181\", confrontando do ponto \"176\" ao ponto \"181\" com Antonio Bueno Ribeiro; deste ponto, segue em curva à esquerda, confrontando com Antonio Bueno Ribeiro e João José Bueno Ribeiro e outros, na distância de 196,50m (cento e noventa e seis metros e cinquenta centímetros) até o ponto \"182\"; deste ponto, segue em reta, na distância de 86,50m (oitenta e seis metros e cinquenta centímetros) até o ponto \"183\"; deste ponto, segue em curva à direita na distância de 140m (cento e quarenta metros) até o ponto \"184\"; deste ponto, segue em reta na distância de 132,90m (cento e trinta e dois metros e noventa centímetros) até o ponto \"185\"; deste ponto, deflete à esquerda e segue em reta na distância de 5m (cinco metros) até o ponto \"186\"; deste ponto, deflete à direita e segue em reta na distância de 23,50m (vinte e três metros e cinquenta centímetros) até o ponto \"187\"; deste ponto, deflete à direita na distância de 5m (cinco metros) até o ponto \"188\"; deste ponto, deflete à esquerda na distância de 28m (vinte e oito metros) até o ponto \"189\"; deste ponto, segue em curva à esquerda, na distância de 112,50m (cento e doze metros e cinquenta centímetros) até o ponto \"190\"; deste ponto, segue em reta na distância de 106,50m (cento e seis metros e cinquenta centímetros) até o ponto \"191\"; deste ponto, segue em curva à direita na distância de 232m (duzentos e trinta e dois metros) até o ponto \"192\"; deste ponto, segue em reta na distância de 91m (noventa e um metros) até o ponto \"193\"; deste ponto, segue em curva á esquerda na distância de 129,50m (cento e vinte e nove metros e cinquenta centímetros) até o ponto \"194\"; deste ponto, segue em reta na distância de 110,80m (cento e dez metros e oitenta centímetros) até o ponto \"195\"; deste ponto, segue em curva à direita na distância de 220m (duzentos e vinte metros) até o ponto \"196\"; deste ponto, segue em reta na distância de 444,50m (quatrocentos e quarenta e quatro metros e cinquenta centímetros) até o ponto \"197\"; deste ponto, segue em curva à esquerda na distância de 40m (quarenta metros) até o ponto \"77\", confrontando do ponto \"182\" ao ponto \"77\" com João José Bueno Ribeiro e outros; deste ponto, deflete à direita e segue em reta, confrontando com a Fazenda do Estado (Fazenda de Milho Híbrido), na distância de 18m (dezoito metros) até o ponto inicial \"76\", perfazendo esses alinhamentos e distâncias a superfície de 180.317,34m² (cento e oitenta mil, trezentos e dezessete metros quadrados e trinta e quatro decímetros quadrados);\nII - pátio da Estação de Piraju (urbano) inicia no ponto \"150\", em normal ao km 452+195m (cento e noventa e cinco metros) do antigo ramal ferroviário \"Manduri-Piraju\"; deste ponto, segue em reta, na distância de 41,50m (quarenta e um metros e cinquenta centímetros) até o ponto \"198\"; deste ponto deflete à direita e segue em reta, na distância de 95m (noventa e cinco metros) até o ponto \"199\"; deste ponto, segue em curva à esquerda, na distância de 75m (setenta e cinco metros) até o ponto \"200\"; deste ponto, segue em curva à esquerda, na distância de 138m (cento e trinta e oito metros) até o ponto \"201\"; deste ponto, deflete à direita e segue em reta, na distância de 2,50m (dois metros e cinquenta centímetros) até o ponto \"202\"; deste ponto, deflete à direita e segue em reta, na distância de 12m (doze metros) até o ponto \"203\"; deste ponto, deflete à direita e segue em reta, na distância de 76m (setenta e seis metros) até o ponto \"204\"; deste ponto, segue em curva à esquerda, na distância de 50m (cinquenta metros) até o ponto \"205\"; deste ponto, segue em curva à esquerda, na distância de 48m quarenta e oito metros) até o ponto \"206\"; deste ponto, deflete à esquerda e segue em reta, na distância de 86,50m (oitenta e seis metros e cinquenta centímetros) até o ponto \"207\"; deste ponto, deflete à esquerda e segue em reta, na distância de 32m (trinta e dois metros) até o ponto \"208\"; deste ponto, deflete à esquerda e segue em reta, na distância de 39m (trinta e nove metros) até o ponto \"209\"; deste ponto, deflete à direita e segue em reta, na distância de 22,50m (vinte e dois metros e cinquenta centímetros) até o ponto \"210\"; deste ponto, deflete à direita e segue em reta na distância de 40m (quarenta metros) até o ponto \"211\"; deste ponto, deflete à esquerda e segue em reta, na distância de 132,50m (cento e trinta e dois metros e cinquenta centímetros) até o ponto \"212\"; deste ponto, deflete à esquerda e segue em reta, na distância de 40m (quarenta metros) até o ponto \"213\"; deste ponto, deflete à direita e segue em reta, na distância de 22m (vinte e dois metros) até o ponto \"214\"; deste ponto, deflete à direita e segue em reta na distância de 40,50m (quarenta metros e cinquenta centímetros) ate o ponto \"215\"; deste ponto, deflete à esquerda e segue em reta, na distância de 116,50m (cento e dezesseis metros e cinquenta centímetros) até o ponto \"216\"; deste ponto, deflete à direita e segue em reta, na distância de 62,50m (sessenta e dois metros e cinquenta centímetros) até o ponto \"217\"; deste ponto, deflete à direita e segue em reta, na distância de 62m (sessenta e dois metros) até o ponto \"218\", situado em normal ao Km 452+970m (novecentos e setenta metros), confrontando do ponto \"150\" ao ponto \"218\", com Sebastião dos Santos e Rua Maria Conceição Trumbact; deste ponto, deflete à direita e segue em reta, na distância de 22,50m (vinte e dois metros e cinquenta centímetros) até o ponto \"219\"; deste ponto, deflete à esquerda e segue em reta na distância de 5m (cinco metros) até o ponto \"220\", confrontando do ponto \"218\" ao ponto \"220\" com José Cury; deste ponto, deflete à direita e segue em reta, na distância de 85m (oitenta e cinco metros) até o ponto \"221\", confrontando do ponto \"220\" ao ponto \"221\" com José Cury e Joaquim Ribeiro; deste ponto, segue em curva à direita, na distância de 20m (vinte metros) até o ponto \"222\"; deste ponto, deflete à direita e segue em reta, na distância de 153,50m (cento e cinquenta e três metros e cinquenta centímetros) até o ponto \"223\"; deste ponto, deflete à esquerda e segue em reta, na distância de 13,50m (treze metros e cinquenta centímetros) até o ponto \"224\"; deste ponto, deflete à direita e segue em reta, na distância de 4,50m (quatro metros e cinquenta centímetros) até o ponto \"225\"; deste ponto, deflete à esquerda e segue em reta, na distância de 114m (cento e catorze metros) até o ponto \"226\"; deste ponto, deflete à direita e segue em reta, na distância de 8m (oito metros) até o ponto \"227\", confrontando do ponto \"221\" ao ponto \"227\" com Joaquim Ribeiro; deste ponto, deflete à direita e segue em reta, na distância de 29m (vinte e nove metros) até o ponto \"228\"; deste ponto, deflete à esquerda e segue em curva à direita, na distância de 87m (oitenta e sete metros) até o ponto \"229\"; deste ponto, segue ainda em curva à direita, na distância de 180m (cento e oitenta metros) até o ponto \"230\"; deste ponto, ainda segue em curva à direita, na distância de 57m (cinquenta e sete metros) até o ponto \"231\"; deste ponto, segue ainda em curva à direita, na distância de 52m (cinquenta e dois metros) até o ponto \"151\", confrontando do ponto \"227\" ao ponto \"151\" com Emílio Valesi e com Estrada de Rodagem Piraju-Bernardino de Campos; deste ponto, deflete à direita e segue em reta, confrontando com a Fazenda do Estado, na distância de 19m (dezenove metros) até o ponto inicial \"150\", perfazendo esses alinhamentos e distâncias a superfície de 58.939,50m² (cinquenta e oito mil, novecentos e trinta e nove metros quadrados e cinquenta decímetros quadrados).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido, independentemente, de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de novembro de 1998.\nMário Covas\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de novembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10092",
+   "short": "Lei 10092/1998",
+   "title": "Lei nº 10.092, de 19/11/1998 (Institui o \"Dia Estadual Contra a Violência\", a ser lembrado anualmente no dia 25 de novembro.)",
+   "url": "https://www.al.sp.gov.br/norma/7204",
+   "first_law": "lei-1998-10092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10092-19.11.1998.html",
+     "sha256": "0f9fdc2bc23e204d85132a84118f4add7a4af31efac6842d39c1792d1831cbd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.092, DE 19 DE NOVEMBRO DE 1998\nInstitui o \"Dia Estadual Contra a Violência\", a ser lembrado anualmente no dia 25 de novembro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o \"Dia Estadual Contra a Violência\", a ser lembrado anualmente no dia 25 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de novembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 19 de novembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10093",
+   "short": "Lei 10093/1998",
+   "title": "Lei nº 10.093, de 20/11/1998 (Dá denominação de \"Prof. Jair Toledo Xavier\" à EEPSG Jardim do Tiro, no Bairro de Brasilândia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/7205",
+   "first_law": "lei-1998-10093",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10093-20.11.1998.html",
+     "sha256": "e02ec0862fc744e4add1191cb30b912f66428096067107df37705b24a7440109",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.093, DE 20 DE NOVEMBRO DE 1998\nDá denominação de \"Prof. Jair Toledo Xavier\" à EEPSG Jardim do Tiro, no Bairro de Brasilândia, na Capital.\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Jair Toledo Xavier\" a Escola Estadual de 1.º e 2.º Graus Jardim do Tiro, situada no Bairro de Brasilândia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 20 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 20 de novembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10094",
+   "short": "Lei 10094/1998",
+   "title": "Lei nº 10.094, de 20/11/1998 (Dá denominação de \"Prof. Cid Boucault\" à EEPSG de Vila Nova Jundiapeba, em Mogi das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/7206",
+   "first_law": "lei-1998-10094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10094-20.11.1998.html",
+     "sha256": "70920d90b98a361487ee766355878268853b723c0632efcfd663d28ee17deb55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.094, DE 20 DE NOVEMBRO DE 1998\nDá denominação de \"Prof. Cid Boucault\" à EEPSG de Vila Nova Jundiapeba, em Mogi das Cruzes.\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Cid Boucault\" a Escola Estadual de 1.º e 2.º Graus de Vila Nova Jundiapeba, em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 20 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 20 de novembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10095",
+   "short": "Lei 10095/1998",
+   "title": "Lei nº 10.095, de 26/11/1998 (Dispõe sobre o Plano Cicloviário do Estado de São Paulo e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/7225",
+   "first_law": "lei-1998-10095",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10095-26.11.1998.html",
+     "sha256": "a2997defbd442a124b4c50fa5ab8a6ec664dca198fe09a61b4e5eb9eee071000",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.095, DE 26 DE NOVEMBRO DE 1998\nDispõe sobre o Plano Cicloviário do Estado de São Paulo e dá outras providências\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - A presente lei disciplina a implementação de infra-estrutura para o trânsito de veículos de propulsão humana nas estradas estaduais e nos terrenos marginais às linhas férreas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Constituem objetivos do Plano Cicloviário do Estado de São Paulo:\nI - introduzir critérios de planejamento para implantação de ciclovias ou ciclo-faixas em rodovias e nos terrenos marginais às linhas férreas;\nII - compatibilizar e promover a circulação intermunicipal;\nIII - facilitar a circulação nos espaços habitáveis e áreas adjacentes ou circundantes;\nIV - conscientizar a população sobre o uso conjunto e a circulação por trechos de estradas de tráfego compartilhado;\nV - promover a integração dos transportes terrestres;\nVI - introduzir medidas de segurança de circulação;\nVII - reduzir a poluição ambiental e minimizar seus efeitos negativos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Considera-se ciclo-faixa, para os efeitos desta lei \"a faixa especial de trânsito, destinada à circulação de bicicletas, pintada ou demarcada na pista de rolamento ou no acostamento das estradas\".\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Considera-se ciclovia, para os efeitos desta lei \"a pista de rolamento destinada ao uso de bicicletas, paralela ao leito carroçável das estradas e dele separada por obstrução física\".\n§ 1.º - A separação deverá ser total.\n§ 2.º - A separação, sempre que possível, deverá ser executada considerando como alinhamento o sistema de drenagem.\n§ 3.º - Ocorrendo impossibilidade técnica de aplicação do disposto no parágrafo anterior, deverão ser instalados obstáculos, tais como gradis (defensas) ou cercas vivas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Todos os projetos de construção de estradas estaduais deverão incluir a criação de ciclovias:\nI - em trechos urbanos ou conurbados;\nII - em trechos rurais, para servir de acesso a instalações industriais, comerciais ou institucionais.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Todos os projetos de construção de estradas, em fase de implantação, deverão ser revistos e adaptados aos termos desta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - O Poder Executivo regulamentará e coordenará um programa especial de implantação de ciclovias ou ciclo-faixas nas estradas atualmente existentes.\nParágrafo único - O programa especial a que se refere este artigo será regulamentado por decreto, no prazo de 180 (cento e oitenta) dias, contados da data de publicação da presente lei.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Deverão ser implantadas ciclovias ou ciclo-faixas nos terrenos marginais às linhas férreas:\nI - em trechos urbanos;\nII - em trechos de interesse turístico;\nIII - em trechos de acesso a instalações industriais, comerciais e institucionais.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Todos os projetos de obras publicas de transposição de obstáculos, naturais ou artificiais, deverão incluir ciclovia ou ciclofaixa.\nParágrafo único - Constituem obstáculos, dentre outros, rios, lagos, ferrovias e acessos a estradas secundárias ou vicinais.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - O disposto no artigo anterior deverá ser implantado nas obras já concluídas, respeitadas as normas técnicas aplicáveis e a disponibilidade de recursos.\nParagrafo único - O Executivo regulamentará por decreto o disposto neste artigo.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Será colocada sinalização especifica ao longo das ciclovias e ciclo-faixas.\nParágrafo único - O Poder Executivo poderá proibir a circulação de veículos de propulsão humana em locais considerados perigosos por não se adequarem às normas técnicas de segurança.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - O Departamento Estadual de Trânsito apresentará, anualmente, relatório de estatística de acidentes pessoais, com morte ou lesões corporais, bem como dos danos patrimoniais.\nParágrafo único - O relatório de estatística deverá ser publicado no Diário Oficial do Estado.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - O Conselho Estadual de Trânsito e o Departamento Estadual de Trânsito deverão promover campanhas educativas, tendo por publico alvo pedestres e condutores de veículos, motorizados ou não, visando divulgar o uso adequado de espaços físicos compartilhados.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - A passagem de ciclistas e pedestres pelos postos de pedágio deverá ter área própria e de circulação segura.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Fica expressamente vedada a cobrança de taxa de pedágio aos ciclistas.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Aplica-se, no que couber, o disposto na legislação federal vigente.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17- As despesas decorrentes da aplicação da presente lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - O Poder Executivo expedirá decreto regulamentador no prazo de 180 (cento e oitenta) dias, contados da data da publicação desta lei.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial o Artigo 10 da Lei n. 784, de 30 de agosto de 1950 e a Lei n. 1.208, de 15 de dezembro de 1976.\nAssembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10096",
+   "short": "Lei 10096/1998",
+   "title": "Lei nº 10.096, de 26/11/1998 (Autoriza o Poder Executivo a implantar o Programa de Combate à Catarata no Estado de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/7226",
+   "first_law": "lei-1998-10096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10096-26.11.1998.html",
+     "sha256": "3d73edba83d9f5813a4539b950806eb097ceb3e1466a2737d65f284faad87750",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.096, DE 26 DE NOVEMBRO DE 1998\nAutoriza o Poder Executivo a implantar o Programa de Combate à Catarata no Estado de São Paulo\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Secretaria de Estado da Saúde autorizada a instituir, em conjunto com as faculdades de medicina de todo o Estado, o Programa de Combate à Catarata.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Programa de Combate à Catarata tem por finalidade a realização de cirurgias de catarata por médicos estagiários das faculdades de medicina do Estado, supervisionados pelo corpo docente respectivo, nos pacientes residentes no Estado de São Paulo.\nParágrafo único - A cirurgia de catarata será inteiramente gratuita, obedecidas as normas da Secretaria de Estado da Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Aqueles que tiverem diagnóstico de catarata confirmado, realizados os exames necessários à autorização e viabilização da cirurgia, serão operados em hospitais públicos e nas unidades existentes nas faculdades de medicina do Estado de São Paulo.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - A Secretaria de Estado da Saúde baixará as normas necessárias ao cumprimento do disposto nesta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As despesas decorrentes da execução desta lei correrão à conta das dotações orçamentárias próprias da Secretaria de Estado da Saúde.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10097",
+   "short": "Lei 10097/1998",
+   "title": "Lei nº 10.097, de 26/11/1998",
+   "url": "https://www.al.sp.gov.br/norma/7227",
+   "first_law": "lei-1998-10097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10097-26.11.1998.html",
+     "sha256": "396a3bdd139ee836151a7ae639a16554a7776bae56c07477cff6ea993992bb48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 10.097, DE 26 DE NOVEMBRO DE 1998\n(Projeto de lei n. 335, de 1996, do Deputado Vitor Sapienza - PMDB)\nDispõe\nsobre a obrigatoriedade da impressão, nas embalagens dos\nprodutos doados pelos órgãos públicos da\nAdministração Direta ou Indireta,\ndo esclarecimento de\nque a entrega gratuita deveu-se à arrecadação de\nimpostos\nO Presidente da\nAssembléia Legislativa:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo, nos termos do Artigo 28, §\n8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Todos os órgãos públicos\nda Administração Direta ou Indireta, ao efetuarem\ndoações de bens móveis deverão imprimir,\nem espaço próprio, o esclarecimento de que a entrega\ngratuita deveu-se à arrecadação de impostos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A inscrição do texto\ndeverá figurar em local de fácil visualização\ne leitura.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - As despesas decorrentes da\nexecução desta lei ficarão por conta de dotações\nfinanceiras próprias consignadas no orçamento vigente e\nsuplementadas, se necessário, devendo as previsões\nfuturas destinarem recursos específicos para o seu fiel\ncumprimento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O Poder Executivo\nregulamentará esta lei no prazo de 60 (sessenta) dias contados\nde sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta\nlei entrará em vigor na data de sua publicação,\nrevogadas as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, aos\n26 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada\nna Secretaria da Assembléia Legislativa do Estado de São\nPaulo, aos 26 de novembro de 1998.\na) Auro Augusto Caliman -\nSecretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10098",
+   "short": "Lei 10098/1998",
+   "title": "Lei nº 10.098, de 26/11/1998 (Institui a \"Semana Paulo Freire da Educação\", no Estado de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/7228",
+   "first_law": "lei-1998-10098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10098-26.11.1998.html",
+     "sha256": "0669ef2689e536a3692c7d639049b9484aba640bd1b7b60bcb70990aacd71979",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.098, DE 26 DE NOVEMBRO DE 1998\nInstitui a \"Semana Paulo Freire da Educação\", no Estado de São Paulo\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituída a \"Semana Paulo Freire da Educação\" a ser comemorada, anualmente, na semana do dia 1.º ao dia 7 de maio, com a realização de uma série de debates sobre o sistema educacional, nos estabelecimentos de ensino oficial de 1.º e 2.º graus.\nParágrafo único - Os Conselhos de Escola de cada unidade de ensino deverão se encarregar da garantia de execução da programação determinada no \"caput\" deste artigo, destinada à participação da comunidade escolar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10100",
+   "short": "Lei 10100/1998",
+   "title": "Lei nº 10.100, de 01/12/1998 (Declara Área de Proteção Ambiental o entorno da represa de Itupararanga)",
+   "url": "https://www.al.sp.gov.br/norma/7328",
+   "first_law": "lei-1998-10100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/original-lei-10100-01.12.1998.html",
+     "sha256": "46987f3120cf2d2ec298eb20789bad90b7072331475f3443a5049d43d27b0613",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.100, DE 01 DE DEZEMBRO DE 1998\n(Projeto de lei n. 402, de 1996, da Deputada Maria do Carmo Piunti - PSDB)\nDeclara Área de Proteção Ambiental o entorno da represa de Itupararanga\nO 1º Vice-Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8°, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica declarada \"Área de Proteção Ambiental - APA\" o entorno da represa de Itupararanga, que compreende os Municípios de São Roque, Mairinque, Votorantim, Ibiúna e Piedade.\nParágrafo único - A área a que alude este artigo reúne remanescentes florestais intactos de Mata Atlântica, responsáveis pelo equilíbrio climático e manutenção dos recursos hídricos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A implantação da \"Área de Proteção Ambiental\" será coordenada pela Secretaria Estadual do Meio Ambiente em conjunto com os poderes Executivo e Legislativo dos Municípios de São Roque, Mairinque, Votorantim, Ibiúna e Piedade.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Legislação posterior estabelecerá normas para:\nI - plano de manejo e gestão da área;\nII - restrições de uso industrial; e\nIII - restrições de uso habitacional.\nParágrafo único - A Secretaria Estadual do Meio Ambiente fiscalizará a citada \"Área de Proteção Ambiental\".\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, em 1° de dezembro de 1998.\na) VAZ DE LIMA - 1° Vice-Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, em 1° de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10101",
+   "short": "Lei 10101/1998",
+   "title": "Lei nº 10.101, de 02/12/1998 (Inclui zona de uso predominantemente industrial - ZUPI)",
+   "url": "https://www.al.sp.gov.br/norma/7341",
+   "first_law": "lei-1998-10101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10101-02.12.1998.html",
+     "sha256": "042d58f02a95de355a6af09c8e0c7b1261c45c59ed7afa9abfbac79643d13b36",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.101, DE 02 DE DEZEMBRO DE 1998\nInclui zona de uso predominantemente industrial - ZUPI\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - No quadro II, a que se refere o Artigo 8.º da Lei n. 1.817, de 27 de outubro de 1978, com suas alterações posteriores, fica incluída zona de uso predominantemente industrial - ZUPI 1 - no Município de Mauá, conforme planta anexa e com o seguinte perímetro:\n\"inicia no ponto de encontro das Avenidas Manoel da Nóbrega e Alberto Soares Sampaio, seguindo nessa ultima por aproximadamente 200 metros sentido leste até atingir a Avenida Comendador Wolthers; daí deflete à esquerda, sentido norte, em linha reta, por aproximadamente 800 metros, tendo à direita áreas pertencentes, respectivamente, à Philips do Brasil e a Ibrape S.A., até atingir a Avenida dos Estados; daí deflete à esquerda, sentido sudoeste, em linha reta, depois em linha curva, por essa via, por aproximadamente 450 metros, margeando o Rio Tamanduateí pelo lado sul, até atingir a Praça José Alcântara Machado de Oliveira Filho e a Avenida Manoel da Nóbrega; daí deflete à esquerda e segue por essa via, sentido sul, depois sudeste, em linha reta, por aproximadamente 600 metros, tendo à direita áreas pertencentes, respectivamente, as empresas Lubquim Houghton e Brooklin S/A Facas Industriais até atingir a Avenida Alberto Soares Sampaio, no ponto onde teve início esta descrição.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nStela Goldenstein\nSecretária do Meio Ambiente\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10102",
+   "short": "Lei 10102/1998",
+   "title": "Lei nº 10.102, de 02/12/1998 (Institui o \"Dia da Sociedade Brasileira de Filosofia, Literatura e Ensino\", a ser comemorado, anualmente, no dia 03 de dezembro.)",
+   "url": "https://www.al.sp.gov.br/norma/7342",
+   "first_law": "lei-1998-10102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10102-02.12.1998.html",
+     "sha256": "87bd074f429c883f2626b8a81e2b1b915f4c0198efa7b362572ddc0df669d2f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.102, DE 02 DE DEZEMBRO DE 1998\nInstitui o \"Dia da Sociedade Brasileira de Filosofia, Literatura e Ensino\", a ser comemorado, anualmente, no dia 03 de dezembro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o \"Dia da Sociedade Brasileira de Filosofia, Literatura e Ensino\", a ser comemorado, anualmente, no dia 03 de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O evento passará a constar do Calendário Oficial do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nAntonio Angarita, Respondendo pelo Expediente da Secretaria da Cultura\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10103",
+   "short": "Lei 10103/1998",
+   "title": "Lei nº 10.103, de 02/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7343",
+   "first_law": "lei-1998-10103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10103-02.12.1998.html",
+     "sha256": "5aba1414601fe093a68b9ee90873fbc954fb08b7d146bcff810965bd5885bb32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.103, DE 02 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a \"Legião Mirim de São Manuel\", com sede em São Manuel.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Legião Mirim de São Manuel, com sede em São Manuel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10104",
+   "short": "Lei 10104/1998",
+   "title": "Lei nº 10.104, de 02/12/1998 (Dá denominação de \"Dr.Luís de Camargo da Fonseca e Silva\", ao trevo rodoviário do km 55, da Via Anchieta, SP-150, no município de Cubatão.)",
+   "url": "https://www.al.sp.gov.br/norma/7294",
+   "first_law": "lei-1998-10104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10104-02.12.1998.html",
+     "sha256": "3d632c39991446b5c1db26c9e56b07c05881457279f0cde0ba9f4ecb02936996",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.104, DE 02 DE DEZEMBRO DE 1998\nDá denominação de \"Dr.Luís de Camargo da Fonseca e Silva\", ao trevo rodoviário do km 55, da Via Anchieta, SP-150, no município de Cubatão.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Luís de Camargo da Fonseca e Silva\" o trevo rodoviário do Km 55, da Via Anchieta, SP-150, no Município de Cubatão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10105",
+   "short": "Lei 10105/1998",
+   "title": "Lei nº 10.105, de 02/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7255",
+   "first_law": "lei-1998-10105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10105-02.12.1998.html",
+     "sha256": "862f3b3285a2710551e48da54839c05f7aec4f2ad36715b4b9e2616b084ec319",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.105, DE 02 DE DEZEMBRO DE 1998\nDeclara de utilidade pública o \"Conselho Brasileiro de Oftalmologia\", com sede em São Paulo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Conselho Brasileiro de Oftalmologia, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10106",
+   "short": "Lei 10106/1998",
+   "title": "Lei nº 10.106, de 02/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7256",
+   "first_law": "lei-1998-10106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10106-02.12.1998.html",
+     "sha256": "46f37ea3241591be1214f0bc5e94c0d0638a2715770935f3996a0e2f4cde13c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.106, DE 02 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a \"Comunidade Casa Esperança e Vida - CCEV\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Comunidade Casa Esperança e Vida\" - CCEV, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10107",
+   "short": "Lei 10107/1998",
+   "title": "Lei nº 10.107, de 02/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7257",
+   "first_law": "lei-1998-10107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10107-02.12.1998.html",
+     "sha256": "6d58ec613e08339898ad70f7ea39197bcbe25740073a7346d46b5e870c60ba40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.107, DE 02 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a \"Pró-Meninas Sociedade de Amparo\", com sede em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- É declarada de utilidade pública a Pró-Meninas Sociedade de Amparo, com sede em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretario da Justiça e da Defesa da Cidadania\nMarta Teresinha Godinho\nSecretária de Assistência e Desenvolvimento Social\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 2 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10108",
+   "short": "Lei 10108/1998",
+   "title": "Lei nº 10.108, de 03/12/1998 (Dá denominação de \"Salomão Pavlovsky\" ao viaduto localizado no km 78,500 da Rodovia Presidente Castello Branco, no município de Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/7258",
+   "first_law": "lei-1998-10108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10108-03.12.1998.html",
+     "sha256": "9249ecbf45a8fe48a5401e230b12a8cc486cd1201e36159ddb9ea94293bfadd3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.108, DE 03 DE DEZEMBRO DE 1998\nDá denominação de \"Salomão Pavlovsky\" ao viaduto localizado no km 78,500 da Rodovia Presidente Castello Branco, no município de Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Salomão Pavlovsky\" o viaduto localizado no km 78,500 da Rodovia Presidente Castello Branco, no Município de Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10109",
+   "short": "Lei 10109/1998",
+   "title": "Lei nº 10.109, de 04/12/1998 (Dispõe sobre a autorização para a alienação, pelas escolas da rede oficial de ensino, de materiais e bens móveis, considerados inservíveis)",
+   "url": "https://www.al.sp.gov.br/norma/7264",
+   "first_law": "lei-1998-10109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10109-04.12.1998.html",
+     "sha256": "e7bbae668d4126fd05020183e9d8826be80947b052c62dac2959398c856deeda",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.109, DE 04 DE DEZEMBRO DE 1998\nDispõe sobre a autorização para a alienação, pelas escolas da rede oficial de ensino, de materiais e bens móveis, considerados inservíveis\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.°, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O material das escolas da rede pública estadual, incluídos os bens móveis, considerados inservíveis poderão, na forma estabelecida em regulamento e mediante expressa autorização do Governador, ser postos à venda, diretamente pelo estabelecimento escolar, ficando o produto arrecadado com a alienação destinado à manutenção do próprio estabelecimento escolar.\nParágrafo único - O material ou o bem móvel considerado inservível será organizado pela Diretoria, ouvidos o Conselho da escola e sua respectiva Associação de Pais e Mestres.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10110",
+   "short": "Lei 10110/1998",
+   "title": "Lei nº 10.110, de 04/12/1998",
+   "url": "https://www.al.sp.gov.br/norma/7265",
+   "first_law": "lei-1998-10110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10110-04.12.1998.html",
+     "sha256": "91389f5d69b2f555c09de0f099cb4f933a5416ed9d7875c4278d7ac7e08960e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.110, DE 04 DE DEZEMBRO DE 1998\nDetermina a obrigatoriedade do Estado manter ou estabelecer convênio com empresas ferroviárias, Companhia do Metropolitano de São Paulo - METRÔ, terminais rodoviários, aeroportos e parques públicos, no sentido de manterem ostensivamente, murais com fotos e qualificações de crianças e adolescentes desaparecidos, orientações sobre procedimentos no caso de localização e telefones para informações\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica obrigado o Estado a manter ou estabelecer convênio com empresas ferroviárias, Companhia do Metropolitano de São Paulo - METRO, terminais rodoviários, aeroportos e parques públicos, para que estes mantenham ostensivamente murais com fotos e qualificações de crianças e adolescentes desaparecidos, orientações básicas sobre os procedimentos a serem tornados no caso de localização destes e telefones dos órgãos de atendimento para informações.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A normatização e a fiscalização do processo de exposição das imagens infanto-juvenis, assim como o acompanhamento do cumprimento desta lei caberão ao Conselho Estadual dos Direitos da Criança e do Adolescente do Estado de São Paulo - CONDECA.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - As despesas decorrentes da aplicação da presente lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10111",
+   "short": "Lei 10111/1998",
+   "title": "Lei nº 10.111, de 04/12/1998 (Declara Área de Proteção Ambiental - APA o \"Sistema Cantareira\")",
+   "url": "https://www.al.sp.gov.br/norma/7266",
+   "first_law": "lei-1998-10111",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10111-04.12.1998.html",
+     "sha256": "a61c82fbf097ae55890cf05e8bf357efc18f73dccc9ad0b184ac9b640a0dd714",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.111, DE 04 DE DEZEMBRO DE 1998\nDeclara Área de Proteção Ambiental - APA o \"Sistema Cantareira\"\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do, Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado \"Área de Proteção Ambiental - APA\" o Sistema Cantareira, que compreende os Municípios de Mairiporã, Atibaia, Nazaré Paulista, Piracaia, Joanópolis, Vargem e Bragança Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A coordenação da implantação da \"Área de Proteção Ambiental\" será exercida pela Secretaria Estadual do Meio Ambiente, conjuntamente com os Poderes Executivo e Legislativo dos Municípios nominados no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Legislação especifica estabelecerá normas para:\nI - plano de manejo e gestão da área;\nII - restrições de uso industrial;\nIII - restrições de uso habitacional.\nParágrafo único - A fiscalização da \"Área de Proteção Ambiental\" ora declarada será exercida pela Secretaria Estadual do Meio Ambiente.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 4 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10112",
+   "short": "Lei 10112/1998",
+   "title": "Lei nº 10.112, de 04/12/1998 (Dispõe sobre a concessão de desconto de 50% sobre o valor das contas dos serviços prestados pela SABESP e pela Eletropaulo às entidades que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7267",
+   "first_law": "lei-1998-10112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10112-04.12.1998.html",
+     "sha256": "4e8cfc15bc03ea720cd223f170cffe94af69ccf32a390fc5d29e194196376079",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.112, DE 04 DE DEZEMBRO DE 1998\nDispõe sobre a concessão de desconto de 50% sobre o valor das contas dos serviços prestados pela SABESP e pela Eletropaulo às entidades que especifica\nO Presidente da Assembléia Legislativa:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - As entidades, devidamente registradas na Secretaria da Assistência e Desenvolvimento Social, que exerçam atividade filantrópica, assistencial ou beneficente, têm o direito a descontos de 50% (cinquenta por cento) sobre o valor total das suas contas mensais de abastecimento de água e de coleta de esgoto.\nParágrafo único - Estão excluídas do benefício previsto no \"caput\":\nI - as entidades que desenvolvam atividades econômicas vinculadas, que gerem receita bruta acima de 16.000 (dezesseis mil) UFESPs;\nII - as entidades que não mantenham em dia os pagamentos de suas contas;\nIII - as contas de consumo de imóveis das entidades que não sejam efetiva e diretamente utilizados para as suas atividades filantrópicas, assistenciais ou beneficentes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A concessão do desconto estabelecido por esta lei atingirá contas mensais de consumo até os seguintes valores:\nI - consumo mensal de água até 100m³ (cem metros cúbicos);\nII - coleta mensal de esgotos até 100m³ (cem metros cúbicos).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Fica o Poder Executivo autorizado a firmar convênios com as concessionárias de serviços públicos, com o objetivo de:\nI - informar mensalmente a relação de entidades registradas na Secretaria da Assistência e Desenvolvimento Social;\nII - promover a compensação dos valores dos descontos concedidos, com base nesta lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O desconto instituído por esta lei não anula nem substitui as tarifas sociais subsidiadas praticadas, ou que venham a ser implementadas, pelas concessionárias desses serviços públicos.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As despesas decorrentes da execução desta lei, correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - O Poder Executivo regulamentará esta lei no prazo de 60 (sessenta) dias.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, aos 04 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 04 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10114",
+   "short": "Lei 10114/1998",
+   "title": "Lei nº 10.114, de 08/12/1998 (Institui a \"Semana do Direito à Vida Humana\" a ser comemorada, anualmente, na segunda semana do mês de dezembro, dá outras providências.)",
+   "url": "https://www.al.sp.gov.br/norma/7270",
+   "first_law": "lei-1998-10114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10114-08.12.1998.html",
+     "sha256": "b496f4cae76ee8f1dfc3129a77676b457a9b1267e328ddc4176239fb0018c1c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.114, DE 08 DE DEZEMBRO DE 1998\nInstitui a \"Semana do Direito à Vida Humana\" a ser comemorada, anualmente, na segunda semana do mês de dezembro, dá outras providências.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituída a \"Semana do Direito à Vida Humana\" a ser comemorada, anualmente, na segunda semana do mês de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As comemorações constarão de programas, com ênfase no dia 10 de dezembro, Dia Internacional dos Direitos Humanos, que envolverão toda a rede estadual, especialmente as Secretarias de Educação; de Saúde, de Cultura, de Esportes e Turismo, de Assistência e Desenvolvimento Social, além de outros órgãos, buscando-se, ainda, a participação dos Municípios, da iniciativa privada e de entidades comunitárias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A programação comemorativa ficará sob a responsabilidade e coordenação da Secretaria de Assistência e Desenvolvimento Social.\nParágrafo único - Durante a \"Semana do Direito à Vida Humana\" serão realizadas atividades que valorizem a vida, desde a concepção até a morte natural, tendo como tema central o desenvolvimento da vida infra-uterina e as consequências, para o feto e a gestante, decorrentes da prática do aborto.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nMarta Teresinha Godinho\nSecretária de Assistência e Desenvolvimento Social\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10115",
+   "short": "Lei 10115/1998",
+   "title": "Lei nº 10.115, de 08/12/1998 (Dá denominação de \"Prof. Paulo Gonçalves Borges\" à Delegacia de Ensino de Nhandeara.)",
+   "url": "https://www.al.sp.gov.br/norma/7271",
+   "first_law": "lei-1998-10115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10115-08.12.1998.html",
+     "sha256": "7d16654f174a282bf215c908cc6f7a5623d02f6a4491dae4bd05870937f840e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.115, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Prof. Paulo Gonçalves Borges\" à Delegacia de Ensino de Nhandeara.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Paulo Gonçalves Borges\" a Delegacia de Ensino de Nhandeara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva, Secretária da Educação\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10116",
+   "short": "Lei 10116/1998",
+   "title": "Lei nº 10.116, de 08/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7272",
+   "first_law": "lei-1998-10116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10116-08.12.1998.html",
+     "sha256": "b9920d9d36873bf416f0f91d7b8bfea20a96bde0abffdd4d7b23f76ab411e7e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.116, DE 08 DE DEZEMBRO DE 1998\nDeclara de utilidade pública o \"Centro Social São José, da Paróquia do Divino Espírito Santo\", com sede em Sorocaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro Social São José, da Paróquia do Divino Espírito Santo, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10117",
+   "short": "Lei 10117/1998",
+   "title": "Lei nº 10.117, de 08/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7273",
+   "first_law": "lei-1998-10117",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10117-08.12.1998.html",
+     "sha256": "d1ada48a30c47abe778291b8b80f00b75fd356a8f11d4c5a58ce0a2000d0acc5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.117, DE 08 DE DEZEMBRO DE 1998\nDeclara de utilidade pública o \"Lar dos Velhinhos de Pedregulho\", com sede em Pedregulho.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar dos Velhinhos de Pedregulho, com sede em Pedregulho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10118",
+   "short": "Lei 10118/1998",
+   "title": "Lei nº 10.118, de 08/12/1998 (Dá denominação de \"Dr. Gil Mazanti Ambrogi\", ao 1º Distrito Policial de Campos de Jordão)",
+   "url": "https://www.al.sp.gov.br/norma/7274",
+   "first_law": "lei-1998-10118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10118-08.12.1998.html",
+     "sha256": "ab354015d90d27713276fe291a17bf51f15b7c4afffcc70daa6960bdc3b9bfd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.118, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Dr. Gil Mazanti Ambrogi\", ao 1º Distrito Policial de Campos de Jordão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Gil Mazanti Ambrogi\" o 1.° Distrito Policial de Campos do Jordão, em Campos do Jordão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nJosé Afonso da Silva, Secretário da Segurança Pública\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10119",
+   "short": "Lei 10119/1998",
+   "title": "Lei nº 10.119, de 08/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7275",
+   "first_law": "lei-1998-10119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10119-08.12.1998.html",
+     "sha256": "c4777560bee18b106593a7c88b809be2d038e450c21c4c87a3b023dccba3f3a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.119, DE 08 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a \"Associação dos Portadores de Deficiência Mental\", com sede em Santos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação dos Portadores de Deficiência Mental\", com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior, Secretário da Justiça e da Defesa da Cidadania\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10120",
+   "short": "Lei 10120/1998",
+   "title": "Lei nº 10.120, de 08/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7314",
+   "first_law": "lei-1998-10120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10120-08.12.1998.html",
+     "sha256": "7654b6ee472f2475f5b2bb52ef7cfc966531baf8c8f72e675c56a027f7603e47",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.120, DE 08 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a \"Associação Filantrópica de Proteção aos Cegos\", com sede em Presidente Prudente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação Filantrópica de Proteção aos Cegos\", com sede em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10121",
+   "short": "Lei 10121/1998",
+   "title": "Lei nº 10.121, de 08/12/1998 (Inclui no Calendário Turístico do Estado a \"Festa da Imigração Italiana de Quiririm\", que se realiza anualmente, no final de abril, em Taubaté.)",
+   "url": "https://www.al.sp.gov.br/norma/7369",
+   "first_law": "lei-1998-10121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10121-08.12.1998.html",
+     "sha256": "babfbb51770183bb97be2448d61dbfce86213742895d7ec5c799f0cef6c19695",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.121, DE 08 DE DEZEMBRO DE 1998\n(Projeto de lei n. 195/97, do deputado Salvador Khuriyeh - PDT)\nInclui no Calendário Turístico do Estado a \"Festa da Imigração Italiana de Quiririm\", que se realiza anualmente, no final de abril, em Taubaté.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a \"Festa da Imigração Italiana de Quiririm\", que se realiza anualmente, no final de abril, em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nMarcos Arbaitman\nSecretário de Esportes e Turismo\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10122",
+   "short": "Lei 10122/1998",
+   "title": "Lei nº 10.122, de 08/12/1998 (Dá denominação de \"Dr.Octávio Vicenzotto\" à Delegacia Seccional de Polícia de Tupã, em Tupã.)",
+   "url": "https://www.al.sp.gov.br/norma/7370",
+   "first_law": "lei-1998-10122",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10122-08.12.1998.html",
+     "sha256": "d5ae74559c4ca05220f846cb35c08612a007a48908f98da1b64e818e46cbb421",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.122, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Dr.Octávio Vicenzotto\" à Delegacia Seccional de Polícia de Tupã, em Tupã.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Octávio Vicenzotto\" a Delegacia Seccional de Polícia de Tupã, em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nJosé Afonso da Silva\nSecretário da Segurança Pública\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10124",
+   "short": "Lei 10124/1998",
+   "title": "Lei nº 10.124, de 08/12/1998 (Inclui no Calendário Turístico do Estado a \"Feira de Alta Tecnologia de São Carlos - FEALTEC\", que se realiza anualmente, no mês de outubro em São Carlos)",
+   "url": "https://www.al.sp.gov.br/norma/7372",
+   "first_law": "lei-1998-10124",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10124-08.12.1998.html",
+     "sha256": "dc3bc15e79f74bda72c654c68ae7e6accc0a9d07d3079ca55e7adc121c94b725",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.124, DE 08 DE DEZEMBRO DE 1998\n(Projeto de lei n. 663/97, do deputado Lobbe Neto - PMDB)\nInclui no Calendário Turístico do Estado a \"Feira de Alta Tecnologia de São Carlos - FEALTEC\", que se realiza anualmente, no mês de outubro em São Carlos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a \"Feira de Alta Tecnologia de São Carlos - FEALTEC\", que se realiza anualmente, no mês de outubro, em São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nMarcos Arbaitman\nSecretário de Esportes e Turismo\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10125",
+   "short": "Lei 10125/1998",
+   "title": "Lei nº 10.125, de 08/12/1998 (Dá denominação de \"Dr. Nelson Fernandes\" à passarela localizada no km 80 da Rodovia SP-255 - Comandante João Ribeiro de Barros, em Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/7373",
+   "first_law": "lei-1998-10125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10125-08.12.1998.html",
+     "sha256": "68d82c68742dbc4f3f965469cad7bbcace65377bb9123413fe8b97f2a8b2786a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.125, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Dr.Nelson Fernandes\" à passarela localizada no km 80 da Rodovia SP-255 - Comandante João Ribeiro de Barros, em Araraquara.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Nelson Fernandes\" a passarela localizada no Km 80 da Rodovia SP-255 - Comandante João Ribeiro de Barros, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10126",
+   "short": "Lei 10126/1998",
+   "title": "Lei nº 10.126, de 08/12/1998 (Dá denominação de \"Orlando Mazzer\" à ponte do Pirapora, na SP-113, Rodovia Dr. João José Rodrigues, km4,838 em Tietê.)",
+   "url": "https://www.al.sp.gov.br/norma/7374",
+   "first_law": "lei-1998-10126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10126-08.12.1998.html",
+     "sha256": "f9fa83d4d784a69df8f394963d0319947f6027e5d9b8e2ffd492ba4c3280ae10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.126, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Orlando Mazzer\" à ponte do Pirapora, na SP-113, Rodovia Dr.João José Rodrigues, km4,838 em Tietê.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Orlando Mazzer\" a Ponte do Pirapora, na SP-113, Rodovia Dr. João José Rodrigues, Km 4,838, em Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin, Secretário dos Transportes\nFernando Leça, Secretário-Chefe da Casa Civil\nAntonio Angarita, Secretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10127",
+   "short": "Lei 10127/1998",
+   "title": "Lei nº 10.127, de 08/12/1998 (Dá denominação de \"Profª Luiza Hidaka\" à EEPSG Jardim São Jorge, em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/7375",
+   "first_law": "lei-1998-10127",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10127-08.12.1998.html",
+     "sha256": "c8499f5bd46e4758388e3fdbe3f4a2c8b22b7a993d3733bc8eda5bb45b22204f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.127, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Profª Luiza Hidaka\" à EEPSG Jardim São Jorge, em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- Passa a denominar-se \"Profª Luiza Hidaka\" a Escola Estadual de 1.º e 2.° Graus Jardim São Jorge, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nFernando Leça.\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10128",
+   "short": "Lei 10128/1998",
+   "title": "Lei nº 10.128, de 08/12/1998 (Dá denominação de \"Anecondes Alves Ferreira\" à EEPSG Jardim União II, em Diadema)",
+   "url": "https://www.al.sp.gov.br/norma/7376",
+   "first_law": "lei-1998-10128",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10128-08.12.1998.html",
+     "sha256": "5d01717e7761475d3072e16c737d7dbc102210fa9b1af6b08253f54b4043266d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.128, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Anecondes Alves Ferreira\" à EEPSG Jardim União II, em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Anecondes Alves Ferreira\" a Escola Estadual de 1.° e 2.° Graus Jardim União II, em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10129",
+   "short": "Lei 10129/1998",
+   "title": "Lei nº 10.129, de 08/12/1998 (Dá denominação de \"Profª Natercia Crêmm de Moraes Pedro\" à EEPSG Bairro Crispim II, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/7377",
+   "first_law": "lei-1998-10129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10129-08.12.1998.html",
+     "sha256": "5bf32723fec6979c02f8f3dfc3cc2466ea205b405fcef05790fac16a7caf5164",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.129, DE 08 DE DEZEMBRO DE 1998\nDá denominação de \"Profª Natercia Crêmm de Moraes Pedro\" à EEPSG Bairro Crispim II, em Itapecerica da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Natercia Crêmm de Moraes Pedro\" a Escola Estadual de 1.° e 2.° Graus Bairro Crispim II, em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1998.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10131",
+   "short": "Lei 10131/1998",
+   "title": "Lei nº 10.131, de 22/12/1998 (Dá denominação de \"Prof. Caran Apparecido Gonçalves\" à EEPSG Vila das Belezas, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/7421",
+   "first_law": "lei-1998-10131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10131-22.12.1998.html",
+     "sha256": "44422b78208dcc13da2726c5dedd7601842fdbbbc06d43523539f43bb757f8f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.131, DE 22 DE DEZEMBRO DE 1998\nDá denominação de \"Prof. Caran Apparecido Gonçalves\" à EEPSG Vila das Belezas, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Caran Apparecido Gonçalves\" a Escola Estadual de 1.º e 2.º Graus Vila das Belezas, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de dezembro de 1998\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretaria da Educação\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10132",
+   "short": "Lei 10132/1998",
+   "title": "Lei nº 10.132, de 23/12/1998 (Autoriza o Poder Executivo a criar cursos superiores no Município de São Manuel)",
+   "url": "https://www.al.sp.gov.br/norma/7349",
+   "first_law": "lei-1998-10132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10132-23.12.1998.html",
+     "sha256": "2177f65c82b93f16e9931ca08e62bf68644dafe4ceff52c896ef084b38497be3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.132, DE 23 DE DEZEMBRO DE 1998\nAutoriza o Poder Executivo a criar cursos superiores no Município de São Manuel\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Poder Executivo autorizado a criar cursos superiores de Direito, Administração de Empresas e Economia, vinculados à Universidade Estadual Paulista \"Júlio de Mesquita Filho\" UNESP, no Município de São Manuel.\nParágrafo único. - Os objetivos, estatutos, finalidades e outras particularidades inerentes aos cursos superiores de que trata o \"caput\" deste artigo serão objeto de regulamentação de competência da UNESP.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da execução desta lei correrão à conta de dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 23 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 23 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10133",
+   "short": "Lei 10133/1998",
+   "title": "Lei nº 10.133, de 23/12/1998 (Autoriza o Poder Executivo a criar cursos superiores em Matão)",
+   "url": "https://www.al.sp.gov.br/norma/7350",
+   "first_law": "lei-1998-10133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10133-23.12.1998.html",
+     "sha256": "34547c7b7070c663bf88023c191f193bd1c184b0a8ab8c664277f62dbe27692f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.133, DE 23 DE DEZEMBRO DE 1998\nAutoriza o Poder Executivo a criar cursos superiores em Matão\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do Artigo 28, § 8.º, da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Poder Executivo autorizado a criar cursos superiores de Engenharia Agrícola de Máquinas e Administração de Empresas, vinculados à Universidade Estadual Paulista \"Julio de Mesquita Filho\" - UNESP, no Município de Matão.\nParágrafo único - Os objetivos, estatutos, finalidades e outras particularidades inerentes aos cursos superiores de que trata o \"caput\" deste artigo serão objeto de regulamentação de competência da UNESP.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da execução desta lei correrão à conta das dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrarão em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 23 de dezembro de 1998.\na) PAULO KOBAYASHI - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 23 de dezembro de 1998.\na) Auro Augusto Caliman - Secretário Geral Parlamentar\nLEI N. 10.133, DE 23 DE DEZEMBRO DE 1998\nRetificação\nLeia-se como segue e não como constou:\nArtigo 3.º - Esta lei entrará em vigor na data de sua publicação.\n(Publicado no D.O. de 24.12.98)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10134",
+   "short": "Lei 10134/1998",
+   "title": "Lei nº 10.134, de 23/12/1998",
+   "url": "https://www.al.sp.gov.br/norma/7351",
+   "first_law": "lei-1998-10134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10134-23.12.1998.html",
+     "sha256": "7461245f855b57cd06cc7439a3dec47c257eea21f2c26606fc6d2b20ab3630eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.134, DE 23 DE DEZEMBRO DE 1998\nAltera a Lei nº 6.374, de 1º de março de 1989, que institui o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica acrescentado o item 18 ao § 1.º do Artigo 34 da Lei n. 6.374, de 1.º de março de 1989, com a seguinte redação:\n\"18 - 12% (doze por cento) nas operações com painéis de madeira industrializada, classificados nos códigos 4410.19.00, 4411.11.00, 4411.19.00, 4411.21.00, 4411.29.00 da Nomenclaturara Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nYoshiaki Nakano\nSecretário da Fazenda\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10136",
+   "short": "Lei 10136/1998",
+   "title": "Lei nº 10.136, de 23/12/1998",
+   "url": "https://www.al.sp.gov.br/norma/7353",
+   "first_law": "lei-1998-10136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10136-23.12.1998.html",
+     "sha256": "634e18782c5ea5cf15266c689e875f4342d248d1a56dd2ed3b1e168ac9f4a1b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.136, DE 23 DE DEZEMBRO DE 1998\nDispõe sobre a alíquota do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Até 31 de dezembro de 1999, a alíquota de 17% (dezessete por cento) prevista no inciso I do Artigo 34 da Lei n. 6.374, de 1.º de março de 1989, fica elevada em 1(um) ponto percentual, passando para 18% (dezoito por cento).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Poder Executivo publicará, mensalmente no Diário Oficial do Estado, a aplicação dos recursos provenientes da elevação da alíqüota de que trata o Artigo 1.º.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A alínea \"a\" do inciso III do Artigo 8.º da Lei n. 6.374, de 1.º de março de 1989, passa a ter a seguinte redação:\n\"a) o fabricante, o importador ou o distribuidor de combustíveis, este como definido na legislação federal;\"\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O \"caput\" do inciso XII do Artigo 8.º da Lei n. 6.374, de 1.º março de 1989, passa a ter a seguinte redação:\n\"XII - quanto a veículos automotores, relativamente ao imposto devido nas saídas subsequentes:\"\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nYoshiaki Nakano\nSecretário da Fazenda\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10137",
+   "short": "Lei 10137/1998",
+   "title": "Lei nº 10.137, de 23/12/1998 (Prorroga prazo de contrato de concessão de uso dos imóveis que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7354",
+   "first_law": "lei-1998-10137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10137-23.12.1998.html",
+     "sha256": "4ad8631eb30eb3dfaf93692ac6dfaea1f32f500b11933cea46302f3a735fef99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.137, DE 23 DE DEZEMBRO DE 1998\nProrroga prazo de contrato de concessão de uso dos imóveis que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a prorrogar, por mais dez anos, o prazo da concessão de uso dos imóveis de que trata a Lei n. 5.272, de 28 de agosto de 1986.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nMarta Teresinha Godinho Secretária de Assistência e Desenvolvimento Social\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10138",
+   "short": "Lei 10138/1998",
+   "title": "Lei nº 10.138, de 23/12/1998 (Autoriza a Fazenda do Estado a permutar imóvel localizado em Ribeirão Preto para o fim que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7355",
+   "first_law": "lei-1998-10138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10138-23.12.1998.html",
+     "sha256": "efb34ccec8dbdddad37ed9a09720ed59e513c2bab1f580da461abdc201a97a91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.138, DE 23 DE DEZEMBRO DE 1998\nAutoriza a Fazenda do Estado a permutar imóvel localizado em Ribeirão Preto para o fim que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a permutar imóvel sobre o qual exerce direitos possessórios, situado no Município de Ribeirão Preto, por imóvel de propriedade de José Vasconcelos, situado na mesma localidade.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os imóveis a que se refere o artigo anterior, caracterizados na Planta n.º 1019 da Procuradoria Geral do Estado, constante do Processo n.º 4152/94-PR-6-PGE, assim se descrevem e confrontam:\nI - imóvel sobre o qual a Fazenda do Estado exerce direitos possessórios (área \"B\"):\nterreno, sem benfeitorias, que inicia no ponto \"A\" situado na intersecção dos alinhamentos prediais da Av. Presidente Kennedy com a Rua Julieta Macedo Pereira, daí segue pelo alinhamento predial desta última rua, confrontando com a mesma na distância de 29,10m (vinte e nove metros e dez centímetros), até o ponto \"B\"; daí deflete à direita, e segue reto confrontando com os lotes 01 e 44, da quadra 33, na distância de 60,70m (sessenta metros e setenta centímetros), até o ponto \"C\"; daí deflete à direita, e segue pelo alinhamento predial da Av. Presidente Kennedy na distância de 15m (quinze metros), até o ponto \"D\"; daí deflete à direita, e segue ainda pelo alinhamento desta Avenida, na distância de 31,25m (trinta e um metros e vinte e cinco centímetros), até o ponto inicial \"A\", encerrando a área de 845,75m² (oitocentos e quarenta e cinco metros quadrados e setenta e cinco decímetros quadrados);\nII - imóvel de propriedade de José Vasconcelos (Lote 01):\nterreno, sem benfeitorias, com frente para a Rua Julieta Macedo Pereira, medindo 31,80m (trinta e um metros e oitenta centímetros) de frente para a citada via pública; 4,02m (quatro metros e dois centímetros) ao fundo, confrontando com a divisa do loteamento; 30m (trinta metros) do lado direito, confrontando com o lote 02; 40,88m (quarenta metros e oitenta e oito centímetros) do lado esquerdo confrontando com a divisa do loteamento, perfazendo área de 526,50m² (quinhentos e vinte e seis metros quadrados e cinquenta decímetros quadrados).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A Procuradoria Geral do Estado, quando da formalização da permuta, avaliará, pelo valor de mercado, os imóveis de que trata a presente lei.\nParágrafo único - Se da avaliação resultar diferença em favor da Fazenda do Estado, deverá a mesma ser imediata e integralmente recolhida, em moeda corrente nacional, pelo proprietário do imóvel a que se refere o inciso II do artigo anterior ou quem suas vezes fizer, observadas as formalidades cabíveis.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Dos documentos necessários a formalização da permuta deverão constar cláusulas e condições que assegurem o cumprimento dos requisitos legais pertinentes, a salvaguarda do interesse público e ainda o seguinte:\nI - comprovação do recolhimento da importância a que se refere o artigo anterior;\nII - assunção, pelo proprietário do imóvel referido no inciso II do Artigo 2.º, da responsabilidade por todas as providências e ônus necessários à regularização do domínio, relativamente ao imóvel cujos direitos possessórios lhe serão transferidos;\nIII - destinação do imóvel a ser adquirido pela Fazenda do Estado à instalação da sede da Procuradoria Regional de Ribeirão Preto.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10139",
+   "short": "Lei 10139/1998",
+   "title": "Lei nº 10.139, de 23/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7356",
+   "first_law": "lei-1998-10139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10139-23.12.1998.html",
+     "sha256": "366f146877fc655d18f9dc5467d3c510f97eaf0c15d63a879d4723ec6b2048aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.139, DE 23 DE DEZEMBRO DE 1998\nDeclara de utilidade pública a Vila São Vicente de Paulo, em Bragança Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Vila São Vicente de Paulo, com sede em Bragança Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10140",
+   "short": "Lei 10140/1998",
+   "title": "Lei nº 10.140, de 23/12/1998 (Dá denominação de \"Cláudio Reis\" ao viaduto localizado no km 50 da Rodovia Castello Branco, em Araçariguama.)",
+   "url": "https://www.al.sp.gov.br/norma/7357",
+   "first_law": "lei-1998-10140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10140-23.12.1998.html",
+     "sha256": "aaa7db3b4bcedec233bd56cc1f85e186aefbf09d56d8ce3966cddb975c6e2276",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.140, DE 23 DE DEZEMBRO DE 1998\nDá denominação de \"Cláudio Reis\" ao viaduto localizado no km 50 da Rodovia Castello Branco, em Araçariguama.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cláudio Reis\" o viaduto localizado no Km 50 da Rodovia Castello Branco, no Município de Araçariguama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10141",
+   "short": "Lei 10141/1998",
+   "title": "Lei nº 10.141, de 23/12/1998 (Dá denominação de \"Profª Maria Aparecida Lopes\" à EEPSG Jardim Paraíso, em Osvaldo Cruz.)",
+   "url": "https://www.al.sp.gov.br/norma/7358",
+   "first_law": "lei-1998-10141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10141-23.12.1998.html",
+     "sha256": "f81ccf43f7988bfc9a34ece17067cbbfd24c4cee5cc49cd08ab9b8ab2c65f623",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.141, DE 23 DE DEZEMBRO DE 1998\nDá denominação de \"Profª Maria Aparecida Lopes\" à EEPSG Jardim Paraíso, em Osvaldo Cruz.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Aparecida Lopes\" a Escola Estadual de 1.° e 2.° Graus Jardim Paraíso, em Osvaldo Cruz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nTeresa Roserley Neubauer da Silva\nSecretária da Educação\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10142",
+   "short": "Lei 10142/1998",
+   "title": "Lei nº 10.142, de 23/12/1998 (Dá denominação de \"Arquiteto Faustino Roncoroni\" ao viaduto localizado no km 54 da Rodovia Castello Branco, em Araçariguama.)",
+   "url": "https://www.al.sp.gov.br/norma/7359",
+   "first_law": "lei-1998-10142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10142-23.12.1998.html",
+     "sha256": "6bac186fa50de9a7d463ab7a3c9f0d00810b1d55f500d95ac47c6f114f24cdb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.142, DE 23 DE DEZEMBRO DE 1998\nDá denominação de \"Arquiteto Faustino Roncoroni\" ao viaduto localizado no km 54 da Rodovia Castello Branco, em Araçariguama.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Arquiteto Faustino Roncoroni\" o viaduto localizado no Km 54 da Rodovia Castello Branco, no Município de Araçariguama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10143",
+   "short": "Lei 10143/1998",
+   "title": "Lei nº 10.143, de 23/12/1998 (Dá denominação de \"Ides Baptista Gatto\" ao trevo de acesso a Jaú, km 299,10, Rodovia SP-304)",
+   "url": "https://www.al.sp.gov.br/norma/7360",
+   "first_law": "lei-1998-10143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10143-23.12.1998.html",
+     "sha256": "afd848cdaea2ad61167c615606cd8f754626a016dfa2c9339013acc3b4d2bb77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.143, DE 23 DE DEZEMBRO DE 1998\nDá denominação de \"Ides Baptista Gatto\" ao trevo de acesso a Jaú, km 299,10, Rodovia SP-304.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"IDES BAPTISTA GATTO\" o trevo de acesso ao Município de Jaú, localizado no Km 299,10, da Rodovia SP-304.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nMichael Paul Zeitlin\nSecretário dos Transportes\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10144",
+   "short": "Lei 10144/1998",
+   "title": "Lei nº 10.144, de 23/12/1998 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/7361",
+   "first_law": "lei-1998-10144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10144-23.12.1998.html",
+     "sha256": "ac457401e64eba385b0ff164694ef41dd84c2224116ca382301c40cc21dce599",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.144, DE 23 DE DEZEMBRO DE 1998\nDeclara de utilidade pública o \"Núcleo Assistencial à Criança Excepcional Mundo Encantado - NACEME\", na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Núcleo Assistencial à Criança Excepcional Mundo Encantado - NACEME, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nBelisário dos Santos Júnior\nSecretário da Justiça e da Defesa da Cidadania\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1998-10145",
+   "short": "Lei 10145/1998",
+   "title": "Lei nº 10.145, de 23/12/1998",
+   "url": "https://www.al.sp.gov.br/norma/7362",
+   "first_law": "lei-1998-10145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10145-23.12.1998.html",
+     "sha256": "35ce319f1edf1549836c574cd7ab360b8c041af6f7874e1b5a029a44db5b34df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 10.145, DE 23 DE DEZEMBRO DE 1998\nAltera a Lei n.° 10.083, de 23 de setembro de 1998, que dispõe sobre o Código Sanitário do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica acrescido à Lei n.° 10.083, de 23 de setembro de 1998, após o artigo 142, o seguinte artigo:\n\"Artigo 142-A - Os recursos provenientes de taxas, multas, serviços, emolumentos e preços públicos, arrecadados em virtude das ações previstas neste Código, constituirão receitas do FUNDES - Fundo Estadual de Saúde, conforme o disposto no artigo 32 da Lei federal n.° 8080, de 19 de setembro de 1990.\nParágrafo único - No caso de municipalização das ações de vigilância, os recursos previstos neste artigo constituirão receita do respectivo Fundo Municipal de Saúde.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 23 de dezembro de 1998.\nMÁRIO COVAS\nJosé da Silva Guedes\nSecretário da Saúde\nFernando Leça\nSecretário-Chefe da Casa Civil\nAntonio Angarita\nSecretário do Governo e Gestão Estratégica\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1998.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

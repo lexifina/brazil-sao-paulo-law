@@ -1,0 +1,2265 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1994-08552": {
+   "label": "Lei nº 8.552, de 25/02/1994",
+   "title": "Dá denominação de \"Prof. Walfrido Maciel Monteiro\" à EEPG(A) do Morro do Abrigo, em São Sebastião.",
+   "kind": "law",
+   "enacted": "1994-02-25",
+   "published": "1994-02-26",
+   "url": "https://www.al.sp.gov.br/norma/13878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08553": {
+   "label": "Lei nº 8.553, de 25/02/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-02-25",
+   "published": "1994-02-26",
+   "url": "https://www.al.sp.gov.br/norma/13879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08554": {
+   "label": "Lei nº 8.554, de 25/02/1994",
+   "title": "Cria cargos no Quadro da Secretaria da Segurança Pública e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1994-02-25",
+   "published": "1994-02-26",
+   "url": "https://www.al.sp.gov.br/norma/13880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08555": {
+   "label": "Lei nº 8.555, de 03/03/1994",
+   "title": "Autoriza o Poder Executivo a contratar seguro de vida em grupo para os servidores e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1994-03-03",
+   "published": "1994-03-05",
+   "url": "https://www.al.sp.gov.br/norma/13890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08557": {
+   "label": "Lei nº 8.557, de 10/03/1994",
+   "title": "Autoriza o Poder Executivo a adotar medidas para alterar o objeto social de subsidiária do Banco do Estado de São Paulo S/A, e dá outras providências",
+   "kind": "law",
+   "enacted": "1994-03-10",
+   "published": "1994-03-11",
+   "url": "https://www.al.sp.gov.br/norma/13837",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08558": {
+   "label": "Lei nº 8.558, de 11/03/1994",
+   "title": "Dá denominação de \"Alfio José Brossi\" à EEPG(R) do Bairro Morro Torto, em Indaiatuba.",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08559": {
+   "label": "Lei nº 8.559, de 11/03/1994",
+   "title": "Dá denominação de \"Dona Takla Jorge Murr\" à EEPG(A) Bairro São Miguel, em Uchôa",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08560": {
+   "label": "Lei nº 8.560, de 11/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08561": {
+   "label": "Lei nº 8.561, de 11/03/1994",
+   "title": "Dá denominação de \"Engenheiro Agrônomo Antonio Alaor de Almeida Cassula\" à Casa da Agricultura de Cunha, em Cunha.",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08562": {
+   "label": "Lei nº 8.562, de 11/03/1994",
+   "title": "Dá denominação de \"Arthur Matheus\" ao acesso que liga o Município de Santa Isabel à Via Dutra, Km. 185 (SP-60/56).",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08563": {
+   "label": "Lei nº 8.563, de 11/03/1994",
+   "title": "Declara de utilidade pública o \"Grupo Espírita João Cabete\", com sede em Santos",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08564": {
+   "label": "Lei nº 8.564, de 11/03/1994",
+   "title": "Dá denominação de \"João Batista de Souza Andrade\" ao trecho da rodovia que liga Vargem Grande do Sul à São Roque da Fartura.",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08565": {
+   "label": "Lei nº 8.565, de 11/03/1994",
+   "title": "Dá denominação de \"Prof. Ottoniel Junqueira\" à EEPSG de Peruíbe, em Peruíbe.",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08566": {
+   "label": "Lei nº 8.566, de 11/03/1994",
+   "title": "Dá denominação de \"Profª  Therezinha de Lourdes Cação Goya\" à EEPG(R) Bairro Entroncamento, em Paraguaçu Paulista.",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08567": {
+   "label": "Lei nº 8.567, de 11/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08568": {
+   "label": "Lei nº 8.568, de 11/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08569": {
+   "label": "Lei nº 8.569, de 11/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-11",
+   "published": "1994-03-12",
+   "url": "https://www.al.sp.gov.br/norma/13855",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08570": {
+   "label": "Lei nº 8.570, de 18/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08571": {
+   "label": "Lei nº 8.571, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Mauá.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08572": {
+   "label": "Lei nº 8.572, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Guariba.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08573": {
+   "label": "Lei nº 8.573, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Hortolândia.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08574": {
+   "label": "Lei nº 8.574, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento agrícola situado em Cordeirópolis.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13803",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08575": {
+   "label": "Lei nº 8.575, de 18/03/1994",
+   "title": "Dá denominação à Casa da Agricultura de Planalto",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08576": {
+   "label": "Lei nº 8.576, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Piedade",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08577": {
+   "label": "Lei nº 8.577, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Cajati.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08578": {
+   "label": "Lei nº 8.578, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Guarulhos",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08579": {
+   "label": "Lei nº 8.579, de 18/03/1994",
+   "title": "Dá denominação à Delegacia de Ensino de Ituverava",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13808",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08580": {
+   "label": "Lei nº 8.580, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Jarinu.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08581": {
+   "label": "Lei nº 8.581, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Capão Bonito.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08582": {
+   "label": "Lei nº 8.582, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Suzano.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08583": {
+   "label": "Lei nº 8.583, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Mogi das Cruzes",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08584": {
+   "label": "Lei nº 8.584, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Piquerobi. ",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08585": {
+   "label": "Lei nº 8.585, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08586": {
+   "label": "Lei nº 8.586, de 18/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13815",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08587": {
+   "label": "Lei nº 8.587, de 18/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13816",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08588": {
+   "label": "Lei nº 8.588, de 18/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13817",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08589": {
+   "label": "Lei nº 8.589, de 18/03/1994",
+   "title": "Dá denominação a órgão do Departamento de Estradas de Rodagem, situado em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13818",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08590": {
+   "label": "Lei nº 8.590, de 18/03/1994",
+   "title": "Dá denominação a Centro de Saúde de São Roque",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13819",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08591": {
+   "label": "Lei nº 8.591, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Jaú.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08592": {
+   "label": "Lei nº 8.592, de 18/03/1994",
+   "title": "Dá denominação ao Centro Social Urbano de Assis",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13821",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08593": {
+   "label": "Lei nº 8.593, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Jaú.",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13822",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08594": {
+   "label": "Lei nº 8.594, de 18/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Guaianazes",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13823",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08595": {
+   "label": "Lei nº 8.595, de 18/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-18",
+   "published": "1994-03-19",
+   "url": "https://www.al.sp.gov.br/norma/13824",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08597": {
+   "label": "Lei nº 8.597, de 23/03/1994",
+   "title": "Dá denominação de \"Dr. Ubirajara Rocha\" à Delegacia de Polícia de Espírito Santo do Pinhal, em Espírito Santo do Pinhal.",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08598": {
+   "label": "Lei nº 8.598, de 23/03/1994",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08599": {
+   "label": "Lei nº 8.599, de 23/03/1994",
+   "title": "Dá denominação de \"Editor José de Barros Martins\" à EEPSG Jardim São João, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08600": {
+   "label": "Lei nº 8.600, de 23/03/1994",
+   "title": "Dá denominação à Delegacia de Ensino de Santa Fé do Sul",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08601": {
+   "label": "Lei nº 8.601, de 23/03/1994",
+   "title": "Dá denominação de \"Noêmia Campos de Sica\" à EEPG(A) do Educandário da Madrinha, em Parelheiros, na Capital.",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08602": {
+   "label": "Lei nº 8.602, de 23/03/1994",
+   "title": "Dá denominação de \"Pedro João de Oliveira\" à EEPG(A) Costa Verde Tabatinga, em Caraguatatuba.",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13786",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1994-08603": {
+   "label": "Lei nº 8.603, de 23/03/1994",
+   "title": "Dá denominação a estabelecimento de ensino situado em Itapura.",
+   "kind": "law",
+   "enacted": "1994-03-23",
+   "published": "1994-03-24",
+   "url": "https://www.al.sp.gov.br/norma/13787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1994-08552",
+   "short": "Lei 8552/1994",
+   "title": "Lei nº 8.552, de 25/02/1994 (Dá denominação de \"Prof. Walfrido Maciel Monteiro\" à EEPG(A) do Morro do Abrigo, em São Sebastião.)",
+   "url": "https://www.al.sp.gov.br/norma/13878",
+   "first_law": "lei-1994-08552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-02-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8552-25.02.1994.html",
+     "sha256": "1bdc8a53434a3b38dfa74de43b2e578ab12c4e0e7c3a0f551d7f2beb53ca9996",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.552, DE 25 DE FEVEREIRO DE 1994\nDá denominação de \"Prof. Walfrido Maciel Monteiro\" à EEPG(A) do Morro do Abrigo, em São Sebastião.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Prof. Walfrido Maciel Monteiro a Escola Estadual de 1.º Grau (Agrupada) do Morro do Abrigo, em São Sebastião.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de fevereiro de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nMichel Miguel Elias Temer Lulia\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 25 de fevereiro de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08553",
+   "short": "Lei 8553/1994",
+   "title": "Lei nº 8.553, de 25/02/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13879",
+   "first_law": "lei-1994-08553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-02-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8553-25.02.1994.html",
+     "sha256": "7e3c203e654ea049573c994d1271f2d87fd8877ca22f81be141e6bb3cd30837f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.553, DE 25 DE FEVEREIRO DE 1994\nDeclara de utilidade pública a \"Sociedade Assistencial Bandeirantes\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Sociedade Assistencial Bandeirantes\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de fevereiro de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nCármino Antonio de Souza\nSecretário da Saúde\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nMichel Miguel Elias Temer Lulia\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 25 de fevereiro de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08554",
+   "short": "Lei 8554/1994",
+   "title": "Lei nº 8.554, de 25/02/1994 (Cria cargos no Quadro da Secretaria da Segurança Pública e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/13880",
+   "first_law": "lei-1994-08554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-02-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8554-25.02.1994.html",
+     "sha256": "c02a7c774412b34cbedfe0bc57a8e4a8496395f76e812d982e5699bc1c8e2e76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.554, DE 25 DE FEVEREIRO DE 1994\nCria cargos no Quadro da Secretaria da Segurança Pública e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados no Quadro da Secretaria da Segurança Pública, no Subquadro de Cargos Públicos (SQC), os seguinte cargos:\nI - enquadrados nas Escalas de Vencimentos instituídas pelo Artigo 2.º da Lei Complementar n. 731, de 26 de outubro de 1993:\na) 3 (três) de Delegado de Polícia de Classe Especial;\nb) 14 (catorze) de Delegado de Polícia de 1.ª Classe;\nc) 13 (treze) de Delegado de Polícia de 2.ª Classe;\nd) 1 (um) de Delegado de Polícia de 3.ª Classe;\ne) 1 (um) de Escrivão de Polícia de Classe Especial,\nf) 3 (três) de Escrivão de Polícia de 1.ª Classe;\ng) 17 (dezessete) de Escrivão de Polícia de 2.ª Classe;\nh) 17 (dezessete) de Escrivão de Polícia de 3.ª Classe;\ni) 30 (trinta) de Escrivão de Polícia de 4.ª Classe;\nj) 1 (um) de Investigador de Polícia de Classe Especial;\nl) 2 (dois) de Investigador de Polícia de 1.ª Classe;\nm) 2 (dois) de Investigador de Polícia de 2.ª Classe;\nn) 3 (três) de Investigador de Polícia de 3.ª Classe;\no) 2 (dois) de Investigador de Polícia de 4.ª Classe;\np) 1 (um) de Agente de Telecomunicações Policial de Classe Especial;\nq) 43 (quarenta e três) de Agente de Telecomunicações Policial de 1.ª Classe;\nr) 122 (cento e vinte e dois) de Agente de Telecomunicações Policial de 2.ª Classe;\ns) 43 (quarenta e três) de Agente de Telecomunicações Policial de 3.ª Classe;\nt) 7 (sete) de Agente de Telecomunicações Policial de 4.ª Classe;\nu) 20 (vinte) de Fotógrafo Técnico Pericial de 4.ª Classe;\nv) 22 (vinte e dois) de Auxiliar de Papiloscopista Policial de 4.ª Classe;\nx) 10 (dez) de Carcereiro de Classe Especial;\nz) 40 (quarenta) de Carcereiro de 1.ª Classe;\nz.1) 140 (cento e quarenta) de Carcereiro de 2.ª Classe;\nz.2) 760 (setecentos e sessenta) de Carcereiro de 3.ª Classe;\nz.3) 590 (quinhentos e noventa) de Carcereiro de 4.ª Classe;\nz.4) 1 (um) de Agente Policial de Classe Especial;\nz.5) 12 (doze) de Agente Policial de 1.ª Classe;\nz.6) 32 (trinta e dois) de Agente Policial de 2.ª Classe;\nz.7) 33 (trinta e três) de Agente Policial de 3.ª Classe;\nz.8) 114 (cento e catorze) de Agente Policial de 4.ª Classe;\nII - enquadrados nas Escalas de Vencimentos instituídas pelo Artigo 9.º da Lei Complementar n. 712, de 12 de abril de 1993:\na) na Escala de Vencimentos - Comissão, na Tabela I (SQC-I):\n1. 3 (três) de Diretor de Serviço, referência 16;\n2. 21 (vinte e um) de Chefe de Seção, referência 7;\n3. 70 (setenta) de Encarregado de Setor, referência 4;\nb) na Escala de Vencimentos - Nível Intermediário, na Tabela III (SQC-III): 235 (duzentos e trinta e cinco) de Oficial Administrativo, referência 2;\nc) na Escala de Vencimentos - Nível Elementar, na Tabela III (SQC-III):\n1. 30 (trinta) de Oficial de Serviços e Manutenção, referência 2;\n2. 68 (sessenta e oito) de Auxiliar de Serviços, referência 1;\nIII - enquadrados nas Escalas de Vencimentos instituídas pelo Artigo 6.º da Lei Complementar n. 674, de 8 de abril de 1992:\na) na Escala de Vencimentos - Nível Universitário, na Tabela III (SQC-III):\n1. 20 (vinte) de Cirurgião Dentista, referência 23;\n2. 30 (trinta) de Médico, referência 3;\n3. 30 (trinta) de Assistente Social, referência 1;\nb) na Escala de Vencimentos - Nível Universitário, na Tabela II (SQC-II): 10 (dez) de Assistente Social Encarregado, referência 3;\nc) na Escala de Vencimentos - Nível Intermediário, na Tabela III (SQC-III): 80 (oitenta) de Agente de Saúde, referência 1;\nd) na Escala de Vencimentos - Nível Elementar, na Tabela III (SQC-III): 40 (quarenta) de Atendente de Consultório Dentário, referência 2.\n§ 1.º - Os cargos de que trata o inciso I, deste artigo, serão exercidos em Regime Especial de Trabalho Policial.\n§ 2.º - Os cargos de que tratam os incisos II e III deste artigo serão exercidos em Jornada Completa de Trabalho, nos termos da legislação em vigor.\n§ 3.º - Aos cargos criados pelas alíneas \"e\" a \"z.8\" do inciso I deste artigo, não se aplica o disposto no Artigo 3.º da Lei Complementar n. 675, de 5 de junho de 1992.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O provimento dos cargos criados pelo artigo anterior será feito com observância dos requisitos exigidos na legislação específica de cada um deles.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O Secretário da Segurança Pública procederá, mediante resolução, à classificação dos cargos criados por esta lei, no prazo de 30 (trinta) dias da data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas resultantes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de fevereiro de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCláudio Cintrão Forgliari\nRespondendo pelo expediente da Secretaria da Fazenda\nAntonio Araldo Ferraz Dal Pozzo\nSecretário da Administração e Modernização do Serviço Público\nJosé Fernando da Costa Boucinhas\nSecretário de Planejamento e Gestão\nMichel Miguel Elias Temer Lulia\nSecretário do Governo\nOdyr José Pinto Porto\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 25 de fevereiro de 1994.\nLEI N. 8.554, DE 25 DE FEVEREIRO DE 1994\nRetificações do D.O. de 26-2-94\nArtigo 1.º ...\nIII - ...\na) ..., 3.º linha\nOnde se lê: ..., referência 23;\nleia-se: ..., referência 3;\nleia-se como segue e não como foi publicado.\nCláudio Cintrão Forghieri\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08555",
+   "short": "Lei 8555/1994",
+   "title": "Lei nº 8.555, de 03/03/1994 (Autoriza o Poder Executivo a contratar seguro de vida em grupo para os servidores e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/13890",
+   "first_law": "lei-1994-08555",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8555-03.03.1994.html",
+     "sha256": "39e1637aa4ef7b9b42e3d0150ab5b0bf9230df85f5cd4265d6f572b8c55cd242",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.555, DE 03 DE MARÇO DE 1994\nAutoriza o Poder Executivo a contratar seguro de vida em grupo para os servidores e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Poder Executivo autorizado a contratar seguro de vida em grupo para os servidores da administração centralizada do Estado.\nParágrafo único - Em relação aos servidores que ingressarem no serviço público estadual após a contratação, a cobertura do seguro ocorrerá a partir da data de início do exercício.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O seguro garantirá o pagamento de indenização, aos segurados ou aos seus beneficiários, nos casos de morte, independentemente de causa, ou de invalidez permanente, total ou parcial, por acidente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O prêmio do seguro será pago integralmente pelo Estado, na condição de estipulante, não podendo exceder 1 % (um por cento) da retribuição mensal dos segurados, conforme constar da folha de pagamento do pessoal do Estado, observado o disposto no inciso II do Artigo 4.º.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O contrato de seguro deverá conter cláusulas que garantam a observância dos seguintes preceitos:\nI - os servidores não perderão a condição de segurados nas hipóteses de afastamento ou de licença, desde que concedidos sem prejuízo de vencimentos;\nII - no caso de morte ou de invalidez permanente total, a importância assegurada será igual a 18 (dezoito) vezes a retribuição do segurado correspondente ao mês em que ocorrer o evento, nela compreendidas todas as vantagens pecuniárias de caráter permanente;\nIII - no caso de invalidez permanente parcial, a importância segurada será a estipulada pela SUSEP - Superintendência de Seguros Privados;\nIV - os segurados ficarão dispensados de exame médico prévio e de prazo de carência.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Serão beneficiárias do seguro as pessoas indicadas pelo segurado, aplicando-se, na falta de indicação, a legislação civil.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - No âmbito das autarquias e das fundações instituídas ou mantidas pelo Estado, a contratação do seguro caberá aos respectivos dirigentes.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias, contados da data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Para atendimento das despesas resultantes desta lei, fica o Poder Executivo autorizado a abrir, para o corrente exercício, créditos suplementares até o limite de CR$ 447.324.141,00 (quatrocentos e quarenta e sete milhões, trezentos e vinte e quatro mil, cento e quarenta e um cruzeiros reais), mediante a utilização de recursos nos termos do § 1.º, do Artigo 43, da Lei federal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nEduardo Maia de Castro Ferraz,\nSecretário da Fazenda\nSérgio João França\nRespondendo pelo Expediente da Secretaria do Governo\nLEI N. 8.555, DE 3 DE MARÇO DE 1994\nRetificações do D.O. de 5-3-94\nArtigo 4.° - ...\nII - ..., na 2.ª linha\nonde se lê: ... assegurada ...\nleia-se: ... segurada ...\nLeia-se como segue e não como foi publicado.\nSérgio João França\nRespondendo pelo Expediente da Secretaria do Governo.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08557",
+   "short": "Lei 8557/1994",
+   "title": "Lei nº 8.557, de 10/03/1994 (Autoriza o Poder Executivo a adotar medidas para alterar o objeto social de subsidiária do Banco do Estado de São Paulo S/A, e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/13837",
+   "first_law": "lei-1994-08557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8557-10.03.1994.html",
+     "sha256": "9aab9878236be26d5389acb63e0919ae101006cede84dd105f72c9daf00df3e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.557, DE 10 DE MARÇO DE 1994\nAutoriza o Poder Executivo a adotar medidas para alterar o objeto social de subsidiária do Banco do Estado de São Paulo S/A, e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica o Poder Executivo autorizado, por intermédio de seus representantes junto ao Banco do Estado de São Paulo S/A - Banespa, a adotar as medidas cabíveis visando a alterar o objeto social e a denominação do Banco de Desenvolvimento do Estado de São Paulo S/A - Badesp.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A empresa a ser transformada, nos termos do artigo anterior, terá por objeto exercer todas as atividades de administradora de sistema de cartões de crédito, obedecida a legislação pertinente e mantido o controle acionário do Banco do Estado de São Paulo S/A - Banespa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Durante o período de seus anos, a partir da implementação no mercado do produto desta empresa, quinze por cento do seu lucro líquido deverá, obrigatóriamente, ser aplicado em investimentos nas áreas de Informática e Infra-Estrutura no Banco do Estado de São Paulo S/A - Banespa, priorizando, inicialmente, a conclusão das edificações do Núcleo Administrativo de Serviços do Banco do Estado - Nasbe.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Ficam revogados a letra \"a\", do inciso II, do Artigo 4º, e o Artigo 8.º, do Decreto-lei Complementar n. 18, de 17 de abril de 1970, com a redação dada pela Lei Complementar n. 107, de 21 de setembro de 1974.\nParágrafo único - Fica transferida para o Banco do Estado de São Paulo S/A a administração dos Fundos Especiais de Financiamento e Investimento, que competia ao Banco de Desenvolvimento do Estado de São Paulo S/A - Badesp.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nEduardo Maia de Castro Ferraz\nSecretário da Fazenda\nJosé Fernando da Costa Boucinhas\nSecretário de Planejamento e Gestão\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de março de 1994.\nLEI N. 8.557, DE 10 DE MARÇO DE 1994\nAutoriza o Poder Executivo a adotar medidas para alterar o objeto social de subsidiária do Banco do Estado de São Paulo S/A e dá outras providências\nRetificações do D.O. de 11-3-94\nArtigo 4.°, na 6.ª linha onde se lê: Paulo S/A - Banespa, ...\nleia-se: Paulo S/A - BANESPA, ...\nna 8.ª linha\nonde se lê: ... Banco do Estado - Nasbe.\nleia-se: ... Banco do Estado - NASBE\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08558",
+   "short": "Lei 8558/1994",
+   "title": "Lei nº 8.558, de 11/03/1994 (Dá denominação de \"Alfio José Brossi\" à EEPG(R) do Bairro Morro Torto, em Indaiatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/13844",
+   "first_law": "lei-1994-08558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8558-11.03.1994.html",
+     "sha256": "9643144c0f534c5192ffec2540f57d4ac6a187360f07c067c5a973eaca2daa63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.558, DE 11 DE MARÇO DE 1994\nDá denominação de \"Alfio José Brossi\" à EEPG(R) do Bairro Morro Torto, em Indaiatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Alfio José Brossi\" a Escola Estadual de 1.º Grau (Rural) do Bairro Morro Torto, em Indaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08559",
+   "short": "Lei 8559/1994",
+   "title": "Lei nº 8.559, de 11/03/1994 (Dá denominação de \"Dona Takla Jorge Murr\" à EEPG(A) Bairro São Miguel, em Uchôa)",
+   "url": "https://www.al.sp.gov.br/norma/13845",
+   "first_law": "lei-1994-08559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/original-lei-8559-11.03.1994.html",
+     "sha256": "9ae4bd16f88964bb2fd6dbaf0411f4e85b07339303a534fefa79e49392ad86b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.559, DE 11 DE MARÇO DE 1994\n(Projeto de lei n. 539/92, do deputado Arnaldo Jardim)\nDá denominação de \"Dona Takla Jorge Murr\" à EEPG(A) Bairro São Miguel, em Uchôa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Dona Takla Jorge Murr\" a Escola Estadual de 1º Grau (Agrupada) Bairro São Miguel, em Uchoa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08560",
+   "short": "Lei 8560/1994",
+   "title": "Lei nº 8.560, de 11/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13846",
+   "first_law": "lei-1994-08560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8560-11.03.1994.html",
+     "sha256": "7c308b520997eaa455fffd9f75be85e3cb7f56120f2b5a3b083842c806c8f8b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.560, DE 11 DE MARÇO DE 1994\nDeclara de utilidade pública a Fundação \"Luiz João Labronici\", com sede em Boituva.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Fundação \"Luiz João Labronici\", com sede em Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nCármino Antonio de Souza\nSecretário da Saúde\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08561",
+   "short": "Lei 8561/1994",
+   "title": "Lei nº 8.561, de 11/03/1994 (Dá denominação de \"Engenheiro Agrônomo Antonio Alaor de Almeida Cassula\" à Casa da Agricultura de Cunha, em Cunha.)",
+   "url": "https://www.al.sp.gov.br/norma/13847",
+   "first_law": "lei-1994-08561",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8561-11.03.1994.html",
+     "sha256": "2d2e40ab8aa95a503f1e40d6d66ba88e875b5f3ed52a771e6edac40bfeab9128",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.561, DE 11 DE MARÇO DE 1994\nDá denominação de \"Engenheiro Agrônomo Antonio Alaor de Almeida Cassula\" à Casa da Agricultura de Cunha, em Cunha.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Engenheiro Agrônomo Antonio Alaor de Almeida Cassula'' a Casa da Agricultura de Cunha, em Cunha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nRoberto Rodrigues, Secretário de Agricultura e Abastecimento\nRenato Martins Costa, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08562",
+   "short": "Lei 8562/1994",
+   "title": "Lei nº 8.562, de 11/03/1994 (Dá denominação de \"Arthur Matheus\" ao acesso que liga o Município de Santa Isabel à Via Dutra, Km. 185 (SP-60/56).)",
+   "url": "https://www.al.sp.gov.br/norma/13848",
+   "first_law": "lei-1994-08562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8562-11.03.1994.html",
+     "sha256": "0b2786e3568b54e47e355952eedd79cf1053599d575e2abe203db5aecbe7ec23",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.562, DE 11 DE MARÇO DE 1994\nDá denominação de \"Arthur Matheus\" ao acesso que liga o Município de Santa Isabel à Via Dutra, Km. 185 (SP-60/56).\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Arthur Matheus\" o acesso que liga o Município de Santa Isabel à Via Dutra, km 185 (SP-60/56).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio Márcio Meira Ribeiro\nSecretário dos Transportes\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 11 de março de 1994.\nLEI N. 8.562, DE 11 DE MARÇO DE 1994\nRetificação do D.O. de 12-3-94\nArtigo 1.°, na 3.° linha\nonde se 16: Km 185 ...\nleia-se: no Km 185 ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08563",
+   "short": "Lei 8563/1994",
+   "title": "Lei nº 8.563, de 11/03/1994 (Declara de utilidade pública o \"Grupo Espírita João Cabete\", com sede em Santos)",
+   "url": "https://www.al.sp.gov.br/norma/13849",
+   "first_law": "lei-1994-08563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8563-11.03.1994.html",
+     "sha256": "193f332cb2fd25d0aafed25a00080c63a538c5d6cb7d2c271740436f11ca533b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.563, DE 11 DE MARÇO DE 1994\nDeclara de utilidade pública o \"Grupo Espírita João Cabete\", com sede em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Grupo Espírita \"João Cabete\", com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 11 de março de 1994.\nLEI N. 8.563, DE 11 DE MARÇO DE 1994\nRetificação do D.O. de 12-3-94\nLeia-se como segue e não como foi publicado.\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08564",
+   "short": "Lei 8564/1994",
+   "title": "Lei nº 8.564, de 11/03/1994 (Dá denominação de \"João Batista de Souza Andrade\" ao trecho da rodovia que liga Vargem Grande do Sul à São Roque da Fartura.)",
+   "url": "https://www.al.sp.gov.br/norma/13850",
+   "first_law": "lei-1994-08564",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8564-11.03.1994.html",
+     "sha256": "a3c3f366025abde639967ecd3bea9a13ad5ab671a4b304df3bd4f3a31a0bdbfc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.564, DE 11 DE MARÇO DE 1994\nDá denominação de \"João Batista de Souza Andrade\" ao trecho da rodovia que liga Vargem Grande do Sul à São Roque da Fartura.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Batista de Souza Andrade\" o trecho da rodovia que liga Vargem Grande do Sul a São Roque da Fartura.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio Márcio Meira Ribeiro\nSecretário dos Transportes\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\nLEI N. 8.564, DE 11 DE MARÇO DE 1994\nRetificação do D.O. de 12+03/94\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 289/93, do deputado Silvio Torres)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08565",
+   "short": "Lei 8565/1994",
+   "title": "Lei nº 8.565, de 11/03/1994 (Dá denominação de \"Prof. Ottoniel Junqueira\" à EEPSG de Peruíbe, em Peruíbe.)",
+   "url": "https://www.al.sp.gov.br/norma/13851",
+   "first_law": "lei-1994-08565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8565-11.03.1994.html",
+     "sha256": "1a0d5bc364b2ffd1ea092b0ead6a6fade9d4a445cef325a67bf9db56ce10fff2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.565, DE 11 DE MARÇO DE 1994\nDá denominação de \"Prof. Ottoniel Junqueira\" à EEPSG de Peruíbe, em Peruíbe.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Ottoniel Junqueira\" a Escola Estadual de 1.º e 2.º Graus de Peruíbe, em Peruíbe.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08566",
+   "short": "Lei 8566/1994",
+   "title": "Lei nº 8.566, de 11/03/1994 (Dá denominação de \"Profª  Therezinha de Lourdes Cação Goya\" à EEPG(R) Bairro Entroncamento, em Paraguaçu Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/13852",
+   "first_law": "lei-1994-08566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8566-11.03.1994.html",
+     "sha256": "93b9d0dfdb94f8f937946c6d481481daaec3f4c28dde36d74253fcabbb2748a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.566, DE 11 DE MARÇO DE 1994\nDá denominação de \"Profª Therezinha de Lourdes Cação Goya\" à EEPG(R) Bairro Entroncamento, em Paraguaçu Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Therezinha de Lourdes Cação Goya\" a Escola Estadual de 1.º Grau (Rural) Bairro Entroncamento, em Paraguaçu Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretario da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08567",
+   "short": "Lei 8567/1994",
+   "title": "Lei nº 8.567, de 11/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13853",
+   "first_law": "lei-1994-08567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8567-11.03.1994.html",
+     "sha256": "558c17d690b57aca58c017a33dfe706d323cf162ea8166ba3eec38ebaf95855b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.567, DE 11 DE MARÇO DE 1994\nDeclara de utilidade pública a Creche \"Bom Pastor\", com sede em Franca.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Creche \"Bom Pastor\", com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08568",
+   "short": "Lei 8568/1994",
+   "title": "Lei nº 8.568, de 11/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13854",
+   "first_law": "lei-1994-08568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8568-11.03.1994.html",
+     "sha256": "0db7d66b778d90254a08758e02e8189e1b00b053dc912ffe95e5c02ee95cdbbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.568, DE 11 DE MARÇO DE 1994\nDeclara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais - APAE de Brotas\", com sede em Brotas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Brotas\" com sede em Brotas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08569",
+   "short": "Lei 8569/1994",
+   "title": "Lei nº 8.569, de 11/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13855",
+   "first_law": "lei-1994-08569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8569-11.03.1994.html",
+     "sha256": "69bec3a97cdda03eafba4ac30d8be1f3acc9a741a0990f50e3cdc8bdeed83cc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.569, DE 11 DE MARÇO DE 1994\nDeclara de utilidade pública a \"Casa da Criança Madre Maria Teodora Voiron\", com sede em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa da Criança \"Madre Maria Teodora Voiron\", com sede em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nJosé Eduardo de Barros Poyares\nRespondendo pelo Expediente da Secretaria da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretaria da Criança, Família e Bem Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08570",
+   "short": "Lei 8570/1994",
+   "title": "Lei nº 8.570, de 18/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13799",
+   "first_law": "lei-1994-08570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8570-18.03.1994.html",
+     "sha256": "8bea0124442a51ead827ddf8dd8c05a8763e57d27f43ed0f722ccf44acd84d30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.570, DE 18 DE MARÇO DE 1994\nDeclara de utilidade pública a \"ALARME-Associação Lar de Menores\", com sede em São José do Rio Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Alarme - Associação Lar de Menores, com sede em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Correa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nPlinio Gustavo Adri Sarti\nSecretário de Relações do Trabalho\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08571",
+   "short": "Lei 8571/1994",
+   "title": "Lei nº 8.571, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/13800",
+   "first_law": "lei-1994-08571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8571-18.03.1994.html",
+     "sha256": "91f709d06cd3ccf0022eb9839c1d4f7ce2017193167c8eb4f0a8669f88321688",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.571, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Mauá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Ulisses Victor Gervásio\" a Escola Estadual de 1.° Grau do Bairro INPS, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de marco de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.571, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2.ª linha\nOnde se lê: tor Gervásio a...\nleia-se: tor Gervásio\" a...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08572",
+   "short": "Lei 8572/1994",
+   "title": "Lei nº 8.572, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Guariba.)",
+   "url": "https://www.al.sp.gov.br/norma/13801",
+   "first_law": "lei-1994-08572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8572-18.03.1994.html",
+     "sha256": "9a0e55f2bf5125cc2fd1878461b22def7eabfd6190b1a5468b4c4cdd3daf23f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.572, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Guariba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Cecília Pacífico de Faria\" a Escola Estadual de 1.º Grau Conjunto Habitacional \"Dr. Sérgio Antônio Corona\", em Guariba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.572, DE 18 DE MARÇO DE 1994\nRetificações do D.O. de 19-3-94\nArtigo 1.° - , na 2.ª linha\nonde se lê: ... Pacífico de Faria a ...\nleia-se: ... Pacífico de Faria\" a ...\nna 3.ª linha\nonde se lê: ... \"Dr. Sérgio Antônio Corona, em ...\nleia-se: ... \"Dr. Sérgio Antônio Corona\", em ... na 4.ª linha\nonde se lê: Guariba\nleia-se: Guariba.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08573",
+   "short": "Lei 8573/1994",
+   "title": "Lei nº 8.573, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Hortolândia.)",
+   "url": "https://www.al.sp.gov.br/norma/13802",
+   "first_law": "lei-1994-08573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8573-18.03.1994.html",
+     "sha256": "950fb508e1a672ffd17b0bcc14cf814d72fc83273e5587c8d2a19f8c493d6fa2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.573, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Hortolândia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Profª Helena Futava Takahashi\" a Escola Estadual de 1° Grau do Jardim Campos Verdes, em Hortolândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.573, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.°, na 2.° linha\nonde se lê: ... Takahashi a ...\nleia-se: ... Takahashi\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08574",
+   "short": "Lei 8574/1994",
+   "title": "Lei nº 8.574, de 18/03/1994 (Dá denominação a estabelecimento agrícola situado em Cordeirópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/13803",
+   "first_law": "lei-1994-08574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8574-18.03.1994.html",
+     "sha256": "5dcb5f7cfe854249f2f5b88b8ccfa109879f4f1d30368cc75abfdf84bdc6c4fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.574, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento agrícola situado em Cordeirópolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sylvio Moreira\" o Centro de Citricultura de Cordeirópolis, em Cordeirópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de marco de 1994.\nLUIZ ANTONIO FLEURY FILHO\nRoberto Rodrigues\nSecretário de Agricultura e Abastecimento\nRenato Martins Costa\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 18 de marco de 1994.\nLEI N. 8.574, DE 18 DE MARCO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.° - , na 1.ª linha\nonde se lê: ... \"Sylvio Moreira o\nleia-se: ... \"Sylvio Moreira\" o\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08575",
+   "short": "Lei 8575/1994",
+   "title": "Lei nº 8.575, de 18/03/1994 (Dá denominação à Casa da Agricultura de Planalto)",
+   "url": "https://www.al.sp.gov.br/norma/13804",
+   "first_law": "lei-1994-08575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8575-18.03.1994.html",
+     "sha256": "e207601fa2b262601a0b0803ab302ab3a95a9cbe3251b80cf13021af28d2a75b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.575, DE 18 DE MARÇO DE 1994\nDá denominação à Casa da Agricultura de Planalto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Gelsomino Toloy\" a Casa da Agricultura de Planalto, em Planalto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nRoberto Rodrigues\nSecretário de Agricultura e Abastecimento\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.575, DE 18 MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2ª linha\nonde se lê: ... Toloy a ...\nleia-se: ... Toloy\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08576",
+   "short": "Lei 8576/1994",
+   "title": "Lei nº 8.576, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Piedade)",
+   "url": "https://www.al.sp.gov.br/norma/13805",
+   "first_law": "lei-1994-08576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8576-18.03.1994.html",
+     "sha256": "eafc19ca4ba405eaf470493aa82b6ad6ecaaf03c79e7190107ff78f85525eb12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.576, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Piedade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Paschoal Visconti\" a Escola Estadual de 1.° Grau (Rural) Bairro dos Garcias, em Piedade.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 18 de março de 1994.\nLEI N. 8.576, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\n.Artigo 1.°, na 2.ª linha\nonde se lê: conti a ...\nleia-se: conti\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08577",
+   "short": "Lei 8577/1994",
+   "title": "Lei nº 8.577, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Cajati.)",
+   "url": "https://www.al.sp.gov.br/norma/13806",
+   "first_law": "lei-1994-08577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8577-18.03.1994.html",
+     "sha256": "9dcf31a127486f5e5f95125648e6a51ecb081d0bac527f2ab9765fd9ff18cb89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.577, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Cajati.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria da Conceição Rodrigues de Alcântara\" a Escola Estadual de 1.° Grau Vila Vitória, em Cajati.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa aos 18 de março de 1994.\nLEI N. 8.577, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.° - , na 2.ª linha\nonde se lê: ... de Alcântara a ...\nleia-se: ... de Alcântara\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08578",
+   "short": "Lei 8578/1994",
+   "title": "Lei nº 8.578, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Guarulhos)",
+   "url": "https://www.al.sp.gov.br/norma/13807",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1994-08578"
+   ],
+   "versions": [
+    {
+     "from": "1994-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8578-18.03.1994.html",
+     "sha256": "797f830f06dab143cb03774cb82eb392ea93fe2a3ec0623705f68e97a3e8f763",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.578, DE 18 DE MARÇO DE 1994\n(Projeto de Lei nº 398 de 1993, da Deputada Roseli Thomeu)\nDá denominação a estabelecimento de ensino situado em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Anna Lamberga Zéglio\" a Escola Estadual de 1.º Grau Conjunto Residencial Bairro dos Pimentas I, em Guarulhos. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 18 de março de 1994.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 8.578, de 18/03/1994) was altered 1 time(s) by the dates the portal cites, the latest on 1994-10-20."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08579",
+   "short": "Lei 8579/1994",
+   "title": "Lei nº 8.579, de 18/03/1994 (Dá denominação à Delegacia de Ensino de Ituverava)",
+   "url": "https://www.al.sp.gov.br/norma/13808",
+   "first_law": "lei-1994-08579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8579-18.03.1994.html",
+     "sha256": "63b65812f35cd4ebc360618629b67b93aa0a275334b96cd63a61fb005921acb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.579, DE 18 DE MARÇO DE 1994\nDá denominação à Delegacia de Ensino de Ituverava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Aracy Velho\" a Delegacia de Ensino de Ituverava, em Ituverava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.579, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.° - , na 2.ª linha\nonde se lê: lho a Delegacia ...\nleia-se: lho\" a Delegacia ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08580",
+   "short": "Lei 8580/1994",
+   "title": "Lei nº 8.580, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Jarinu.)",
+   "url": "https://www.al.sp.gov.br/norma/13809",
+   "first_law": "lei-1994-08580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8580-18.03.1994.html",
+     "sha256": "4d28f89f67ae61fa1ea5a079d5f4f2eecc00f2eea59fe9c42144f80a0224fae8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.580, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Jarinu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Duilio Maziero\" a Escola Estadual de 1.° Grau Conjunto Habitacional Nicola Tafarelo, em Jarinu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.580, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º, na 1.ª linha\nonde se lê: ... \"Duilio Maziero\nleia-se: ... \"Duilio Maziero\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08581",
+   "short": "Lei 8581/1994",
+   "title": "Lei nº 8.581, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Capão Bonito.)",
+   "url": "https://www.al.sp.gov.br/norma/13810",
+   "first_law": "lei-1994-08581",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8581-18.03.1994.html",
+     "sha256": "a728950f993b81268321c9b4b45fac3a6f75e7ca799189e09295cb7d88512d42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.581, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Capão Bonito.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. João Baptista do Amaral Vasconcellos\" a Escola Estadual de 1.º Grau Aparecidinha, em Capão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.581, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2.ª linha\nonde se lê: ... Amaral Vasconcellos a ...\nleia-se: ... Amaral Vasconcellos\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08582",
+   "short": "Lei 8582/1994",
+   "title": "Lei nº 8.582, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/13811",
+   "first_law": "lei-1994-08582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8582-18.03.1994.html",
+     "sha256": "b1e383045fe74a29ee69799aafc683a938027c18d93cf506876971cf291c3918",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.582, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Mazaiti Sekine\" a Escola Estadual de 1.° Grau do Bairro Boa Vista II, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretario da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.582, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nLeia como segue e não como foi publicado.\n\"Prof. Masaiti Sekine\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08583",
+   "short": "Lei 8583/1994",
+   "title": "Lei nº 8.583, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Mogi das Cruzes)",
+   "url": "https://www.al.sp.gov.br/norma/13812",
+   "first_law": "lei-1994-08583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8583-18.03.1994.html",
+     "sha256": "f399df1bb26c1fa6d43bbbbd2550e0eb9e05341731920bebfc1f9a5a864442c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.583, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Mogi das Cruzes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Pedro Ribeiro\" a Escola Estadual de 1.º Grau (Rural) Bairro Santa Cruz do Itapeti,\" em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.583, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2.ª linha\nonde se lê: Ribeiro a ...\nleia-se: Ribeiro\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08584",
+   "short": "Lei 8584/1994",
+   "title": "Lei nº 8.584, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Piquerobi. )",
+   "url": "https://www.al.sp.gov.br/norma/13813",
+   "first_law": "lei-1994-08584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8584-18.03.1994.html",
+     "sha256": "1ff28c392aa7b1e74ea39fc7abefabb26522589a8d0053b619e8d7d10f587a4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.584, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Piquerobi.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Maura Aparecida Dassie Vergani\" a Escola Estadual de 1.º Grau de Piquerobi, em Piquerobi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.584, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2.ª linha\nonde se lê: ... Vergani a ...\nleia-se: ... Vergani\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08585",
+   "short": "Lei 8585/1994",
+   "title": "Lei nº 8.585, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/13814",
+   "first_law": "lei-1994-08585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8585-18.03.1994.html",
+     "sha256": "a0d5e989cdff7cd3a2c756471c796755ec97a2156597152ace02f83618c2d572",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.585, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - passa a denominar-se \"Padre Luiz Sérgio Pacheco do Nascimento\" a Escola Estadual de 1.º Grau do Jardim Alegria, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.585, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º, na 2ª linha\nonde se lê: ... Nascimento a ...\nleia-se: ... Nascimento\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08586",
+   "short": "Lei 8586/1994",
+   "title": "Lei nº 8.586, de 18/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13815",
+   "first_law": "lei-1994-08586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8586-18.03.1994.html",
+     "sha256": "5e35b0e571c2f2c38e98973e6000576f4780137b7e041fcde540e10e72e7f34d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.586, DE 18 DE MARÇO DE 1994\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO.\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação dos Antigos Alunos da Escola Politécnica da Universidade de São Paulo - AAAEP, com sede na Capital,\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.586, DE 18 DE MARÇO DE 1994\nRetificação\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 666/93, do deputado José Carlos Tonin)\nDeclara de utilidade pública a entidade que especifica.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08587",
+   "short": "Lei 8587/1994",
+   "title": "Lei nº 8.587, de 18/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13816",
+   "first_law": "lei-1994-08587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8587-18.03.1994.html",
+     "sha256": "834831d1264c4546dabe4529082aab391f1975d3327b8d308ec8aba8832414d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.587, DE 18 DE MARÇO DE 1994\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Fundação Acampamento Paiol Grande\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Correa Meyer\nSecretario da Justiça e da Defesa da Cidadania\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.587, DE 18 DE MARÇO DE 1994\nRetificações do D.O. de 19-3-94\nArtigo 1.° - , na 2.ª linha onde se lê: ... Paiol Grande, ...\nleia-se: ... Paiol Grande\", ...\nLeia-se como segue e não como foi publicado\nAntonio de Souza Correa Meyer Secretário da Justiça e da Defesa da Cidadania\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08588",
+   "short": "Lei 8588/1994",
+   "title": "Lei nº 8.588, de 18/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13817",
+   "first_law": "lei-1994-08588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8588-18.03.1994.html",
+     "sha256": "a7558695f860bb6d410fb5fa71b5dd3d36db065ccc77bdbc672cf58a251df595",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.588, DE 18 DE MARÇO DE 1994\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa Betânia, com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08589",
+   "short": "Lei 8589/1994",
+   "title": "Lei nº 8.589, de 18/03/1994 (Dá denominação a órgão do Departamento de Estradas de Rodagem, situado em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/13818",
+   "first_law": "lei-1994-08589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8589-18.03.1994.html",
+     "sha256": "7462569e8590b00a8f34479c8c28760d21ed4dc8ebdce54643a3adeb3e4cd512",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.589, DE 18 DE MARÇO DE 1994\nDá denominação a órgão do Departamento de Estradas de Rodagem, situado em Presidente Prudente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Eng.º Itaro Koyanagui o prédio da sede da 12.ª Divisão Regional do Departamento Estadual de Estradas de Rodagem, em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de marco de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio Márcio Meira Ribeiro\nSecretário dos Transportes\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08590",
+   "short": "Lei 8590/1994",
+   "title": "Lei nº 8.590, de 18/03/1994 (Dá denominação a Centro de Saúde de São Roque)",
+   "url": "https://www.al.sp.gov.br/norma/13819",
+   "first_law": "lei-1994-08590",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8590-18.03.1994.html",
+     "sha256": "fdb9770701e01c76b74b01a5d8731bdf6d093e9f79272932688d8fba4463798c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.590, DE 18 DE MARÇO DE 1994\nDá denominação a Centro de Saúde de São Roque\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Carvalho de Brito\" o Centro de Saúde II de São Roque, em São Roque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCármino Antonio de Souza\nSecretário da Saúde\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.590, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\n.Artigo 1.°, na 2.ª linha\nonde se lê: ... Brito o ...\nleia-se: ... Brito\" o ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08591",
+   "short": "Lei 8591/1994",
+   "title": "Lei nº 8.591, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/13820",
+   "first_law": "lei-1994-08591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8591-18.03.1994.html",
+     "sha256": "10541b950e2679720ed4ce4ef1858752e7b4d2f51ba615498c1c3211dfbb5618",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.591, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Alvarina Bizarro Souza\" a Escola Estadual de 1.° Grau (Agrupada) Jardim Santa Helena, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Tecnico-legislativa, aos 18 de março de 1994.\nLEI N. 8.591, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º - , na 2.º linha\nonde se lê: ... Souza a ...\nleia-se: ... Souza\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08592",
+   "short": "Lei 8592/1994",
+   "title": "Lei nº 8.592, de 18/03/1994 (Dá denominação ao Centro Social Urbano de Assis)",
+   "url": "https://www.al.sp.gov.br/norma/13821",
+   "first_law": "lei-1994-08592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8592-18.03.1994.html",
+     "sha256": "ffdb1035956fc3e4aed6fec72a5a78f8e71e59a5e563bc7fbdc24a334a600d83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.592, DE 18 DE MARÇO DE 1994\nDá denominação ao Centro Social Urbano de Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Fernando Luís Peterson\" o Centro Social Urbano de Assis, em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nFausto Eduardo Pinho Camunha\nSecretário de Esportes e Turismo\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.592, DE 18 DE MARÇO DE 1994\nRetificação\nArtigo 1.° - , na 2.ª linha\nonde se lê: terson o ...\nleia-se: terson\" o ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08593",
+   "short": "Lei 8593/1994",
+   "title": "Lei nº 8.593, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/13822",
+   "first_law": "lei-1994-08593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8593-18.03.1994.html",
+     "sha256": "d20b32810dd0479c9f781c2bbaf7070367b4a3e1c138effe09b79178d12ea650",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.593, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Renato Santo Gallo\" a Escola Estadual de 1.° Grau (Rural) Bairro Barra Mansa, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.593, DE 18 DE MARÇO DE 1994\nRetificação\nArtigo 1.º - , na 2ª linha\nonde se lê: Gallo a ...\nleia-se: Gallo\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08594",
+   "short": "Lei 8594/1994",
+   "title": "Lei nº 8.594, de 18/03/1994 (Dá denominação a estabelecimento de ensino situado em Guaianazes)",
+   "url": "https://www.al.sp.gov.br/norma/13823",
+   "first_law": "lei-1994-08594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8594-18.03.1994.html",
+     "sha256": "a09806ac359aa6ddd2fb9ef08fb6abc286c224761d83a5cb7237ae32d88a790b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.594, DE 18 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Guaianazes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Araci Zebral Teixeira\" a Escola Estadual de 1.° Grau Lageado I, em Guaianazes, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.594, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.º, na 2.ª linha\nonde se lê: xeira a ...\nleia-se: xeira\" a ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08595",
+   "short": "Lei 8595/1994",
+   "title": "Lei nº 8.595, de 18/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13824",
+   "first_law": "lei-1994-08595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8595-18.03.1994.html",
+     "sha256": "b97cefd83434ee1a36c007935c4f92d2958c7ce333eca21105e6feaeca99a244",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.595, DE 18 DE MARÇO DE 1994\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade píblica o Centro de Convivência Infantil \"Franca-Sul\", com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de março de 1994.\nLEI N. 8.595, DE 18 DE MARÇO DE 1994\nRetificação do D.O. de 19-3-94\nArtigo 1.° - , na 2.ª linha\nonde se lê: ... \"Franca-Sul, ...\nleia-se: ... \"Franca-Sul\", ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08597",
+   "short": "Lei 8597/1994",
+   "title": "Lei nº 8.597, de 23/03/1994 (Dá denominação de \"Dr. Ubirajara Rocha\" à Delegacia de Polícia de Espírito Santo do Pinhal, em Espírito Santo do Pinhal.)",
+   "url": "https://www.al.sp.gov.br/norma/13781",
+   "first_law": "lei-1994-08597",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8597-23.03.1994.html",
+     "sha256": "163bcc3d14fc3d0fae18026a8c47f979b054e85ad88ec8fb1670e34ff55f69b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.597, DE 23 DE MARÇO DE 1994\nDá denominação de \"Dr. Ubirajara Rocha\" à Delegacia de Polícia de Espírito Santo do Pinhal, em Espírito Santo do Pinhal.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do § 7.º do Artigo 28 da Constituição do Estado, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Ubirajara Rocha\" a Delegacia de Polícia de Espírito Santo do Pinhal, em Espírito Santo do Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nOdyr José Pinto Porto\nSecretário da Segurança Pública\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08598",
+   "short": "Lei 8598/1994",
+   "title": "Lei nº 8.598, de 23/03/1994 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/13782",
+   "first_law": "lei-1994-08598",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8598-23.03.1994.html",
+     "sha256": "0faeb44dfa7540aade0a5d42871f10ec96ecf16a26643ebf2c33a0f5ac42da14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.598, DE 23 DE MARÇO DE 1994\nDeclara de utilidade pública a entidade que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Casa do Vovô Salense\", com sede em Sales Oliveira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nTherezinha Fram\nSecretária da Criança, Família e Bem-Estar Social\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\nLEI N. 8.598, DE 23 DE MARÇO DE 1994\nRetificação\nArtigo 1.° - , na 1.ª linha\nOnde se lê:\n. . E declarada...\nLeia-se:\n... É declarada...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08599",
+   "short": "Lei 8599/1994",
+   "title": "Lei nº 8.599, de 23/03/1994 (Dá denominação de \"Editor José de Barros Martins\" à EEPSG Jardim São João, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/13783",
+   "first_law": "lei-1994-08599",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8599-23.03.1994.html",
+     "sha256": "9fc2fed2cc1bd7a16d5bcd9b78672c160616b1fd943d5e37dc2e7c30ff8c5073",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.599, DE 23 DE MARÇO DE 1994\nDá denominação de \"Editor José de Barros Martins\" à EEPSG Jardim São João, em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Editor José de Barros Martins\" a Escola Estadual de 1.º e 2.º Graus Jardim São João, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08600",
+   "short": "Lei 8600/1994",
+   "title": "Lei nº 8.600, de 23/03/1994 (Dá denominação à Delegacia de Ensino de Santa Fé do Sul)",
+   "url": "https://www.al.sp.gov.br/norma/13784",
+   "first_law": "lei-1994-08600",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8600-23.03.1994.html",
+     "sha256": "b70fd2bcfed1251b557cb436a60c078ab2feeb3740b0c82ea397990f1086b2c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.600, DE 23 DE MARÇO DE 1994\nDá denominação à Delegacia de Ensino de Santa Fé do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Annibal Amaro da Cruz\" a Delegacia de Ensino de Santa Fé do Sul, em Santa Fé do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\nLEI Nº 8.600, DE 23 DE MARÇO DE 1994\nRetificação\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n.º 154/93, do deputado Dalla Pria)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08601",
+   "short": "Lei 8601/1994",
+   "title": "Lei nº 8.601, de 23/03/1994 (Dá denominação de \"Noêmia Campos de Sica\" à EEPG(A) do Educandário da Madrinha, em Parelheiros, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/13785",
+   "first_law": "lei-1994-08601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8601-23.03.1994.html",
+     "sha256": "ae7b303ecb4707d70cd716558980b6d674ba9657fc30472a8c20fa01930a23b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.601, DE 23 DE MARÇO DE 1994\nDá denominação de \"Noêmia Campos de Sica\" à EEPG(A) do Educandário da Madrinha, em Parelheiros, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Noêmia Campos de Sica\" a Escola Estadual de 1.º Grau (Agrupada) do Educandário da Madrinha, em Parelheiros, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\nLEI N. 8.601, DE 23 DE MARÇO DE 1994\nRetificação\nLeia-se como segue e não como foi publicado.\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08602",
+   "short": "Lei 8602/1994",
+   "title": "Lei nº 8.602, de 23/03/1994 (Dá denominação de \"Pedro João de Oliveira\" à EEPG(A) Costa Verde Tabatinga, em Caraguatatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/13786",
+   "first_law": "lei-1994-08602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8602-23.03.1994.html",
+     "sha256": "1989ba51fc4e1249a87c33c073a014be762f012b267022bbc99ea896b52ce90f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.602, DE 23 DE MARÇO DE 1994\nDá denominação de \"Pedro João de Oliveira\" à EEPG(A) Costa Verde Tabatinga, em Caraguatatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Pedro João de Oliveira\" a Escola Estadual de 1.º Grau (Agrupada) Costa Verde Tabatinga, em Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1994-08603",
+   "short": "Lei 8603/1994",
+   "title": "Lei nº 8.603, de 23/03/1994 (Dá denominação a estabelecimento de ensino situado em Itapura.)",
+   "url": "https://www.al.sp.gov.br/norma/13787",
+   "first_law": "lei-1994-08603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1994-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1994/lei-8603-23.03.1994.html",
+     "sha256": "2295139775e05b422041b06e175fd13c904cefd0f5219f1b7e39eb9668b25c89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.603, DE 23 DE MARÇO DE 1994\nDá denominação a estabelecimento de ensino situado em Itapura.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Paulo Grassi Bonilha\", a Escola Estadual de 1.° e 2.° Graus de Itapura, em Itapura.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de março de 1994.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nRenato Martins Costa\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de março de 1994.\nLEI N. 8.603, DE 23 DE MARÇO DE 1994\nRetificação\nArtigo 1.º - , na 2.º linha\nOnde se lê:\n.... \"Dr. Paulo Bonilha\", a ....\nLeia-se:\n.... \"Dr. Paulo .... Bonilha\" a ....\nLeia-se como segue e não como foi publicado\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

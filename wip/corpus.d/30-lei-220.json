@@ -1,0 +1,2265 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1993-08395": {
+   "label": "Lei nº 8.395, de 28/09/1993",
+   "title": "Dá denominação de \"Olavo Fornazari\" à Via de Acesso 476/300 Avanhandava à Rodovia Marechal Rondon.",
+   "kind": "law",
+   "enacted": "1993-09-28",
+   "published": "1993-09-29",
+   "url": "https://www.al.sp.gov.br/norma/14970",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08396": {
+   "label": "Lei nº 8.396, de 28/09/1993",
+   "title": "Dá denominação de \"Profº Bueno de Azevedo Filho\" à EEPG Jardim São José, em Francisco Morato.",
+   "kind": "law",
+   "enacted": "1993-09-28",
+   "published": "1993-09-29",
+   "url": "https://www.al.sp.gov.br/norma/14930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08397": {
+   "label": "Lei nº 8.397, de 28/09/1993",
+   "title": "Dá denominação de \"Profº José Paulino de Araújo Vargas\" à EEPG Parque Hipólito, em Limeira.",
+   "kind": "law",
+   "enacted": "1993-09-28",
+   "published": "1993-09-29",
+   "url": "https://www.al.sp.gov.br/norma/14931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08398": {
+   "label": "Lei nº 8.398, de 28/09/1993",
+   "title": "Dá denominação a estabelecimento de ensino situado em Socorro.",
+   "kind": "law",
+   "enacted": "1993-09-28",
+   "published": "1993-09-29",
+   "url": "https://www.al.sp.gov.br/norma/14932",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08399": {
+   "label": "Lei nº 8.399, de 28/09/1993",
+   "title": "Dá denominação de \"Dr. José Alexandre Franchi\" ao Ciretran de Sorocaba e \"Dr. Paulo Rangel\" ao DECAP, da Capital.",
+   "kind": "law",
+   "enacted": "1993-09-28",
+   "published": "1993-09-29",
+   "url": "https://www.al.sp.gov.br/norma/14933",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08400": {
+   "label": "Lei nº 8.400, de 01/10/1993",
+   "title": "Dá denominação de \"Dr. Gilberto Alves da Cunha\" ao 18º Distrito Policial-Mooca, na Capital.",
+   "kind": "law",
+   "enacted": "1993-10-01",
+   "published": "1993-10-02",
+   "url": "https://www.al.sp.gov.br/norma/14969",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08401": {
+   "label": "Lei nº 8.401, de 01/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-01",
+   "published": "1993-10-02",
+   "url": "https://www.al.sp.gov.br/norma/14917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08402": {
+   "label": "Lei nº 8.402, de 01/10/1993",
+   "title": "Dá denominação de \"Benedicto Octávio Rodrigues\" à Delegacia de Polícia de Cosmorama, em Cosmorama.",
+   "kind": "law",
+   "enacted": "1993-10-01",
+   "published": "1993-10-02",
+   "url": "https://www.al.sp.gov.br/norma/14883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08403": {
+   "label": "Lei nº 8.403, de 01/10/1993",
+   "title": "Dá denominação de \"Dr. Adolpho Tiossi Bernardes\" à 6ª Delegacia Seccional de Polícia da Capital, em Santo Amaro.",
+   "kind": "law",
+   "enacted": "1993-10-01",
+   "published": "1993-10-02",
+   "url": "https://www.al.sp.gov.br/norma/14884",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08404": {
+   "label": "Lei nº 8.404, de 01/10/1993",
+   "title": "Dá denominação de \"Antonio Butignoli\" ao trecho da Rodovia SP-254/300 entre o posto policial rodoviário localizado na estrada de Botucatu até a UNESP em Botucatu.",
+   "kind": "law",
+   "enacted": "1993-10-01",
+   "published": "1993-10-02",
+   "url": "https://www.al.sp.gov.br/norma/14885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08405": {
+   "label": "Lei nº 8.405, de 08/10/1993",
+   "title": "Dá denominação de \"Profª. Erotides Aparecida Oliveira da Silva\" à EEPG do Bairro do Aguassaí, em Cotia.",
+   "kind": "law",
+   "enacted": "1993-10-08",
+   "published": "1993-10-09",
+   "url": "https://www.al.sp.gov.br/norma/14854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08406": {
+   "label": "Lei nº 8.406, de 18/10/1993",
+   "title": "Inclui no calendário turístico do Estado a \"Feira do Móvel Colonial\", realizada anualmente, no mês de junho, em Itatiba.",
+   "kind": "law",
+   "enacted": "1993-10-18",
+   "published": "1993-10-19",
+   "url": "https://www.al.sp.gov.br/norma/14842",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08407": {
+   "label": "Lei nº 8.407, de 18/10/1993",
+   "title": "Dá denominação de \"Profª Maria Virgínia Mansur Biagi\" à EEPG Parque Santa Terezinha, em Batatais.",
+   "kind": "law",
+   "enacted": "1993-10-18",
+   "published": "1993-10-19",
+   "url": "https://www.al.sp.gov.br/norma/14801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08408": {
+   "label": "Lei nº 8.408, de 18/10/1993",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/27185'>Lei n. 4.917, de 16 de dezembro de 1985</a>",
+   "kind": "law",
+   "enacted": "1993-10-18",
+   "published": "1993-10-19",
+   "url": "https://www.al.sp.gov.br/norma/14802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08409": {
+   "label": "Lei nº 8.409, de 19/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-19",
+   "published": "1993-10-20",
+   "url": "https://www.al.sp.gov.br/norma/14805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08410": {
+   "label": "Lei nº 8.410, de 19/10/1993",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/35728'>Lei n. 3.036, de 15 de outubro de 1981</a>",
+   "kind": "law",
+   "enacted": "1993-10-19",
+   "published": "1993-10-20",
+   "url": "https://www.al.sp.gov.br/norma/14806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08411": {
+   "label": "Lei nº 8.411, de 19/10/1993",
+   "title": "Dá denominação de \"Dr. Paulo Mangabeira Albernaz Filho\" à Unidade Básica de Saúde (UBS) do Real Parque, na Capital.",
+   "kind": "law",
+   "enacted": "1993-10-19",
+   "published": "1993-10-20",
+   "url": "https://www.al.sp.gov.br/norma/14807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08412": {
+   "label": "Lei nº 8.412, de 19/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-19",
+   "published": "1993-10-20",
+   "url": "https://www.al.sp.gov.br/norma/14808",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08413": {
+   "label": "Lei nº 8.413, de 19/10/1993",
+   "title": "Dá denominação de \"Antonio Garcia Egea\" à EEPG(R) Fazenda Santa Madalena, em Marília.",
+   "kind": "law",
+   "enacted": "1993-10-19",
+   "published": "1993-10-20",
+   "url": "https://www.al.sp.gov.br/norma/14809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08415": {
+   "label": "Lei nº 8.415, de 22/10/1993",
+   "title": "Dá denominação de \"Prof. Moacyr Pinto Santiago\" à EEPG de Vila Clementino, em Pariquera-Açu.",
+   "kind": "law",
+   "enacted": "1993-10-22",
+   "published": "1993-10-23",
+   "url": "https://www.al.sp.gov.br/norma/14756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08416": {
+   "label": "Lei nº 8.416, de 22/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-22",
+   "published": "1993-10-23",
+   "url": "https://www.al.sp.gov.br/norma/14757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08417": {
+   "label": "Lei nº 8.417, de 27/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-27",
+   "published": "1993-10-28",
+   "url": "https://www.al.sp.gov.br/norma/14793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08418": {
+   "label": "Lei nº 8.418, de 27/10/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-10-27",
+   "published": "1993-10-28",
+   "url": "https://www.al.sp.gov.br/norma/14794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08419": {
+   "label": "Lei nº 8.419, de 29/10/1993",
+   "title": "Determina a obrigatoriedade da adição de percentual de 22% de álcool anidro à gasolina",
+   "kind": "law",
+   "enacted": "1993-10-29",
+   "published": "1993-10-30",
+   "url": "https://www.al.sp.gov.br/norma/14733",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08420": {
+   "label": "Lei nº 8.420, de 05/11/1993",
+   "title": "Dá denominação de \"Hermínio Petrin\" ao trecho da Rodovia SP-308 que liga Piracicaba à Charqueada.",
+   "kind": "law",
+   "enacted": "1993-11-05",
+   "published": "1993-11-06",
+   "url": "https://www.al.sp.gov.br/norma/14672",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08421": {
+   "label": "Lei nº 8.421, de 23/11/1993",
+   "title": "Altera a redação de dispositivos da <a target='_blank' class='anotacao-link' href='/norma/25447'>Lei n. 6.171, de 04/07/1988</a>, que dispõe sobre o uso, conservação e preservação do solo agrícola e dá outras providências",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14605",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08422": {
+   "label": "Lei nº 8.422, de 23/11/1993",
+   "title": "Dá denominação de \"Profª. Hebe de Almeida Leite Cardoso\" à EEPG Vila Cardoso, em Nova Horizonte.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08423": {
+   "label": "Lei nº 8.423, de 23/11/1993",
+   "title": "Dá denominação à Delegacia Agrícola situada em Lins.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08424": {
+   "label": "Lei nº 8.424, de 23/11/1993",
+   "title": "Altera a <a target='_blank' class='anotacao-link' href='/norma/17072'>Lei n. 8.068, de 19/10/1992</a> ",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08425": {
+   "label": "Lei nº 8.425, de 23/11/1993",
+   "title": "Autoriza a Fazenda do Estado e o Departamento de Estradas de Rodagem de São Paulo - DER a conceder à FEPASA direito real de uso de espaço aéreo e de imóveis necessários à construção de acessos às estações ferroviárias do Trem Metropolitano de São Paulo",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14609",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08426": {
+   "label": "Lei nº 8.426, de 23/11/1993",
+   "title": "Altera o artigo 1.º da <a target='_blank' class='anotacao-link' href='/norma/16651'>Lei n. 8.180 de 07/12/1992</a> que deu denominação a estabelecimento de ensino situado em São Sebastião \"Profª  Maria Alice Rangel\" à EEPG(R) Fazenda Jaraguá, em São Sebastião",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14610",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08427": {
+   "label": "Lei nº 8.427, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14611",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08428": {
+   "label": "Lei nº 8.428, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14612",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08429": {
+   "label": "Lei nº 8.429, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14613",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08430": {
+   "label": "Lei nº 8.430, de 23/11/1993",
+   "title": "Dá denominação de \"Silvio Mendes Pinto\" à Delegacia de Polícia de Bom Jesus dos Perdões, em Bom Jesus dos Perdões.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14614",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08431": {
+   "label": "Lei nº 8.431, de 23/11/1993",
+   "title": "Dá denominação de \"Savino Campigli\" à EEPG do Jardim Dall'Orto III, em Sumaré",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/46850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08432": {
+   "label": "Lei nº 8.432, de 23/11/1993",
+   "title": "Dá denominação de \"Profª. Carlota Meira Marsiglio\" à EEPG Jardim América, em Jaú.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08433": {
+   "label": "Lei nº 8.433, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08434": {
+   "label": "Lei nº 8.434, de 23/11/1993",
+   "title": "Dá denominação de \"Dr. Joracy Cruz\" à EEPG de Vila Santa Margarida II, em Ferraz de Vasconcelos.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08435": {
+   "label": "Lei nº 8.435, de 23/11/1993",
+   "title": "Dá denominação de \"Profª. Lúcia Sampaio Galvão\" à EEPG Bairro de Olaria, em Jaú.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08436": {
+   "label": "Lei nº 8.436, de 23/11/1993",
+   "title": "Dá denominação de \"Profª. Lúcia Gissi Ceraso\" à EEPG Jardim Noêmia, em Franca.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08437": {
+   "label": "Lei nº 8.437, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08438": {
+   "label": "Lei nº 8.438, de 23/11/1993",
+   "title": "Declara de utilidade pública a entidade que especifica",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08439": {
+   "label": "Lei nº 8.439, de 23/11/1993",
+   "title": "Dá denominação de \"Ernesto Masselani\" à EEPG Jardim Popular, em Matão.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14545",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08440": {
+   "label": "Lei nº 8.440, de 23/11/1993",
+   "title": "Dá denominação de \"Profª  Marlene Frattini\" à EEPG Jardim Brasil, em Matão.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08441": {
+   "label": "Lei nº 8.441, de 23/11/1993",
+   "title": "Inclui no Calendário Turístico do Estado o \"Dia do Nordestino\" a ser comemorado, anualmente, no dia 02 de agosto.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08442": {
+   "label": "Lei nº 8.442, de 23/11/1993",
+   "title": "Dá denominação de \"José João Salas\" à rotatória no km 44,8 da SP-463, que dá acesso à rua Marcílio Dias e à via Caram Rezek, em Araçatuba.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08443": {
+   "label": "Lei nº 8.443, de 23/11/1993",
+   "title": "Dá denominação de \"Prof Dorotovio do Nascimento\" à EEPG do Conjunto Habitacional Zequinha Amêndola, em Barretos.",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08444": {
+   "label": "Lei nº 8.444, de 23/11/1993",
+   "title": "Cria funções-atividades no Quadro do Hospital das Clinicas da Faculdade de Medicina de Ribeirão Preto, da Universidade de São Paulo, e dá providencias correlatas",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1993-08445": {
+   "label": "Lei nº 8.445, de 23/11/1993",
+   "title": "Dá denominação de \"Floriano Gonçalves\" ao dispositivo de entroncamento no km 37 da SP-332 (Rodovia Tancredo Neves).",
+   "kind": "law",
+   "enacted": "1993-11-23",
+   "published": "1993-11-25",
+   "url": "https://www.al.sp.gov.br/norma/14551",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1993-08395",
+   "short": "Lei 8395/1993",
+   "title": "Lei nº 8.395, de 28/09/1993 (Dá denominação de \"Olavo Fornazari\" à Via de Acesso 476/300 Avanhandava à Rodovia Marechal Rondon.)",
+   "url": "https://www.al.sp.gov.br/norma/14970",
+   "first_law": "lei-1993-08395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8395-28.09.1993.html",
+     "sha256": "77c61fb01438b288dc4a1f656057645f7bc4323d671ea918aa39bec44a6b9f10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.395, DE 28 DE SETEMBRO DE 1993\nDá denominação de \"Olavo Fornazari\" à Via de Acesso 476/300 Avanhandava à Rodovia Marechal Rondon.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Olavo Fornazari\" a Via de Acesso 476/300 Avanhandava à Rodovia \"Marechal Rondon\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1993.\nLEI N. 8.395, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 804/92, do deputado Mauro Bragato)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08396",
+   "short": "Lei 8396/1993",
+   "title": "Lei nº 8.396, de 28/09/1993 (Dá denominação de \"Profº Bueno de Azevedo Filho\" à EEPG Jardim São José, em Francisco Morato.)",
+   "url": "https://www.al.sp.gov.br/norma/14930",
+   "first_law": "lei-1993-08396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8396-28.09.1993.html",
+     "sha256": "005114302e8a47e6f05eaa5762b4c2d7de63f8083aa3c14bc073219beb0353c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.396, DE 28 DE SETEMBRO DE 1993\nDá denominação de \"Profº Bueno de Azevedo Filho\" à EEPG Jardim São José, em Francisco Morato.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Bueno de Azevedo Filho\" a Escola Estadual de 1.° Grau Jardim São José, em Francisco Morato.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1993.\nLEI N. 8.396, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 818/92, do deputado Wadih Helú)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08397",
+   "short": "Lei 8397/1993",
+   "title": "Lei nº 8.397, de 28/09/1993 (Dá denominação de \"Profº José Paulino de Araújo Vargas\" à EEPG Parque Hipólito, em Limeira.)",
+   "url": "https://www.al.sp.gov.br/norma/14931",
+   "first_law": "lei-1993-08397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8397-28.09.1993.html",
+     "sha256": "532d7dbd0fd2ff37d61d7966d62a4b7a6d1a9295be8855150190adf7ef4f33d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.397, DE 28 DE SETEMBRO DE 1993\nDá denominação de \"Profº José Paulino de Araújo Vargas\" à EEPG Parque Hipólito, em Limeira.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Paulino de Araújo Vargas\" a Escola Estadual do 1.º Grau Parque Hipólito, em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1993.\nLEI N. 8.397, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 137/93, do Deputado Mattos Silveira)\nLEI N. 8.397, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n.° 137/93, do deputado Mattos Silveira)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08398",
+   "short": "Lei 8398/1993",
+   "title": "Lei nº 8.398, de 28/09/1993 (Dá denominação a estabelecimento de ensino situado em Socorro.)",
+   "url": "https://www.al.sp.gov.br/norma/14932",
+   "first_law": "lei-1993-08398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8398-28.09.1993.html",
+     "sha256": "5729fed33e0042ae25c81a98a12ac68a0ac5bca227e0c14fb936c05a81a47b2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.398, DE 28 DE SETEMBRO DE 1993\n(Projeto de lei nº 214/93, do deputado Nabi Abi Chedid)\nDá denominação a estabelecimento de ensino situado em Socorro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Antonia Aparecida Toaldo\" a Escola Estadual de 1.º Grau (Agrupada) Jardim Bela Vista, em Socorro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08399",
+   "short": "Lei 8399/1993",
+   "title": "Lei nº 8.399, de 28/09/1993 (Dá denominação de \"Dr. José Alexandre Franchi\" ao Ciretran de Sorocaba e \"Dr. Paulo Rangel\" ao DECAP, da Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/14933",
+   "first_law": "lei-1993-08399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8399-28.09.1993.html",
+     "sha256": "32893dddbd309d5623fa4efe8325df58102e12c718d1624043462676bc3a658e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.399, DE 28 DE SETEMBRO DE 1993\nDá denominação de \"Dr. José Alexandre Franchi\" ao Ciretran de Sorocaba e \"Dr. Paulo Rangel\" ao DECAP, da Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os prédios, da Secretaria da Segurança Pública, que abrigam as unidades policiais da Secretaria da Segurança Pública, adiante indicadas, passam a ter a seguinte denominação:\nI - 19.ª Circunscrição Regional de Trânsito - Ciretran de Sorocaba: \"Dr. José Alexandre Franchi\";\nII - Departamento de Polícia Judiciária da Capital Decap: \"Dr. Paulo Rangel\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1993.\nLEI N. 8.399, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nArtigo 1.º ......l, na 1. ª linha onde se lê: Ciretran leia - se ........ Ciretran\n...... II, na 2.ª linha onde se lê ... DECAP; ... leia-se: ... DECAP: ...\nLEI N. 8.399, DE 28 DE SETEMBRO DE 1993\nRetificação do D.O. de 29-9-93\nonde se lê: ... DECAP: ...\nLeia-se: .. Decap: ....\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08400",
+   "short": "Lei 8400/1993",
+   "title": "Lei nº 8.400, de 01/10/1993 (Dá denominação de \"Dr. Gilberto Alves da Cunha\" ao 18º Distrito Policial-Mooca, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/14969",
+   "first_law": "lei-1993-08400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8400-01.10.1993.html",
+     "sha256": "bd8263919212e78cab000c30b4d39c51d68f5f83a9620e8358b66c3dad42355d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.400, DE 01 DE OUTUBRO DE 1993\nDá denominação de \"Dr. Gilberto Alves da Cunha\" ao 18º Distrito Policial-Mooca, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Gilberto Alves da Cunha\" o 18.° Distrito Policial - Moóca, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria técnico-Legislativa, em 1.° de outubro de 1993.\nLEI N. 8.400, DE 1.º DE OUTUBRO DE 1993\nRetificação do D.O. de 2-10-93\nArtigo 1.º - , na 2.º linha\nonde se lê: ... Mooca ...\nleia-se: ... Moóca ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08401",
+   "short": "Lei 8401/1993",
+   "title": "Lei nº 8.401, de 01/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14917",
+   "first_law": "lei-1993-08401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8401-01.10.1993.html",
+     "sha256": "dcee2a34e039cdfd0d78aebe156d98a079e828243f2e171c0a7eb1570b943cdf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.401, DE 01 DE OUTUBRO DE 1993\nDeclara de utilidade pública a \"Sorri - Ribeirão Preto\", com sede em Ribeirão Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- É declarada de utilidade pública a \"Sorri-Ribeirão Preto\", com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nRosmary Correa\nSecretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, em 11 de outubro de 1993.\nLEI N. 8.401, DE 1.º DE OUTUBRO DE 1993\nRetificação do D.O. de 2-10-93\nOnde se lê: ... Sorri...\nLeia-se: ... SORRI ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08402",
+   "short": "Lei 8402/1993",
+   "title": "Lei nº 8.402, de 01/10/1993 (Dá denominação de \"Benedicto Octávio Rodrigues\" à Delegacia de Polícia de Cosmorama, em Cosmorama.)",
+   "url": "https://www.al.sp.gov.br/norma/14883",
+   "first_law": "lei-1993-08402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8402-01.10.1993.html",
+     "sha256": "afb9b6ec9bfa1c6ed9c43758b38781a8d03b807d8267071b0ca7efb9abcdfd35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.402, DE 01 DE OUTUBRO DE 1993\nDá denominação de \"Benedicto Octávio Rodrigues\" à Delegacia de Polícia de Cosmorama, em Cosmorama.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Benedicto Octávio Rodrigues\" a Delegacia de Polícia de Cosmorama, em Cosmorama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nMichel Miguel Elias Temer Lulia, Secretário da Segurança Pública\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, em 1.° de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08403",
+   "short": "Lei 8403/1993",
+   "title": "Lei nº 8.403, de 01/10/1993 (Dá denominação de \"Dr. Adolpho Tiossi Bernardes\" à 6ª Delegacia Seccional de Polícia da Capital, em Santo Amaro.)",
+   "url": "https://www.al.sp.gov.br/norma/14884",
+   "first_law": "lei-1993-08403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8403-01.10.1993.html",
+     "sha256": "4b825ff989c236f3a9f0426bee5954b84831bfbfed8b11ac5edf6e93d39bb1f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.403, DE 01 DE OUTUBRO DE 1993\nDá denominação de \"Dr. Adolpho Tiossi Bernardes\" à 6ª Delegacia Seccional de Polícia da Capital, em Santo Amaro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Adolpho Tiossi Bernardes\" a 6.ª Delegacia Seccional de Policia da Capital, em Santo Amaro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nMichel Miguel Elias Temer Lulia, Secretário da Segurança Pública\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, em 1.º de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08404",
+   "short": "Lei 8404/1993",
+   "title": "Lei nº 8.404, de 01/10/1993",
+   "url": "https://www.al.sp.gov.br/norma/14885",
+   "first_law": "lei-1993-08404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8404-01.10.1993.html",
+     "sha256": "b47f58d0fc214a009df3be73e45386a101ab7b521dd58f2633584a3a5bd66b13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.404, DE 01 DE OUTUBRO DE 1993\nDá denominação de \"Antonio Butignoli\" ao trecho da Rodovia SP-254/300 entre o posto policial rodoviário localizado na estrada de Botucatu até a UNESP em Botucatu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Butignoli\" o trecho da Rodovia SP-254/300, entre o Posto Policial Rodoviário localizado na estrada de Botucatu até a Unesp, em Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, em 1.º de outubro de 1993.\nLEI N. 8.404, DE 1.º DE OUTUBRO DE 1993\nRetificação do D.O. de 2-10-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 796/92, do deputado José Tonin)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08405",
+   "short": "Lei 8405/1993",
+   "title": "Lei nº 8.405, de 08/10/1993 (Dá denominação de \"Profª. Erotides Aparecida Oliveira da Silva\" à EEPG do Bairro do Aguassaí, em Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/14854",
+   "first_law": "lei-1993-08405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8405-08.10.1993.html",
+     "sha256": "8653c208c586fd54abb08afae6b983a4c85dea1b09033bc286c5e279d8822acc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.405, DE 08 DE OUTUBRO DE 1993\nDá denominação de \"Profª. Erotides Aparecida Oliveira da Silva\" à EEPG do Bairro do Aguassaí, em Cotia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Erotides Aparecida Oliveira da Silva\" a Escola Estadual de 1.° Grau do Bairro do Aguassaí, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 8 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08406",
+   "short": "Lei 8406/1993",
+   "title": "Lei nº 8.406, de 18/10/1993 (Inclui no calendário turístico do Estado a \"Feira do Móvel Colonial\", realizada anualmente, no mês de junho, em Itatiba.)",
+   "url": "https://www.al.sp.gov.br/norma/14842",
+   "first_law": "lei-1993-08406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8406-18.10.1993.html",
+     "sha256": "70bf726c424d8df9faf4e26576ab972dbd7f3e81aeb6aa959a6126d703daeb38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.406, DE 18 DE OUTUBRO DE 1993\n(Projeto de lei n. 375/92, do deputado Antonio Salim Curiati)\nInclui no calendário turístico do Estado a \"Feira do Móvel Colonial\", realizada anualmente, no mês de junho, em Itatiba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluída no Calendário Turístico do Estado a \"Feira do Móvel Colonial\", realizada, anualmente, no mês de junho, em Itatiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nArthur Alves Pinto, Secretário de Esportes e Turismo\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08407",
+   "short": "Lei 8407/1993",
+   "title": "Lei nº 8.407, de 18/10/1993 (Dá denominação de \"Profª Maria Virgínia Mansur Biagi\" à EEPG Parque Santa Terezinha, em Batatais.)",
+   "url": "https://www.al.sp.gov.br/norma/14801",
+   "first_law": "lei-1993-08407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8407-18.10.1993.html",
+     "sha256": "a6e3eede20554b9b4d55cf4ff6b4772fc232074551901b4fe4be69c5204f416f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.407, DE 18 DE OUTUBRO DE 1993\nDá denominação de \"Profª Maria Virgínia Mansur Biagi\" à EEPG Parque Santa Terezinha, em Batatais.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Virgínia Mansur Biagi\" a Escola Estadual de 1.° Grau Parque Santa Terezinha, em Batatais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1993\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08408",
+   "short": "Lei 8408/1993",
+   "title": "Lei nº 8.408, de 18/10/1993 (Altera a <a target='_blank' class='anotacao-link' href='/norma/27185'>Lei n. 4.917, de 16 de dezembro de 1985</a>)",
+   "url": "https://www.al.sp.gov.br/norma/14802",
+   "first_law": "lei-1993-08408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8408-18.10.1993.html",
+     "sha256": "18abccb57223aa64565f8585717fb2eb068a5c79fd04fd44f7a8fe15444f3584",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.408, DE 18 DE OUTUBRO DE 1993\nAltera a Lei n. 4.917, de 16 de dezembro de 1985\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O imóvel a que se refere a Lei n. 4.917, de 16 de dezembro de 1985, passa a destinar-se à instalação de serviços e órgãos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa aos 18 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08409",
+   "short": "Lei 8409/1993",
+   "title": "Lei nº 8.409, de 19/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14805",
+   "first_law": "lei-1993-08409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8409-19.10.1993.html",
+     "sha256": "875caeb16f4ebd08fe5078452e5b3313136fc7c4ad2f17d66b4da2cfe7eb1d1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.409, DE 19 DE OUTUBRO DE 1993\nDeclara de utilidade pública a \"AFCANA - Associação dos Fornecedores de Cana da Alta Noroeste\", com sede em Araçatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assémbleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"AFCANA - Associação dos Fornecedores de Cana da Alta Noroeste\", com sede em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08410",
+   "short": "Lei 8410/1993",
+   "title": "Lei nº 8.410, de 19/10/1993 (Altera a <a target='_blank' class='anotacao-link' href='/norma/35728'>Lei n. 3.036, de 15 de outubro de 1981</a>)",
+   "url": "https://www.al.sp.gov.br/norma/14806",
+   "first_law": "lei-1993-08410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8410-19.10.1993.html",
+     "sha256": "7bf40ae220465295a2f0b4db1dd7414f3549fe43365a0352a3df7bf20dc6112b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.410, DE 19 DE OUTUBRO DE 1993\nAltera a Lei n. 3.036, de 15 de outubro de 1981\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O Artigo 2.º da Lei n. 3.036, de 15 de outubro de 1981, passa a ter a seguinte redação:\n\"Artigo 2.º - Obriga-se o DER a indenizar o Estado pelas benfeitorias existentes na aludida faixa de terreno, bem como a construir uma passagem para veículos sob o leito da estrada, o trecho de acesso a essa passagem a partir da estrada interna existente, a erguer uma ponte sobre o ribeirão Serrano e, ainda, a instalar tubulação para o abastecimento de água do Campo de Produção de Mudas de São Bento do Sapucaí.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08411",
+   "short": "Lei 8411/1993",
+   "title": "Lei nº 8.411, de 19/10/1993 (Dá denominação de \"Dr. Paulo Mangabeira Albernaz Filho\" à Unidade Básica de Saúde (UBS) do Real Parque, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/14807",
+   "first_law": "lei-1993-08411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8411-19.10.1993.html",
+     "sha256": "ef4a13a3f1b895ba8be37d41e65535d675e18d140c55beccbe36b8f087230e56",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.411, DE 19 DE OUTUBRO DE 1993\nDá denominação de \"Dr. Paulo Mangabeira Albernaz Filho\" à Unidade Básica de Saúde (UBS) do Real Parque, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Paulo Mangabeira Albernaz Filho\" a Unidade Básica de Saúde (UBS) do Real Parque, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCármino Antonio de Souza Secretário da Saúde\nCláudio Ferraz de Alvarenga Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro de 1993.\nLEI N. 8.411, DE 19 DE OUTUBRO DE 1993\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 33/93, do deputado Afanasio Jazadji)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08412",
+   "short": "Lei 8412/1993",
+   "title": "Lei nº 8.412, de 19/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14808",
+   "first_law": "lei-1993-08412",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8412-19.10.1993.html",
+     "sha256": "840d4ef21a73580b4c09d87adeaa3a14dcc711a37dcc33fa8c0c991065ea0a73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.412, DE 19 DE OUTUBRO DE 1993\nDeclara de utilidade pública a \"PAS- Perdões Assistência Social\", em Bom Jesus dos Perdões.\nO GOVERNADOR DO ESTADO DE SÃO PAULO.\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade publica a P.A.S. - Perdões Assistência Social, com sede em Bom Jesus dos Perdões.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer, Secretário da Justiça e da Defesa da Cidadania\nRosmary Correa, Secretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08413",
+   "short": "Lei 8413/1993",
+   "title": "Lei nº 8.413, de 19/10/1993 (Dá denominação de \"Antonio Garcia Egea\" à EEPG(R) Fazenda Santa Madalena, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/14809",
+   "first_law": "lei-1993-08413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8413-19.10.1993.html",
+     "sha256": "d8667a69a1041bd32ed93095382e3a293fe5a3ea5c034825bdba01e4d262ed50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.413, DE 19 DE OUTUBRO DE 1993\nDá denominação de \"Antonio Garcia Egea\" à EEPG(R) Fazenda Santa Madalena, em Marília.\nO GOVERNADOR DO ESTADO DE SAO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Antonio Garcia Egea\" a Escola Estadual de 1.º Grau (Rural) Fazenda Santa Madalena, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Tecnico-Legislativa, aos 19 de outubro de 1993.\nLEI N. 8.413, DE 19 DE OUTUBRO DE 1993\nRetificação\nLeia-se como segue e não como foi publicado.\nPalácio dos Bandeirantes, 19 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08415",
+   "short": "Lei 8415/1993",
+   "title": "Lei nº 8.415, de 22/10/1993 (Dá denominação de \"Prof. Moacyr Pinto Santiago\" à EEPG de Vila Clementino, em Pariquera-Açu.)",
+   "url": "https://www.al.sp.gov.br/norma/14756",
+   "first_law": "lei-1993-08415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8415-22.10.1993.html",
+     "sha256": "23f5db3c0f59446e913cea850c324e7a0b6c0c080a0c9a9421788845df057ba3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.415, DE 22 DE OUTUBRO DE 1993\nDá denominação de \"Prof. Moacyr Pinto Santiago\" à EEPG de Vila Clementino, em Pariquera-Açu.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Moacyr Pinto Santiago\" a Escola Estadual de 1.º Grau de Vila Clementina, em Pariquera-Açu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08416",
+   "short": "Lei 8416/1993",
+   "title": "Lei nº 8.416, de 22/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14757",
+   "first_law": "lei-1993-08416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8416-22.10.1993.html",
+     "sha256": "69b8d11107ad646f0a5d1b723b04c6010a32483b2000ebf2628f47bd5135f46a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.416, DE 22 DE OUTUBRO DE 1993\nDeclara de utilidade pública o \"Retiro dos Pobres de Santo Antonio\", com sede em Angatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Retiro dos Pobres de Santo Antonio, com sede em Angatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira\nSecretário da Justiça e da Defesa da Cidadania\nRosmary Correa\nSecretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1993.\nRetificação do D.O. de 23-10-93\nLeia-se como segue e não como foi publicado.\nLEI N. 8.416, DE 22 DE OUTUBRO DE 1993\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08417",
+   "short": "Lei 8417/1993",
+   "title": "Lei nº 8.417, de 27/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14793",
+   "first_law": "lei-1993-08417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8417-27.10.1993.html",
+     "sha256": "51048edd743117f2c1d0f81026b7da542da5678c5d000f19e1ab888b24b88c9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.417, DE 27 DE OUTUBRO DE 1993\nDeclara de utilidade pública a \"Pastoral do Serviço de Caridade- PASCA\", com sede em Piracicaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Pastoral do Serviço de Caridade - PASCA, com sede em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira, Secretário da Justiça e da Defesa da Cidadania\nRosmary Correa, Secretária da Criança, Familia e Bem Estar Social\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico Legislativa, aos 27 de outubro de 1993.\nLEI N. 8.417, DE 27 DE OUTUBRO DE 1993\nRetificação do D.O. de 28-10-93\nArtigo 1.º, na 2.ª linha\nOnde se lê: ... de ... leia-se ... da ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08418",
+   "short": "Lei 8418/1993",
+   "title": "Lei nº 8.418, de 27/10/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14794",
+   "first_law": "lei-1993-08418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8418-27.10.1993.html",
+     "sha256": "9c23402b6bee56e51df2d462338c4e7af837317b157efa97c8792d5cbd496086",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.418, DE 27 DE OUTUBRO DE 1993\nDeclara de utilidade pública a \"Casa de Maria de Nazaré\", com sede em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa de Maria de Nazaré, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nManuel Alceu Affonso Ferreira, Secretário da Justiça e da Defesa da Cidadania\nRosmary Correa, Secretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 27 de outubro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08419",
+   "short": "Lei 8419/1993",
+   "title": "Lei nº 8.419, de 29/10/1993 (Determina a obrigatoriedade da adição de percentual de 22% de álcool anidro à gasolina)",
+   "url": "https://www.al.sp.gov.br/norma/14733",
+   "first_law": "lei-1993-08419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-10-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8419-29.10.1993.html",
+     "sha256": "1cf547a38133905c0828a8c3a5a53276faa77fc92a7edca18dc994ef81710263",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.419, DE 29 DE OUTUBRO DE 1993\nDetermina a obrigatoriedade da adição de percentual de 22% de álcool anidro à gasolina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - A gasolina comercializada em todo o Estado de São Paulo conterá, obrigatoriamente, um percentual de 22% (vinte e dois por cento) de álcool anidro.\nParágrafo único - A adição de álcool anidro à gasolina será processada nas distribuidoras autorizadas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O Poder Executivo regulamentará a presente lei no prazo de 30 (trinta) dias, contados a partir da data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio dos Bandeirantes, 29 de outubro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nLuiz Carlos dos Santos\nSecretário de Energia\nÉdis Milaré\nSecretário do Meio Ambiente\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicado na Assessoria Técnico-Legislativa, aos 29 de outubro de 1993.\nLEI N. 8.419, DE 29 DE OUTUBRO DE 1993\nRetificações do D.O. de 30-10-93\nArtigo 1.º - , na 3.ª linha\nOnde se lê:\n...(vinte e dois por cento)...\nLeia-se\n...(vinte e dois por cento)...\nArtigo 2.º - , na 1.ª linha\nOnde se lê:\n...regulará...\nLeia-se\n... regulamentará...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08420",
+   "short": "Lei 8420/1993",
+   "title": "Lei nº 8.420, de 05/11/1993 (Dá denominação de \"Hermínio Petrin\" ao trecho da Rodovia SP-308 que liga Piracicaba à Charqueada.)",
+   "url": "https://www.al.sp.gov.br/norma/14672",
+   "first_law": "lei-1993-08420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8420-05.11.1993.html",
+     "sha256": "1e4b827fa766142b3234fd6b295b4dd79b69d1e076a2d35bbce09ca505682da8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.420, DE 05 DE NOVEMBRO DE 1993\nDá denominação de \"Hermínio Petrin\" ao trecho da Rodovia SP-308 que liga Piracicaba à Charqueada.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Hermínio Petrin\" o trecho da Rodovia SP-308 que liga Piracicaba a Charqueada.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08421",
+   "short": "Lei 8421/1993",
+   "title": "Lei nº 8.421, de 23/11/1993",
+   "url": "https://www.al.sp.gov.br/norma/14605",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1993-08421"
+   ],
+   "versions": [
+    {
+     "from": "2005-06-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8421-23.11.1993.html",
+     "sha256": "1f5900ab5aca3f4271c8c0ce61c74c86621e4fa3639e88922c028dbc04f967dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.421, DE 23 DE NOVEMBRO DE 1993\nAltera a redação de dispositivos da Lei n. 6.171, de 04/07/1988, que dispõe sobre o uso, conservação e preservação do solo agrícola e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os Artigos 4.º, 5.º e 12 da Lei n. 6.171, de 4 de julho de 1988, passam a vigorar com a seguinte redação:\n\"Artigo 4.° - Todo aquele que explorar o solo agrícola fica obrigado a:\nl - zelar pelo aproveitamento adequado e pela conservação das águas em todas as suas formas;\nII - controlar a erosão do solo, em todas as suas formas;\nIII - evitar processos de desertificação;\nIV - evitar assoreamento de cursos d'água e bacias de acumulação;\nV - zelar pelas dunas, taludes e escarpas naturais ou artificiais;\nVI - evitar a prática de queimadas, tolerando-as, somente, quando amparadas por norma regulamentar;\nVII - evitar o desmatamento das áreas impróprias para exploração agro-silvo-pastoril e promover a possível vegetação permanente nessas áreas, quando desmatadas;\nVIII - recuperar, manter e melhorar as características físicas, químicas e biológicas do solo agrícola;\nIX - adequar a locação, construção e manutenção de barragens, estradas, carreadores, caminhos, canais de irrigação e prados escoadouros aos princípios conservacionistas.\n§ 1.º - Os loteamentos destinados ao uso agro-silvo-pastoril em planos de colonização, redivisão ou reforma agrária, deverão obedecer a um planejamento de uso adequado do solo e a uma divisão em lotes que permitam o adequado manejo das águas de escoamento, possibilitando a implantação de plano integrado de conservação do solo, na bacia hidrográfica.\n§ 2.º - O Poder Executivo, no regulamento desta lei, definirá as hipóteses em que a prática das queimadas será tolerada, as condições para a realização das queimadas ali previstas e fixará prazo para sua proibição quando, verificado o interesse social, for possível a substituição dessa prática por tecnologias modernas.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Compete à Secretaria de Agricultura e Abastecimento, na forma prevista em regulamento:\nI - ditar a política do uso racional do solo e da água para fins agrícolas;\nII - disciplinar a ocupação e uso do solo agrícola em regiões degradadas ou em áreas de programas especiais, assim definidas de acordo com a classificação de capacidade de uso das terras, respeitada a vocação para as espécie a serem produzidas;\nIII - adotar e difundir métodos tecnológicos que visem ao melhor aproveitamento do solo agrícola e ao aumento da produtividade;\nIV - exigir o cumprimento de planos mínimos e simples, técnicos e exequíveis, de conservação do solo e da água, para todas as propriedades situadas em regiões degradadas ou em áreas de programas especiais, assim definidas em atos do Secretário de Agricultura e Abastecimento;\nV - avaliar permanentemente a eficiência agronômica de máquinas, de implementos e de tecnologias de manejo e conservação do solo agrícola, recomendando pesquisas e modificações necessárias para sua atualização tecnológica;\nVI - atuar em harmonia com o Governo Federal e os Municipais nas ações pertinentes à permanente conservação do solo e da água;\nVII - preconizar, em conjunto com os poderes públicos municipais, em função das peculiaridades locais, o emprego de normas conservacionistas específicas que atendam a condições excepcionais de manejo do solo agrícola e da água, incluindo-se neste caso os problemas relacionados com a erosão em áreas urbanas e suburbanas;\nVIII - fiscalizar e fazer cumprir as disposições da presente lei.\n§ 1.º - A Secretaria de Agricultura e Abastecimento poderá:\n1. promover, às suas expensas, ou em conjunto com o poder público federal e os municipais, a recuperação de áreas degradadas, públicas ou privadas, desde que comprovado o indiscutível interesse social, bem como o controle de erosão das estradas rurais;\n2. fornecer gratuitamente sementes e mudas, visando à recuperação de regiões degradadas ou à proteção de áreas abrangidas por programas especiais da Secretaria de Agricultura e Abastecimento.\n§ 2.º - Os planos previstos no inciso IV deste artigo poderão ser elaborados às expensas do Estado, pelos técnicos da Secretaria de Agricultura e Abastecimento, ou, se necessário, por técnicos da iniciativa privada, e fornecidos gratuitamente aos produtores rurais, atendendo-se prioritariamente aos pequenos e médios produtores, facultada a apresentação de planos próprios, elaborados por técnicos habilitados, no prazo fixado em regulamento.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Toda pessoa física ou jurídica que, de alguma forma, contribuir para o cumprimento desta lei será considerada prestadora de relevantes serviços e, a critério das Secretarias da Educação e de Agricultura e Abastecimento, aqueles que especialmente se destacarem farão jus a um certificado comprobatório de sua participação.\nParágrafo único - Os portadores do certificado comprobatório a que se refere este artigo terão seus nomes publicados no Diário Oficial do Estado, bem como farão jus, em igualdade de condições e preenchidos os respectivos requisitos, às seguintes vantagens:\n1. preferência no atendimento por parte dos órgãos de pesquisa e associações técnicas, quanto a problemas agro-silvo-pastoris;\n2. preferência para instalação, em áreas de sua propriedade, de campos de cooperação para demonstração prática de técnicas de cultura ou para produção de sementes e mudas;\n3. preferência para receber, gratuitamente, dos órgãos oficiais, projetos técnicos de:\na) eletrificação rural;\nb) perfuração de poços profundos; e\nc) controle da poluição.\"\nArtigo 2.º - Ficam inseridos no Artigo 14 da Lei n. 6.171, de 4 de julho de 1988, os seguintes dispositivos:\nI - o inciso IV:\n\"IV - multa de 20 (vinte) a 1.000 (um mil) UFESPs - Unidades Fiscais do Estado de São Paulo, graduada em função do dano causado ao solo agrícola, aos que:\na) causarem erosão, em suas diversas formas;\nb) provocarem desertificação;\nc ) provocarem assoreamento ou contaminação de cursos de água ou bacias de acumulação;\nd) degradarem as características físicas, químicas e biológicas do solo agrícola;\ne) praticarem queimadas não previstas na lei;\nf) construírem barragens, estradas, caminhos, canais de irrigação, prados escoadouros, de forma inadequada que facilite processo de erosão;\ng) impedirem ou dificultarem a ação dos agentes do Departamento de Defesa Agropecuária da Secretaria de Agricultura e Abastecimento na fiscalização de atos considerados danosos ao solo agrícola.\";\nII - os §§ 3.º, 4.º e 5.º:\n\"§ 3.º - Em caso de reincidência a multa será aplicada pelo valor correspondente ao dobro da anteriormente imposta.\n§ 4.º - O regulamento estabelecerá o processo administrativo para apuração das infrações, os prazos e as autoridades competentes para aplicação da multa e para decidir os recursos interpostos.\n§ 5.º - As multas previstas nesta lei serão recolhidas, na forma e prazos previstos em regulamento, ao Fundo Especial de Despesas do Departamento de Defesa Agropecuária da Secretaria de Agricultura e Abastecimento.\"\nArtigo 3.º - O Poder Executivo regulamentará, no prazo de 60 (sessenta) dias, a Lei n. 6.171, de 4 de julho de 1988, com as alterações introduzidas por esta lei.\nArtigo 4.º - Fica o Poder Executivo autorizado a abrir no orçamento da Secretaria de Agricultura e Abastecimento créditos adicionais até os limites estabelecidos no Artigo 2.º das Disposições Transitórias desta lei, na unidade orçamentária 13.40 - Entidades Supervisionadas, categoria de programação 04.18.112.7.096 - Projetos do FEAP, elemento de despesa 4.3.1-3-00 - Contribuições a Fundos.\nArtigo 5.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "adt-0001": {
+       "label": "ADT Artigo 1º",
+       "kind": "article",
+       "text": "## Disposições Transitórias\nArtigo 1º - Fica autorizado o Poder Executivo a conceder subvenções econômicas aos produtores rurais, bem como a efetuar a doação de sementes para adubação verde e a de mudas de espécies florestais nativas, visando a incentivar a adoção de práticas agrícolas conservacionistas e de uso e manejo do solo e da água em microbacias hidrográficas abrangidas pelo Programa Estadual de Microbacias Hidrográficas, instituído com recursos provenientes do Acordo de Empréstimo Nº 4238-BR contratado, mediante autorização legislativa, junto ao Banco Internacional para Reconstrução e Desenvolvimento e da contrapartida equivalente do Estado. (NR)\n"
+      },
+      "adt-0002": {
+       "label": "ADT Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As subvenções econômicas e a doação de sementes e de mudas previstas no artigo 1º destas Disposições Transitórias limitar-se-ão ao montante de US$ 36,300,000.00 (trinta e seis milhões e trezentos mil dólares), no período de vigência do referido empréstimo. (NR)\n"
+      },
+      "adt-0003": {
+       "label": "ADT Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As subvenções econômicas cobrirão parte dos dispêndios efetuados pelos produtores rurais com a execução das práticas de: (NR)\nI - construção de cercas para proteção dos mananciais; (NR)\nII - serviços de terraceamento mecânico; (NR)\nIII - construção de faixas de retenção; (NR)\nIV - construção de abastecedouros comunitários; (NR)\nV - aquisição de escarificador/subsolador, distribuidor de calcário e roçadeira; (NR)\nVI - uso, manejo e conservação do solo e da água identificados nos planos das microbacias hidrográficas abrangidas pelo Programa de que trata o artigo 1º destas Disposições Transitórias. (NR)\n"
+      },
+      "adt-0004": {
+       "label": "ADT Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As subvenções econômicas serão concedidas por intermédio do Fundo de Expansão do Agronegócio Paulista - O Banco do Agronegócio Familiar, de que trata a Lei nº 7.964, de 16 de julho de 1992, e suas alterações, sob a forma de reembolso das despesas efetuadas pelos produtores. (NR)\n"
+      },
+      "adt-0005": {
+       "label": "ADT Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - A concessão das subvenções econômicas, inclusive a doação de sementes para adubação verde e a doação de mudas de espécies florestais nativas, previstas nestas Disposições Transitórias, dar-se-á mediante termo de compromisso firmado pelo beneficiário e comprovação das despesas efetuadas, exceto nos casos de doação de sementes e de mudas. (NR)\n"
+      },
+      "adt-0006": {
+       "label": "ADT Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Do termo de compromisso previsto no artigo 5º destas Disposições Transitórias deverão constar, conforme o caso, além das atividades que visem a assegurar a continuidade de práticas conservacionistas e de uso e manejo do solo e da água, as obrigações de: (NR)\nI - disciplinar o uso de abastecedouros e equipamentos comunitários de forma a atender todos os filiados ao grupo beneficiado; (NR)\nII - restituir ao Fundo de Expansão do Agronegócio Paulista - O Banco do Agronegócio Familiar, o valor da subvenção econômica ou das sementes e mudas recebidas, com a devida atualização monetária, na hipótese de descumprimento das condições constantes do termo de compromisso. (NR)\n"
+      },
+      "adt-0007": {
+       "label": "ADT Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Caberá à Secretaria de Agricultura e Abastecimento, em conformidade com os termos do Acordo de Empréstimo referido no Artigo 1º destas Disposições Transitórias: (NR)\nI - selecionar, em função do estado de degradação do solo e da água, as microbacias hidrográficas a serem beneficiadas com a concessão de subvenção econômica e doação de sementes para adubação verde e de mudas de espécies florestais nativas; (NR)\nII - estabelecer as práticas agrícolas a serem subvencionadas, relativas ao inciso VI do artigo 3º destas Disposições Transitórias; (NR)\nIII - estabelecer os percentuais de apoio e os limites para concessão de subvenções econômicas relativas às práticas previstas nos incisos I a VI do artigo 3º destas Disposições Transitórias, bem como os limites para doação de sementes e de mudas aos produtores ou respectivos grupos; (NR)\nIV - elaborar os critérios para a classificação dos produtores rurais e do respectivo grupo, nas categorias pequeno, médio e grande, para fins de concessão de subvenções; (NR)\nV - definir as obrigações que deverão ser observadas pelos produtores rurais para o recebimento de subvenções econômicas e doação de sementes e de mudas, visando a assegurar a continuidade da adoção de práticas conservacionistas e de uso e manejo do solo e da água, bem como o uso normal dos empreendimentos comunitários apoiados, de forma a atender ao interesse comunitário; (NR)\nVI - fiscalizar a aplicação das subvenções econômicas. (NR)\n- Artigo 7º com redação dada pela Lei 11.970, de 30/06/2005.\nLUIZ ANTONIO FLEURY FILHO\nErnesto Trentin\nRespondendo pelo Expediente da Secretaria de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nG1 = Grupo 1 = composto de mais de 60% de pequenos produtores.\nG2 = Grupo 2 = composto de menos de 60 % de pequenos produtores.\n(a) no caso de terraceamento poderão ser subvencionados até 50% de outras praticas de controle de escorrimento superficial como: voçorocas, açudes, canais escoadouros ou divergentes.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 8.421, de 23/11/1993) was altered 1 time(s) by the dates the portal cites, the latest on 2005-06-30."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08422",
+   "short": "Lei 8422/1993",
+   "title": "Lei nº 8.422, de 23/11/1993 (Dá denominação de \"Profª. Hebe de Almeida Leite Cardoso\" à EEPG Vila Cardoso, em Nova Horizonte.)",
+   "url": "https://www.al.sp.gov.br/norma/14606",
+   "first_law": "lei-1993-08422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8422-23.11.1993.html",
+     "sha256": "e2e0af623dd5e2779e825ba61257746f23d63603fc88d4ca3fef1444aa75b049",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.422, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Profª. Hebe de Almeida Leite Cardoso\" à EEPG Vila Cardoso, em Nova Horizonte.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Hebe de Almeida Leite Cardoso\" a Escola Estadual de 1.º Grau Vila Cardoso, em Novo Horizonte.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins, Secretário da Educação\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08423",
+   "short": "Lei 8423/1993",
+   "title": "Lei nº 8.423, de 23/11/1993 (Dá denominação à Delegacia Agrícola situada em Lins.)",
+   "url": "https://www.al.sp.gov.br/norma/14607",
+   "first_law": "lei-1993-08423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8423-23.11.1993.html",
+     "sha256": "ac2ba5cd4d77d7924bf4cb852e7ceb5010d7e42e37aa9c8044dc12498d725f54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.423, DE 23 DE NOVEMBRO DE 1993\n(Projeto de lei nº 130/93, do deputado Osvaldo Sbeghen)\nDá denominação à Delegacia Agrícola situada em Lins.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º- Passa a denominar-se \"Aureliano Barrionuevo\" a Delegacia Agrícola de Lins, em Lins.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nErnesto Trentin\nRespondendo pelo Expediente da Secretaria de Agricultura e Abastecimento\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nRetificação - Diário Oficial Executivo I 09/12/1993, p. 12\nLEI N. 8.423, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nLeia-se como se segue e não como publicado.\nDá denominação à Delegacia Agrícola situada em Lins\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08424",
+   "short": "Lei 8424/1993",
+   "title": "Lei nº 8.424, de 23/11/1993 (Altera a <a target='_blank' class='anotacao-link' href='/norma/17072'>Lei n. 8.068, de 19/10/1992</a> )",
+   "url": "https://www.al.sp.gov.br/norma/14608",
+   "first_law": "lei-1993-08424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8424-23.11.1993.html",
+     "sha256": "ece92311db33923eb84a1f3b37e821a540af1ec9581640cc56ab8e3d765d28bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.424, DE 23 DE NOVEMBRO DE 1993\nAltera a Lei n. 8.068, de 19/10/1992\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 8.068, de 19 de outubro de 1992, passa a vigorar com a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Prof.ª Marygnez Franzolin Maurício de Oliveira\" a Escola Estadual de 1.º Grau (Agrupada) Vila Prete, em Itatinga.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.424, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. DE 24-11-93\nLeia-se como segue e não como foi publicado.\nCláudio Ferraz de Alvarenga\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08425",
+   "short": "Lei 8425/1993",
+   "title": "Lei nº 8.425, de 23/11/1993",
+   "url": "https://www.al.sp.gov.br/norma/14609",
+   "first_law": "lei-1993-08425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8425-23.11.1993.html",
+     "sha256": "a94f92c848617eb8d4779e800f973f9476bc1a7756ab6e26166578e970747e9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.425, DE 23 DE NOVEMBRO DE 1993\nAutoriza a Fazenda do Estado e o Departamento de Estradas de Rodagem de São Paulo - DER a conceder à FEPASA direito real de uso de espaço aéreo e de imóveis necessários à construção de acessos às estações ferroviárias do Trem Metropolitano de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam a Fazenda do Estado e o Departamento de Estradas de Rodagem do Estado de São Paulo - DER autorizados a conceder à Ferrovia Paulista S.A. - FEPASA, a título gratuito e por tempo indeterminado, direito real de uso do espaço aéreo sobre o leito do Rio Pinheiros e sobre os terrenos marginais e adjacentes que lhes pertençam, bem como partes dos mesmos terrenos, necessários à construção de acessos de pedestres a estações ferroviárias do Trem Metropolitano de São Paulo.\nParágrafo único - As partes do leito do rio e dos terrenos marginais e adjacentes a que se refere este artigo deverão ser devidamente localizados e pormenorizadamente descritos por meio de trabalhos técnicos adequados.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As concessões serão contratadas por termo administrativo a ser lavrado, conforme o caso, na Procuradoria do Patrimônio Imobiliário da Procuradoria Geral do Estado ou no Departamento de Estradas de Rodagem do Estado de São Paulo - DER, após aprovação do projeto de implantação da correspondente estação ferroviária, a ser servida pelos acessos de pedestres.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A concessão de uso de que trata esta lei somente poderá ser transferida pela Ferrovia Paulista S.A. - FEPASA a terceiro ao qual venha a ser outorgada concessão de uso para a implantação da estação ferroviária correspondente, devendo o ajuste observar os mesmos prazos, termos e condições.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Extinta, por qualquer motivo, a concessão do serviço público de transporte de passageiros em veículos sobre trilhos na região metropolitana da Grande São Paulo, de que é titular a Ferrovia Paulista S.A. - FEPASA, ficarão de pleno direito resolvidas as concessões de uso e as suas eventuais transferências a terceiros.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Em qualquer das hipóteses de resolução, a concessionária ou seus sucessores não farão jus a qualquer indenização pelas acessões e benfeitorias incorporadas ao patrimônio público, nos termos da lei civil.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nEduardo Maia de Castro Ferraz\nSecretário da Fazenda\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.425, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nArtigo 1.º - , na 9.ª linha, onde se lê: ... do Trem Metroplitano...,\nleia-se: ... do Trem Metropolitano ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08426",
+   "short": "Lei 8426/1993",
+   "title": "Lei nº 8.426, de 23/11/1993",
+   "url": "https://www.al.sp.gov.br/norma/14610",
+   "first_law": "lei-1993-08426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8426-23.11.1993.html",
+     "sha256": "8f34b156415bb63721fad292a6987180d40f8981ea03eeb76c3eb9646c533075",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.426, DE 23 DE NOVEMBRO DE 1993\nAltera o artigo 1.º da Lei n. 8.180 de 07/12/1992 que deu denominação a estabelecimento de ensino situado em São Sebastião \"Profª Maria Alice Rangel\" à EEPG(R) Fazenda Jaraguá, em São Sebastião\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 1.º da Lei n. 8.180, de 7 de dezembro de 1992, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se Prof.ª Maria Alice Rangel a Escola Estadual de 1.° Grau (Rural) Fazenda Jaraguá, em São Sebastião.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.426, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nArtigo 1.º - ...\nonde se lê:\"Artigo 1.° - ... Prof.ª Maria Alice Rangel...\nFazenda Jaragua, em São Sebastião.\"\nLeia-se: \"Artigo 1.° - ... \"Prof.ª Maria Alice Rangel\" ...\nFazenda Jaragua, em São Sebastião.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08427",
+   "short": "Lei 8427/1993",
+   "title": "Lei nº 8.427, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14611",
+   "first_law": "lei-1993-08427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8427-23.11.1993.html",
+     "sha256": "63579bc4cb36bfde59f23652781e476bfd30adf831b5e9cdd11a09526e433d33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.427, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública o \"Centro de Convivência Infantil Marcely Martinelli Cerquetani\" de São Pedro do Morrinhos, com sede em Tambaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro de Convivência Infantil \"Marcely Martinelli Cerquetani\" de São Pedro dos Morrinhos, com sede em Tambaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer,\nSecretário da Justiça e da Defesa da Cidadania\nRosmary Correa,\nSecretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.427, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nLeia-se como segue e não como foi publicado.\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08428",
+   "short": "Lei 8428/1993",
+   "title": "Lei nº 8.428, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14612",
+   "first_law": "lei-1993-08428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8428-23.11.1993.html",
+     "sha256": "7db21b866e43bbb2b2eaec64558d5acf31ced14c56271be09147ad8397bf1983",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.428, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública a \"Associação Amigos de Garça - AGAR\", com sede em Garça.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação \"Amigos de Garça\" - AGAR, com sede em Garça.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08429",
+   "short": "Lei 8429/1993",
+   "title": "Lei nº 8.429, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14613",
+   "first_law": "lei-1993-08429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8429-23.11.1993.html",
+     "sha256": "12616842d0b42b9af70ff4364007a6e2a51abf99ccb0c43defb229987adb1081",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.429, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública a \"Sociedade Amigos de Lagoinha Norte - Salan\", com sede em Ubatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade Amigos da Lagoinha Norte - Salan, com sede em Ubatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nRosmary Correa\nSecretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.429, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nArtigo 1.º, - na 2.ª linha\nOnde se lê:... Salan...\nLeia-se:... SALAN....\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08430",
+   "short": "Lei 8430/1993",
+   "title": "Lei nº 8.430, de 23/11/1993 (Dá denominação de \"Silvio Mendes Pinto\" à Delegacia de Polícia de Bom Jesus dos Perdões, em Bom Jesus dos Perdões.)",
+   "url": "https://www.al.sp.gov.br/norma/14614",
+   "first_law": "lei-1993-08430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8430-23.11.1993.html",
+     "sha256": "597f451cd76f1fcf3cd8bce6ac44667d3de3d8a35495c3947a9d8060e3dc80ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.430, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Silvio Mendes Pinto\" à Delegacia de Polícia de Bom Jesus dos Perdões, em Bom Jesus dos Perdões.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Silvio Mendes Pinto\" a Delegacia de Polícia de Bom Jesus dos Perdões, em Bom Jesus dos Perdões.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nMichel Miguel Elias Temer Lulia\nSecretário da Segurança Pública\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08431",
+   "short": "Lei 8431/1993",
+   "title": "Lei nº 8.431, de 23/11/1993 (Dá denominação de \"Savino Campigli\" à EEPG do Jardim Dall'Orto III, em Sumaré)",
+   "url": "https://www.al.sp.gov.br/norma/46850",
+   "first_law": "lei-1993-08431",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8431-23.11.1993.html",
+     "sha256": "7e580092c258c51540f93d80ca9624b9c73b59281aea7362af0d1091119be0c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.431, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Savino Campigli\" à EEPG do Jardim Dall'Orto III, em Sumaré\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Savino Campigli\" a Escola Estadual de 1.° Grau do Jardim Dall'Orto III, em Sumaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993LUIZ\nANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.431, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nLeia-se como segue e não como foi publicado.\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08432",
+   "short": "Lei 8432/1993",
+   "title": "Lei nº 8.432, de 23/11/1993 (Dá denominação de \"Profª. Carlota Meira Marsiglio\" à EEPG Jardim América, em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/14538",
+   "first_law": "lei-1993-08432",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8432-23.11.1993.html",
+     "sha256": "c10e95e9a987aa23b99817f932e6e3ceea19b92c6553d6b35416a9ca61267f51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.432, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Profª. Carlota Meira Marsiglio\" à EEPG Jardim América, em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Carlota Meira Marsiglio\" a Escola Estadual de 1.° Grau Jardim América, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins, Secretário da Educação\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08433",
+   "short": "Lei 8433/1993",
+   "title": "Lei nº 8.433, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14539",
+   "first_law": "lei-1993-08433",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8433-23.11.1993.html",
+     "sha256": "6195d1ab87b351f1bfe31b4ca676f0cf80f7436d88994b86140399e469b275b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.433, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública o \"Grupo de Fraternidade Pai Jacob\", com sede em Descalvado.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Grupo da Fraternidade \"Pai Jacob\", com sede em Descalvado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Corrêa Meyer\nSecretário da Justiça e da Defesa da Cidadania.\nRosmary Correa\nSecretária da Criança, Família e Bem-Estar Social.\nCláudio Ferraz de Alvarenga\nSecretário do Governo.\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.433, DE 23 DE NOVEMBRO DE 1993\nRetificação\nArtigo 1.º - , na 2.ª linha\nOnde se lê: ... de Fraternidade...\nleia-se: ... da Fraternidade ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08434",
+   "short": "Lei 8434/1993",
+   "title": "Lei nº 8.434, de 23/11/1993 (Dá denominação de \"Dr. Joracy Cruz\" à EEPG de Vila Santa Margarida II, em Ferraz de Vasconcelos.)",
+   "url": "https://www.al.sp.gov.br/norma/14540",
+   "first_law": "lei-1993-08434",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8434-23.11.1993.html",
+     "sha256": "1870556b7143973ce48a0570d916c89be9427ca6a057c53d77c054816bf683c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.434, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Dr. Joracy Cruz\" à EEPG de Vila Santa Margarida II, em Ferraz de Vasconcelos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Joracy Cruz\" a Escola Estadual de 1.º Grau de Vila Santa Margarida II, em Ferraz de Vasconcelos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.434, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nLeia-se como segue e não como foi publicado.\n(Projeto de lei n. 103/93, do deputado Francisco Bezerra de Melo)\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08435",
+   "short": "Lei 8435/1993",
+   "title": "Lei nº 8.435, de 23/11/1993 (Dá denominação de \"Profª. Lúcia Sampaio Galvão\" à EEPG Bairro de Olaria, em Jaú.)",
+   "url": "https://www.al.sp.gov.br/norma/14541",
+   "first_law": "lei-1993-08435",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8435-23.11.1993.html",
+     "sha256": "e162657c29ee8b92fa55b687daf62da46b4442e60a6c0c95d529fca855dbb06b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.435, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Profª. Lúcia Sampaio Galvão\" à EEPG Bairro de Olaria, em Jaú.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lúcia Sampaio Galvão\" a Escola Estadual de 1.° Grau Bairro da Olaria, em Jaú.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins, Secretário da Educação\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.435, DE 23 DE NOVEMBRO DE 1993\nRetificação do D.O. de 24-11-93\nArtigo 1.º, na 1.ª linha\nonde se lê ... Lúcia ...\nleia-se: ... Lúcia ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08436",
+   "short": "Lei 8436/1993",
+   "title": "Lei nº 8.436, de 23/11/1993 (Dá denominação de \"Profª. Lúcia Gissi Ceraso\" à EEPG Jardim Noêmia, em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/14542",
+   "first_law": "lei-1993-08436",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8436-23.11.1993.html",
+     "sha256": "2cbcf96ad2eb869b3c3ac46ea0a10448e34747e571ce60093ffad33203cba40f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.436, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Profª. Lúcia Gissi Ceraso\" à EEPG Jardim Noêmia, em Franca.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Lúcia Gissi Ceraso\" a Escola Estadual de 1.° Grau Jardim Noêmia, em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08437",
+   "short": "Lei 8437/1993",
+   "title": "Lei nº 8.437, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14543",
+   "first_law": "lei-1993-08437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8437-23.11.1993.html",
+     "sha256": "db08902421beda1248c1dac87a091042e94801eb7a785e9858f97909e906a440",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.437, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública a \"Pastoral do Menor e Família da Diocese de Franca\", com sede em Franca.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Pastoral do Menor e Família da Diocese de Franca\", com sede de em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Correa Meyer,\nSecretário da Justiça e da Defesa da Cidadania.\nRosmary Correa,\nSecretária da Criança, Família e Bem-Estar Social\nCláudio Ferraz de Alvarenga,\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08438",
+   "short": "Lei 8438/1993",
+   "title": "Lei nº 8.438, de 23/11/1993 (Declara de utilidade pública a entidade que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/14544",
+   "first_law": "lei-1993-08438",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8438-23.11.1993.html",
+     "sha256": "e37f09e37b552db5212fac0308fe480075088a6c8d401648e2915700d49d0867",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.438, DE 23 DE NOVEMBRO DE 1993\nDeclara de utilidade pública a \"Associação Beneficente de Pindorama\" com sede em Pindorama.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação Beneficente de Pindorama, com sede em Pindorama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nAntonio de Souza Correa Meyer\nSecretário da Justiça e da Defesa da Cidadania\nRosmary Correa\nSecretária da Criança, Família e Bem-Estar Social\nCldudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08439",
+   "short": "Lei 8439/1993",
+   "title": "Lei nº 8.439, de 23/11/1993 (Dá denominação de \"Ernesto Masselani\" à EEPG Jardim Popular, em Matão.)",
+   "url": "https://www.al.sp.gov.br/norma/14545",
+   "first_law": "lei-1993-08439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8439-23.11.1993.html",
+     "sha256": "c2d51df337be215b1f14ff8234749e642085fdedbe769affb68555cca94b584f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.439, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Ernesto Masselani\" à EEPG Jardim Popular, em Matão.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ernesto Masselani\" a Escola Estadual de 1.° Grau Jardim Popular, em Matão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins\nSecretário da Educação\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08440",
+   "short": "Lei 8440/1993",
+   "title": "Lei nº 8.440, de 23/11/1993 (Dá denominação de \"Profª  Marlene Frattini\" à EEPG Jardim Brasil, em Matão.)",
+   "url": "https://www.al.sp.gov.br/norma/14546",
+   "first_law": "lei-1993-08440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8440-23.11.1993.html",
+     "sha256": "e6a9ad08439e2aef55d5e8dfffc528f0ce74691f9326a78f9138c62bde33bd83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.440, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Profª Marlene Frattini\" à EEPG Jardim Brasil, em Matão.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Marlene Frattini\" a Escola Estadual de 1.º Grau Jardim Brasil, em Matão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins,\nSecretário da Educação\nCláudio Ferraz de Alvarenga,\nSecretário de Governo\nPublicada na Assessoria Técnico-legislativa, aos 23 de novembro de 1993.\nLEI N. 8.440, DE 23 DE NOVEMBRO DE 1993\nRetificação\nArtigo 1.º - , na 2.ª linha\nOnde se lê: ...\n1º Grau jardim Brasil, ...\nleia-se: ... 1.º Grau Jardim Brasil, ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08441",
+   "short": "Lei 8441/1993",
+   "title": "Lei nº 8.441, de 23/11/1993 (Inclui no Calendário Turístico do Estado o \"Dia do Nordestino\" a ser comemorado, anualmente, no dia 02 de agosto.)",
+   "url": "https://www.al.sp.gov.br/norma/14547",
+   "first_law": "lei-1993-08441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8441-23.11.1993.html",
+     "sha256": "75f1cd6c57b7c2de47a0ee0ec92c65e5fbcd075891bd18b592f23af0f6a4cc34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.441, DE 23 DE NOVEMBRO DE 1993\n(Projeto de lei n. 646/92, do deputado Francisco Bezerra de Melo)\nInclui no Calendário Turístico do Estado o \"Dia do Nordestino\" a ser comemorado, anualmente, no dia 02 de agosto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica incluído no Calendário Turístico do Estado o \"Dia do Nordestino\" a ser comemorado, anualmente, no dia 2 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nPedro José Braz,\nRespondendo pelo Expediente da Secretaria da Cultura\nCláudio Ferraz de Alvarenga,\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08442",
+   "short": "Lei 8442/1993",
+   "title": "Lei nº 8.442, de 23/11/1993 (Dá denominação de \"José João Salas\" à rotatória no km 44,8 da SP-463, que dá acesso à rua Marcílio Dias e à via Caram Rezek, em Araçatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/14548",
+   "first_law": "lei-1993-08442",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8442-23.11.1993.html",
+     "sha256": "054b152c576967732fb1abf3ff85a81ddbfc83ab2627b27ebb634722eb793d57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.442, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"José João Salas\" à rotatória no km 44,8 da SP-463, que dá acesso à rua Marcílio Dias e à via Caram Rezek, em Araçatuba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José João Salas\" a rotatória no km 44,8 da SP-463, que dá acesso à Rua Marcílio Dias e à Via Caram Rezek, em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi,\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga,\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08443",
+   "short": "Lei 8443/1993",
+   "title": "Lei nº 8.443, de 23/11/1993 (Dá denominação de \"Prof Dorotovio do Nascimento\" à EEPG do Conjunto Habitacional Zequinha Amêndola, em Barretos.)",
+   "url": "https://www.al.sp.gov.br/norma/14549",
+   "first_law": "lei-1993-08443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8443-23.11.1993.html",
+     "sha256": "6a35dcac6aa73bb0f234af95c4fcf46fa089960e5ee876e61de61fab0d74cc8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.443, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Prof Dorotovio do Nascimento\" à EEPG do Conjunto Habitacional Zequinha Amêndola, em Barretos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Dorotóvio do Nascimento\" a Escola Estadual de 1.° Grau Conjunto Habitacional Zequinha Amêndola, em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nCarlos Estevam Aldo Martins, Secretário da Educação\nCláudio Ferraz de Alvarenga, Secretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08444",
+   "short": "Lei 8444/1993",
+   "title": "Lei nº 8.444, de 23/11/1993",
+   "url": "https://www.al.sp.gov.br/norma/14550",
+   "first_law": "lei-1993-08444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8444-23.11.1993.html",
+     "sha256": "19b223c7b7e6da971b632e58296e54fda0278d210533c5b47b855b268de00b27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.444, DE 23 DE NOVEMBRO DE 1993\nCria funções-atividades no Quadro do Hospital das Clinicas da Faculdade de Medicina de Ribeirão Preto, da Universidade de São Paulo, e dá providencias correlatas\nO GOVERNADOR DO ESTADO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criadas, na Tabela II do Subquadro de Funções-Atividades (SQF-II) do Quadro do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, da Universidade de São Paulo, as funções-atividades adiante mencionadas, enquadradas nas Escalas de Vencimentos instituídas pelo Artigo 6.º da Lei Complementar n. 674, de 8 de abril de 1992, na seguinte conformidade:\nI - Escala de Vencimentos - Nível Universitário:\na) 5 (cinco) de Médico, referência 3;\nb) 23 (vinte e três) de Enfermeiro, referência 1;\nc) 1 (uma) de Farmacêutico, referência 1;\nd) 1 (uma) de Fisioterapeuta, referência 1;\ne) 1 (uma) de Terapeuta Ocupacional, referência 1;\nf) 1 (uma) de Psicólogo, referência 1;\ng) 2 (duas) de Assistente Social, referência 1;\nh) 2 (duas) de Nutricionista, referência 1;\nII - Escala de Vencimentos - Nível-Intermediário:\na) 22 (vinte e duas) de Auxiliar de Enfermagem, referência 2;\nb) 3 (três) de Agente de Saúde, referência 1;\nIII - Escala de Vencimentos - Nível Elementar: 4 (quatro) de Atendente de Nutrição, referência 1.\nParágrafo único - As funções-atividades de que trata o artigo serão exercidas em Jornada Completa de Trabalho, exceto as previstas na alínea \"a\" do inciso I, cujos ocupantes cumprirão 20 (vinte) horas semanais de trabalho, observadas as disposições do Artigo 7.º da Lei Complementar n. 674, de 8 de abril de 1992.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas resultantes da aplicação desta lei correrão à conta das dotações próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nEduardo Maia de Castro Ferraz\nSecretário da Fazenda\nCármino Antonio de Souza\nSecretário da Saúde\nMiguel Tebar Barrionuevo\nSecretário da Administração e Modernização do Serviço Público\nErnesto Lozardo\nSecretário de Planejamento e Gestão\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\nLEI N. 8.444, DE 23 DE NOVEMBRO DE 1993\nRetificações do D.O. de 24-11-93\nArtigo 1.º, na 1.ª linha\nOnde se lê: ... Criadas ...\nLeia-se: ... criadas ...\nArtigo 1.º - ...\nII - ..., na 4.ª linha\nonde se lê: b) (três) ...\nleia-se: b) 3 (três) ...\nLEI N. 8.444, DE 23 DE NOVEMBRO DE 1993\nRetificação\nLeia-se como segue e não como foi publicado.\nCria funções-atividades no Quadro do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, da Universidade de São Paulo,\ne dá providências correlatas.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1993-08445",
+   "short": "Lei 8445/1993",
+   "title": "Lei nº 8.445, de 23/11/1993 (Dá denominação de \"Floriano Gonçalves\" ao dispositivo de entroncamento no km 37 da SP-332 (Rodovia Tancredo Neves).)",
+   "url": "https://www.al.sp.gov.br/norma/14551",
+   "first_law": "lei-1993-08445",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1993-11-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8445-23.11.1993.html",
+     "sha256": "ee23c851f93320c68e89574713f6866c61beb8ddfb5f9e8828a600a855f37df0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 8.445, DE 23 DE NOVEMBRO DE 1993\nDá denominação de \"Floriano Gonçalves\" ao dispositivo de entroncamento no km 37 da SP-332 (Rodovia Tancredo Neves).\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Floriano Gonçalves o dispositivo de entroncamento no km 37 da SP-332 (Rodovia \"Tancredo Neves\").\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1993.\nLUIZ ANTONIO FLEURY FILHO\nWagner Gonçalves Rossi\nSecretário dos Transportes\nCláudio Ferraz de Alvarenga\nSecretário do Governo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1993.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}
