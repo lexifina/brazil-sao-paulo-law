@@ -1,0 +1,2470 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1974-00469": {
+   "label": "Lei nº 469, de 14/10/1974",
+   "title": "Declara de utilidade pública a Academia Campinense de Letras, em Campinas",
+   "kind": "law",
+   "enacted": "1974-10-14",
+   "published": "1974-10-15",
+   "url": "https://www.al.sp.gov.br/norma/39202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00470": {
+   "label": "Lei nº 470, de 14/10/1974",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Fernandópolis - A.P.A.E., com sede em Fernandópolis",
+   "kind": "law",
+   "enacted": "1974-10-14",
+   "published": "1974-10-15",
+   "url": "https://www.al.sp.gov.br/norma/39221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00471": {
+   "label": "Lei nº 471, de 14/10/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Elias Fausto, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1974-10-14",
+   "published": "1974-10-15",
+   "url": "https://www.al.sp.gov.br/norma/39235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00473": {
+   "label": "Lei nº 473, de 21/10/1974",
+   "title": "Dá denominação de EEPSG \"José Oscar Abreu Sampaio\" ao Colégio Estadual de Vila Prudente, na Capital.",
+   "kind": "law",
+   "enacted": "1974-10-21",
+   "published": "1974-10-22",
+   "url": "https://www.al.sp.gov.br/norma/39263",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00474": {
+   "label": "Lei nº 474, de 21/10/1974",
+   "title": "Declara de utilidade pública o Serviço de Obras Sociais - S.O.S., de Itararé",
+   "kind": "law",
+   "enacted": "1974-10-21",
+   "published": "1974-10-22",
+   "url": "https://www.al.sp.gov.br/norma/39276",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00475": {
+   "label": "Lei nº 475, de 21/10/1974",
+   "title": "Declara de utilidade pública a instituição Casas Pias de Taubaté, Obra Unida à Sociedade de São Vicente de Paulo, com sede em Taubaté",
+   "kind": "law",
+   "enacted": "1974-10-21",
+   "published": "1974-10-22",
+   "url": "https://www.al.sp.gov.br/norma/39289",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00476": {
+   "label": "Lei nº 476, de 21/10/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Araçatuba, área de terreno nele situada",
+   "kind": "law",
+   "enacted": "1974-10-21",
+   "published": "1974-10-22",
+   "url": "https://www.al.sp.gov.br/norma/39302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00477": {
+   "label": "Lei nº 477, de 21/10/1974",
+   "title": "Dá denominação de EEPSG \"Profª Francelina Franco\" ao Colégio Estadual  de Buri.",
+   "kind": "law",
+   "enacted": "1974-10-21",
+   "published": "1974-10-22",
+   "url": "https://www.al.sp.gov.br/norma/39315",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00478": {
+   "label": "Lei nº 478, de 23/10/1974",
+   "title": "Declara de utilidade pública a Sociedade de São Vicente de Paulo, em Boituva",
+   "kind": "law",
+   "enacted": "1974-10-23",
+   "published": "1974-10-24",
+   "url": "https://www.al.sp.gov.br/norma/39329",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00479": {
+   "label": "Lei nº 479, de 23/10/1974",
+   "title": "Declara de utilidade pública o Centro Social São Sebastião, de Presidente Prudente",
+   "kind": "law",
+   "enacted": "1974-10-23",
+   "published": "1974-10-24",
+   "url": "https://www.al.sp.gov.br/norma/39342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00480": {
+   "label": "Lei nº 480, de 31/10/1974",
+   "title": "Dá denominação de EEPG \"Profª Genny Pimazzoni\" ao Ginásio Estadual de Elias Fausto.",
+   "kind": "law",
+   "enacted": "1974-10-31",
+   "published": "1974-11-02",
+   "url": "https://www.al.sp.gov.br/norma/39359",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00481": {
+   "label": "Lei nº 481, de 05/11/1974",
+   "title": "Dá denominação de EEPSG \"Mal. Eurico Gaspar Dutra\" ao Ginásio Estadual de Jardim Bonfiglioli, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39372",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00482": {
+   "label": "Lei nº 482, de 05/11/1974",
+   "title": "Dá denominação de EEPG \"Prof. Ruben Cláudio Moreira\" ao Grupo Escolar de Vila Albertina, em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39385",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00483": {
+   "label": "Lei nº 483, de 05/11/1974",
+   "title": "Dá denominação de EEPG \"Prof. Benedicto de Lima\" ao Grupo Escolar - Ginásio de Santa Fé do Sul.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39398",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00484": {
+   "label": "Lei nº 484, de 05/11/1974",
+   "title": "Declara de utilidade pública a Sociedade Beneficente de Auxílio aos Recém-Nascidos, em Piraçununga",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00485": {
+   "label": "Lei nº 485, de 05/11/1974",
+   "title": "Declara de utilidade pública a Associação das Damas de Caridade São Vicente de Paulo, em Itararé",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00486": {
+   "label": "Lei nº 486, de 05/11/1974",
+   "title": "Declara de utilidade pública o Movimento Católico de Alumínio - MOCA, com sede em Mairinque",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00487": {
+   "label": "Lei nº 487, de 05/11/1974",
+   "title": "Declara de utilidade pública a Ação Social Estrela do Litoral, com sede em Ubatuba",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00488": {
+   "label": "Lei nº 488, de 05/11/1974",
+   "title": "Dá denominação de EEPSG \"Prof. Walter Ribas de Andrade\" à EEPSG de Cajamar.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00489": {
+   "label": "Lei nº 489, de 05/11/1974",
+   "title": "Autoriza a Fazenda do Estado a constituir servidão de passagem em favor da Centrais Elétricas de São Paulo S/A - CESP",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00490": {
+   "label": "Lei nº 490, de 05/11/1974",
+   "title": "Dá denominação de \"Dr. Manuel Augusto Pirajá da Silva\" ao Centro de Saúde de São Caetano do Sul.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00491": {
+   "label": "Lei nº 491, de 05/11/1974",
+   "title": "Dá denominação de EEPSG \"Prof. Armando Gonçalves\" à Escola Normal e Ginásio Estadual de Miracatu.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00492": {
+   "label": "Lei nº 492, de 05/11/1974",
+   "title": "Dá denominação de EEPSG \"Profª Dulce Ferreira Boarin\" ao antigo Ginásio Estadual de Vila Santa Maria, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00493": {
+   "label": "Lei nº 493, de 05/11/1974",
+   "title": "Autoriza a Fazenda do Estado a instituir, em favor da Rede Ferroviária Federal S/A - RFFSA, servidão de passagem de gasoduto",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00494": {
+   "label": "Lei nº 494, de 05/11/1974",
+   "title": "Autoriza a Fazenda do Estado a instituir servidão de passagem em favor da empresa FURNAS - Centrais Elétricas S/A",
+   "kind": "law",
+   "enacted": "1974-11-05",
+   "published": "1974-11-06",
+   "url": "https://www.al.sp.gov.br/norma/39547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00497": {
+   "label": "Lei nº 497, de 07/11/1974",
+   "title": "Dá denominação de EEPG \"Samuel Morse\" ao Ginásio Estadual de Campo Belo, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-07",
+   "published": "1974-11-08",
+   "url": "https://www.al.sp.gov.br/norma/39587",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00498": {
+   "label": "Lei nº 498, de 07/11/1974",
+   "title": "Dá denominação de \"Dr. Adérson Perdigão Nogueira\" ao Fórum da Comarca de Ibitinga.",
+   "kind": "law",
+   "enacted": "1974-11-07",
+   "published": "1974-11-08",
+   "url": "https://www.al.sp.gov.br/norma/39600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00499": {
+   "label": "Lei nº 499, de 07/11/1974",
+   "title": "Dá denominação de EEPG \"Prof. Moacyr Campos\" ao 1º Grupo Escolar de Vila Antonieta, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-07",
+   "published": "1974-11-08",
+   "url": "https://www.al.sp.gov.br/norma/39615",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00500": {
+   "label": "Lei nº 500, de 13/11/1974",
+   "title": "Institui o regime jurídico dos servidores admitidos em caráter temporário e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-11-13",
+   "published": "1974-11-14",
+   "url": "https://www.al.sp.gov.br/norma/39651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00501": {
+   "label": "Lei nº 501, de 13/11/1974",
+   "title": "Dá nova redação ao Artigo 4.º e seus parágrafos do <a target='_blank' class='anotacao-link' href='/norma/49463'>Decreto-lei n. 237, de 30 de abril de 1970</a>",
+   "kind": "law",
+   "enacted": "1974-11-13",
+   "published": "1974-11-14",
+   "url": "https://www.al.sp.gov.br/norma/39664",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00502": {
+   "label": "Lei nº 502, de 18/11/1974",
+   "title": "Dá denominação de EEPG \"Professor Milton Cruzeiro\" ao Ginásio Estadual da Cidade A. E. Carvalho, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00503": {
+   "label": "Lei nº 503, de 18/11/1974",
+   "title": "Dá denominação de EEPG \"Ministro Salgado Filho\" ao Ginásio Estadual do Bairro de Indianópolis, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00504": {
+   "label": "Lei nº 504, de 18/11/1974",
+   "title": "Declara de utilidade pública a União Espírita Cachoeirense, com sede em Cachoeira Paulista",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00505": {
+   "label": "Lei nº 505, de 18/11/1974",
+   "title": "Institui o \"Dia da Língua Internacional Esperanto\", a ser comemorado, anualmente, em 15 de dezembro, data do aniversário natalício do médico e lingüista polonês Lázaro Luiz Zamenhof.",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39716",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00506": {
+   "label": "Lei nº 506, de 18/11/1974",
+   "title": "Declara de utilidade pública o Abrigo \"Maria de Nazareth\" e Albergue Noturno \"Bezerra de Menezes\", com sede em Lorena",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39729",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00507": {
+   "label": "Lei nº 507, de 18/11/1974",
+   "title": "Dá denominação de EEPG \"Maria Dorothéia Joaquina de Seixas\" ao Grupo Escolar de Vila Altaneira, em Marília.",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39741",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00508": {
+   "label": "Lei nº 508, de 18/11/1974",
+   "title": "Dá denominação de EEPG \"Profª Osmarina Sedeh Padilha\" ao 2º Ginásio Estadual de Piraçununga.",
+   "kind": "law",
+   "enacted": "1974-11-18",
+   "published": "1974-11-19",
+   "url": "https://www.al.sp.gov.br/norma/39754",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00509": {
+   "label": "Lei nº 509, de 26/11/1974",
+   "title": "Dá denominação de \"José Ermírio de Moraes\" à Auto-Estrada que liga Sorocaba à Rodovia Castelo Branco.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39767",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00510": {
+   "label": "Lei nº 510, de 26/11/1974",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Itatiba (A.P.A.E.I.), com sede em Itatiba",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39786",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00511": {
+   "label": "Lei nº 511, de 26/11/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, à \"Organização Social de Auxílio Fraternal - OSAF\", imóvel situado no Município de Fartura",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00512": {
+   "label": "Lei nº 512, de 26/11/1974",
+   "title": "Dá denominação de \"João Augusto Vieira\" à Casa de Agricultura de Tatuí.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00513": {
+   "label": "Lei nº 513, de 26/11/1974",
+   "title": "Dá denominação de EEPG \"Prof. Mário Teixeira Mariano\" ao antigo Grupo Escolar do bairro Jardim Primavera, da 4ª Delegacia de Ensino Básico, na Capital.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00514": {
+   "label": "Lei nº 514, de 26/11/1974",
+   "title": "Dá denominação de EEPG \"Profª Ana Maria Junqueira\" ao 6º Ginásio Estadual de Franca.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39839",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00515": {
+   "label": "Lei nº 515, de 26/11/1974",
+   "title": "Dá denominação de EEPG \"Profª Yolanda Salles Cabianca\" ao Grupo Escolar do Jardim Marabá, em Araras.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00516": {
+   "label": "Lei nº 516, de 26/11/1974",
+   "title": "Dá denominação de \"Sebastião Carlos da Rocha\" à Casa de Agricultura de Ipuã.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39865",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00517": {
+   "label": "Lei nº 517, de 26/11/1974",
+   "title": "Declara de utilidade pública o Lar Maria Imaculada, com sede em Mococa",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00518": {
+   "label": "Lei nº 518, de 26/11/1974",
+   "title": "Dá denominação de EEPG \"Prof. Rodolpho Mehlmann\" ao Ginásio Estadual de Jundiapeba, em Moji das Cruzes.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00519": {
+   "label": "Lei nº 519, de 26/11/1974",
+   "title": "Declara de utilidade pública a \"Associação do Hospital de Caridade de Matão\", com sede em Matão",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39903",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00520": {
+   "label": "Lei nº 520, de 26/11/1974",
+   "title": "Cria cargos no Quadro da Secretaria de Segurança Pública",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39920",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00522": {
+   "label": "Lei nº 522, de 26/11/1974",
+   "title": "Integra cargos no Quadro da Secretaria do Tribunal de Contas do Estado e no da Secretaria de Cultura, Esportes e Turismo",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39947",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1974-00469",
+   "short": "Lei 469/1974",
+   "title": "Lei nº 469, de 14/10/1974 (Declara de utilidade pública a Academia Campinense de Letras, em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/39202",
+   "first_law": "lei-1974-00469",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-469-14.10.1974.html",
+     "sha256": "d7efdedecd4542bbab981793ad2c9530218e69525e32578473ebf40cd124832e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 469, DE 14 DE OUTUBRO DE 1974\nDeclara de utilidade pública a Academia Campinense de Letras, com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Academia Campinense de Letras, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 14 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00470",
+   "short": "Lei 470/1974",
+   "title": "Lei nº 470, de 14/10/1974 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Fernandópolis - A.P.A.E., com sede em Fernandópolis)",
+   "url": "https://www.al.sp.gov.br/norma/39221",
+   "first_law": "lei-1974-00470",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-470-14.10.1974.html",
+     "sha256": "46a18d0b142eedcc6a7df5780e85b7741e39c3a0ba6b03af26b014a984b1b8a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 470, DE 14 DE OUTUBRO DE 1974\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Fernandópolis - A.P.A.E., com sede em\nFernandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nAssociação de Pais e Amigos dos Excepcionais de\nFernandópolis - A.P.A E., com sede em Fernandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 14 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legisiativa, aos 14 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00471",
+   "short": "Lei 471/1974",
+   "title": "Lei nº 471, de 14/10/1974 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Elias Fausto, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/39235",
+   "first_law": "lei-1974-00471",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-471-14.10.1974.html",
+     "sha256": "fced9ba48f29c264108d10989f75853f0572efd93e0b0e2ad9fcb8bcd1763ce1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 471, DE 14 DE OUTUBRO DE 1974\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Município\nde Elias Fausto, imóvel nele situado\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléa Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a alienar, por doação,\nao Município de Elias Fausto, área de terreno com\nbenfeitoria, caracterizada na planta n.º 3.942 da Procuradoria\nGeral do Estado, destinada a logradouro público e à\nconstrução de parque infantil assim descrita e\nconfrontada:\nInicia-se no ponto \"A\", situado no\ncruzamento dos alinhamentos das Ruas Siqueira Campos e coronel\nDomingos Ferreira; daí, segue pelo alinhamento desta última\nrua, na distância de 87,03m (oitenta e sete metros e três\ncentímetros) até o ponto \"B\" situado no\nalinhamento da Rua Dr. José Rodrigues Cardeal: daí,\ndeflete à direita e segue em linha reta pelo alinhamento desta\nrua, na distância de 35,41m (trinta e cinco metros e quarenta e\num centímetros), até o ponto \"C; daí,\ndeflete à direita e segue em linha reta, confrontando com\nterrenos de Antonio Leite e outros, na distância de 95,75m\n(noventa e cinco metros e setenta e cinco centímetros), até\no ponto \"D\", situado no alinhamento da Rua Siqueira Campos;\ndaí deflete à direita e segue em linha reta pelo\nalinhamento desta rua, na distância de 33,68m (trinta e três\nmetros e sessenta e oito centímetros), até o ponto \"A\"\norigem da presente descrição, encerrando uma área\nde 3.006,45m² (três\nmil e seis metros quadrados e quarenta e cinco decímetros\nquadrados).\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 14 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário\nda Justiça\nHugo Lacorte Vitale\nSecretário do\nInterior\nPublicada na Assessoria Técnico-Legislativa, aos\n14 de outubro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00473",
+   "short": "Lei 473/1974",
+   "title": "Lei nº 473, de 21/10/1974 (Dá denominação de EEPSG \"José Oscar Abreu Sampaio\" ao Colégio Estadual de Vila Prudente, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39263",
+   "first_law": "lei-1974-00473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-473-21.10.1974.html",
+     "sha256": "fd9c42b1b4be15bdc26ba30745a269fcbc4b58f2da4efa8fbf32ad677766b204",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 473, DE 21 DE OUTUBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"José Oscar Abreu Sampaio\" ao Colégio Estadual de Vila\nPrudente, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º e 2.° Graus \"José Oscar Abreu Sampaio\" o\nColégio Estadual de Vila Prudente, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de outubro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00474",
+   "short": "Lei 474/1974",
+   "title": "Lei nº 474, de 21/10/1974 (Declara de utilidade pública o Serviço de Obras Sociais - S.O.S., de Itararé)",
+   "url": "https://www.al.sp.gov.br/norma/39276",
+   "first_law": "lei-1974-00474",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-474-21.10.1974.html",
+     "sha256": "95c022a8e240f29a4ce3adfa5d2e2fbd91097e642a1aa16602626ac0423bc076",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 474, DE 21 DE OUTUBRO DE 1974\nDeclara de utilidade pública o Serviço de Obras Sociais - S.O.S., de Itararé\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Serviço de Obras Sociais - S.O.S., com sede em Itararé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00475",
+   "short": "Lei 475/1974",
+   "title": "Lei nº 475, de 21/10/1974 (Declara de utilidade pública a instituição Casas Pias de Taubaté, Obra Unida à Sociedade de São Vicente de Paulo, com sede em Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/39289",
+   "first_law": "lei-1974-00475",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-475-21.10.1974.html",
+     "sha256": "334d5d264bff532978e9c7b8032c00a94ae6cb726dc9c0decac1fb19f81ba248",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 475, DE 21 DE OUTUBRO DE 1974\nDeclara de utilidade\npública a instituição Casas Pias de\nTaubaté, Obra Unida à Sociedade de São Vicente de\nPaulo, com sede em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PALLO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Instituição Casas Pias de Taubaté, Obra Unida à\nSociedade de São Vicente de Paulo, com sede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00476",
+   "short": "Lei 476/1974",
+   "title": "Lei nº 476, de 21/10/1974 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Araçatuba, área de terreno nele situada)",
+   "url": "https://www.al.sp.gov.br/norma/39302",
+   "first_law": "lei-1974-00476",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-476-21.10.1974.html",
+     "sha256": "3bc71dad7e4c6802c8804c6316e58815a21489caaa2c7d3c8332f4705722113a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 476, DE 21 DE OUTUBRO DE 1974\nAutoriza a Fazenda do Estado a alienar, por doação, ao Município de Araçatuba, área de terreno nele situada\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de Araçatuba, área de terreno nele situada, caracterizada na planta n. 4.052 da Procuradoria Geral do Estado e destinada à construção de prolongamento da pista de pouso do Aeroporto «Franklin Roosevelt», com as seguintes divisas e confrontações: Inicia-se no ponto «A» situado no alinhamento da Rua Oiapoque; daí, segue no alinhamento desta rua, na distância de 166m (cento e sessenta e seis metros), até o ponto «B»; daí, deflete à direita e segue confrontando com o próprio estadual, na distância de 458m (quatrocentos e cinquenta e oito metros), até o ponto «C»; daí, deflete à direita e segue confrontando com o próprio estadual, na distância de 166m (cento e sessenta e seis metros), até o ponto «D»; daí, deflete à direita e segue confrontando com o próprio estadual, na distância de 458m (quatrocentos e cinquenta e oito metros), até o ponto «A», encerrando a área de 76.028m² (setenta e seis mil e vinte oito metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nRubens Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 21 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00477",
+   "short": "Lei 477/1974",
+   "title": "Lei nº 477, de 21/10/1974 (Dá denominação de EEPSG \"Profª Francelina Franco\" ao Colégio Estadual  de Buri.)",
+   "url": "https://www.al.sp.gov.br/norma/39315",
+   "first_law": "lei-1974-00477",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-477-21.10.1974.html",
+     "sha256": "4bc938920142baf5865772a6ff5237219a11088d62fbec7fe4e55f2c9d656024",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 477, DE 21 DE OUTUBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n«Professora Francelina Franco» ao Colégio Estadual\nde Buri\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.°\ne 2.° Graus «Professora Francelina Franco» o\nColégio Estadual de Buri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de outubro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00478",
+   "short": "Lei 478/1974",
+   "title": "Lei nº 478, de 23/10/1974 (Declara de utilidade pública a Sociedade de São Vicente de Paulo, em Boituva)",
+   "url": "https://www.al.sp.gov.br/norma/39329",
+   "first_law": "lei-1974-00478",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-478-23.10.1974.html",
+     "sha256": "e6e849a9bbe472b5d984769ecc6ca4f78e4832d261007f22d4b88ba90425789d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 478, DE 23 DE OUTUBRO DE 1974\nDeclara de utilidade pública a Sociedade São Vicente de Paulo, com sede em Boituva\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade de São Vicente de Paulo, com sede em Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário de Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 23 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00479",
+   "short": "Lei 479/1974",
+   "title": "Lei nº 479, de 23/10/1974 (Declara de utilidade pública o Centro Social São Sebastião, de Presidente Prudente)",
+   "url": "https://www.al.sp.gov.br/norma/39342",
+   "first_law": "lei-1974-00479",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-10-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-479-23.10.1974.html",
+     "sha256": "473767f4f2bd95f8d71ac810d6c984f565cf22244a8f7040733f7efda17610f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 479, DE 23 DE OUTUBRO DE 1974\nDeclara de utilidade pública o Centro Social São Sebastião, de Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro Social São Sebastião, com sede em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 23 de outubro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário de Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 23 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00480",
+   "short": "Lei 480/1974",
+   "title": "Lei nº 480, de 31/10/1974 (Dá denominação de EEPG \"Profª Genny Pimazzoni\" ao Ginásio Estadual de Elias Fausto.)",
+   "url": "https://www.al.sp.gov.br/norma/39359",
+   "first_law": "lei-1974-00480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-480-31.10.1974.html",
+     "sha256": "2a66f3e718cee21deca070f595eecfcf361bef0f4edaa096ae6657a365615267",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 480, DE 31 DE OUTUBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof.ª Genny Pimazzoni» ao Ginásio Estadual de\nElias Fausto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Prof.ª Genny Pimazzoni» o Ginásio\nEstadual de Elias Fausto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de outubro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de outubro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00481",
+   "short": "Lei 481/1974",
+   "title": "Lei nº 481, de 05/11/1974 (Dá denominação de EEPSG \"Mal. Eurico Gaspar Dutra\" ao Ginásio Estadual de Jardim Bonfiglioli, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39372",
+   "first_law": "lei-1974-00481",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-481-05.11.1974.html",
+     "sha256": "7d078474459cf1b170100857d61b42d712bb69a9d3d4cbe3df395990b861408f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 481, DE 5 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"Mal. Eurico Gaspar Dutra\" ao Ginásio Estadual do Jardim\nBonfiglioli, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus \"Mal. Eurico Gaspar Dutra\" o Ginásio\nEstadual do Jardim Bonfiglioli, subdistrito do Butantã, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00482",
+   "short": "Lei 482/1974",
+   "title": "Lei nº 482, de 05/11/1974 (Dá denominação de EEPG \"Prof. Ruben Cláudio Moreira\" ao Grupo Escolar de Vila Albertina, em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/39385",
+   "first_law": "lei-1974-00482",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-482-05.11.1974.html",
+     "sha256": "05a3ed38339688b068594da63d14f26cfd8e936c6dae50931cb1e449f8c2d3f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 482, DE 5 DE NOVEMBRO DE 1974\nDá a denominação de\nEscola Estadual de 1.º Grau \"Prof. Ruben Cláudio Moreira'* ao\nGrupo Escolar de Vila Albertina, em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau \"Prof. Ruben Cláudio Moreira\" o Grupo Escolar de\nVila Albertina, em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00483",
+   "short": "Lei 483/1974",
+   "title": "Lei nº 483, de 05/11/1974 (Dá denominação de EEPG \"Prof. Benedicto de Lima\" ao Grupo Escolar - Ginásio de Santa Fé do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/39398",
+   "first_law": "lei-1974-00483",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-483-05.11.1974.html",
+     "sha256": "19aaf25cca7fb76a04f2b80dbc93b9f442d4fa3224cc01bc1ec50e433a80e4cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 483, DE 5 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nBenedicto de Lima\", ao Grupo Escolar-Ginásio de Santa Fé\ndo Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Prof. Benedicto de Lima\" o Grupo Escolar-Ginásio de\nSanta Fé do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00484",
+   "short": "Lei 484/1974",
+   "title": "Lei nº 484, de 05/11/1974 (Declara de utilidade pública a Sociedade Beneficente de Auxílio aos Recém-Nascidos, em Piraçununga)",
+   "url": "https://www.al.sp.gov.br/norma/39411",
+   "first_law": "lei-1974-00484",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-484-05.11.1974.html",
+     "sha256": "2a5c826512e58aa4c3aade9eecc0080b519add20e77e07622633a3e4f7b20be9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 484, DE 5 DE NOVEMBRO DE 1974\nDeclara\nde utilidade pública a Sociedade Beneficente de Auxílio\naos Recém-Nascidos, com sede em Piraçununga\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É declarada de utilidade pública a Sociedade\nBeneficente de Auxílio aos Recém-Nascidos, com sede em\nPiraçununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de\nnovembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nN. 484, DE 5 DE NOVEMBRO DE 1974\nDeclara de\nutilidade pública a Sociedade Beneficente de Auxílio\naos Recém-Nascidos, com sede em Piraçununga\nRetificação\nLeia-se como\nsegue e não como foi publicado:\n«Laudo Natel\nWaldemar Mariz de Oliveira Júnior, Secretário da\nJustiça.\nMário Romeu de Lucca, Secretário da\nPromoção Social»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00485",
+   "short": "Lei 485/1974",
+   "title": "Lei nº 485, de 05/11/1974 (Declara de utilidade pública a Associação das Damas de Caridade São Vicente de Paulo, em Itararé)",
+   "url": "https://www.al.sp.gov.br/norma/39423",
+   "first_law": "lei-1974-00485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-485-05.11.1974.html",
+     "sha256": "4c83b6287b87b82651e41d94ce5d02ae0152e4006532f7fc8b01e7aca42b892e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 485, DE 5 DE NOVEMBRO DE 1974\nDeclara de utilidade\npública a Associação das Damas de Caridade\nSão Vicente de Paulo, de Itararé\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação das Damas de Caridade São Vicente de\nPaulo, com sede em Itararé.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00486",
+   "short": "Lei 486/1974",
+   "title": "Lei nº 486, de 05/11/1974 (Declara de utilidade pública o Movimento Católico de Alumínio - MOCA, com sede em Mairinque)",
+   "url": "https://www.al.sp.gov.br/norma/39436",
+   "first_law": "lei-1974-00486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-486-05.11.1974.html",
+     "sha256": "f352f2c807b16c28f5e563eaa09588397fe87e5f7395d74281ef5517fca194c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 486, DE 5 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o Movimento Católico de Alumínio - MOCA, com sede em Mairinque\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Movimento Católico de Alumínio - MOCA, com sede em Mairinque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00487",
+   "short": "Lei 487/1974",
+   "title": "Lei nº 487, de 05/11/1974 (Declara de utilidade pública a Ação Social Estrela do Litoral, com sede em Ubatuba)",
+   "url": "https://www.al.sp.gov.br/norma/39449",
+   "first_law": "lei-1974-00487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-487-05.11.1974.html",
+     "sha256": "34847b4257283151479b95985924184b4456510e5b680aab7a01ea68f02ad28e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 487, DE 5 DE NOVEMBRO DE 1974\nDeclara de utilidade pública a Ação Social Estrela do Litoral, com sede em Ubatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Ação Social Estrela do Litoral, com sede em Ubatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00488",
+   "short": "Lei 488/1974",
+   "title": "Lei nº 488, de 05/11/1974 (Dá denominação de EEPSG \"Prof. Walter Ribas de Andrade\" à EEPSG de Cajamar.)",
+   "url": "https://www.al.sp.gov.br/norma/39462",
+   "first_law": "lei-1974-00488",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-488-05.11.1974.html",
+     "sha256": "65ab7d24dc6e0c8346ee75d6306ff820160bea8a5f2bb5718ac9b0a08934cf67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 488, DE 5 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"Prof. Walter Ribas de Andrade\" à Escola Estadual de 1.° e 2.º\nGraus de Cajamar\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º e 2.º Graus \"Prof. Walter Ribas de Andrade\" a Escola\nEstadual de 1.º e 2.º Graus de Cajamar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00489",
+   "short": "Lei 489/1974",
+   "title": "Lei nº 489, de 05/11/1974 (Autoriza a Fazenda do Estado a constituir servidão de passagem em favor da Centrais Elétricas de São Paulo S/A - CESP)",
+   "url": "https://www.al.sp.gov.br/norma/39476",
+   "first_law": "lei-1974-00489",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-489-05.11.1974.html",
+     "sha256": "23834ba8aa14e27d0ce3e990ac2a42e2f1eb1e4971e7be7ec36ac3c5078bd8b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 489, DE 5 DE NOVEMBRO DE 1974\nAutoriza\na Fazenda do Estado a constituir servidão de passagem em favor\nda Centrais Elétricas de São Paulo S/A - CESP\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a constituir, em favor da\nCentrais Elétricas de São Paulo S/A - CESP, servidão\nde passagem de linha de transmissão de energia elétrica,\nem imóvel caracterizado no Desenho n.° 3.587 da\nProcuradoria Geral do Estado, integrante de próprio estadual\nsob a administração da Secretaria da Agricultura,\nsituado no Município de Capão Bonito a saber:\ninicia-se no ponto A, divisa do próprio estadual, frente à\ncerca divisória e próximo à Rodovia Federal São\nPaulo-Curitiba, em direção NW junto à cerca,\nnuma distância de 155m (cento e cinquenta e cinco metros), até\no ponto B; deste ponto, deflete à direita, numa distância\nde 765m (setecentos e sessenta e cinco metros), até o ponto C;\ndeste ponto, deflete à esquerda, numa distância de 115m\n(cento e quinze metros), até o ponto D; deste ponto, deflete à\ndireita, numa distância de 20m (vinte metros), até o\nponto E; deste ponto, deflete à direita, numa distância\nde 563m (quinhentos e sessenta e três metros), até o\nponto F, junto à cerca de divisa do próprio estadual;\ndeste ponto, deflete à direita, acompanhando a cerca numa\ndistância de 33m (trinta e três metros), até o\nponto G; deste ponto, deflete à direita, numa distância\nde 454m (quatrocentos e cinquenta e quatro metros), até o\nponto H; deste ponto, deflete à esquerda, numa distância\nde 756m (setecentos e cinquenta e seis metros), até o ponto I;\ndeste ponto, deflete à esquerda, numa distância de 145m\n(cento e quarenta e cinco metros), até o ponto J; deste ponto,\ndeflete à direita, numa distância de 20m (vinte metros),\naté o ponto A, onde tiveram início estas divisas;\nencerrando esse perímetro a área de 29.730m²\n(vinte e nove mil e setecentos e trinta metros quadrados),\nconstituída de uma faixa de terras de 1.486,50m (um mil\nquatrocentos e oitenta e seis metros e cinquenta centímetros)\nde comprimento por 20m (vinte metros) de largura, dentro dos limites\ndo próprio estadual da Estação Experimental de\nCapão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar\nMariz de Oliveira Júnior\nSecretário da Justiça\nRubens Araujo Dias\nSecretário da Agricultura\nPublicada\nna Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00490",
+   "short": "Lei 490/1974",
+   "title": "Lei nº 490, de 05/11/1974 (Dá denominação de \"Dr. Manuel Augusto Pirajá da Silva\" ao Centro de Saúde de São Caetano do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/39493",
+   "first_law": "lei-1974-00490",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-490-05.11.1974.html",
+     "sha256": "db1bf99a0edcde5d9dafe78f3ee4edcbb025732b4ad24d2a8e0fbbac2bf24b03",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 490, DE 5 DE NOVEMBRO DE 1974\nDá a\ndenominação de \"Dr. Manoel Augusto Pirajá da\nSilva\" ao Centro de Saúde de São Caetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Manoel Augusto Pirajá da Silva\" o Centro de Saúde de São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nGetúlio Lima Júnior\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa aos 5 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00491",
+   "short": "Lei 491/1974",
+   "title": "Lei nº 491, de 05/11/1974 (Dá denominação de EEPSG \"Prof. Armando Gonçalves\" à Escola Normal e Ginásio Estadual de Miracatu.)",
+   "url": "https://www.al.sp.gov.br/norma/39506",
+   "first_law": "lei-1974-00491",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-491-05.11.1974.html",
+     "sha256": "b41b8a5a8f3a1a4a140d8c2ac807b6560eac1a41e37429a55f0242cc33853044",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 491, DE 5 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n«Prof. Armando Gonçalves» à Escola Normal e\nGinásio Estadual de Miracatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.°\ne 2.° Graus «Prof. Armando Gonçalves» a Escola Normal e\nGinásio Estadual de Miracatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1974.\nNelson Pétersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00492",
+   "short": "Lei 492/1974",
+   "title": "Lei nº 492, de 05/11/1974 (Dá denominação de EEPSG \"Profª Dulce Ferreira Boarin\" ao antigo Ginásio Estadual de Vila Santa Maria, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39521",
+   "first_law": "lei-1974-00492",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-492-05.11.1974.html",
+     "sha256": "714fbe7e60d4e95988be097b4fb885d313919118bcbe1856fd175c43adb2cf53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 492, DE 5 DE NOVEMBRO DE 1974\nDá a denominação de Escola\nEstadual de 1.º e 2.º Graus «Prof.ª Dulce Ferreira Boarin» ao antigo\nGinásio Estadual de Vila Santa Maria, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º e 2.º\nGraus «Prof.ª Dulce Ferreira Boarin» o antigo Ginásio Estadual de Vila\nSanta Maria, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa aos 5 de novembro de 1974.\nNelson Pétersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00493",
+   "short": "Lei 493/1974",
+   "title": "Lei nº 493, de 05/11/1974 (Autoriza a Fazenda do Estado a instituir, em favor da Rede Ferroviária Federal S/A - RFFSA, servidão de passagem de gasoduto)",
+   "url": "https://www.al.sp.gov.br/norma/39534",
+   "first_law": "lei-1974-00493",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-493-05.11.1974.html",
+     "sha256": "2164eb65ef6b98d3b76d186b107d06b9415dae4b37db7e9d710981afcfd0b745",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 493, DE 5 DE NOVEMBRO DE 1974\nAutoriza\na Fazenda do Estado a instituir, em favor da Rede Ferroviária\nFederal S/A, servidão de passagem de gasoduto\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a se guinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a instituir, em favor da\nRede Ferroviária Federal S/A., servidão de passagem de\ngasoduto, em faixa de terras com a área de 41.230m²\n(quarenta e um mil duzentos e trinta metros quadrados), situada na\nReserva Florestal da Serra de Paranapiacaba (Serra do Mar), no\nMunicípio de São Bernardo do Campo, caracterizada nas\nPlantas ns. 3.760, 3.760A e 3.760-B, da Procuradoria Geral do Estado,\nassim descrita:\nComeça na estaca 593+0m, ponto sobre\no espigão divisor das águas dos Rios das Pedras e\nPerequê; deste ponto segue em reta até a estaca 618+0m,\nonde faz ângulo de 218°20', medidos no sentido horário;\ndesta estaca segue em reta até a estaca 642+0m, onde faz\nângulo de 180°14' medidos no sentido horário; desta\nestaca segue em reta até a estaca 646+9,43m (nove metros e\nquarenta e três centímetros), onde faz ângulo de\n212°39's, medidos no sentido horário; desta estaca segue\nem reta até a estaca 648+12m (doze metros), onde faz ângulo\nde 149°09', medidos no sentido horário; desta estaca segue\nem reta até a estaca 652+12,60m (doze metros e sessenta\ncentímetros), onde faz ângulo de 112°17', medidos no\nsentido horário; desta estaca segue em reta até a\nestaca 676+16,35m (dezesseis metros e trinta e cinco centímetros),\nonde faz ângulo de 251°48', medidos no sentido horário;\ndesta estaca segue em reta até a estaca 687+13,67m (treze\nmetros e sessenta e sete centímetros), onde faz ângulo\nde 182°27', medidos no sentido horário; deste ponto segue\nem reta até a estaca 689+7,48m (sete metros e quarenta e oito\ncentímetros), onde faz ângulo de 174°59', medidos no\nsentido horário; desta estaca segue em reta até a\nestaca 692+9,68m (nove metros e sessenta e oito centímetros),\nonde faz ângulo de 165°49', medidos no sentido horário;\ndesta estaca segue em reta até a estaca 701+13,65m (treze\nmetros e sessenta e cinco centímetros), onde faz ângulo\nde 136°56'30\", medidos no sentido horário; desta\nestaca segue em reta até a estaca 707+0,49m (quarenta e nove\ncentímetros), onde faz ângulo de 213°09', medidos no\nsentido horário; desta estaca segue em reta até a\nestaca 743+12,58 m (doze metros e cinquenta e oito centímetros),\nonde faz ângulo de 180°19', medidos no sentido horário;\ndesta estaca segue em reta até a estaca 746+0m, onde faz\nângulo de 180°00', medidos no sentido horário; desta\nestaca segue em reta até a estaca 780+17,24m (dezessete metros\ne vinte e quatro centímetros), onde faz ângulo de\n144°10', medidos no sentido horário; desta estaca segue em\nreta até a estaca 799+3m (três metros), ponto este sobre\na lateral direita da faixa do oleoduto da Estrada de Ferro\nSantos-Jundiaí, nas proximidades do marco n. 197-0-3, do\nreferido oleoduto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 5 de novembro de 1974.\nLAUDO NATEL\nWaldemar\nMariz de Oliveira Júnior\nSecretário da Justiça\nRubens Araújo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 5 de\nnovembro de 1974.\nNelson Pétersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00494",
+   "short": "Lei 494/1974",
+   "title": "Lei nº 494, de 05/11/1974 (Autoriza a Fazenda do Estado a instituir servidão de passagem em favor da empresa FURNAS - Centrais Elétricas S/A)",
+   "url": "https://www.al.sp.gov.br/norma/39547",
+   "first_law": "lei-1974-00494",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-494-05.11.1974.html",
+     "sha256": "4e4d4576d906119fc21026f6352061a5eb871cea2da5b298ac541b9c8600b7a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 494, DE 5 DE NOVEMBRO DE 1974\nAutoriza\na Fazenda do Estado a instituir servidão de passagem em favor\nda empresa Furnas - Centrais Elétricas S/A\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a instituir, em favor da empresa\nFurnas - Centrais Elétricas S/A, servidão de passagem\nde linha de transmissão de energia elétrica, em área\ncaracterizada na Planta n.º 3912 da Procuradoria Geral do\nEstado, sob a administração da Secretaria da Educação,\nsituada no Bairro de Santa Bárbara, Município de Santo\nAntônio do Jardim, Comarca de Pinhal, assim descrita e\nconfrontada:\ndo ponto «A», localizado junto à\nestrada municipal, lado direito de quem se dirige a Gramínea,\ndistante aproximadamente 100m (cem metros) da ponte sobre o ribeirão\nCaraá, segue em linha reta, dividindo com o próprio\nestadual na extensão de 135m (cento e trinta e cinco metros),\naté o ponto «B», localizado na margem esquerda do\nRibeirão Santa Bárbara; daí, deflete à\ndireita e, por este ribeirão acima, segue em linha quebrada,\nna extensão de 57m (cinquenta e sete metros), atingindo o\nponto «C»; daí, deflete à direita e segue\nem linha reta, confrontando com o próprio estadual na extensão\nde 147m (cento e quarenta e sete metros), até o ponto «D».\nlocalizado junto à estrada municipal que vai a Gramínea;\ndaí, deflete à direita e, pela cerca, beirando a\nreferida estrada, segue na extensão de 60m (sessenta metros),\natingindo o ponto «A», início da presente\ndescrição, encerrando o perímetro a área\nde 7.185m² (sete mil cento e oitenta e cinco metros quadrados).\nArtigo\n2.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da\nJustiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 5 de\nnovembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nN. 494, DE 5 DE NOVEMBRO DE 1974\nAutoriza a\nFazenda do Estado a instituir servidão de passagem em favor da\nempresa Furnas - Centrais Elétricas S.A.\nRetificação\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\nNa 15.ª linha\nOnde se lê: «...até\no ponto «B»,...»\nLeia-se: «... até\no ponto «D»,...»\nNa 16.ª linha\nOnde\nse lê: «... beirando a refreida...»\nLeia-se;\n«...beirando a referida...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00497",
+   "short": "Lei 497/1974",
+   "title": "Lei nº 497, de 07/11/1974 (Dá denominação de EEPG \"Samuel Morse\" ao Ginásio Estadual de Campo Belo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39587",
+   "first_law": "lei-1974-00497",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-497-07.11.1974.html",
+     "sha256": "af1e49a052f9cc85bedf241bf0b8f2c4d275cbe3600c68e4752588eea7c26840",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 497, DE 7 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Samuel\nMorse\" ao Ginásio Estadual de Campo Belo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Samuel Morse\" o Ginásio Estadual de Campo Belo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00498",
+   "short": "Lei 498/1974",
+   "title": "Lei nº 498, de 07/11/1974 (Dá denominação de \"Dr. Adérson Perdigão Nogueira\" ao Fórum da Comarca de Ibitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/39600",
+   "first_law": "lei-1974-00498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-498-07.11.1974.html",
+     "sha256": "cd5d5f8e852045352a52e5a99a14c5a298cbb8e44e8cac4bde3424d0619d68d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 498, DE 7 DE NOVEMBRO DE 1974\nDá a denominação de \"Dr. Adérson Perdigão Nogueira\" ao Forum da Comarca de Ibitinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Adérson Perdigão Nogueira\" o Forum da Comarca de Ibitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00499",
+   "short": "Lei 499/1974",
+   "title": "Lei nº 499, de 07/11/1974 (Dá denominação de EEPG \"Prof. Moacyr Campos\" ao 1º Grupo Escolar de Vila Antonieta, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39615",
+   "first_law": "lei-1974-00499",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-499-07.11.1974.html",
+     "sha256": "5c685176eb8e5acd684f9a33cea80bcdb37903431d00fb941a1524b75a22401e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 499, DE 7 DE NOVEMBRO DE 1974\nDá a denominação de\nEscola Estadual de 1.° Grau \"Prof. Moacyr Campos\" ao 1.º Grupo\nEscolar de Vila Antonieta, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Moacyr Campos\" o 1.° Grupo Escolar de Vila Antonieta,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00500",
+   "short": "Lei 500/1974",
+   "title": "Lei nº 500, de 13/11/1974 (Institui o regime jurídico dos servidores admitidos em caráter temporário e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/39651",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1974-00500"
+   ],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-500-13.11.1974.html",
+     "sha256": "b199769d4ea864e8428088d128f5e78483867eb401580e522e1f3dd39b552d0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 500, DE 13 DE NOVEMBRO DE 1974\nInstitui o regime jurídico dos servidores admitidos em caráter temporário e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que nos termos dos parágrafos 1° e 3° do artigo 24 da Constituição do Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## Da Admissão\nArtigo 1° - Além dos funcionários públicos poderá haver na Administração estadual servidores admitidos em caráter temporário: (NR)\nI - para o exercício de função-atividade correspondente à função de serviço público de natureza permanente; (NR)\nII - para o desempenho de função-atividade de natureza técnica, mediante contrato bilateral, por prazo certo e determinado; ou trabalhos rurais, todos de natureza transitória, ou ainda, (NR)\nIII - para a execução de determinada obra serviços de campo a critério da Administração, para a execução de serviços decorrentes de convênios. (NR)\n§§ 1° e 2° - Revogados.\nParágrafo único - Em casos excepcionais, decorrentes de calamidade pública, epidemias ou grave comoção interna, poderão ser admitidos servidores em caráter temporário, na forma do inciso I, para o exercício das funções-atividades de que trata o inciso I deste artigo com o fim de dar atendimento à emergência e pelo prazo em que esta perdurar. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Revogado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Os servidores de que tratam os incisos I e II do artigo 1° reger-se-ão pelas normas desta lei, aplicando-se aos de que trata o inciso III, as normas da legislação trabalhista. (NR)\n§ 1° - Poderá, também, a critério da Administração, ser admitido pessoal no regime trabalhista para o desempenho das funções a que se referem os incisos I e II do artigo 1°, na forma a ser disciplinada em decreto. (NR)\n§ 2° - As disposições desta lei relativas aos servidores admitidos em caráter temporário não se aplicam ao pessoal admitido nos termos do parágrafo anterior, exceto as dos artigos 5°, 6°, 7°, 8° e 9°. (NR)\n§ 3° - As autoridades que admitirem servidores nos termos da legislação trabalhista além da observância das normas previstas nesta mesma legislação deverão providenciar, sob pena de responsabilidade funcional. sua inscrição para fins previdenciários e o recolhimento das respectivas contribuições. (NR)\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Os servidores a que se refere o inciso I do artigo 1°, admitidos para funções correspondentes a cargos em regimes especiais de trabalho, poderão ser incluídos nesses regimes na forma da legislação em vigor.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5°",
+       "kind": "article",
+       "text": "Artigo 5° - É vedada a admissão nos termos do artigo 1° sob quaisquer denominações: (NR)\nI - para atribuições correspondentes às funções de serviço público, na área da Administração Centralizada, referentes is atividades de representação judiciai e extrajudicial, de consultoria jurídica do Executivo e da Administração em gera, de assistência jurídica e de assessoramento técnico-legislativo de assistência judiciária aos necessitados, de arrecadação e fiscalização de tributos, de manutenção da ordem e segurança pública internas bem como de direção; (NR)\nII - quando houver na mesma Secretaria, cargo vago correspondente à função e candidatos aprovados em concurso público com prazo de validade não extinto. (NR)\nIII e IV - Revogados.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° - As admissões serão sempre precedidas de processo, iniciado por proposta devidamente justificada, e serão feitas: (NR)\nI - as relativas às funções de que tratam os incisos I e II do artigo 1°, pelo Secretário de Estado, com autorização do Chefe do Executivo, sujeitas as do inciso I a seleção, nos termos da legislação em vigor; (NR)\nII - as relativas à funções de que trata o inciso III, do artigo 1°, mediante portaria da autoridade competente, com autorização do Secretário de Estado. (NR)\nParágrafo único - Constarão obrigatoriamente das propostas de admissão a função a ser desempenhada o salário, a dotação orçamentáriaa própria e a demonstração da existência de recursos. (NR)\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7°",
+       "kind": "article",
+       "text": "Artigo 7° - As condições para admissão dos servidores de que trata o inciso I do artigo 1°, relativas a diplomas ou experiência de trabalho, conduta e outras exigências legais, constarão das instruções especiais das provas de seleção.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8°",
+       "kind": "article",
+       "text": "Artigo 8° - A proposta de admissão dos servidores de que trata o inciso II do artigo 1° será instruída com os seguintes documentos:\nI - prova de nacionalidade brasileira;\nII - prova de estar em dia com as obrigações relativas ao serviço militar;\nIII - prova de estar no gozo dos direitos políticos;\nIV - prova de boa conduta;\nV - prova de sanidade e capacidade física;\nVI - títulos científicos ou profissionais que comprovem a habilitação para o desempenho da função técnica, reconhecidamente especializada;\nVII - minuta de contrato.\nParágrafo único - Quando se tratar de contrato de estrangeiros serão dispensados os requisitos constantes dos incisos I e III, se o estrangeiro for residente no país, e os dos incisos I a IV, se não residente.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9°",
+       "kind": "article",
+       "text": "Artigo 9° - As provas de seleção, para a admissão dos servidores de que trata o inciso l do Artigo 1.°, serão realizadas, em cada caso, por comissão para esse fim especialmente constituída nas Secretarias de Estado. (NR)\nParágrafo único - Revogado.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Revogado.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Respeitado o disposto no inciso II do artigo 5°, terão preferência, para serem admitidos nos termos desta lei, os candidatos habilitados em concurso público realizado pelos órgãos centrais, setoriais ou subsetoriais de recursos humanos, para cargos correspondentes às funções a que se refere o inciso I, do artigo 1°, sem prejuízo do direito à nomeação, obedecida, em qualquer caso, a ordem de classificação. (NR)\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## Do Exercício\nArtigo 12 - O servidor admitido deverá assumir o exercício dentro do prazo improrrogável de 30 (trinta) dias.\n§ 1° - Em caso de urgência poderá ser reduzido o prazo previsto neste artigo, devendo essa circunstância constar das instruções especiais das provas de seleção ou, no caso de contrato, da proposta de admissão.\n§ 2° - Se o exercício não se iniciar dentro do prazo, será a admissão declarada sem efeito.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Ao assumir o exercício o servidor deverá apresentar certificado de sanidade e capacidade física fornecido por órgão médico oficial.\nParágrafo único - O servidor de que trata o inciso I do artigo 1° deverá ainda apresentar a documentação comprobatória do preenchimento das condições para admissão, constantes das instruções especiais das provas de seleção.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - A contagem do prazo a que se refere o artigo 12 poderá ser suspensa até o máximo de 120 (cento e vinte) dias, a partir da data em que o servidor apresentar guia ao órgão médico, encarregado da inspeção, até a data da expedição do certificado de sanidade e capacidade física, sempre que a inspeção médica exigir essa providência.\nParágrafo único - O prazo a que se refere este artigo recomeçará a correr sempre que o candidato, sem motivo justificado, deixe de submeter-se aos exames médicos julgados necessários.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Os servidores regidos por esta lei poderão ser afastados, com ou sem prejuízo de seus salários, sempre para fim determinado e por prazo certo, ouvido previamente o Titular da Pasta a que estiverem subordinados, mediante autorização do Governador, nas seguintes hipóteses:\nI - para missão ou estudo de interesse do serviço público, fora do Estado ou da respectiva sede de exercício;\nII - para participação em congressos e outros certames culturais, técnicos ou científicos;\nIII - para participação em provas de competições desportivas, desde que haja requisição justificada do órgão competente.\nParágrafo único - Na hipótese do inciso III, o afastamento será concedido sem prejuízo do salário, quando o servidor representar o Brasil ou o Estado em competições desportivas oficiais, e, com prejuízo de salário, em quaisquer outros casos.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Serão considerados de efetivo exercício, para os efeitos desta lei, os dias em que o servidor estiver afastado do serviço em virtude de:\nI - férias;\nII - casamento, até 8 (oito) dias;\nIII - falecimento do cônjuge, filhos, pais e irmãos até 8 (oito) dias;\nIV - falecimento dos avós, netos, sogros, padrasto ou madrasta, até 2 (dois) dias; (NR)\nV - serviços obrigatórios por lei;\nVI - licença quando acidentado no exercício de suas atribuições ou atacado de doença profissional;\nVII - licença à servidora gestante;\nVIII - licenciamento compulsório como medida profilática;\nIX - Revogado;\nX - faltas em virtude de consulta ou tratamento no Instituto de Assistência Médica ao Servidor Público Estadual (IAMSPE) referentes à sua própria pessoa, nos termos da Lei n. 10.432, de 29 de dezembro de 1971;\nXI - afastamentos, nos termos do artigo 15 desta lei, deste que concedidos sem prejuízo de salários;\nXII - falta por 1 (um) dia, por doação de sangue, desde que comprovada a contribuição para banco de sangue mantido por órgão estatal ou paraestatal ou entidade com a qual o Estado mantenha convênio;\nXIII - trânsito, em decorrência de mudança de sede de exercício, até 8 (oito) dias.\nXIV - licença-paternidade, por 20 (vinte) dias; (NR)\nXV - licença para doação de tecidos, de órgãos, de parte de órgãos e de partes do corpo vivo para fins terapêuticos ou de transplantes intervivos, nos termos do inciso VIII do artigo 25 desta lei. (NR)\nParágrafo único - Os dias em que o servidor estiver afastado do serviço, em decorrência das faltas a que se refere o inciso X, serão considerados de efetivo exercício para fins de percepção de salário e de aposentadoria. (NR)\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - Será contado para os efeitos desta lei, salvo para a percepção de salário:\nI - o período de licença por convocação para o serviço militar e outros encargos da segurança nacional;\nII - o período de licença para frequência aos estágios prescritos pelos regulamentos militares;\nIII - o período de afastamento para participação em provas de competições desportivas, quando concedido com prejuízo de salário.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários públicos civis do Estado relativas a horário e ponto, salvo cláusula contratual, no caso dos servidores de que trata o inciso II do artigo 1°.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## Dos Direitos e das Vantagens em Geral\n## SEÇÃO I\n## Do Salário e Vantagens de Ordem Pecuniária\nArtigo 19 - O salário do servidor não poderá ultrapassar os limites fixados por lei para o vencimento do cargo a que corresponder.\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20 - O servidor perderá o salário do dia quando não comparecer ao serviço. (NR)\n§ 1° - Revogado.\n§ 2° - No caso de faltas sucessivas, justificadas ou injustificadas, os dias intercalados - domingos, feriados e aqueles em que não haja expediente - serão computados exclusivamente para efeito de desconto do salário.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - O servidor perderá 1/3 (um terço) do salário do dia quando comparecer ao serviço dentro da hora seguinte à marcada para o início do expediente ou quando dele retirar-se dentro de última hora.\n"
+      },
+      "art-0022": {
+       "label": "Artigo 22",
+       "kind": "article",
+       "text": "Artigo 22 - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários públicos civis do Estado relativas a serviço extraordinário, representação, participação em órgão legal de deliberação coletiva, diárias, ajuda de custo, salário-familia, salário-esposa e auxílio-funeral.\nParágrafo único - Ao servidor que pagar ou receber em moeda corrente, poderá ser concedida gratificação \"pro labore\", nas mesmas bases e condições da atribuída aos funcionários públicos civis do Estado.\n"
+      },
+      "art-0023": {
+       "label": "Artigo 23",
+       "kind": "article",
+       "text": "Artigo 23 - O Estado assegurará ao servidor o direito ao pleno ressarcimento do danos ou prejuízos, decorrentes de acidentes no trabalho, do exercício em determinadas zonas ou locais e da execução de trabalho especial, com risco de vida ou saúde.\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## Das Férias e Licenças\nArtigo 24 - Para efeito de aquisição e gozo de férias aplicam-se aos servidores regidos por essa lei as disposições vigentes para os funcionários públicos civis do Estado.\n"
+      },
+      "art-0025": {
+       "label": "Artigo 25",
+       "kind": "article",
+       "text": "Artigo 25 - Poderá ser concedida licença:\nI - para o servidor acidentado no exercício de suas atribuições ou acometido de doença profissional;\nII - para tratamento de saúde;\nIII - por motivo de doença em pessoa da família;\nIV - para cumprimento de obrigações concernentes ao serviço militar;\nV - compulsoriamente, como medida profilática;\nVI - para a servidora gestante.\nVII - para tratar de interesses particulares. (NR)\nVIII - para doação de tecidos, de órgãos, de parte de órgãos e de partes do corpo vivo para fins terapêuticos ou de transplantes intervivos, nas hipóteses autorizadas pela legislação federal e mediante inspeção médica, observado o estabelecido em decreto. (NR)\nIX - licença-paternidade. (NR)\n§1° - A licença de que trata o inciso VII deste artigo somente poderá ser concedida aos servidores, admitidos com fundamento nos incisos I ou II do artigo 1,° desta lei, que tenham adquirido estabilidade em decorrência do disposto no artigo 19 do Ato das Disposições Constitucionais Transitórias da Constituição Federal.\n§2° - A licença prevista no inciso VIII deste artigo não poderá ser concedida mais de uma vez por ano, salvo nos casos de doação de medula óssea para o mesmo receptor. (NR)\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 - Aplicam-se às licenças a que se refere o artigo anterior as normas a elas pertinentes contidas na legislação em vigor para os funcionários públicos civis do Estado.\n"
+      },
+      "art-0027": {
+       "label": "Artigo 27",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## Da Aposentadoria\nArtigo 27 - O servidor será aposentado: (NR)\nI - por invalidez; (NR)\nII - compulsoriamente aos 70 (setenta) anos de idade; (NR)\nIII - voluntariamente após 35 (trinta e cinco) anos de serviço. (NR)\nParágrafo único - No caso do inciso III, o prazo é reduzido a 30 (trinta) anos para as mulheres. (NR)\n"
+      },
+      "art-0028": {
+       "label": "Artigo 28",
+       "kind": "article",
+       "text": "Artigo 28 - A aposentadoria prevista no inciso I do artigo anterior só será concedida após a comprovação da invalidez do servidor, mediante inspeção de saúde realizada em órgão médico oficial.\n"
+      },
+      "art-0029": {
+       "label": "Artigo 29",
+       "kind": "article",
+       "text": "Artigo 29 - A aposentadoria compulsória prevista no inciso II do artigo 27 é automática.\nParágrafo único - O servidor se afastará no dia imediato àquele em que atingir a idade-limite, independentemente da publicação do ato declaratório da aposentadoria.\n"
+      },
+      "art-0030": {
+       "label": "Artigo 30",
+       "kind": "article",
+       "text": "Artigo 30 - Aposentado o servidor, os proventos serão integrais, nos casos, dos incisos I e III do artigo 27, e, proporcionais ao tempo de serviço no caso da aposentadoria compulsória. (NR)\nParágrafo único - Na aposentadoria compulsória, os proventos serão calculados nas mesmas bases e proporções vigentes para o funcionário público civil do Estado.\n"
+      },
+      "art-0031": {
+       "label": "Artigo 31",
+       "kind": "article",
+       "text": "Artigo 31 - Para efeito de aposentadoria compulsória será contado o tempo de licença para tratamento de saúde.\n"
+      },
+      "art-0032": {
+       "label": "Artigo 32",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## Da Reversão\nArtigo 32 - A reversão do servidor aposentado por invalidez ocorrerá quando insubsistentes as razões que determinaram a aposentadoria.\n§ 1° - A reversão só poderá efetivar-se quando, em inspeção médica, ficar comprovada a capacidade para o exercício da função.\n§ 2° - Será tornada sem efeito a reversão e cassada a aposentadoria do servidor que reverter e não entrar em exercício dentro do prazo improrrogável de 30 (trinta) dias.\n"
+      },
+      "art-0033": {
+       "label": "Artigo 33",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## Dos Deveres, das Proibições e das Responsabilidades\nArtigo 33 - Além das obrigações que decorrem normalmente da própria função, está o servidor sujeito aos mesmos deveres e às mesmas proibições, assim como ao regime de responsabilidade e às penas disciplinares de repreensão, suspensão e multa vigentes para o funcionário público civil do Estado.\n"
+      },
+      "art-0034": {
+       "label": "Artigo 34",
+       "kind": "article",
+       "text": "Artigo 34 - O servidor deverá exercer as atribuições pertinentes às funções para as quais foi admitido, ficando proibido de desempenhar tarefas que se constituam em desvio de função, responsabilizado o funcionário que der causa a tal irregularidade.\n"
+      },
+      "art-0035": {
+       "label": "Artigo 35",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## Da Dispensa\nArtigo 35 - Dar-se-á a dispensa do servidor:\nI - a pedido;\nII - no caso de criação do cargo correspondente, a partir da data do exercício de seu titular;\nIII - a critério da Administração, independentemente da criação do cargo correspondente, no caso de cessação da necessidade do serviço;\nIV - quando o servidor não corresponder ou incorrer em responsabilidade disciplinar.\n§ 1° - Aplicar-se-á ao servidor a dispensa a bem do serviço público nos mesmos casos em que, ao funcionário, seja aplicada a demissão agravada.\n§ 2° - A dispensa de caráter disciplinar será sempre motivada.\n"
+      },
+      "art-0036": {
+       "label": "Artigo 36",
+       "kind": "article",
+       "text": "Artigo 36 - Será aplicada a pena de dispensa por inassiduidade quando o servidor se ausentar do serviço, sem causa justificável, por mais de 15 (quinze) dias consecutivos, ou por mais de 20 (vinte) dias úteis intercalados, durante 1 (um) ano. (NR)\nI e II - Revogados.\nParágrafo único - Para configuração do ilícito administrativo de inassiduidade em razão da ausência ao serviço por mais de 15 (quinze) dias consecutivos, será observado o seguinte: (NR)\n1 - serão computados os sábados, os domingos, os feriados e os pontos facultativos subsequentes à primeira falta; (NR)\n2 - quando o servidor cumprir a jornada de trabalho sob regime de plantão, além dos sábados, dos domingos, dos feriados e dos pontos facultativos, serão computados os dias de folga subsequentes aos plantões a que tenha faltado. (NR)\n"
+      },
+      "art-0037": {
+       "label": "Artigo 37",
+       "kind": "article",
+       "text": "Artigo 37 - Compete ao Secretário de Estado dispensar o servidor, podendo, no caso do inciso I do artigo 35, delegar essa atribuição a outra autoridade.\n"
+      },
+      "art-0038": {
+       "label": "Artigo 38",
+       "kind": "article",
+       "text": "Artigo 38 - A dispensa, nos casos previstos no inciso IV do artigo 35, será precedida de notificação ao servidor, para que se defenda no prazo de 10 (dez) dias.\n§ 1° - A competência para proceder à notificação é da autoridade responsável pelo órgão, de ofício ou em face de proposta do chefe imediato do servidor.\n§ 2° - Não sendo encontrado o servidor, a notificação de que trata este artigo será feita mediante edital publicado por 3 (três) vezes consecutivas no órgão oficial.\n"
+      },
+      "art-0039": {
+       "label": "Artigo 39",
+       "kind": "article",
+       "text": "Artigo 39 - A defesa do servidor consistirá em alegações escritas, assegurada a juntada de documentos.\n§ 1° - Quando, em consequência das alegações do servidor, se fizerem necessárias novas diligências para o esclarecimento dos fatos, a autoridade competente determinará a sua realização, fixando o respectivo prazo e designando um funcionário para se desincumbir daquela tarefa.\n§ 2° - Na hipótese do parágrafo anterior a autoridade competente mandará dar vista do processo ao servidor, a fim de que, dentro do prazo de 10 (dez) dias, se manifeste sobre os novos elementos coligidos.\n§ 3° - A autoridade competente, à vista dos elementos constantes do processo, fará relatório do ocorrido, submetendo os autos ao Secretário de Estado para julgamento.\n"
+      },
+      "art-0040": {
+       "label": "Artigo 40",
+       "kind": "article",
+       "text": "Artigo 40 - No caso de inassiduidade, a defesa somente poderá versar sobre força maior, coação ilegal ou motivo legalmente justificável que impeça o comparecimento ao trabalho. (NR)\n"
+      },
+      "art-0041": {
+       "label": "Artigo 41",
+       "kind": "article",
+       "text": "Artigo 41 - Quando ao servidor se imputar crime ou contravenção penal praticado na esfera administrativa, o fato será comunicado à autoridade policial para que se instaure, simultaneamente, o competente inquérito.\nParágrafo único - Quando se tratar de crime ou contravenção penal praticado fora da esfera administrativa, a autoridade policial dará ciência dele à autoridade administrativa.\n"
+      },
+      "art-0042": {
+       "label": "Artigo 42",
+       "kind": "article",
+       "text": "## CAPÍTULO VII\n## Disposições Finais\nArtigo 42 - Os admitidos para funções docentes ficam sujeitos ao regime, instituído por esta lei, aplicando-se-lhes, excepcionalmente, quanto à admissão, seleção, jornada de trabalho, retribuição, férias e dispensa, as normas a serem expedidas por decreto, mediante proposta da Secretaria da Educação, aplicando-se aos atuais docentes temporários o disposto no artigo 5° das Disposições Transitórias, atendida, no que couber, a legislação federal pertinente.\n"
+      },
+      "art-0043": {
+       "label": "Artigo 43",
+       "kind": "article",
+       "text": "Artigo 43 - Os menores reeducandos que prestem serviços à Administração, ao atingirem a idade de 18 (dezoito) anos, poderão ser admitidos nos termos do inciso I, do artigo 1° dispensada a seleção e em continuação, mediante ato do Secretário de Estado.\n§ 1° - A aplicação do disposto neste artigo fica condicionada à verificação da conduta e eficiência demonstradas em serviço pelo reeducando.\n§ 2° - Para atender às disposições do parágrafo anterior, deverá o chefe imediato do reeducando prestar as informações cabíveis à autoridade superior.\n§ 3° - Será computado, para os efeitos legais, o tempo de serviço prestado ao Estado pelo reeducando.\n"
+      },
+      "art-0044": {
+       "label": "Artigo 44",
+       "kind": "article",
+       "text": "Artigo 44 - Os servidores regidos por esta lei serão contribuintes obrigatórios do Instituto de Previdência de Estado de São Paulo (IPESP) e do Instituto de Assistência Médica ao Servidor Público Estadual (IAMSPE), nas mesmas bases e condições a que estão sujeitos os funcionários, fazendo jus a idênticos benefícios a estes concedidos.\nParágrafo único - O disposto neste artigo, a critério da Administração, poderá ser aplicado ao pessoal que vier a ser admitido no regime trabalhista na forma prevista no artigo 3°. (NR)\n"
+      },
+      "art-0045": {
+       "label": "Artigo 45",
+       "kind": "article",
+       "text": "Artigo 45 - Os requerimentos, pedidos de reconsideração e recursos formulados pelos servidores regidos por esta lei obedecerão aos mesmos requisitos e prazos estipulados na legislação vigente para os funcionários públicos civis do Estado.\n"
+      },
+      "art-0046": {
+       "label": "Artigo 46",
+       "kind": "article",
+       "text": "Artigo 46 - Para os servidores abrangidos pelo inciso I do artigo 1° considerar-se-á, entre outros, como título, quando do concurso para provimento dos cargos correspondentes, na forma que dispuser o regulamento, a experiência de trabalho adquirida em decorrência do tempo de serviço já prestado do Estado e a aprovação na seleção pública a que se houverem submetido para o exercício das funções.\n"
+      },
+      "art-0047": {
+       "label": "Artigo 47",
+       "kind": "article",
+       "text": "Artigo 47 - No caso de nomeação para cargo público o tempo de serviço prestado pelos servidores regidos por esta lei será computado de acordo com a legislação pertinente ao funcionário.\n"
+      },
+      "art-0047-a": {
+       "label": "Artigo 47-A",
+       "kind": "article",
+       "text": "Artigo 47-A - Não se aplica aos integrantes do Quadro do Magistério da Secretaria da Educação o disposto no § 2° do artigo 20 e o artigo 21 desta lei. (NR)\n"
+      },
+      "art-0048": {
+       "label": "Artigo 48",
+       "kind": "article",
+       "text": "Artigo 48 - As despesas resultantes da execução desta lei correrão à conta de créditos suplementares que o Poder Executivo está autorizado a abrir, nos termos do inciso I, do artigo 7°, da Lei n. 103, de 10 de dezembro de 1973.\n"
+      },
+      "art-0049": {
+       "label": "Artigo 49",
+       "kind": "article",
+       "text": "Artigo 49 - Esta lei e suas disposições transitórias entrarão em vigor na data de sua publicação.\n"
+      },
+      "adt-0001": {
+       "label": "ADT Artigo 1°",
+       "kind": "article",
+       "text": "## Disposições Transitórias\nArtigo 1° - Os atuais admitidos a título precário para funções com denominações correspondentes às cargos públicos ficam enquadrados no inciso I do artigo 1° desta lei, passando a perceber salário, equivalente ao vencimento do grau inicial da classe correspondente, observado quando for o caso, a disposto no artigo 42,\n§ 1° - Dentro de 90 (noventa) dias, as Secretarias de Estado procederão ao enquadramento dos admitidos para as funções enumeradas nos incisos I a III, do artigo 5° desta lei, observadas as proibições neles contidas.\n§ 2° - Os admitidos a título precário para funções com denominações não correspondentes às dos cargos públicos terão seu enquadramento revisto e procedido pelo CEPS, observadas as proibições dos incisos I a III, do artigo 6° desta lei.\n"
+      },
+      "adt-0002": {
+       "label": "ADT Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Ao antigo pessoal para obras, não abrangido pelo § 2° do artigo 177 da Constituição do Brasil, de 1967, bem como aos já admitidos no regime da legislação trabalhista, fica facultada opção pelo enquadramento no inciso I do artigo 1° desta lei, observado o disposto nos §§ 1° e 2° do artigo anterior.\n§ 1° - A opção deverá ser manifestada por escrito, perante a autoridade competente, no prazo de 60 (sessenta) dias.\n§ 2° - Ao pessoal a que se refere este artigo não se aplica o disposto no inciso II do artigo 35 desta lei.\n"
+      },
+      "adt-0003": {
+       "label": "ADT Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - As disposições do artigo anterior poderão ser aplicadas mediante decreto específico, ao pessoal para obras das autarquias que se encontre na situação nele prevista à data da publicação da presente lei.\n"
+      },
+      "adt-0004": {
+       "label": "ADT Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Dentro de 120 (cento e vinte) dias, a partir da vigência desta lei as Secretarias de Estado procederão ao levantamento do pessoal enquadrado no inciso I do artigo 1° desta lei, propondo, dentro de igual prazo, a contar do término do anterior, a criação dos cargos correspondentes que poderão ser relotados para outras Secretarias, se excederem às necessidades dos serviços das repartições em que foram admitidos.\nParágrafo único - O disposto neste artigo não se aplica nos casos a que se refere o parágrafo único do artigo 31 do Estatuto do Magistério.\n"
+      },
+      "adt-0005": {
+       "label": "ADT Artigo 5°",
+       "kind": "article",
+       "text": "Artigo 5° - O provimento dos cargos que venham a ser criados na forma prevista no artigo anterior far-se-á mediante concurso público de provas e títulos.\n§ 1° - Consideram-se títulos, nos termos deste artigo, para fins de classificação, a experiência adquirida em decorrência do tempo de serviço prestado em função idêntico àquela do cargo em concurso e outros que vierem a ser estabelecidos em regulamento.\n§ 2° - A experiência será computada à razão de 0,5 (meio) ponto por mês de serviço efetivamente prestado até o máximo de 40 (quarenta) pontos.\n"
+      },
+      "adt-0006": {
+       "label": "ADT Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° - Será computado, para os efeitos desta lei, o tempo do serviço prestado pelo pessoal a que se referem os artigos 1° e 2° destas Disposições Transitórias.\nPalácio dos Bandeirantes, 13 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nRubens Araújo Dias\nSecretário da Agricultura\nJosé Meiches\nSecretário dos Serviços e Obras Públicas\nPaulo Salim Maluf\nSecretário dos Transportes\nPaulo Gotnes Romeo\nSecretário da Educação\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nMário Romeu de Lucca\nSecretário da Promoção Social\nCiro Albuquerque\nSecretário da Saúde\nSergio Baptista Zaccarelli\nSecretário de Economia e Planejamento\nHugo Lacorte Vitale\nSecretário do Interior\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nHenri Couri Aldar\nSecretário do Estado-Chefe da Casa Civil\nPublicada na Assessória Técnico-Legislativa, aos 13 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 500, de 13/11/1974) was altered 13 time(s) by the dates the portal cites, the latest on 2026-06-03."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00501",
+   "short": "Lei 501/1974",
+   "title": "Lei nº 501, de 13/11/1974 (Dá nova redação ao Artigo 4.º e seus parágrafos do <a target='_blank' class='anotacao-link' href='/norma/49463'>Decreto-lei n. 237, de 30 de abril de 1970</a>)",
+   "url": "https://www.al.sp.gov.br/norma/39664",
+   "first_law": "lei-1974-00501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-501-13.11.1974.html",
+     "sha256": "a04d234f5111835fcda55ad23b30041039560946b69fcef904cf51f30607c826",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 501, DE 13 DE NOVEMBRO DE 1974\nDá nova\nredação ao Artigo 4.º e seus parágrafos do\nDecreto-lei n. 237, de 30 de abril de 1970\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1.º e 3.º\ndo Artigo 24 da Constituição do Estado (Emenda n.\n2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 4.º e seus parágrafos do\nDecreto-lei n. 237, de 30 de abril de 1970, passam a vigorar com a\nseguinte redação:\n\"Artigo 4.º - O Conselho Deliberativo, além do\nSuperintendente que participará de suas reuniões sem\ndireito a voto, terá a seguinte composição:\nI - 1 (um) representante do corpo docente do Departamento de Medicina\nLegal, Medicina Social e do Trabalho e Deontologia Médica da\nFaculdade de Medicina da Universidade de São Paulo;\nII - 1 (um) representante da Secretaria da Justiça;\nIII - 1 (um) representante da Casa Civil do Gabinete do Governador;\nIV - 2 (dois) membros de notório saber na área de\ncompetência do Instituto Oscar Freire, escolhidos dentre nomes\nconstantes de listas tríplices apresentadas pelo\nSecretário da Justiça.\n§ 1.º - Os representantes a que aludem os incisos I, II e III\nserão indicados pelo Departamento de Medicina Legal,\nMedicina Social e do Trabalho e Deontologia Médica da Faculdade\nde Medicina da Universidade de São Paulo; pelo Secretário\nda Justiça e pelo Secretário de Estado-Chefe da Casa\nCivil.\n§ 2.º - Os membros serão nomeados pelo\nGovernador, após aprovação da Assembléia\nLegislativa, com mandato de 4 (quatro) anos, podendo ser dispensados a\nqualquer tempo.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nHenri Couri Aidar\nSecretário de Estado-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 13 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00502",
+   "short": "Lei 502/1974",
+   "title": "Lei nº 502, de 18/11/1974 (Dá denominação de EEPG \"Professor Milton Cruzeiro\" ao Ginásio Estadual da Cidade A. E. Carvalho, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39677",
+   "first_law": "lei-1974-00502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-502-18.11.1974.html",
+     "sha256": "a92a2dadc8b871d3b2ffe4819d02ac5f439273b4bf9f2caad248c5d0466b837b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 502, DE 18 DE NOVEMBRO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau «Professor Milton Cruzeiro» ao Ginásio Estadual de\nCidade A. E. Carvalho, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau\n«Prof. Milton Cruzeiro» o Ginásio Estadual da Cidade A. E. Carvalho, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 502, DE 18 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Professor Milton Cruzeiro» ao Ginásio Estadual da\nCidade A. E. Carvalho, na Capital\nRetificação\nArtigo 2.º -\nOnde se lê:\n«Esta le entrará ...»\nLeia-se:\n«Esta lei entrará.....»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00503",
+   "short": "Lei 503/1974",
+   "title": "Lei nº 503, de 18/11/1974 (Dá denominação de EEPG \"Ministro Salgado Filho\" ao Ginásio Estadual do Bairro de Indianópolis, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39690",
+   "first_law": "lei-1974-00503",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-503-18.11.1974.html",
+     "sha256": "0460b49c0769c4f02dcb1eb7e97b903470fc9a07168254714e934ecc0e3b21b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 503, DE 18 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Ministro Salgado Filho», ao Ginásio Estadual de\nIndianópolis, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Ministro Salgado Filho» o Ginásio Estadual do\nBairro de Indianópolis, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário de Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 18 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00504",
+   "short": "Lei 504/1974",
+   "title": "Lei nº 504, de 18/11/1974 (Declara de utilidade pública a União Espírita Cachoeirense, com sede em Cachoeira Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/39703",
+   "first_law": "lei-1974-00504",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-504-18.11.1974.html",
+     "sha256": "9d9c3b9c262968ca2aacae77f83ddaa2f0847c137207e9845cf29d4b1b57b47e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 504, DE 18 DE NOVEMBRO DE 1974\nDeclara de utilidade pública a União Espírita Cachoeirense, com sede em Cachoeira Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a União Espírita Cachoeirense, com sede em Cachoeira Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00505",
+   "short": "Lei 505/1974",
+   "title": "Lei nº 505, de 18/11/1974",
+   "url": "https://www.al.sp.gov.br/norma/39716",
+   "first_law": "lei-1974-00505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-505-18.11.1974.html",
+     "sha256": "af444266c5dde33dc2b38d35731cb931dd7ba5ea2b8f099f132e07fd770639c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 505, DE 18 DE NOVEMBRO DE 1974\nInstitui\no \"Dia da Língua Internacional Esperanto\"\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - É instituído o \"Dia da Língua\nInternacional Esperanto\", a ser comemorado, anualmente, em 15 de\ndezembro, data do aniversário natalício do médico\ne linguista polonês Lazaro Luis Zamenhof, criador desse idioma.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data\nde sua publicação.\nPalácio dos Bandeirantes,\n18 de novembro de 1974.\nLAUDO NATEL\nPedro de Magalhães\nPadilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 18 de\nnovembro de 1974\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nN. 505, DE 18 DE NOVEMBRO DE 1974\nInstitui o\n«Dia da Língua Internacional Esperanto»\nRetificação\nArtigo 1.º\nOnde se lê:\n«... linguista poloêns ...»\nLeia-se:\n«... linguista polonês ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00506",
+   "short": "Lei 506/1974",
+   "title": "Lei nº 506, de 18/11/1974 (Declara de utilidade pública o Abrigo \"Maria de Nazareth\" e Albergue Noturno \"Bezerra de Menezes\", com sede em Lorena)",
+   "url": "https://www.al.sp.gov.br/norma/39729",
+   "first_law": "lei-1974-00506",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-506-18.11.1974.html",
+     "sha256": "3e88fe300e34a38e202cd932a255bdb7b14f3d182ff9eea1586be84808353648",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 506, DE 18 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o Abrigo \"Maria de Nazareth\" e Albergue Noturno \"Bezerra de Menezes\", com sede em Lorena\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Abrigo \"Maria de Nazareth\" e Albergue Noturno \"Bezerra de Menezes\",\ncom sede em Lorena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00507",
+   "short": "Lei 507/1974",
+   "title": "Lei nº 507, de 18/11/1974 (Dá denominação de EEPG \"Maria Dorothéia Joaquina de Seixas\" ao Grupo Escolar de Vila Altaneira, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/39741",
+   "first_law": "lei-1974-00507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-507-18.11.1974.html",
+     "sha256": "b28180d08fcd60a0d1dcbf2897764db9b8cc94df68b3ea05671211c957cbd7e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 507, DE 18 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Maria\nDorothéia Joaquina de Seixas\" ao Grupo Escolar de Vila\nAltaneira, em Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Maria Dorothéia Joaquina de Seixas\" o Grupo Escolar de\nVila Altaneira, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00508",
+   "short": "Lei 508/1974",
+   "title": "Lei nº 508, de 18/11/1974 (Dá denominação de EEPG \"Profª Osmarina Sedeh Padilha\" ao 2º Ginásio Estadual de Piraçununga.)",
+   "url": "https://www.al.sp.gov.br/norma/39754",
+   "first_law": "lei-1974-00508",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-508-18.11.1974.html",
+     "sha256": "6fc90e7233bd2b8fc081af4b61fa5785c15a4251219a07f6cc27dfe506e9d47b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 508, DE 18 DE NOVEMBRO DE 1974\nDá denominação de Escola Estadual de 1.° Grau\n«Prof.ª Osmarina Sedeh Padilha\" ao 2.° Ginásio Estadual de\nPiraçununga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª\nOsmarina Sedeh Padilha\" o 2.° Ginásio Estadual de Piraçununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.°\n- Esta, lei entrará em vigor na data de sua publicação.\nPalácio dos\nBandeirantes, 18 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18\nde novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo -\nSubst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00509",
+   "short": "Lei 509/1974",
+   "title": "Lei nº 509, de 26/11/1974 (Dá denominação de \"José Ermírio de Moraes\" à Auto-Estrada que liga Sorocaba à Rodovia Castelo Branco.)",
+   "url": "https://www.al.sp.gov.br/norma/39767",
+   "first_law": "lei-1974-00509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-509-26.11.1974.html",
+     "sha256": "f0a35528b332d7e1579dc286501f76c6fbb0f9a79e8e3547dd0796554ed2db14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 509, DE 26 DE NOVEMBRO DE 1974\nDá denominação à auto-estrada\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA e eu, Salvador Julianelli, na\nqualidade de seu Presidente, promulgo nos termos ao § 4.º do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.º - Passa a denominar-se \"José\nErmírio de Moraes\" a auto-estrada que liga Sorocaba à\nRodovia Castello Branco.\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 26 de novembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de novembro de 1974.\na) Andyara Klopstok Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00510",
+   "short": "Lei 510/1974",
+   "title": "Lei nº 510, de 26/11/1974 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Itatiba (A.P.A.E.I.), com sede em Itatiba)",
+   "url": "https://www.al.sp.gov.br/norma/39786",
+   "first_law": "lei-1974-00510",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-510-26.11.1974.html",
+     "sha256": "d3f99329e62d0d1f8ec5ce5317c222695da4280ae7da9dc26b6f0a2ad393ed12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 510, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Itatiba (A P.A.E.I.), com sede em Itatiba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembéia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação de Pais e Amigos dos Excepcionais de Itatiba\n(A.P.A.E.I.), com sede em Itatiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00511",
+   "short": "Lei 511/1974",
+   "title": "Lei nº 511, de 26/11/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, à \"Organização Social de Auxílio Fraternal - OSAF\", imóvel situado no Município de Fartura)",
+   "url": "https://www.al.sp.gov.br/norma/39799",
+   "first_law": "lei-1974-00511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-511-26.11.1974.html",
+     "sha256": "5d38f60083925615c6cb6548c2ec724fe8f5236bf0210433057d857e4592df9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 511, DE 26 DE NOVEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder, em comodato, à \"Organização Social de Auxílio Fraternal - OSAF\", imóvel situado no Município de Fartura\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a ceder, em comodato, à Organização Social de Auxílio Fraternal - OSAF, com sede no Município de Fartura, pelo prazo de 20 (vinte) anos, imóvel com benfeitorias situado no município, destinado a abrigar menores assistidos pela entidade, caracterizado no Desenho n.º 3.259-A, da Procuradoria Geral do Estado, assim descrito e confrontado:\ninicia-se no ponto \"1\", situado na lateral esquerda da estrada que demanda ao Bairro do Barreiro, aproximadamente a um quilômetro do centro da cidade de Fartura. Do ponto \"1\" segue no rumo de 15º00'NE na distância de 392m (trezentos e noventa e dois metros), até o ponto \"2\", confrontando com a área remanescente de propriedade da Agro Industrial Fartura S.A. Do ponto \"2\", situado à margem esquerda do Ribeirão da Fartura, segue pelo mencionado ribeirão, no sentido jusante na distância aproximada de 200m (duzentos metros), até o ponto \"3\"; daí, deixando o referido ribeirão, deflete à esquerda e segue pela cerca existente, na distância de 358m (trezentos cinquenta e oito metros), até o ponto \"4\", confrontando à direita com propriedade de Felisbino Leite Miranda. Do ponto «4» situado na lateral esquerda da referida estrada, segue pela cerca existente, na distância de 216m (duzentos e dezesseis metros), até o ponto \"1\" inicio da presente descrição, encerrando a área total de 60.500m² (sessenta mil e quinhentos metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que destina e que impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 511, DE 26 DE NOVEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder, em comodato, à \"Organização Social de Auxílio Fraternal - OSAF\", imóvel situado no Município de Fartura\n(Retificação)\nArtigo 1.º -\nNa 14.ª linha -\nOnde se lê:\n\"... (trezentos cinquenta e oito metros) ....\nLeia-se:\n\"... (trezentos e cinquenta e oito metros) ....\nLEI Nº 511, DE 26 DE NOVEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder, em comodato, à \"Organização Social de Auxílio Fraternal - OSAF\", imóvel situado no Município de Fartura\n(Retificação)\nArtigo 1.º -\nNa 14.ª linha -\nOnde se lê:\n\"... (trezentos cinquenta e oito metros), ....\nLeia-se:\n\"... (trezentos e cinquenta e oito metros), ....\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00512",
+   "short": "Lei 512/1974",
+   "title": "Lei nº 512, de 26/11/1974 (Dá denominação de \"João Augusto Vieira\" à Casa de Agricultura de Tatuí.)",
+   "url": "https://www.al.sp.gov.br/norma/39812",
+   "first_law": "lei-1974-00512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-512-26.11.1974.html",
+     "sha256": "330c6f077715fb39d89935c0d5294fcb0f1b8285e5ee8c6883dbd2c74d303971",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 512, DE 26 DE NOVEMBRO DE 1974\nDá a denominação de \"João Augusto Vieira\" à Casa da Agricultura de Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"João Augusto Vieira\" a Casa da Agricultura de Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nRubens Araújo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00513",
+   "short": "Lei 513/1974",
+   "title": "Lei nº 513, de 26/11/1974 (Dá denominação de EEPG \"Prof. Mário Teixeira Mariano\" ao antigo Grupo Escolar do bairro Jardim Primavera, da 4ª Delegacia de Ensino Básico, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/39825",
+   "first_law": "lei-1974-00513",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-513-26.11.1974.html",
+     "sha256": "ce769f9acb3be24916ed821d7194d5a4d4947d345ea9662b89c7e9e5b6aedabd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 513, DE 26 DE NOVEMBRO DE 1974\nDá denominação de EEPG \"Prof. Mário Teixeira Mariano\" ao antigo Grupo Escolar do bairro Jardim Primavera, da 4ª Delegacia de Ensino Básico, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decrete e eu promulgo a seguinte\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof. Mário Teixeira Mariano\" o antigo Grupo Escolar do Bairro Jardim Primavera, da 4.ª Delegacia de Ensino Básico, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 513, DE 26 DE NOVEMBRO DE 1974\nDá denominação de EEPG \"Prof. Mário Teixeira Mariano\" ao antigo Grupo Escolar do bairro Jardim Primavera, da 4ª Delegacia de Ensino Básico, na Capital.\n(Retificação)\nNa ementa -\nOnde se lê:\n\"Dá denominação de...\"\nLeia-se:\n\"Dá a denominação de...\"\nLEI Nº 513, DE 26 DE NOVEMBRO DE 1974\nDá denominação de EEPG \"Prof. Mário Teixeira Mariano\" ao antigo Grupo Escolar do bairro Jardim Primavera, da 4ª Delegacia de Ensino Básico, na Capital.\n(Retificação)\nNa ementa -\nOnde se lê:\n\"Dá denominação de...\"\nLeia-se:\n\"Dá a denominação de...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00514",
+   "short": "Lei 514/1974",
+   "title": "Lei nº 514, de 26/11/1974 (Dá denominação de EEPG \"Profª Ana Maria Junqueira\" ao 6º Ginásio Estadual de Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/39839",
+   "first_law": "lei-1974-00514",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-514-26.11.1974.html",
+     "sha256": "47c1ef8084bcc85ed64432c2b642d9681a51f9203d267a21c617d75b12f62856",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 514, DE 26 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Ana Maria Junqueira\" ao 6.° Ginásio Estadual de\nFranca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Ana Maria Junqueira\" o 6.° Ginásio Estadual de\nFranca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data, de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00515",
+   "short": "Lei 515/1974",
+   "title": "Lei nº 515, de 26/11/1974 (Dá denominação de EEPG \"Profª Yolanda Salles Cabianca\" ao Grupo Escolar do Jardim Marabá, em Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/39852",
+   "first_law": "lei-1974-00515",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-515-26.11.1974.html",
+     "sha256": "802b5094c89bfa07bdb6d44892ba33c6ec026c8fba1d34952aa37128f522b29e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 515, DE 26 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Yolanda Salles Cabianca\" ao Grupo Escolar do Bairro Jardim\nMarabá, em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Yolanda Salles Cabianca\" o Grupo Escolar do Bairro\nJardim Marabá, em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00516",
+   "short": "Lei 516/1974",
+   "title": "Lei nº 516, de 26/11/1974 (Dá denominação de \"Sebastião Carlos da Rocha\" à Casa de Agricultura de Ipuã.)",
+   "url": "https://www.al.sp.gov.br/norma/39865",
+   "first_law": "lei-1974-00516",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-516-26.11.1974.html",
+     "sha256": "6582b9efd7796b675ed71dafd71c925852cdb234dd431964c0bee69d97cd5065",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 516, DE 26 DE NOVEMBRO DE 1974\nPassa a denominar-se \"Sebastião Carlos da Rocha\" a Casa da Agricultura de Ipuã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Sebastião Carlos da Rocha\" a Casa da Agricultura de Ipuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nRubens Araujo Dias\nSecretário da Agricultura\nPublicado na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00517",
+   "short": "Lei 517/1974",
+   "title": "Lei nº 517, de 26/11/1974 (Declara de utilidade pública o Lar Maria Imaculada, com sede em Mococa)",
+   "url": "https://www.al.sp.gov.br/norma/39878",
+   "first_law": "lei-1974-00517",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-517-26.11.1974.html",
+     "sha256": "e59effd34661cff180ffc0fe6427dd85a23dc52641da68cdd89c59082bd5b6f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 517, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o Lar Maria Imaculada, com sede em Mococa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Lar Maria Imaculada, com sede em Mococa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00518",
+   "short": "Lei 518/1974",
+   "title": "Lei nº 518, de 26/11/1974 (Dá denominação de EEPG \"Prof. Rodolpho Mehlmann\" ao Ginásio Estadual de Jundiapeba, em Moji das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/39890",
+   "first_law": "lei-1974-00518",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-518-26.11.1974.html",
+     "sha256": "bc29c29a9f412b6751350374a533cc22c5cb6639137ab0abb61a7770e22d8562",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 518, DE 26 DE NOVEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nRodolpho Mehlmann\" ao Ginásio Estadual de Jundiapeba, em Mogi\ndas Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Rodolpho Mehlmann\" o Ginásio Estadual de Jundiapeba,\nem Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00519",
+   "short": "Lei 519/1974",
+   "title": "Lei nº 519, de 26/11/1974 (Declara de utilidade pública a \"Associação do Hospital de Caridade de Matão\", com sede em Matão)",
+   "url": "https://www.al.sp.gov.br/norma/39903",
+   "first_law": "lei-1974-00519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-519-26.11.1974.html",
+     "sha256": "366587e20479336c06a5f42af849ffa52beda736c49595241cdb0cf631624d1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 519, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade pública a \"Associação do Hospital de Caridade de Matão\", com sede em Matão.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarada de utilidade pública a Associação do Hospital de Caridade de Matão, com sede em Matão\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nCandido de Oliveira Trigo\nRespondendo pelo Expediente da Secretaria da Saúde\nPublicado na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00520",
+   "short": "Lei 520/1974",
+   "title": "Lei nº 520, de 26/11/1974 (Cria cargos no Quadro da Secretaria de Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/39920",
+   "first_law": "lei-1974-00520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-520-26.11.1974.html",
+     "sha256": "533d1ef1c64cc4b7da74603246d24f8f0a9486c0097648f6b67939d04cbb9f56",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 520, DE 26 DE NOVEMBRO DE 1974\nCria\ncargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Ficam criados, na Tabela III, da Parte Permanente, do Quadro da\nSecretaria da Segurança Pública, os seguintes cargos:\nI - 8 (oito) de Delegado de Polícia (1.ª\nClasse,) referência \"24\";\nII - 8 (oito) de\nDelegado de Polícia (2.ª Classe), referência \"23\";\nIII - 92 (noventa e dois) de Delegado de Polícia\n(3.ª Classe), referência \"22\";\nIV - 8\n(oito) de Escrivão de Polícia III, referência\n\"18\";\nV - 8 (oito) de Investigador de Polícia\nIII, referência \"18\";\nVI - 208 (duzentos e\noito) de Escrivão de Polícia, referência \"16\";\nVII - 532 (quinhentos e trinta e dois) de Investigador de\nPolícia I, referência \"16\";\nVIII -\n92 (noventa e dois) de Carcereiro, referência «12»;\nIX - 40 (quarenta) de Operador de Telecomunicações,\nreferência \"15\";\nX - 68 (sessenta e oito)\nde Escriturário (Nível I), referência \"11\";\nXI - 204 (duzentos e quatro) de Motorista, referência\n\"10\"; e\nXII - 68 (sessenta e oito) de Servente,\nreferência \"4\".\nParágrafo único\n- Ficam criados, em número correspondente aos de\nEscriturário (Nível I), referência \"11\",\nprevistos neste artigo, cargos da classe de Estagiário,\nreferência \"9\", para atender ao disposto no Artigo 27\ne seus parágrafos do Decreto-lei Complementar n. 11, de 2 de\nmarço de 1970.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas\nresultantes da execução desta lei correrão à\nconta de créditos suplementares que o Poder Executivo fica\nautorizado a abrir, nos termos do inciso I, do Artigo 7.º, da\nLei n. 183, de 10 de dezembro de 1973.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO\nNATEL\nCarlos Antonio Rocca\nSecretário da\nFazenda\nAntonio Erasmo Dias\nSecretário da Segurança\nPública\nPublicada na Assessoria Técnico-Legislativa\naos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00522",
+   "short": "Lei 522/1974",
+   "title": "Lei nº 522, de 26/11/1974 (Integra cargos no Quadro da Secretaria do Tribunal de Contas do Estado e no da Secretaria de Cultura, Esportes e Turismo)",
+   "url": "https://www.al.sp.gov.br/norma/39947",
+   "first_law": "lei-1974-00522",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-522-26.11.1974.html",
+     "sha256": "7296dac27879497c5e210cca4540b6058aa56ef0049e47379fee07b926e0ccd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 522, DE 26 DE NOVEMBRO DE 1974\nIntegra\ncargos no Quadro da Secretaria do Tribunal de Contas do Estado e no\nda Secretaria de Cultura, Esportes e Turismo\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos\n§§ 1.° e 3.° do Artigo 24 da Constituição\ndo Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Ficam integrados:\nI - na Tabela III, da Parte\nPermanente, do Quadro da Secretaria de Cultura, Esportes e Turismo, 1\n(um) cargo de Escriturário - Nível II, referência\n«14», de iguais Tabela e Parte do Quadro da Secretaria do\nTribunal do Contas do Estado, ocupado por d. Suely Borgo Caratti;\nII\n- na Tabela III, da Parte Permanente, do Quadro da\nSecretaria do Tribunal de Contas do Estado, 1 (um) cargo vago de\nEscriturário - Nível I, referência «11»,\ndas mesmas Tabela e Parte, do Quadro da Secretaria de Cultura,\nEsportes e Turismo, lotado na Coordenadoria do Patrimônio\nCultural.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - O título da funcionária\na que se refere o inciso I do artigo anterior será apostilado\npela autoridade competente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - No corrente\nexercício, as despesas com a execução desta lei\ncontinuarão a onerar as dotações orçamentárias\ncorrespondentes aos cargos pela mesma abrangidos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.°\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO\nNATEL\nPedro de Magalhães Padilha\nSecretário de\nCultura, Esportes e Turismo\nPublicada na Assessoria\nTécnico-Legislativa, aos 26 de novembro de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2227 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1979-02091": {
+   "label": "Lei nº 2.091, de 31/08/1979",
+   "title": "Dá denominação de \"Major Gabriel Ortiz Monteiro\" e de \"Octacilio Fernandes da Silva\" à trechos da estrada SP-121.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31518",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02092": {
+   "label": "Lei nº 2.092, de 31/08/1979",
+   "title": "Dá denominação de \"Cezário José de Castilho\" à Rodovia SP-321.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02093": {
+   "label": "Lei nº 2.093, de 31/08/1979",
+   "title": "Dá denominação de \"Prof. Amadeu de Angelis\" à EEPG do Arujá América, em Arujá.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02094": {
+   "label": "Lei nº 2.094, de 31/08/1979",
+   "title": "Dá denominação de \"Prof. José Antonio Bortolozzo\" à EEPG da Cidade Kemel, em Poá.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02095": {
+   "label": "Lei nº 2.095, de 31/08/1979",
+   "title": "Dá denominação de \"Dr. Geraldo Correia de Carvalho\" à EEPG de Vila Albertina, em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31526",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02096": {
+   "label": "Lei nº 2.096, de 31/08/1979",
+   "title": "Dá denominação de \"Jornalista Vladimir Herzog\" à EEPG de Vila Duzzi, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02097": {
+   "label": "Lei nº 2.097, de 31/08/1979",
+   "title": "Dá denominação de \"Profª Adélia Monteiro\" à EEPG do Bairro do Campo Grande, em Jacareí.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31530",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02098": {
+   "label": "Lei nº 2.098, de 31/08/1979",
+   "title": "Dá denominação de \"Verano Câmara\" à EEPG(A) do Jardim Pitoresco, em Jacareí.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02099": {
+   "label": "Lei nº 2.099, de 31/08/1979",
+   "title": "Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Votuporanga\", com sede em Votuporanga.",
+   "kind": "law",
+   "enacted": "1979-08-31",
+   "published": "1979-09-01",
+   "url": "https://www.al.sp.gov.br/norma/31534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02100": {
+   "label": "Lei nº 2.100, de 05/09/1979",
+   "title": "Dá denominação de \"Padre Agnaldo Sebastião Vieira\" à EEPSG de Vila Guiomar, em Santo André.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02101": {
+   "label": "Lei nº 2.101, de 05/09/1979",
+   "title": "Dá denominação de \"Vereador Euclides Miranda\" à EEPG da Vila Yolanda da Costa e Silva, em Sumaré.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02102": {
+   "label": "Lei nº 2.102, de 05/09/1979",
+   "title": "Dá denominação de \"Deputado João Hornos Filho\" à EEPG de Vila Cristina, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31552",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02103": {
+   "label": "Lei nº 2.103, de 05/09/1979",
+   "title": "Dá denominação de \"Profª Edir Helen Sgavioli Faccioli\" à EEPSG de Boracéia.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02104": {
+   "label": "Lei nº 2.104, de 05/09/1979",
+   "title": "Declara de utilidade pública a \"Fundação Araçatubense de Promoção Social\", com sede em Araçatuba.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02105": {
+   "label": "Lei nº 2.105, de 05/09/1979",
+   "title": "Declara de utilidade pública o \"Lar André Luiz de Interlagos\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31557",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02106": {
+   "label": "Lei nº 2.106, de 05/09/1979",
+   "title": "Declara de utilidade pública o \"Serviço de Obras Sociais - S.O.S.\" - com sede em Itapetininga.",
+   "kind": "law",
+   "enacted": "1979-09-05",
+   "published": "1979-09-06",
+   "url": "https://www.al.sp.gov.br/norma/31559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02107": {
+   "label": "Lei nº 2.107, de 10/09/1979",
+   "title": "Dá nova redação ao Artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/42088'>Lei n. 6.817, de 23 de junho de 1962</a>",
+   "kind": "law",
+   "enacted": "1979-09-10",
+   "published": "1979-09-11",
+   "url": "https://www.al.sp.gov.br/norma/31561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02108": {
+   "label": "Lei nº 2.108, de 14/09/1979",
+   "title": "Dá denominação de \"Dr. Plauto José Holtz Moraes\" ao Centro de Saúde V, do Sarapuí.",
+   "kind": "law",
+   "enacted": "1979-09-14",
+   "published": "1979-09-15",
+   "url": "https://www.al.sp.gov.br/norma/31563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02110": {
+   "label": "Lei nº 2.110, de 14/09/1979",
+   "title": "Declara de utilidade pública o \"Lar Escola Maria Imaculada\", com sede em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1979-09-14",
+   "published": "1979-09-15",
+   "url": "https://www.al.sp.gov.br/norma/31572",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02111": {
+   "label": "Lei nº 2.111, de 17/09/1979",
+   "title": "Dá denominação de \"Prof. Ronaldo Garibaldi Peretti\" à EEPG do Jardim Irene, 17ª DE DRECAP-3, na Capital.",
+   "kind": "law",
+   "enacted": "1979-09-17",
+   "published": "1979-09-18",
+   "url": "https://www.al.sp.gov.br/norma/31574",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02112": {
+   "label": "Lei nº 2.112, de 17/09/1979",
+   "title": "Declara de utilidade pública a \"Instituição Assistencial Cristã Lar Mãe Mariana\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-09-17",
+   "published": "1979-09-18",
+   "url": "https://www.al.sp.gov.br/norma/31576",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02113": {
+   "label": "Lei nº 2.113, de 21/09/1979",
+   "title": "Dá denominação de \"Prof. Antonio Biscaino Marin\" à EEPG do Jardim Jussara, em Dracena.",
+   "kind": "law",
+   "enacted": "1979-09-21",
+   "published": "1979-09-22",
+   "url": "https://www.al.sp.gov.br/norma/31578",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02114": {
+   "label": "Lei nº 2.114, de 21/09/1979",
+   "title": "Declara de utilidade pública a \"Casa da Fraternidade\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-09-21",
+   "published": "1979-09-22",
+   "url": "https://www.al.sp.gov.br/norma/31580",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02115": {
+   "label": "Lei nº 2.115, de 21/09/1979",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Jacareí, faixas de terras, situadas nessa localidade",
+   "kind": "law",
+   "enacted": "1979-09-21",
+   "published": "1979-09-22",
+   "url": "https://www.al.sp.gov.br/norma/31582",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02116": {
+   "label": "Lei nº 2.116, de 21/09/1979",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Rancharia, terreno situado nessa localidade",
+   "kind": "law",
+   "enacted": "1979-09-21",
+   "published": "1979-09-22",
+   "url": "https://www.al.sp.gov.br/norma/31584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02117": {
+   "label": "Lei nº 2.117, de 26/09/1979",
+   "title": "Dá denominação de \"Laurindo Battaiola\" à EEPG de Barra Bonita.",
+   "kind": "law",
+   "enacted": "1979-09-26",
+   "published": "1979-09-27",
+   "url": "https://www.al.sp.gov.br/norma/31586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02118": {
+   "label": "Lei nº 2.118, de 26/09/1979",
+   "title": "Dá denominação de \"Profª Eulália Silva\" à EEPG do Jardim Margarida, na Capital.",
+   "kind": "law",
+   "enacted": "1979-09-26",
+   "published": "1979-09-27",
+   "url": "https://www.al.sp.gov.br/norma/31588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02119": {
+   "label": "Lei nº 2.119, de 26/09/1979",
+   "title": "Reajusta os valores das escadas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969",
+   "kind": "law",
+   "enacted": "1979-09-26",
+   "published": "1979-09-27",
+   "url": "https://www.al.sp.gov.br/norma/31590",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02120": {
+   "label": "Lei nº 2.120, de 28/09/1979",
+   "title": "Autoriza a Fazenda do Estado, a ceder, em comodato, à Legião Mirim de Pederneiras, imóvel situado nesse Município",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02121": {
+   "label": "Lei nº 2.121, de 28/09/1979",
+   "title": "Dá denominação de \"Attilio Balbo\" à rodovia que liga o Município de Ribeirão Preto ao de Sertãozinho.",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02123": {
+   "label": "Lei nº 2.123, de 28/09/1979",
+   "title": "Altera a redação de dispositivos das Leis que especifica: Lei n. 6.544, de 30/11/61; Lei n. 1.299, de 02/05/77; Lei n. 1.732, de 14/07/78; Lei n. 1.941, de 11/01/79; Lei n. 1.311, de 17/05/77, todas que denominaram escolas",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31602",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02124": {
+   "label": "Lei nº 2.124, de 28/09/1979",
+   "title": "Altera a redação do Artigo 1.º e do seu inciso I, da Lei de 4 de novembro de 1971, que autorizou o Departamento de Estradas de Rodagem\r\na permutar imóveis situados no Município e Comarca de Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31604",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02125": {
+   "label": "Lei nº 2.125, de 28/09/1979",
+   "title": "Dá denominação de \"Profª Armanda Santina Polenti\" à EEPG do Bairro Jundiaí-Mirim, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02126": {
+   "label": "Lei nº 2.126, de 28/09/1979",
+   "title": "Declara de utilidade pública a \"Associação Humanitária Amor e Caridade\", com sede em Jacareí.",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02127": {
+   "label": "Lei nº 2.127, de 28/09/1979",
+   "title": "Dá denominação de \"Italo Adami\" à EEPG da Fábrica Adami, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1979-09-28",
+   "published": "1979-09-29",
+   "url": "https://www.al.sp.gov.br/norma/31610",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02129": {
+   "label": "Lei nº 2.129, de 01/10/1979",
+   "title": "Declara de interesse turístico a \"Exposição de Orquídeas\" que se realiza anualmente, no mês de outubro, em Salto.",
+   "kind": "law",
+   "enacted": "1979-10-01",
+   "published": "1979-10-02",
+   "url": "https://www.al.sp.gov.br/norma/31614",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02131": {
+   "label": "Lei nº 2.131, de 04/10/1979",
+   "title": "Institui o \"Dia do Zelador\", a ser comemorado, anualmente, em 11 de fevereiro.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-05",
+   "url": "https://www.al.sp.gov.br/norma/31622",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02132": {
+   "label": "Lei nº 2.132, de 04/10/1979",
+   "title": "Declara de utilidade pública o \"Centro Espírita Amor e Caridade da Vinha do Mestre\", com sede em Santa Bárbara D'Oeste.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-06",
+   "url": "https://www.al.sp.gov.br/norma/46912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02133": {
+   "label": "Lei nº 2.133, de 04/10/1979",
+   "title": "Declara de utilidade pública a \"Casa da Divina Providência Madre Tereza Michel\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-06",
+   "url": "https://www.al.sp.gov.br/norma/31625",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02134": {
+   "label": "Lei nº 2.134, de 04/10/1979",
+   "title": "Declara de utilidade pública a \"Associação dos Advogados de Ribeirão Preto\", com sede em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-05",
+   "url": "https://www.al.sp.gov.br/norma/31627",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02135": {
+   "label": "Lei nº 2.135, de 04/10/1979",
+   "title": "Dá denominação de \"Prof. Octávio de Almeida Bueno\" à EEPG(A) do Bairro Santo Antonio, em Itaporanga.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-05",
+   "url": "https://www.al.sp.gov.br/norma/31629",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02136": {
+   "label": "Lei nº 2.136, de 04/10/1979",
+   "title": "Declara de utilidade pública o \"Centro Comunitário Alto de Pinheiros\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-10-04",
+   "published": "1979-10-05",
+   "url": "https://www.al.sp.gov.br/norma/31632",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02137": {
+   "label": "Lei nº 2.137, de 05/10/1979",
+   "title": "Dá denominação de \"Euphly Jalles\" à rodovia que liga o Município de Jales ao de Aparecida D'Oeste.",
+   "kind": "law",
+   "enacted": "1979-10-05",
+   "published": "1979-10-06",
+   "url": "https://www.al.sp.gov.br/norma/46911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02138": {
+   "label": "Lei nº 2.138, de 11/10/1979",
+   "title": "Dá denominação de \"Profª Olga Breve Alves\" à EEPG(A) do Bairro do Aeroporto, em Cândido Mota.",
+   "kind": "law",
+   "enacted": "1979-10-11",
+   "published": "1979-10-12",
+   "url": "https://www.al.sp.gov.br/norma/31635",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02141": {
+   "label": "Lei nº 2.141, de 18/10/1979",
+   "title": "Declara de utilidade pública a \"ADERE - Associação para Desenvolvimento, Educação e Recuperação do Excepcional\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-10-18",
+   "published": "1979-10-19",
+   "url": "https://www.al.sp.gov.br/norma/31645",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02142": {
+   "label": "Lei nº 2.142, de 18/10/1979",
+   "title": "Dá denominação de \"Profª Floripes Bueno da Silva\" à EEPG(A) do Bairro dos Martírios, em Amparo.",
+   "kind": "law",
+   "enacted": "1979-10-18",
+   "published": "1979-10-19",
+   "url": "https://www.al.sp.gov.br/norma/31647",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02143": {
+   "label": "Lei nº 2.143, de 18/10/1979",
+   "title": "Dá denominação de \"Dr. Sandoval José de Almeida\" à EEPG de Viradouro, em Viradouro.",
+   "kind": "law",
+   "enacted": "1979-10-18",
+   "published": "1979-10-19",
+   "url": "https://www.al.sp.gov.br/norma/31649",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02144": {
+   "label": "Lei nº 2.144, de 18/10/1979",
+   "title": "Dispensa o reconhecimento de firmas em documentos que transitem pela administração pública, direta e indireta, e dá outras providências",
+   "kind": "law",
+   "enacted": "1979-10-18",
+   "published": "1979-10-19",
+   "url": "https://www.al.sp.gov.br/norma/31651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02145": {
+   "label": "Lei nº 2.145, de 19/10/1979",
+   "title": "Dá denominação de \"Profª Maria Luiza Ferrari Cícero\" à EEPG do Jardim do Mar, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1979-10-19",
+   "published": "1979-10-20",
+   "url": "https://www.al.sp.gov.br/norma/31653",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-02146": {
+   "label": "Lei nº 2.146, de 19/10/1979",
+   "title": "Dá denominação de \"Dr. Octávio de Oliveira Santos\" ao Balneário da Estância Turística de Socorro.",
+   "kind": "law",
+   "enacted": "1979-10-19",
+   "published": "1979-10-20",
+   "url": "https://www.al.sp.gov.br/norma/31655",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1979-02091",
+   "short": "Lei 2091/1979",
+   "title": "Lei nº 2.091, de 31/08/1979 (Dá denominação de \"Major Gabriel Ortiz Monteiro\" e de \"Octacilio Fernandes da Silva\" à trechos da estrada SP-121.)",
+   "url": "https://www.al.sp.gov.br/norma/31518",
+   "first_law": "lei-1979-02091",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2091-31.08.1979.html",
+     "sha256": "0d0fa097ddd9cd25698d6c0ad15df4069284090b69cfcca460f0d1212482e160",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.091, DE 31 DE AGOSTO DE 1979\nDá as\ndenominações de \"Major Gabriel Ortiz Monteiro\" e de\n\"Octacílio Fernandes da Silva\" a trechos da Estrada SP-121\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Major Gabriel Ortiz Monteiro\" o trecho da Estrada SP-121,\nque liga a Rodovia Oswaldo Cruz (SP-125) à cidade de\nRedenção da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Passa a\ndenominar-se \"Octacílio Fernandes da Silva\" o trecho da Estrada\nSP-121, que liga o Município de Redenção da Serra ao Município de Natividade da Serra.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicado na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02092",
+   "short": "Lei 2092/1979",
+   "title": "Lei nº 2.092, de 31/08/1979 (Dá denominação de \"Cezário José de Castilho\" à Rodovia SP-321.)",
+   "url": "https://www.al.sp.gov.br/norma/31520",
+   "first_law": "lei-1979-02092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2092-31.08.1979.html",
+     "sha256": "0497c07e541d1d2a47a8135965f9f13702e38692d3a87feda59f6a23d9c704ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.092, DE 31 DE AGOSTO DE 1979\nDá a denominação de \"Cezário José de Castilho\" à Rodovia SP-321\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Cezário José de Castilho\" a Rodovia SP-321.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02093",
+   "short": "Lei 2093/1979",
+   "title": "Lei nº 2.093, de 31/08/1979 (Dá denominação de \"Prof. Amadeu de Angelis\" à EEPG do Arujá América, em Arujá.)",
+   "url": "https://www.al.sp.gov.br/norma/31522",
+   "first_law": "lei-1979-02093",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2093-31.08.1979.html",
+     "sha256": "0fcd5a6622f60f79a395909545c86f44a592a9b422d188b4df10e1ee0f7d3e31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.093, DE 31 DE AGOSTO DE 1979\nDá a\ndenominação de \"Prof. Amadeu de Angelis\" à Escola\nEstadual de 1.º Grau do Arujá América, em\nArujá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Amadeu de Angelis\" a\nEscola Estadual de 1.° Grau do Arujá América, em\nArujá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02094",
+   "short": "Lei 2094/1979",
+   "title": "Lei nº 2.094, de 31/08/1979 (Dá denominação de \"Prof. José Antonio Bortolozzo\" à EEPG da Cidade Kemel, em Poá.)",
+   "url": "https://www.al.sp.gov.br/norma/31524",
+   "first_law": "lei-1979-02094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2094-31.08.1979.html",
+     "sha256": "d70ad46179cb5418e64d253e409340d9c55a3813f9fdfd4d7f30f64b289ec515",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.094, DE 31 DE AGOSTO DE 1979\nDá a\ndenominação de \"Prof. José Antonio Bortolozzo\"\nà Escola Estadual de 1.º Grau da Cidade Kemel, em\nPoá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. José Antonio\nBortolozzo\" a Escola Estadual de 1.º Grau da Cidade Kemel, em\nPoá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02095",
+   "short": "Lei 2095/1979",
+   "title": "Lei nº 2.095, de 31/08/1979 (Dá denominação de \"Dr. Geraldo Correia de Carvalho\" à EEPG de Vila Albertina, em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/31526",
+   "first_law": "lei-1979-02095",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2095-31.08.1979.html",
+     "sha256": "5a19a05ff127244befbf753751330c9b81e9fe4ebe159bc433ee8f368afa7b68",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.095, DE 31 DE AGOSTO DE 1979\nDá a\ndenominação de \"Dr. Geraldo Correia de Carvalho\" à\nEscola Estadual de 1.º Grau de Vila Albertina, em Ribeirão\nPreto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Geraldo Correia de\nCarvalho\" a Escola Estadual de 1.º Grau de Vila Albertina, em\nRibeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto\nde 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível\nII) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02096",
+   "short": "Lei 2096/1979",
+   "title": "Lei nº 2.096, de 31/08/1979 (Dá denominação de \"Jornalista Vladimir Herzog\" à EEPG de Vila Duzzi, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/31528",
+   "first_law": "lei-1979-02096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/original-lei-2096-31.08.1979.html",
+     "sha256": "3fdea08f164be79532395bf2bc8041c42e0bf1e8b559f91be3bcb8747c4ce28e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.096, DE 31 DE AGOSTO DE 1979\nDá denominação de \"Jornalista Vladimir Herzog\" à EEPG de Vila Duzzi, em São Bernardo do Campo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Jornalista Vladimir Herzog\" a Escola Estadual de 1º Grau de Vila Duzzi, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02097",
+   "short": "Lei 2097/1979",
+   "title": "Lei nº 2.097, de 31/08/1979 (Dá denominação de \"Profª Adélia Monteiro\" à EEPG do Bairro do Campo Grande, em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31530",
+   "first_law": "lei-1979-02097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2097-31.08.1979.html",
+     "sha256": "617b87ba3d4bdbeb9fd7c727a27d11b367ddcf92f9c81ba41af579b4132ec096",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.097, DE 31 DE AGOSTO DE 1979\nDá a denominação de\n«Prof.ª Adélia Monteiro» à Escola Estadual de\n1.º Grau do Bairro do Campo Grande, em Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof.ª Adélia Monteiro» a Escola Estadual\nde 1.º Grau do Bairro do Campo Grande, em Jacareí, criada pelo\nDecreto n. 13.529, de 15 de maio de 1979.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02098",
+   "short": "Lei 2098/1979",
+   "title": "Lei nº 2.098, de 31/08/1979 (Dá denominação de \"Verano Câmara\" à EEPG(A) do Jardim Pitoresco, em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31532",
+   "first_law": "lei-1979-02098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2098-31.08.1979.html",
+     "sha256": "8b4403e35e255219892b5c049a33342500e2cc58d4c8475e18a442768505d733",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.098, DE 31 DE AGOSTO DE 1979\nDá a\ndenominação de «Verano Câmara» à\nEscola Estadual de 1.º Grau (Agrupada) do Jardim Pitoresco, em\nJacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Verano Câmara» a Escola Estadual\nde 1.º Grau (Agrupada) do Jardim Pitoresco, em Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02099",
+   "short": "Lei 2099/1979",
+   "title": "Lei nº 2.099, de 31/08/1979 (Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais de Votuporanga\", com sede em Votuporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/31534",
+   "first_law": "lei-1979-02099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2099-31.08.1979.html",
+     "sha256": "5c9c75537b91bc6c214a3a44c9ee2a0d7a7142721111a4dcab2188d6cf8ba892",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.099, DE 31 DE AGOSTO DE 1979\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Votuporanga, com sede em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação de\nPais e Amigos dos Excepcionais de Votuporanga, com sede em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agosto de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agosto de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02100",
+   "short": "Lei 2100/1979",
+   "title": "Lei nº 2.100, de 05/09/1979 (Dá denominação de \"Padre Agnaldo Sebastião Vieira\" à EEPSG de Vila Guiomar, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/31548",
+   "first_law": "lei-1979-02100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2100-05.09.1979.html",
+     "sha256": "c8d0ef5b4c9c1d4ef2f7b7e486fec9f2468c5a3ccc074a7b18ef1ebb3299de27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.100, DE 5 DE SETEMBRO DE 1979\nDá a denominação de\n\"Padre Agnaldo Sebastião Vieira\" à Escola Estadual de\n1.° e 2.° Graus de Vila Guiomar, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Padre Agnaldo Sebastião Vieira\" a Escola Estadual\nde 1.° e 2.° Graus de Vila Guiomar, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretora (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02101",
+   "short": "Lei 2101/1979",
+   "title": "Lei nº 2.101, de 05/09/1979 (Dá denominação de \"Vereador Euclides Miranda\" à EEPG da Vila Yolanda da Costa e Silva, em Sumaré.)",
+   "url": "https://www.al.sp.gov.br/norma/31550",
+   "first_law": "lei-1979-02101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2101-05.09.1979.html",
+     "sha256": "b8d773c2ee094849a5144055d0e455d37624d9841e178b1cc9cf44e00cda9476",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.101, DE 5 DE SETEMBRO DE 1979\nDá a\ndenominação de \"Vereador Euclides Miranda\" à\nEscola Estadual de 1.° Grau da Vila Yolanda da Costa e Silva, em\nSumaré\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Vereador Euclides Miranda\" a Escola Estadual de 1.°\nGrau da Vila Yolanda da Costa e Silva, em Sumaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretora (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02102",
+   "short": "Lei 2102/1979",
+   "title": "Lei nº 2.102, de 05/09/1979 (Dá denominação de \"Deputado João Hornos Filho\" à EEPG de Vila Cristina, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/31552",
+   "first_law": "lei-1979-02102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2102-05.09.1979.html",
+     "sha256": "7f1500a6159833205cd9ce3aaeb3613208fd259feacb76a6b179274922c21418",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.102, DE 5 DE SETEMBRO DE 1979\nDá a\ndenominação de \"Deputado João Hornos Filho\"\nà Escola Estadual de 1.° Grau de Vila Cristina, em\nCarapicuíba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Deputado João\nHornos Filho\" a Escola Estadual de 1.° Grau de Vila Cristina, em\nCarapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretora (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02103",
+   "short": "Lei 2103/1979",
+   "title": "Lei nº 2.103, de 05/09/1979 (Dá denominação de \"Profª Edir Helen Sgavioli Faccioli\" à EEPSG de Boracéia.)",
+   "url": "https://www.al.sp.gov.br/norma/31553",
+   "first_law": "lei-1979-02103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2103-05.09.1979.html",
+     "sha256": "61c3c0d4ae0af41337a16df2d02607458f8965d70213351429dee6e723ac11f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.103, DE 5 DE SETEMBRO DE 1979\nDá a\ndenominação de \"Prof.ª Edir Helen Sgavioli Faccioli\"\nà Escola Estadual de 1.° e 2.° Graus de Boracéia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Edir Helen\nSgavioli Faccioli\" a Escola Estadual de 1.° e 2.° Graus de\nBoracéia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02104",
+   "short": "Lei 2104/1979",
+   "title": "Lei nº 2.104, de 05/09/1979 (Declara de utilidade pública a \"Fundação Araçatubense de Promoção Social\", com sede em Araçatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/31555",
+   "first_law": "lei-1979-02104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2104-05.09.1979.html",
+     "sha256": "67637aac4cd324ed174370b5bfeee9dd755f5801256ef38d8b46dc4ea27979f0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.104, DE 5 DE SETEMBRO DE 1979\nDeclara de utilidade\npública a Fundação Araçatubense de\nPromoção Social, com sede em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Fundação\nAraçatubense de Promoção Social, com sede em\nAraçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Asessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02105",
+   "short": "Lei 2105/1979",
+   "title": "Lei nº 2.105, de 05/09/1979 (Declara de utilidade pública o \"Lar André Luiz de Interlagos\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31557",
+   "first_law": "lei-1979-02105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2105-05.09.1979.html",
+     "sha256": "454488cddd670251c4385e392f9ef8f107c7da25688abe5b3b0a191b7b2c546e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.105, DE 5 DE SETEMBRO DE 1979\nDeclara de utilidade pública o \"Lar André Luiz de Interlagos\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Lar André Luiz de Interlagos\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02106",
+   "short": "Lei 2106/1979",
+   "title": "Lei nº 2.106, de 05/09/1979 (Declara de utilidade pública o \"Serviço de Obras Sociais - S.O.S.\" - com sede em Itapetininga.)",
+   "url": "https://www.al.sp.gov.br/norma/31559",
+   "first_law": "lei-1979-02106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2106-05.09.1979.html",
+     "sha256": "d850def341300a9935d65d511afb74252ef2a309ca795bd58822805239c7892b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.106, DE 5 DE SETEMBRO DE 1979\nDeclara de utilidade pública o \"Serviço de Obras Sociais - S.O.S.\", com sede em Itapetininga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Serviço de Obras Sociais - S.O.S.\", com sede em Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02107",
+   "short": "Lei 2107/1979",
+   "title": "Lei nº 2.107, de 10/09/1979 (Dá nova redação ao Artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/42088'>Lei n. 6.817, de 23 de junho de 1962</a>)",
+   "url": "https://www.al.sp.gov.br/norma/31561",
+   "first_law": "lei-1979-02107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2107-10.09.1979.html",
+     "sha256": "88d3f30e8dd231dce698e2f9c352bbbeefb50383a6cd315b06945a3dd73f7a51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.107, DE 10 DE SETEMBRO DE 1979\nDá nova redação ao Artigo 1.° da Lei n. 6.817, de 23 de junho de 1962\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo único - O Artigo 1.° da Lei n. 6.817, de 23 de junho de 1962, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Fica a Fazenda do Estado autorizada a alienar, por\ndoação, à Associação Desportiva\n\"Polícia Militar do Estado de São Paulo\", o imóvel cedido\nem comodato por força da Lei n. 5.140, de 7 de janeiro de\n1959.\"\nPalácio dos Bandeirantes, 10 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 10 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02108",
+   "short": "Lei 2108/1979",
+   "title": "Lei nº 2.108, de 14/09/1979 (Dá denominação de \"Dr. Plauto José Holtz Moraes\" ao Centro de Saúde V, do Sarapuí.)",
+   "url": "https://www.al.sp.gov.br/norma/31563",
+   "first_law": "lei-1979-02108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2108-14.09.1979.html",
+     "sha256": "7e0a94094c8edc242f036c0a397ad23d086587358d5cc5e95f9fc52f621228fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.108, DE 14 DE SETEMBRO DE 1979\nDá a\ndenominação de «Dr. Plauto José Holtz\nMoraes» ao Centro de Saúde V de Sarapuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. Plauto José Holtz Moraes» o Centro de Saúde V de Sarapuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de setembro de 1979.\nPAULO SALIM MALUF\nAdib Domingos Jatene\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 14 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02110",
+   "short": "Lei 2110/1979",
+   "title": "Lei nº 2.110, de 14/09/1979 (Declara de utilidade pública o \"Lar Escola Maria Imaculada\", com sede em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/31572",
+   "first_law": "lei-1979-02110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2110-14.09.1979.html",
+     "sha256": "f3e1edc8ebc5c2cf2b66b49312a3761240c8bc5c8777d34b3adcefbd7c2f0878",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.110, DE 14 DE SETEMBRO DE 1979\nDeclara de utilidade pública o «Lar Escola Maria Imaculada», com sede em Itapecerica da Serra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o «Lar Escola Maria Imaculada», com sede em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 14 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02111",
+   "short": "Lei 2111/1979",
+   "title": "Lei nº 2.111, de 17/09/1979 (Dá denominação de \"Prof. Ronaldo Garibaldi Peretti\" à EEPG do Jardim Irene, 17ª DE DRECAP-3, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31574",
+   "first_law": "lei-1979-02111",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2111-17.09.1979.html",
+     "sha256": "d7f9c211014f139ad785b245efef6f629012a90ff1d61f1372eafe66878aadd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.111, DE 17 DE SETEMBRO DE 1979\nDá a\ndenominação de «Prof. Ronaldo Garibaldi\nPeretti» à Escola Estadual de 1.° Grau do Jardim\nIrene, 17.ª DE, DRECAP-3, na Capital\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do Artigo 26\nda Constituição do Estado (Emenda Constitucional n.\n2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof. Ronaldo Garibaldi Peretti» a Escola\nEstadual de 1.° Grau do Jardim Irene, 17.ª DE, DRECAP-3, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 17 de setembro de 1979.\na) ROBSON MARINHO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de setembro de 1979.\na) Nivaldo Campos Camargo - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02112",
+   "short": "Lei 2112/1979",
+   "title": "Lei nº 2.112, de 17/09/1979 (Declara de utilidade pública a \"Instituição Assistencial Cristã Lar Mãe Mariana\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31576",
+   "first_law": "lei-1979-02112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2112-17.09.1979.html",
+     "sha256": "d7515729e78b516a6e91afea4d61dc312f884f86ca9d89b96efc9fb10a94195f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.112, DE 17 DE SETEMBRO DE 1979\nDeclara de utilidade\npública a Instituição Assistencial Cristã\n«Lar Mãe Mariana», com sede na Capital\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do Artigo 26\nda Constituição do Estado (Emenda Constitucional n.\n2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Instituição\nAssistencial Cristã «Lar Mãe Mariana», com sede na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 17 de setembro de 1979.\na) ROBSON MARINHO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de setembro de 1979.\na) Nivaldo Campos Camargo - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02113",
+   "short": "Lei 2113/1979",
+   "title": "Lei nº 2.113, de 21/09/1979 (Dá denominação de \"Prof. Antonio Biscaino Marin\" à EEPG do Jardim Jussara, em Dracena.)",
+   "url": "https://www.al.sp.gov.br/norma/31578",
+   "first_law": "lei-1979-02113",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2113-21.09.1979.html",
+     "sha256": "4b8638fd25f6732a48c46889b205961b95408279c7f7d00129776212672941d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.113, DE 21 DE SETEMBRO DE 1979\nDá a\ndenominação de «Prof. Antonio Biscaino Marin»\nà Escola Estadual de 1.° Grau do Jardim Jussara, em Dracena\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof. Antonio Biscaino Marin» a Escola\nEstadual de 1.° Grau do Jardim Jussara, em Dracena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02114",
+   "short": "Lei 2114/1979",
+   "title": "Lei nº 2.114, de 21/09/1979 (Declara de utilidade pública a \"Casa da Fraternidade\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31580",
+   "first_law": "lei-1979-02114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2114-21.09.1979.html",
+     "sha256": "e4cff8b902b96564fdd7fe8d5b6f4473b5136fd290a276f7dbcea0ab80ec69ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.114, DE 21 DE SETEMBRO DE 1979\nDeclara de utilidade pública a «Casa da Fraternidade», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a «Casa da Fraternidade», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02115",
+   "short": "Lei 2115/1979",
+   "title": "Lei nº 2.115, de 21/09/1979 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Jacareí, faixas de terras, situadas nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/31582",
+   "first_law": "lei-1979-02115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2115-21.09.1979.html",
+     "sha256": "4d11aef51015647b85a8f45ea2c0c4d64741a3311baf470949aa9a8e0648732b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.115, DE 21 DE SETEMBRO DE 1979\nAutoriza\na Fazenda do Estado a alienar, por doação, ao\nMunicípio\nde Jacarei, faixas de terras, situadas nessa localidade\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nFica a Fazenda do Estado autorizada a alienar, por doação,\nao Município de Jacareí, 3 (três) faixas de\nterras, situadas nessa localidade, destinadas a alargamento e\nretificação de estrada, caracterizadas na Planta n.\n4.380, da Procuradoria Geral do Estado, assim descritas e\nconfrontadas:\nÁrea I\n- inicia no «0» situado na intersecção do\nalinhamento lateral esquerdo da Estrada de Campo Grande, no sentido\ncidade-bairro, com o acesso principal à sede da propriedade\nsuburbana do instituto de Menores Margarida Galvão,\nconstituída pelas antigas chácaras Boa Vista e Molina;\ndesse ponto segue em reta no rumo de 5º45'NW e distância\nde 124,50m (cento e vinte e quatro metros e cinquenta centímetros),\nacompanhando o alinhamento lateral antigo da Estrada de Campo Grande,\nem direção à cidade, até atingir o ponto\n1; daí, prossegue acompanhando com distância de\n164,20m (cento e sessenta e quatro metros e vinte centímetros),\naté atingir o ponto 2, onde, após defletir à\ndireita, segue pela cerca que define o novo alinhamento lateral da\nEstada de Campo Grande, na distância de 158,10m (cento e\ncinquenta e oito metros e dez centímetros), até as\nproximidades de uma igrejinha onde deflete à esquerda na\ndistância de 1m (hum metro); daí, deflete à\ndireita e segue com rumo de 1º35'SE e distância de 130m\n(cento e trinta metros), até atingir o ponto 3; desse ponto,\ndeflete à direita e segue por uma distância de 7m (sete\nmetros), até atingir o ponto 0, onde teve início,\nencerrando a área de 1.840m² (hum mil, oitocentos e\nquarenta metros quadrados);\nÁrea\nII - inicia no ponto 4, situado na\nintersecção do alinhamento lateral esquerdo da Estrada\nde Campo Grande, no sentido cidade-bairro, com o acesso principal à\nsede da propriedade suburbana do Instituto de Menores Margarida\nGalvão, constituído pelas antigas chácaras Boa\nVista e Molina; desse ponto, segue em curva circular à\nesquerda com desenvolvimento de 5,20m (cinco metros e vinte\ncentímetros), até encontrar o ponto 5; daí,\nsegue em linha reta numa distância de 323m (trezentos e vinte e\ntrês metros) e rumo de 48º00'SE, até encontrar o\nponto 6; daí, segue em curva circular à esquerda de\nraio de 241m (duzentos e quarenta e um metros), e desenvolvimento de\n70m (setenta metros), até atingir o ponto 7, de onde prossegue\nem linha reta numa distância de 110,10m (cento e dez metros e\ndez centímetros) e rumo de 14º00'SE, até encontrar\no ponto 8; desse ponto segue em curva circular à esquerda com\ndesenvolvimento de 6m (seis metros), até encontrar o ponto 9,\nsituado junto à cerca limítrofe do IMMG; daí,\ndefletindo à direita, segue em curva circular à\ndireita, acompanhando a referida cerca de divisa numa distância\nde 6,20m (seis metros e vinte centímetros) até\nencontrar o ponto 10; desse ponto segue em reta acompanhando a cerca\nde divisa, que define o alinhamento lateral atual da Estrada de Campo\nGrande, numa distância de 143,10m (cento e quarenta e três\nmetros de dez centímetros) e rumo de 12º00NW, até\nencontrar o ponto 11; nesse ponto, após defletir à\ndireita, prossegue acompanhando a cerca de divisa, coincidente com o\natual alinhamento lateral da Estrada de Campo Grande, numa distância\nde 360m (trezentos e sessenta metros), até encontrar o ponto\n12, de onde segue em curva circular à direita sempre\nacompanhando a cerca de divisa lindeira à Estrada de Campo\nGrande, numa distância de 7m (sete metros) até\nencontrar o ponto 4, onde se iniciou, encerrando a área de\n1.614,01m² (hum mil, seiscentos e quatorze metros e um\ndecímetro quadrado).\nÁrea\nIII - inicia no ponto 13, situado junto\nao acesso à zeladoria do Instituto de Menores Margarida\nGalvão; desse ponto, segue em reta, numa distância de\n140,20m (cento e quarenta metros e vinte centímetros) e rumo\nde 60º00'SE, até encontrar o ponto 14, onde segue em\ncurva circular à esquerda, com raio de 29,50m (vinte e nove\nmetros e cinquenta centímetros) e desenvolvimento de 30,75\n(trinta metros e setenta e cinco centímetros), até\natingir o ponto 15; daí, segue em reta numa distância de\n105,20m (cento e cinco metros e vinte centímetros), e rumo de\n67º00'NE, até encontrar o ponto 16, coincidente com a\ncerca limítrofe do IMMG; desse ponto, defletindo à\ndireita, segue pela cerca de divisa que define o limite do atual\nleito da referida estrada, numa distância de 6,30m (seis metros\ne trinta centímetros), até atingir o ponto 17; daí,\nsegue em reta pela mesma cerca numa distância de 98m (noventa e\noito metros) e rumo de 70º00'SW, até encontrar o ponto\n18, onde inicia curva irregular à direita com desenvolvimento\nde 31m (trinta e um metros), acompanhando a cerca, até atingir\no ponto 19; desse ponto, segue em reta pela cerca, numa distância\nde 75m (setenta e cinco metros) e rumo de 58º00'NW, até\nencontrar o ponto 20, onde, fazendo deflexão à direita,\nsegue em reta acompanhando a cerca de divisa e percorre a distância\nde 65,20m (sessenta e cinco metros e vinte centímetros) com\nrumo de 56º00'NW, até atingir o ponto 13, onde teve\ninício, encerrando a área de 1.071,09 m² (hum mil,\nsetenta e um metros quadrados e nove decímetros\nquadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndos imóveis para o fim a que se destinam e que impeçam\na sua transferência a qualquer título, estipulando-se\nque, em caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 21 de setembro de 1979.\nPAULO\nSALIM MALUF\nJosé Carlos Ferreira\nde Oliveira\nSecretário da Justiça\nAntonio\nSalim Curiati\nSecretário da Promoção\nSocial\nPublicada na Assessoria\nTécnico-Legislativa, aos 21 de setembro de 1979.\nEsther\nZinsly\nDiretor (Divisão - Nível II) - Subst.\nLEI N. 2.115, DE 21 DE SETEMBRO DE 1979\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de Jacareí,\nfaixas de terras, situadas nessa localidade\nRetificação\nArtigo 1.º\nÁrea III\n- 18.ª linha -\nonde se lê:\n\"... (.... e vinte\ncentimteros).....\"\nIeia-se:\n(.... e vinte centímetros).....\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02116",
+   "short": "Lei 2116/1979",
+   "title": "Lei nº 2.116, de 21/09/1979 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Rancharia, terreno situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/31584",
+   "first_law": "lei-1979-02116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2116-21.09.1979.html",
+     "sha256": "a475fd2383433a4485ca31223d5de7822e596d1e9666790a2e4bdb0e115cd197",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.116, DE 21 DE SETEMBRO DE 1979\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Município\nde Rancharia, terreno situado nessa localidade\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta o eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Fica a Fazenda do Estado autorizada a alienar, por doação,\nao Município de Rancharia, faixa de terras, situada nessa\nlocalidade, com 440m² (quatrocentos e quarenta metros\nquadrados), destinada à passagem das redes de água e\nesgoto e águas pluviais, caracterizada no Desenho n.º\n006, da Procuradoria Geral do Estado, assim descrita e confrontada:\nInicia no ponto \"A\", situado no alinhamento da Rua\nJoaquim Pereira de Carvalho; daí, segue na distância de\n5,50m (cinco metros e cinquenta centímetros), até\nencontrar o ponto n.° 1, situado no alinhamento da mesma rua;\ndaí, deflete à direita e segue na distância de 80m\n(oitenta metros), confrontando com Próprio Estadual, até\nencontrar o ponto n.º 2, situado no alinhamento predial da Rua\nJoaquim Pedro da Silva; daí, deflete à direita, e segue\nna distância de 5,50m (cinco metros e cinquenta\ncentímetros),\naté encontrar o ponto \"D\", situado também no\nalinhamento dessa rua; daí, deflete à direita, e segue\nconfrontando com propriedade da Prefeitura Municipal, na\ndistância\nde 80m (oitenta metros), até encontrar o ponto \"A\"\ninicial, encerrando a área de 440m² (quatrocentos e\nquarenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da escritura\ndeverão constar cláusula, termos e condições\nque assegurem a efetiva utilização do imóvel\npara o fim a que se destina e que impeçam a sua transferência,\na qualquer título, estipulando-se que, em caso de\ninadimplemento, será o contrato rescindido, independentemente\nde indenização por benfeitorias realizadas.\nArtigo\n3.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 21 de\nsetembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos\nFerreira de Oliveira\nSecretário da Justiça\nAdib\nDomingos Jatene\nSecretário da Saúde\nPublicada na\nAssessoria Técnico-Legislativa, aos 21 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02117",
+   "short": "Lei 2117/1979",
+   "title": "Lei nº 2.117, de 26/09/1979 (Dá denominação de \"Laurindo Battaiola\" à EEPG de Barra Bonita.)",
+   "url": "https://www.al.sp.gov.br/norma/31586",
+   "first_law": "lei-1979-02117",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2117-26.09.1979.html",
+     "sha256": "cb76b6493cc0bde9da995f461da443193a93b258f3e86f4b6499949c62bdcb39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.117, DE 26 DE SETEMBRO DE 1979\nDá a denominação de \"Laurindo Battaiola\" à Escola Estadual de 1.° Grau de Barra Bonita\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do Artigo 26\nda Constituição do Estado (Emenda Constitucional n.\n2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Laurindo Battaiola\" a Escola Estadual de 1.° Grau de Barra Bonita, em Barra Bonita.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 26 de setembro de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de scetembro de 1979.\na) Nivaldo Campos Camargo, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02118",
+   "short": "Lei 2118/1979",
+   "title": "Lei nº 2.118, de 26/09/1979 (Dá denominação de \"Profª Eulália Silva\" à EEPG do Jardim Margarida, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31588",
+   "first_law": "lei-1979-02118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2118-26.09.1979.html",
+     "sha256": "dd55c22114c921f7d1bb334b6bb71abfc42150846febe717f0615cd8903b040a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.118, DE 26 DE SETEMBRO DE 1979\nDá a\ndenominação de \"Prof.ª Eulália Silva\" à\nEscola Estadual de 1.° Grau do Jardim Margarida, na Capital\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE\nSÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade de seu\nPresidente, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 do outubro de 1969) a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Eulália Silva\" a Escola Estadual de 1.° Grau do Jardim Margarida, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data do sua publicação.\nAssembléia Legislativa do Estado do São Paulo, aos 26 de setembro de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 26 de setembro de 1979.\na) Nivaldo Campos Camargo, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02119",
+   "short": "Lei 2119/1979",
+   "title": "Lei nº 2.119, de 26/09/1979",
+   "url": "https://www.al.sp.gov.br/norma/31590",
+   "first_law": "lei-1979-02119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2119-26.09.1979.html",
+     "sha256": "db8b7ffa6d9f4524d60434ff817f428bcd8df42a473d20c790bb68778c146bcd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.119, DE 26 DE SETEMBRO DE 1979\nReajusta os valores das escadas de vencimentos e salários dos integrantes dos Quadros Especiais de que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os valores das escalas de vencimentos e salários fixados no Anexo 4 do Artigo 1º da Lei n. 1.891, de 10 de dezembro de 1978, para os integrantes dos Quadros Especiais de que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969, com a redação dada por Lei de 10 de dezembro de 1970, (vetado) ficam reajustados na seguinte conformidade:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Aplica-se o disposto nesta lei, nas mesmas bases e condições aos inativos dos Quadros Especiais de que trata esta lei, inclusive aos que passaram à inatividade anteriormente à instituição desses Quadros (vetado).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Vetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - As despesas resultantes da aplicação desta lei correrão à conta das dotações consignadas no Orçamento-Programa.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Esta lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de março de 1970.\nPalácio dos Bandeirantes, 26 de setembro de 1979.\nPAULO SALIM MALUF\nAffonso Celso Pastore\nSecretário da Fazenda\nLeon Alexandr\nSecretário dos Transportes\nRubens Vaz da Costa\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, a 26 de setembro de 1979\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\nLEI N. 2.119, DE 26 DE SETEMBRO DE 1979\nPartes vetadas pelo Governador do Estado e mantidas pela Assembléia Legislativa do projeto que se transformou na Lei n. 2.119, de 26 de setembro de 1979, que reajusta os valores das escalas de vencimentos e salários dos integrantes dos Quadros Especiais\nde que trata o Artigo 13 do Decreto-lei de 18 de setembro de 1969\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Robson Marinho, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), os seguintes dispositivos da Lei n. 2.119, de 26 de setembro de 1979, da qual passam a fazer parte integrante:\nArtigo 1º - ................. e de que trata o artigo 5º da Lei n. 10.410, de 28 de outubro de 1971, ...............................................\nArtigo 2º - ..................ficando-lhes assegurada a equivalência dos seus proventos com os vencimentos dos ativos, ainda que dos Quadros da atual FEPASA - Ferrovia Paulista S.A., devendo essa equivalência prevalecer nos casos em que o ato exerça a mesma função, mesmo com nova denominação.\nArtigo 3º - Fica assegurada aos integrantes, ativos e inativos, dos Quadros Especiais de que trata o artigo 1º, a diferença existente entre a remuneração dos integrantes do atual Quadro da FEPASA - Ferrovia Paulista S.A., e os seus vencimentos ou proventos, nos casos em que haja similitude de funções, ainda que com denominações diferentes.\nArtigo 4º - Fica concedido aos servidores inativos e aos beneficiários servidores falecidos da FEPASA - Ferrovia Paulista S.A., oriundos das antigas estradas de ferro de propriedade, administração ou controle acionário do Estado, complemento de proventos ou pensão, cuja importância corresponderá à diferença entre o que percebem e os vencimentos ou salários dos respectivos paradigmas em atividade.\nAssembléia Legislativa do Estado de São Paulo, aos 5 de novembro de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 5 de novembro de 1979.\na) Nivaldo Campos Camargo, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02120",
+   "short": "Lei 2120/1979",
+   "title": "Lei nº 2.120, de 28/09/1979 (Autoriza a Fazenda do Estado, a ceder, em comodato, à Legião Mirim de Pederneiras, imóvel situado nesse Município)",
+   "url": "https://www.al.sp.gov.br/norma/31596",
+   "first_law": "lei-1979-02120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2120-28.09.1979.html",
+     "sha256": "bdb041be2f649d406b4a78b2c24bc0c54b15708b3807a4850e2fe06e1f09a2fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.120, DE 28 DE SETEMBRO DE 1979\nAutoriza\na Fazenda do Estado a ceder, era comodato, à Legião Mirim\nde Pederneiras, imóvel situado nesse município\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a ceder, em comodato, pelo\nprazo de 20 (vinte) anos, à Legião Mirim de Pederneiras, o\nimóvel, com benfeitorias, situado à Rua Eliazar\nBraga, n.º 331, nessa mesma cidade, caracterizado na Planta\nn.º 5.567 da Procuradoria Geral do Estado, cujo terreno é\nassim descrito e confrontado:\nfaz frente para a Rua Eliazar Braga,\nnuma extensão de 11m (onze metros) e fundos com\npropriedade de Francisco Fernandes Mota Filho, também com a\nextensão\nde 11m (onze metros); lateralmente, à esquerda, numa\nextensão de 22m (vinte e dois metros), confronta com a\npropriedade de Waldomiro Neurbben, ou Waldomiro Neubern Penteado, e\nà direita, numa extensão de 22m (vinte e dois metros),\ncom a propriedade de Rubens do Amaral Carvalho, encerrando a\nárea de 242m² (duzentos e quarenta e dois metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas,\ntermos e condições que assegurem a efetiva\nutilização do imóvel para o fim a que se destina e\nque impeçam sua transferência, a qualquer título,\nestipulando-se que, no caso de inadimplemento, será o contrato\nrescindido independentemente de indenização por\nbenfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel a que se refere esta lei será\nrestituído ao Estado, independentemente de\nindenização por quaisquer benfeitorias, ao término\ndo prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02121",
+   "short": "Lei 2121/1979",
+   "title": "Lei nº 2.121, de 28/09/1979 (Dá denominação de \"Attilio Balbo\" à rodovia que liga o Município de Ribeirão Preto ao de Sertãozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/31598",
+   "first_law": "lei-1979-02121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2121-28.09.1979.html",
+     "sha256": "2abc8fa0ab9c6580c45437ac061220291238cda32c1c3c7a96d376933efe8b39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.121, DE 28 DE SETEMBRO DE 1979\nDá a denominação de «Attílio\nBalbo» à rodovia que liga o Município de\nRibeirão Preto ao de Sertãozinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se «Attílio Balbo» a estrada de rodagem\nque interliga os Municípios de Ribeirão Preto e\nSertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º -\nEsta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 28 de\nsetembro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02123",
+   "short": "Lei 2123/1979",
+   "title": "Lei nº 2.123, de 28/09/1979",
+   "url": "https://www.al.sp.gov.br/norma/31602",
+   "first_law": "lei-1979-02123",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2123-28.09.1979.html",
+     "sha256": "21ae200b66af3c30228f10786f85938f84a8cc24cabcab35e07e2d6b90d73b3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.123, DE 28 DE SETEMBRO DE 1979\nAltera a redação de dispositivos das Leis que especifica: Lei nº 6544, de 30/11/61; Lei nº 1299, de 02/05/77; Lei nº 1732, de 14/07/78; Lei nº 1941, de 11/01/79; Lei nº 1311, de 17/05/77; Lei nº 1331, de 27/05/77, todas que denominaram escolas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passam a vigorar com a seguinte redação:\nI - o Artigo 1º da Lei n. 6.544, de 30 de novembro do 1961:\n\"Artigo 1º - Passa a denominar-se \"Joaquim Rodrigues Madureira\" a Escola Estadual de 1º Grau do Bairro de Vista Alegre, em Bauru\";\nII - o Artigo 1º da Lei n. 1.299, de 2 de maio de 1977:\n\"Artigo 1º - Passa a denominar-se \"Monsenhor José Vita\" a Escola Estadual de 1º Grau de Abernéssia, em Campos do Jordão\";\nIII - o Artigo 1º da Lei n. 1.732, de 14 de julho de 1978:\n\"Artigo 1º - Passa a denominar-se \"Prof.ª Clary Brandão Bertoneirvi\" a Escola Estadual de 1º Grau de Vila das Paineiras, em Votuporanga\";\nIV - o Artigo 1º da Lei n. 1.941, de 11 de janeiro de 1979:\n\"Artigo 1º - Passa a denominar-se \"Gertrudes Éder\" a Escola Estadual de 1º Grau do Bairro Hitoshi, em Itapecerica da Serra\";\nV - o Artigo 1º da Lei n. 1.311, de 17 de maio de 1977:\n\"Artigo 1º - Passa a denominar-se \"Prof. Angelo Gosuen\" a Escola Estadual de 1º Grau, do Jardim Brasilândia, em Franca\";\nVI - o inciso II, do Artigo 1º da Lei n. 1.331, de 27 de maio de 1977:\n\"Artigo 1º ..........................................................\nI -..................................................................\nII - Escola Estadual de 1º Grau \"Dom Henrique Mourão\", a Escola Estadual de 1º Grau de Lins\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes; 28 de setembro de 1979.\nPaulo Salim Maluf\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02124",
+   "short": "Lei 2124/1979",
+   "title": "Lei nº 2.124, de 28/09/1979",
+   "url": "https://www.al.sp.gov.br/norma/31604",
+   "first_law": "lei-1979-02124",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2124-28.09.1979.html",
+     "sha256": "b25b2c253c3ac52b08bfec4f4e69fbe438a3ebe2c453ca5bb8f766652da4c080",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.124, DE 28 DE SETEMBRO\nDE 1979\nAltera a redação do Artigo 1.º\ne do seu inciso I, da Lei de 4 de novembro de 1971, que autorizou o\nDepartamento de Estradas de Rodagem\na permutar imóveis\nsituados no Município e Comarca de Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa\ndecreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O\nArtigo 1.º e o seu inciso I, da Lei de 4 de novembro de 1971,\nque autorizou o Departamento de Estradas de Rodagem a permutar\nimóveis situados no Município e Comarca de Ribeirão\nPreto, passam a ter a seguinte redação:\n«Artigo\n1.º - Fica o Departamento de Estradas de Rodagem autorizado a\npermutar pura e simplesmente, imóvel de sua propriedade, com\n26.820m² (vinte e sete mil oitocentos e vinte metros\nquadrados), por outros, pertencentes a Baudilio Biagi, com a área\ntotal de 229.555m² (duzentos e vinte e nove mil, quinhentos e\ncinquenta e cinco metros quadrados), situados no Município e\nComarca de Ribeirão Preto, assim descritos e confrontados:\nI\n- Imóvel pertencente ao Departamento de Estradas de Rodagem,\ncaracterizado no Desenho n. 1.589 - ST. 8 - fls. 126 do Processo n.\n58.862, de 1956 - DER:\ninicia no ponto \"A\" situado na\ndivisa do DER com Baudilio Biagi, na estaca 2.377+6m, seguindo em\nlinha reta, confrontando com Baudilio Biagi, na distância de\n120m (cento e vinte metros) até o ponto \"B\"; aí\ndeflete à esquerda 90º e vai ter ao ponto «C»,\ndistante 50m (cinquenta metros), onde deflete à\nesquerda 90º e segue nesta direção 50m\n(cinquenta metros)\naté o ponto \"D\", onde deflete novamente 90º à\ndireita e vai ter ao ponto \"E\", distante 50m (cinquenta\nmetros); aí deflete 90º à esquerda e segue nesta\ndireção\n102m (cento e dois metros) até o ponto «F», onde\ntermina a confrontação com Baudilio Biagi, e passa a\ndivisar com o próprio DER,defletindo à direita e\npercorrendo 88m (oitenta e oito metros) até o ponto\n«G»,\nonde termina a divisa do DER, e passa a confrontar novamente com\nBaudilio Biagi; ai defletindo à direita, vai ter ao ponto \"H\",\ndistante 352,50m (trezentos e trinta e dois metros e cinquenta\ncentímetros), onde termina a confrontação com\nBaudilio Biagi e passa a divisar com o DER; daí defletindo\nà\ndireita, vai ter ao ponto inicial «A», distante 82m\n(oitenta e dois metros), perfazendo esses rumos e distâncias a\nsuperfície de 26.820m² (vinte e seis mil, oitocentos e\nvinte metros quadrados).»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 28 de setembro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nLeon\nAlexandr\nSecretário dos Transportes\nPublicado na\nAssessoria Técnico-Legislativo, aos 28 de setembro de\n1979.\nEsther Zinsly\nDiretor (Divisão Nível II)\n- Subst.\nLEI N.\n2.124, DE 28 DE SETEMBRO DE 1979\nAltera a\nredação do artigo 1.º e do seu inciso I, da Lei de\n4 de novembro de 1971, que autorizou o Departamento de Estradas de\nRodagem a permutar imóveis situados no Município e\nComarca de Ribeirão Preto\nRetificação\nArtigo\n1.º\nonde se lê:\n\"I -.......... e va\nter ao ponto \"C\", .....\"\nleia-se:\n\"I -\n.... e vai ter ao ponto \"C\", ..........\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02125",
+   "short": "Lei 2125/1979",
+   "title": "Lei nº 2.125, de 28/09/1979 (Dá denominação de \"Profª Armanda Santina Polenti\" à EEPG do Bairro Jundiaí-Mirim, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31606",
+   "first_law": "lei-1979-02125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2125-28.09.1979.html",
+     "sha256": "61c93de4359850dae6772a85cb2f8469c08d891aad7a131296f2bbb2826813a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.125, DE 28 DE SETEMBRO DE 1979\nDá a denominação de\n\"Prof.ª Amanda Santina Polenti\" à Escola Estadual de\n1.° Grau do Bairro Jundiaí-Mirim, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof.ª Armanda Santina Polenti» a Escola\nEstadual de 1.° Grau do Bairro Jundiaí-Mirim, em\nJundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02126",
+   "short": "Lei 2126/1979",
+   "title": "Lei nº 2.126, de 28/09/1979 (Declara de utilidade pública a \"Associação Humanitária Amor e Caridade\", com sede em Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31608",
+   "first_law": "lei-1979-02126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2126-28.09.1979.html",
+     "sha256": "990fce8b3c677ea0219d92bbb3fa6bbf725ea575eb0f0a0793aaa865dbc56bfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.126, DE 28 DE SETEMBRO DE 1979\nDeclara de utilidade pública a Associação Humanitária Amor e Caridade, com sede em Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação\nHumanitária Amor e Caridade, com sede em Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicão.\nPalácio dos Bandeirantes, 28 de setembro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02127",
+   "short": "Lei 2127/1979",
+   "title": "Lei nº 2.127, de 28/09/1979 (Dá denominação de \"Italo Adami\" à EEPG da Fábrica Adami, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/31610",
+   "first_law": "lei-1979-02127",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2127-28.09.1979.html",
+     "sha256": "a7f3b2e51d7a362ba3ec159a114b75435ae92c4f09714e7f9eac82279e92c64d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.127, DE 28 DE SETEMBRO DE 1979\nDá a\ndenominação de \"Ítalo Adami\" à Escola Estadual de\n1.° Grau da Fábrica Adami, em Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Ítalo Adami\" a Escola Estadual de 1.° Grau da Fábrica Adami, em Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de setembro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02129",
+   "short": "Lei 2129/1979",
+   "title": "Lei nº 2.129, de 01/10/1979 (Declara de interesse turístico a \"Exposição de Orquídeas\" que se realiza anualmente, no mês de outubro, em Salto.)",
+   "url": "https://www.al.sp.gov.br/norma/31614",
+   "first_law": "lei-1979-02129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2129-01.10.1979.html",
+     "sha256": "59e81d1441ed9bffcc7777c3cbaf4853dea2424475bfedbd73ab227f9e8330ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.129, DE 01 DE OUTUBRO DE 1979\nDeclara de interesse turístico a \"Exposição de Orquídeas\" que se realiza anualmente, no mês de outubro, em Salto.\nO GOVERNADOR DO ESTADO SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de interesse turístico a Exposição de Orquídeas que se realiza anualmente em Salto, no mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1° de outubro de 1979.\nPAULO SALIM MALUF\nOtávio Celso da Silveira\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, a 1° de outubro de 1979.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02131",
+   "short": "Lei 2131/1979",
+   "title": "Lei nº 2.131, de 04/10/1979 (Institui o \"Dia do Zelador\", a ser comemorado, anualmente, em 11 de fevereiro.)",
+   "url": "https://www.al.sp.gov.br/norma/31622",
+   "first_law": "lei-1979-02131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2131-04.10.1979.html",
+     "sha256": "7dedce42557cd59ee42e3d70e0be40c3dc4ec22d23f927fc3f2a0834de9b2253",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.131, DE 4 DE OUTUBRO DE 1979\nInstitui o \"Dia do Zelador\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica instituído o \"Dia do Zelador\", a ser comemorado, anualmente, no dia 11 de fevereiro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nSebastião de Paula Coelho\nSecretário de Relações do Trabalho\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02132",
+   "short": "Lei 2132/1979",
+   "title": "Lei nº 2.132, de 04/10/1979 (Declara de utilidade pública o \"Centro Espírita Amor e Caridade da Vinha do Mestre\", com sede em Santa Bárbara D'Oeste.)",
+   "url": "https://www.al.sp.gov.br/norma/46912",
+   "first_law": "lei-1979-02132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2132-04.10.1979.html",
+     "sha256": "bcb73ab44ffc19a9bdc4a10da08902d2f1d4e92b6ab384c418295258864ce182",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.132, DE 4 DE OUTUBRO DE 1979\nDeclara de utilidade\npública o \"Centro Espírita Amor e Caridade da Vinha do\nMestre\", com sede em Santa Bárbara D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarado de utilidade pública o \"Centro Espírita Amor e\nCaridade da Vinha do Mestre\", com sede em Santa Bárbara D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de 1979\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\nRetificação\nLEI N. 2.132, DE 4 DE OUTUBRO DE 1979\nDeclara de utilidade pública o \"Centro\nEspírita Amor e Caridade da Vinha do Mestre\", com sede em Santa\nBárbara D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.º - É declarado de utilidade pública\no \"Centro Espírita Amor e Caridade da Vinha do Mestre\", com sede\nem Santa Bárbara D'Oeste.\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de\n1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II)\n- Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02133",
+   "short": "Lei 2133/1979",
+   "title": "Lei nº 2.133, de 04/10/1979 (Declara de utilidade pública a \"Casa da Divina Providência Madre Tereza Michel\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31625",
+   "first_law": "lei-1979-02133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2133-04.10.1979.html",
+     "sha256": "e4a7b4cb1c9ff4ecf9512753acd06ce4ec971e14d1f67a55bdfe4f17e1e14250",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 2.133, DE 4 DE OUTUBRO DE 1979\nDeclara de\nutilidade pública a Casa da Divina Providência \"Madre\nTeresa Michel\", com sede na Capital\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembieia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É declarada de utilidade pública a Casa da Divina\nProvidência \"Madre Teresa Michel\", com sede na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nPublicado na Assessoria Técnico-Legislativa, aos 4\nde outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão\nNível II) - Subst.\nRetificação\nLEI\nN. 2.133, DE 4 DE OUTUBRO DE 1979\nDeclara de\nutilidade pública a Casa da Divina Providência \"Madre\nTeresa Michel\", com sede na Capital\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a\nAssembieia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.° - É declarada de utilidade pública a Casa\nda Divina Providência \"Madre Teresa Michel\", com sede\nna Capital.\nArtigo 2.° - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção\nSocial\nPublicado na Assessoria Técnico-Legislativa, aos 4\nde outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão\nNível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02134",
+   "short": "Lei 2134/1979",
+   "title": "Lei nº 2.134, de 04/10/1979 (Declara de utilidade pública a \"Associação dos Advogados de Ribeirão Preto\", com sede em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/31627",
+   "first_law": "lei-1979-02134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2134-04.10.1979.html",
+     "sha256": "bb98f3793d3a23d5857466bb1d25ff3ae48335870e316930d98a57be85f7750d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.134, DE 4 DE OUTUBRO DE 1979\nDeclara de utilidade\npública a «Associação dos Advogados de\nRibeirão Preto», com sede em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a «Associação\ndos Advogados de Ribeirão Preto», com sede em\nRibeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02135",
+   "short": "Lei 2135/1979",
+   "title": "Lei nº 2.135, de 04/10/1979 (Dá denominação de \"Prof. Octávio de Almeida Bueno\" à EEPG(A) do Bairro Santo Antonio, em Itaporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/31629",
+   "first_law": "lei-1979-02135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2135-04.10.1979.html",
+     "sha256": "f54eff4334cd936e41e097cff27233d0aab9a66f08869d46ec579e73c898febe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.135, DE 4 DE OUTUBRO DE 1979\nDá a\ndenominação de «Prof. Octávio de Almeida\nBueno» à Escola Estadual (Agrupada) de 1.° Grau do Bairro\nSanto Antonio, em Itaporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof.\nOctávio de Almeida Bueno» a Escola Estadual (Agrupada) de\n1.° Grau do Bairro Santo Antonio, em Itaporanga, sob\njurisdição da Delegacia de Ensino de Itapeva, criada pelo\nDecreto n. 13.529, de 15, publicado a 16 de maio de 1979.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02136",
+   "short": "Lei 2136/1979",
+   "title": "Lei nº 2.136, de 04/10/1979 (Declara de utilidade pública o \"Centro Comunitário Alto de Pinheiros\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31632",
+   "first_law": "lei-1979-02136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2136-04.10.1979.html",
+     "sha256": "45f06e192033d8476fff5c58dab2d7e3bcddde9e64bc1cb1b209ad5c4828ebe9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.136, DE 4 DE OUTUBRO DE 1979\nDeclara de utilidade pública o Centro Comunitário Alto de Pinheiros, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro Comunitário Alto de Pinheiros, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02137",
+   "short": "Lei 2137/1979",
+   "title": "Lei nº 2.137, de 05/10/1979 (Dá denominação de \"Euphly Jalles\" à rodovia que liga o Município de Jales ao de Aparecida D'Oeste.)",
+   "url": "https://www.al.sp.gov.br/norma/46911",
+   "first_law": "lei-1979-02137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2137-05.10.1979.html",
+     "sha256": "ca46ac9505c1b074bab91d61731e3d8fc6de44e9f5323191ed6c32926393f724",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.137, DE 5 DE OUTUBRO DE 1979\nDá a\ndenominação \"Euphly Jalles\" à rodovia que liga o\nMunicípio de Jales ao de Aparecida D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Euphly Jalles\" a rodovia que liga o Município de\nJales ao de Aparecida D'Oeste, tendo início na \"Rodovia Elieser\nMontenegro Magalhães\" (SP-463) e passando pelos\nMunicípios de São Francisco, Palmeira D'Oeste e\nMarinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1979.\nPAULO SALIM MALUF\nLeon Alexandr\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\nLEI N. 2.137, DE 5 DE OUTUBRO DE 1979\nDá\na denominação de \"Euphly Jalles\" à rodovia que\nliga o Município de Jales ao de Aparecida D'Oeste\nRetificação\nArtigo 1.º\nonde se lê:\n\"Artigo 1.º - ao de Aparecida D'Oeste tendo ..........\nleia-se:\n\"Artigo 1.º - ao de Aparecida D'Oeste, tendo ................. \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02138",
+   "short": "Lei 2138/1979",
+   "title": "Lei nº 2.138, de 11/10/1979 (Dá denominação de \"Profª Olga Breve Alves\" à EEPG(A) do Bairro do Aeroporto, em Cândido Mota.)",
+   "url": "https://www.al.sp.gov.br/norma/31635",
+   "first_law": "lei-1979-02138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2138-11.10.1979.html",
+     "sha256": "1459df5fd02d8f6ac413e120b87d76ea8279452616efe026b1dd9c84945056db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.138, DE 11 DE OUTUBRO DE 1979\nDá a\ndenominação de «Prof.ª Olga Breve Alves»\nà Escola Estadual de 1.º Grau (Agrupada) do Bairro do\nAeroporto, em Cândido Mota\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof.ª Olga Breve Alves» a Escola\nEstadual de 1.º Grau (Agrupada) do Bairro do Aeroporto, em\nCândido Mota.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de outubro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02141",
+   "short": "Lei 2141/1979",
+   "title": "Lei nº 2.141, de 18/10/1979 (Declara de utilidade pública a \"ADERE - Associação para Desenvolvimento, Educação e Recuperação do Excepcional\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31645",
+   "first_law": "lei-1979-02141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2141-18.10.1979.html",
+     "sha256": "2bf979d54b60f69986262a3c88f8431126f1035a05d5bb61f5e2f17e79c1a362",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.141, DE 18 DE OUTUBRO DE 1979\nDeclara de utilidade\npública a ADERE - Associação para Desenvolvimento,\nEducação e Recuperação do Excepcional, com\nsede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a ADERE - Associação para Desenvolvimento, Educação e\nRecuperação do Excepcional, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02142",
+   "short": "Lei 2142/1979",
+   "title": "Lei nº 2.142, de 18/10/1979 (Dá denominação de \"Profª Floripes Bueno da Silva\" à EEPG(A) do Bairro dos Martírios, em Amparo.)",
+   "url": "https://www.al.sp.gov.br/norma/31647",
+   "first_law": "lei-1979-02142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2142-18.10.1979.html",
+     "sha256": "94729cfc0f159a0965e59e28c3e82470250e040848b7f428ef032153d1e3b9cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.142, DE 18 DE OUTUBRO DE 1979\nDá a\ndenominação de \"Prof.ª Floripes Bueno da Silva\" à\nEscola Estadual de 1.º Grau (Agrupada) do Bairro dos\nMartírios, em Amparo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Prof.ª Floripes Bueno da Silva\" a Escola Estadual de\n1.° Grau (Agrupada) do Bairro dos Martírios, em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02143",
+   "short": "Lei 2143/1979",
+   "title": "Lei nº 2.143, de 18/10/1979 (Dá denominação de \"Dr. Sandoval José de Almeida\" à EEPG de Viradouro, em Viradouro.)",
+   "url": "https://www.al.sp.gov.br/norma/31649",
+   "first_law": "lei-1979-02143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2143-18.10.1979.html",
+     "sha256": "fd8debeb155ce49ed49da67f1c71c1af22a5f7fa64a19731b6ed48d57fce29c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.143, DE 18 DE OUTUBRO DE 1979\nDá a\ndenominação de «Dr. Sandoval José de\nAlmeida» à Escola Estadual de 1.° Grau de Viradouro, em Viradouro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° -\nPassa a denominar-se «Dr. Sandoval José de Almeida»\na Escola Estadual de 1.° Grau de Viradouro, em Viradouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02144",
+   "short": "Lei 2144/1979",
+   "title": "Lei nº 2.144, de 18/10/1979 (Dispensa o reconhecimento de firmas em documentos que transitem pela administração pública, direta e indireta, e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/31651",
+   "first_law": "lei-1979-02144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2144-18.10.1979.html",
+     "sha256": "f0f4e0dfdee29095a7d7ec5104a2e8b543c089b58bef103264bb6ed244e43506",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.144, DE 18 DE OUTUBRO DE 1979\nDispensa o reconhecimento de\nfirmas em documentos que transitem pela Administração\nPública, direta e indireta, e dá outras\nprovidências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica dispensada a exigência de\nreconhecimento de firma em qualquer documento produzido no País,\nquando apresentado para fazer prova perante repartições e\nentidades públicas estaduais da administração\ndireta e indireta, salvo naquelas em que lei federal expressamente\ndetermine.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Verificada, em qualquer tempo,\nfalsificação de assinatura em documento público ou\nprivado, a repartição ou entidade considerará\nnão satisfeita a exigência documental e dará\nconhecimento do fato à autoridade competente, dentro do prazo\nimprorrogável de 5 (cinco) dias, para instauração\ndo processo criminal.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de outubro de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 18 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02145",
+   "short": "Lei 2145/1979",
+   "title": "Lei nº 2.145, de 19/10/1979 (Dá denominação de \"Profª Maria Luiza Ferrari Cícero\" à EEPG do Jardim do Mar, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/31653",
+   "first_law": "lei-1979-02145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2145-19.10.1979.html",
+     "sha256": "9961e6892c4b3de41d3635566e45b3df0d62d1789e27fd68191587998f2f17ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.145, DE 19 DE OUTUBRO DE 1979\nDá a\ndenominação de\n\"Prof.ª Maria Luiza Ferrari Cícero\" à Escola Estadual de\n1.º Grau do Jardim do Mar, em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof.ª Maria Luiza Ferrari Cícero\" a Escola Estadual de\n1.º Grau do Jardim do Mar, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 19\nde outubro de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro\nde 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-02146",
+   "short": "Lei 2146/1979",
+   "title": "Lei nº 2.146, de 19/10/1979 (Dá denominação de \"Dr. Octávio de Oliveira Santos\" ao Balneário da Estância Turística de Socorro.)",
+   "url": "https://www.al.sp.gov.br/norma/31655",
+   "first_law": "lei-1979-02146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-10-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-2146-19.10.1979.html",
+     "sha256": "1ebf9ca356e832ef94744f1fa49667d62d6ab09f3258a62657e9b37c1d43cc00",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.146, DE 19 DE OUTUBRO DE 1979\nDá a\ndenominação de \"Dr. Octávio de Oliveira Santos\" ao\nBalneário da Estância Turística de Socorro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Dr. Octávio de Oliveira Santos\" o Balneário\nda Estância Turística de Socorro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de outubro de 1979.\nPAULO SALIM MALUF\nOtávio Celso da Silveira\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 19 de outubro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

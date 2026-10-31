@@ -1,0 +1,2222 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1978-01664": {
+   "label": "Lei nº 1.664, de 01/06/1978",
+   "title": "Dá denominação de \"Prof. Francisco Gonçalves Vieira\" à EEPG do Bairro das Laranjeiras, em Caieiras.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30416",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01665": {
+   "label": "Lei nº 1.665, de 01/06/1978",
+   "title": "Dá denominação de \"Engº Francisco Vieira Filho\" à Casa da Agricultura de Itapira.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01666": {
+   "label": "Lei nº 1.666, de 01/06/1978",
+   "title": "Dá denominação de \"Fioravante Zampol\" à EEPSG do Jardim Alvorada, em Santo André.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01667": {
+   "label": "Lei nº 1.667, de 01/06/1978",
+   "title": "Dá denominação de \"Prof. Dr. Luiz Lustosa da Silva\" à EEPG do Jardim Baronesa, em Osasco.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01668": {
+   "label": "Lei nº 1.668, de 01/06/1978",
+   "title": "Dá denominação de \"Dona Florisbella de Campos Werneck\" à EEPG do Jardim IV Centenário, em Mauá.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01669": {
+   "label": "Lei nº 1.669, de 01/06/1978",
+   "title": "Dá denominação aos estabelecimentos de ensino que especifica, situados no Município de Pirapozinho.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01670": {
+   "label": "Lei nº 1.670, de 01/06/1978",
+   "title": "Dá denominação de \"Dr. Domingos Minicucci Filho\" à EESG de Botucatu.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01671": {
+   "label": "Lei nº 1.671, de 01/06/1978",
+   "title": "Dá denominação de \"Águas de Santa Bárbara\" ao atual Município de Santa Bárbara do Rio Pardo.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01672": {
+   "label": "Lei nº 1.672, de 01/06/1978",
+   "title": "Dá denominação de \"Profª Elisa Sambiasi Bacchi\" à EEPG do Jardim Morumbi, em Araraquara.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01673": {
+   "label": "Lei nº 1.673, de 01/06/1978",
+   "title": "Declara de utilidade pública a \"Associação Esportiva São José\", com sede em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01674": {
+   "label": "Lei nº 1.674, de 01/06/1978",
+   "title": "Dá denominação de \"Batista Renze\" à EEPG de Vila América, no Município de Suzano.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01675": {
+   "label": "Lei nº 1.675, de 01/06/1978",
+   "title": "Dá denominação de \"Profª Nilse de Freitas\" à EEPG de Vila Brasil, em Ourinhos.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01676": {
+   "label": "Lei nº 1.676, de 01/06/1978",
+   "title": "Dá denominação de \"Prof. Vicente Ráo\" à EEPG da Vila Império, no Subdistrito de Santo Amaro, na Capital.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01677": {
+   "label": "Lei nº 1.677, de 01/06/1978",
+   "title": "Dá denominação de \"Frederico Rincão\" à EEPG do Bairro do Rincão, no Município de Tanabi.",
+   "kind": "law",
+   "enacted": "1978-06-01",
+   "published": "1978-06-02",
+   "url": "https://www.al.sp.gov.br/norma/30446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01679": {
+   "label": "Lei nº 1.679, de 07/06/1978",
+   "title": "Dá denominação de \"Prof. José Carlos João\" à EEPG de Vila Formosa, em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1978-06-07",
+   "published": "1978-06-08",
+   "url": "https://www.al.sp.gov.br/norma/30450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01680": {
+   "label": "Lei nº 1.680, de 07/06/1978",
+   "title": "Institui o \"Dia do Instalador Hidráulico\", a ser comemorado, anualmente, aos 27 de setembro.",
+   "kind": "law",
+   "enacted": "1978-06-07",
+   "published": "1978-06-08",
+   "url": "https://www.al.sp.gov.br/norma/30456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01681": {
+   "label": "Lei nº 1.681, de 07/06/1978",
+   "title": "Dá denominação de \"Prof. José Augusto de Oliveira\" à EEPG de Vila Sândalo, em Ourinhos.",
+   "kind": "law",
+   "enacted": "1978-06-07",
+   "published": "1978-06-08",
+   "url": "https://www.al.sp.gov.br/norma/30458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01682": {
+   "label": "Lei nº 1.682, de 07/06/1978",
+   "title": "Dá denominação de \"José Antonio Borelli\" à EEPG(A) do Km. 7, no Município de Catanduva.",
+   "kind": "law",
+   "enacted": "1978-06-07",
+   "published": "1978-06-08",
+   "url": "https://www.al.sp.gov.br/norma/30460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01683": {
+   "label": "Lei nº 1.683, de 14/06/1978",
+   "title": "Declara de utilidade pública a \"Associação de Serviço e Assistência Social de Tietê\", com sede em Tietê.",
+   "kind": "law",
+   "enacted": "1978-06-14",
+   "published": "1978-06-15",
+   "url": "https://www.al.sp.gov.br/norma/30462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01684": {
+   "label": "Lei nº 1.684, de 14/06/1978",
+   "title": "Dá denominação de \"Prof. Thales Castanho de Andrade\" à EEPG(A) da Casa da Divina Providência, na Capital.",
+   "kind": "law",
+   "enacted": "1978-06-14",
+   "published": "1978-06-15",
+   "url": "https://www.al.sp.gov.br/norma/30464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01685": {
+   "label": "Lei nº 1.685, de 14/06/1978",
+   "title": "Dá denominação de \"Davi Pimentel\" ao Fórum da Comarca de Igarapava.",
+   "kind": "law",
+   "enacted": "1978-06-14",
+   "published": "1978-06-15",
+   "url": "https://www.al.sp.gov.br/norma/30466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01686": {
+   "label": "Lei nº 1.686, de 14/06/1978",
+   "title": "Dá denominação de \"Dr. Jahyr de Paula Ribeiro\" ao Centro de Saúde de Guará.",
+   "kind": "law",
+   "enacted": "1978-06-14",
+   "published": "1978-06-15",
+   "url": "https://www.al.sp.gov.br/norma/30468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01687": {
+   "label": "Lei nº 1.687, de 20/06/1978",
+   "title": "Declara de utilidade pública a \"Sociedade Beneficente São Lázaro\", com sede em Tatuí.",
+   "kind": "law",
+   "enacted": "1978-06-20",
+   "published": "1978-06-21",
+   "url": "https://www.al.sp.gov.br/norma/30470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01688": {
+   "label": "Lei nº 1.688, de 20/06/1978",
+   "title": "Declara de utilidade pública o \"Clube de Mães de São Roque\", com sede em São Roque.",
+   "kind": "law",
+   "enacted": "1978-06-20",
+   "published": "1978-06-21",
+   "url": "https://www.al.sp.gov.br/norma/30472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01689": {
+   "label": "Lei nº 1.689, de 20/06/1978",
+   "title": "Dá denominação de \"Prof. Joaquim Theodoro da Silva\" à EEPG de Bragança Paulista, no Bairro Jardim Júlio Mesquita Filho, em Bragança Paulista.",
+   "kind": "law",
+   "enacted": "1978-06-20",
+   "published": "1978-06-21",
+   "url": "https://www.al.sp.gov.br/norma/30474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01690": {
+   "label": "Lei nº 1.690, de 20/06/1978",
+   "title": "Dá denominação de \"Dr. Samuel Barnsley Pessoa\" ao Centro de Saúde-Escola do Subdistrito do Butantã, na Capital.",
+   "kind": "law",
+   "enacted": "1978-06-20",
+   "published": "1978-06-21",
+   "url": "https://www.al.sp.gov.br/norma/30480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01691": {
+   "label": "Lei nº 1.691, de 20/06/1978",
+   "title": "Dá denominação de \"Profª Jeni Apprilante\" à EEPSG de Rafard.",
+   "kind": "law",
+   "enacted": "1978-06-20",
+   "published": "1978-06-21",
+   "url": "https://www.al.sp.gov.br/norma/30482",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01692": {
+   "label": "Lei nº 1.692, de 23/06/1978",
+   "title": "Dá denominação de \"Prof. Cândido de Oliveira\" à EEPG do Jardim Aladim, sob jurisdição da 18ª Delegacia de Ensino, na Capital.",
+   "kind": "law",
+   "enacted": "1978-06-23",
+   "published": "1978-06-24",
+   "url": "https://www.al.sp.gov.br/norma/30484",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01693": {
+   "label": "Lei nº 1.693, de 28/06/1978",
+   "title": "Dá nova redação ao Artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/42091'>Lei n. 682, de 17 de setembro de 1975</a> ",
+   "kind": "law",
+   "enacted": "1978-06-28",
+   "published": "1978-06-29",
+   "url": "https://www.al.sp.gov.br/norma/30486",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01694": {
+   "label": "Lei nº 1.694, de 28/06/1978",
+   "title": "Declara de utilidade pública o \"Lar Escola Jesus de Nazaré\", com sede em Campinas.",
+   "kind": "law",
+   "enacted": "1978-06-28",
+   "published": "1978-06-29",
+   "url": "https://www.al.sp.gov.br/norma/30488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01695": {
+   "label": "Lei nº 1.695, de 28/06/1978",
+   "title": "Declara de utilidade pública a \"Fundação Educacional de Andradina - FEA\", com sede em Andradina.",
+   "kind": "law",
+   "enacted": "1978-06-28",
+   "published": "1978-06-29",
+   "url": "https://www.al.sp.gov.br/norma/30490",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01696": {
+   "label": "Lei nº 1.696, de 28/06/1978",
+   "title": "Dá denominação de \"Professora Elisabeth Steagall Pirtouscheg\" à EEPG do Bairro Molon, em Santa Bárbara D'Oeste",
+   "kind": "law",
+   "enacted": "1978-06-28",
+   "published": "1978-06-29",
+   "url": "https://www.al.sp.gov.br/norma/46920",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01697": {
+   "label": "Lei nº 1.697, de 28/06/1978",
+   "title": "Dá denominação de \"Profª Edna Aparecida Bampa da Fonseca\" à EEPG da Fazenda Capivari, em Valinhos.",
+   "kind": "law",
+   "enacted": "1978-06-28",
+   "published": "1978-06-29",
+   "url": "https://www.al.sp.gov.br/norma/30493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01698": {
+   "label": "Lei nº 1.698, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Associação Beneficente Virgínia Crivelenti\", com sede em Altinópolis.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01699": {
+   "label": "Lei nº 1.699, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Casa da Criança de Jales\", com sede em Jales.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01700": {
+   "label": "Lei nº 1.700, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Sociedade São Vicente de Paulo\", com sede em Cravinhos.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30512",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01701": {
+   "label": "Lei nº 1.701, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Associação de Proteção e Assistência à Maternidade e à Infância de Sertãozinho\", com sede em Sertãozinho.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30514",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01702": {
+   "label": "Lei nº 1.702, de 05/07/1978",
+   "title": "Declara de utilidade pública a Fundação Valeparaibana de Ensino, com sede em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30516",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01703": {
+   "label": "Lei nº 1.703, de 05/07/1978",
+   "title": "Declara de utilidade pública o \"Serviço Social da Redentora\", com sede em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01704": {
+   "label": "Lei nº 1.704, de 05/07/1978",
+   "title": "Dá denominação de \"Prefeito José Ribeiro\" à EEPSG de Paranapuã.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01705": {
+   "label": "Lei nº 1.705, de 05/07/1978",
+   "title": "Dá denominação de \"Pedro Galrão do Nascimento\" à EEPG do Bairro Rio Acima, em Mairiporã.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01706": {
+   "label": "Lei nº 1.706, de 05/07/1978",
+   "title": "Declara de utilidade pública o \"Centro Cultural Louis Braille\" de Campinas, com sede nessa localidade.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01707": {
+   "label": "Lei nº 1.707, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Santa Casa de Misericórdia de Valparaíso\", com sede em Valparaíso.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01708": {
+   "label": "Lei nº 1.708, de 05/07/1978",
+   "title": "Declara de utilidade pública a \"Irmandade de Misericórdia de Sertãozinho\", com sede em Sertãozinho.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01709": {
+   "label": "Lei nº 1.709, de 05/07/1978",
+   "title": "Dá denominação de \"Ministro Aliomar Baleeiro\" ao Fórum da Comarca de Cândido Mota.",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01710": {
+   "label": "Lei nº 1.710, de 05/07/1978",
+   "title": "Cria cargos destinados ao Ministério Público do Estado e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1978-07-05",
+   "published": "1978-07-06",
+   "url": "https://www.al.sp.gov.br/norma/30538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01711": {
+   "label": "Lei nº 1.711, de 07/07/1978",
+   "title": "Dá denominação de \"Prof. Lúcio Martins Rodrigues\" à EEPG do Jardim Primavera, em São Vicente.",
+   "kind": "law",
+   "enacted": "1978-07-07",
+   "published": "1978-07-08",
+   "url": "https://www.al.sp.gov.br/norma/30540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01712": {
+   "label": "Lei nº 1.712, de 07/07/1978",
+   "title": "Autoriza a Fazenda do Estado a contratar, com o Aeroclube de São Paulo, a concessão de uso de imóvel situado no Município de Franco da Rocha",
+   "kind": "law",
+   "enacted": "1978-07-07",
+   "published": "1978-07-08",
+   "url": "https://www.al.sp.gov.br/norma/30542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01713": {
+   "label": "Lei nº 1.713, de 07/07/1978",
+   "title": "Dá denominação de \"Prof. Dandolo Frediani\" à EEPG de Vila Mascote, no bairro do Jabaquara, na Capital.",
+   "kind": "law",
+   "enacted": "1978-07-07",
+   "published": "1978-07-08",
+   "url": "https://www.al.sp.gov.br/norma/30544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01714": {
+   "label": "Lei nº 1.714, de 07/07/1978",
+   "title": "Declara de utilidade pública a Fundação Riopretense de Assistência Social, com sede em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1978-07-07",
+   "published": "1978-07-08",
+   "url": "https://www.al.sp.gov.br/norma/30546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1978-01664",
+   "short": "Lei 1664/1978",
+   "title": "Lei nº 1.664, de 01/06/1978 (Dá denominação de \"Prof. Francisco Gonçalves Vieira\" à EEPG do Bairro das Laranjeiras, em Caieiras.)",
+   "url": "https://www.al.sp.gov.br/norma/30416",
+   "first_law": "lei-1978-01664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1664-01.06.1978.html",
+     "sha256": "8d606d66acc62bbc6530886e22dc97f48bd37588a323ef97db64f94e65c0e7b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.664, DE 1.º DE JUNHO DE 1978\nDá a denominação de\n\"Prof. Francisco Gonçalves Vieira\" à Escola Estadual de\n1.° Grau do Bairro das Laranjeiras, em Caieiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Francisco\nGonçalves Vieira\" a Escola Estadual de 1.° Grau do Bairro\ndas Laranjeiras, em Caieiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01665",
+   "short": "Lei 1665/1978",
+   "title": "Lei nº 1.665, de 01/06/1978 (Dá denominação de \"Engº Francisco Vieira Filho\" à Casa da Agricultura de Itapira.)",
+   "url": "https://www.al.sp.gov.br/norma/30418",
+   "first_law": "lei-1978-01665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1665-01.06.1978.html",
+     "sha256": "14af5e16d319b4de6ad494dceaa6e48cc9a16af3b3d1ed6cef16936fbe7611e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.665, DE 1.º DE JUNHO DE 1978\nDá a denominação de «Eng.° Francisco Vieira Filho» à Casa da Agricultura de Itapira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Eng.° Francisco Vieira Filho\" a Casa da Agricultura de Itapira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2: - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1° de junho de 1978.\nPAULO EGYDIO MARTINS\nPaulo da Rocha Camargo\nSecretário da Agricultura\nPablicada na Assessoria Tecnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01666",
+   "short": "Lei 1666/1978",
+   "title": "Lei nº 1.666, de 01/06/1978 (Dá denominação de \"Fioravante Zampol\" à EEPSG do Jardim Alvorada, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/30420",
+   "first_law": "lei-1978-01666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1666-01.06.1978.html",
+     "sha256": "800e900c2efd5285d48d1499945f48d02484f54cb039527b080c294c4e119bfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.666, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de Fioravante Zampol à Escola Estadual\nde 1.º e 2.º Graus do Jardim Alvorada, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Fioravante\nZampol» a Escola Estadual de 1.° e 2.° Graus do Jardim\nAlvorada, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01667",
+   "short": "Lei 1667/1978",
+   "title": "Lei nº 1.667, de 01/06/1978 (Dá denominação de \"Prof. Dr. Luiz Lustosa da Silva\" à EEPG do Jardim Baronesa, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/30422",
+   "first_law": "lei-1978-01667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1667-01.06.1978.html",
+     "sha256": "0a33c5f32606cd6547a9ae6f42fac0d0d0beae1846cca979b432dd908e71abb9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.667, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de «Prof. Dr. Luiz Lustosa da\nSilva» à Escola Estadual de 1.º Grau do Jardim\nBaronesa, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. Dr. Luiz\nLustosa da Silva» a Escola Estadual de 1.° Grau do Jardim\nBaronesa, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01668",
+   "short": "Lei 1668/1978",
+   "title": "Lei nº 1.668, de 01/06/1978 (Dá denominação de \"Dona Florisbella de Campos Werneck\" à EEPG do Jardim IV Centenário, em Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/30424",
+   "first_law": "lei-1978-01668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1668-01.06.1978.html",
+     "sha256": "7ab56538fd40ef4880809a51db62ef83cb6eeb3d9fba7ad01f82cead69fe8376",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.668, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de «Da. Florisbella de Campos\nWerneck» à Escola Estadual de 1.° Grau do Jardim IV\nCentenário, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Da. Florisbella de\nCampos Werneck» a Escola Estadual de 1.° Grau do Jardim IV\nCentenário, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01669",
+   "short": "Lei 1669/1978",
+   "title": "Lei nº 1.669, de 01/06/1978 (Dá denominação aos estabelecimentos de ensino que especifica, situados no Município de Pirapozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/30426",
+   "first_law": "lei-1978-01669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1669-01.06.1978.html",
+     "sha256": "7e0f407c7780bdd25aaf70578d20fd4b889782257935b8d2f7bfaf775904d7ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.669, DE 1.º DE JUNHO DE 1978\nDá denominação aos estabelecimentos de ensino que especifica, situados no Município de Pirapozinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°- Passam a\ndenominar-se \"Prof. Celestino Martins Padovan\" a 1.ª Escola\nEstadual de 1.° Grau de Pirapozinho, \"Prof.ª Maria José\nBarbosa Castro Toledo\" a 2.ª Escola Estadual de 1.° Grau de\nPirapozinho, e \"Prof.ª Olga Yasuko Yamashita\" a Escola Estadual de\n2.° Grau de Pirapozinho, todas na cidade do mesmo nome e sob\njurisdição da Secretaria da Educação.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01670",
+   "short": "Lei 1670/1978",
+   "title": "Lei nº 1.670, de 01/06/1978 (Dá denominação de \"Dr. Domingos Minicucci Filho\" à EESG de Botucatu.)",
+   "url": "https://www.al.sp.gov.br/norma/30432",
+   "first_law": "lei-1978-01670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1670-01.06.1978.html",
+     "sha256": "b74748307770c22d247b43fa178066234b3a8ad148693d4e6c6273fa7e8a6466",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.670, DE 1.º DE JUNHO DE 1978\nDá a denominação de \"Dr. Domingos Minicucci Filho\" à Escola Estadual de 2.º Grau de Botucatu\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Domingos Minicucci Filho\" Escola Estadual de 2.º Grau de Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\nLEI N. 1.670, DE 1.º DE JUNHO DE 1978\nDá a denominação de Dr. Domingos Minicucci Filho à Escola Estadual de 2.º Grau de Botucatu\nRetificação\nArtigo 1.º -\nOnde se lê:\n... Filho Escola Estadual...\nleia-se:\n... Filho a Escola Estadual...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01671",
+   "short": "Lei 1671/1978",
+   "title": "Lei nº 1.671, de 01/06/1978 (Dá denominação de \"Águas de Santa Bárbara\" ao atual Município de Santa Bárbara do Rio Pardo.)",
+   "url": "https://www.al.sp.gov.br/norma/30434",
+   "first_law": "lei-1978-01671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1671-01.06.1978.html",
+     "sha256": "2cd1c4174738300005ef42d1e705367f878917fe62dc378494e219584e93f254",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.671, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de Águas de Santa Bárbara ao atual\nMunicípio de Santa Bárbara do Rio Pardo\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Águas de Santa Bárbara o atual Município de Santa Bárbara do Rio Pardo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Banaeirantes, 1.° de junho de 1978.\nPAULO EGÍDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJoão Lopes Guimarães\nSecretário do Interior\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01672",
+   "short": "Lei 1672/1978",
+   "title": "Lei nº 1.672, de 01/06/1978 (Dá denominação de \"Profª Elisa Sambiasi Bacchi\" à EEPG do Jardim Morumbi, em Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/30436",
+   "first_law": "lei-1978-01672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1672-01.06.1978.html",
+     "sha256": "3b6c170c7acd87e4847d082265c02fa6add2977841638326aa67242fa34b356c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.672, DE 1.º DE JUNHO DE 1978\nDá a denominação de\n\"Prof.ª Elisa Sambiasi Bacchi\" à Escola Estadual de 1.º Grau do\nJardim Morumbi, no Município de Araraquara\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Elisa Sambiasi\nBacchi\" a Escola Estadual de 1.º Grau do Jardim Morumbi, no\nMunicípio de Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01673",
+   "short": "Lei 1673/1978",
+   "title": "Lei nº 1.673, de 01/06/1978 (Declara de utilidade pública a \"Associação Esportiva São José\", com sede em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/30438",
+   "first_law": "lei-1978-01673",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1673-01.06.1978.html",
+     "sha256": "bde4190f46f87906c56be9ffc6a66f1937e30a7b3ba65be0a48507cb42c08c6a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.673, DE 1.º DE JUNHO DE 1978\nDeclara de utilidade\npública a Associação Esportiva São\nJosé, com sede em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação Esportiva São José, com sede em\nSão José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nWlastermiler de Senço\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01674",
+   "short": "Lei 1674/1978",
+   "title": "Lei nº 1.674, de 01/06/1978 (Dá denominação de \"Batista Renze\" à EEPG de Vila América, no Município de Suzano.)",
+   "url": "https://www.al.sp.gov.br/norma/30440",
+   "first_law": "lei-1978-01674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1674-01.06.1978.html",
+     "sha256": "5213f493b5fc6640211bfabe86533a0adc5752143d13a2edc1adcf7780214f4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.674, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de \"Batista Renzi\" à Escola Estadual\nde 1.º Grau de Vila América, no Município de Suzano\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Batista Renzi\" a Escola\nEstadual de 1.º Grau de Vila América, no Município\nde Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01675",
+   "short": "Lei 1675/1978",
+   "title": "Lei nº 1.675, de 01/06/1978 (Dá denominação de \"Profª Nilse de Freitas\" à EEPG de Vila Brasil, em Ourinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/30442",
+   "first_law": "lei-1978-01675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1675-01.06.1978.html",
+     "sha256": "60a7e63cd916237d0cd8ffe46927bc149408abc53aaee79903c83b468a071a5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.675, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de «Prof.ª Nilse de Freitas» à\nEscola Estadual de 1.º Grau de Vila Brasil, em Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Nilse\nde Freitas» a Escola Estadual de 1.º Grau de Vila Brasil, em\nOurinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01676",
+   "short": "Lei 1676/1978",
+   "title": "Lei nº 1.676, de 01/06/1978 (Dá denominação de \"Prof. Vicente Ráo\" à EEPG da Vila Império, no Subdistrito de Santo Amaro, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30444",
+   "first_law": "lei-1978-01676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1676-01.06.1978.html",
+     "sha256": "9e61aef100814a65e114274b340d7ed58b3404297fec8eda2ae28ee8b36a55b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.676, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de «Prof. Vicente Ráo»\nà Escola Estadual de 1.º Grau da Vila Império, no\nSubdistrito de Santo Amaro, na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Vicente\nRáo» a Escola Estadual de 1.º Grau da Vila\nImpério, no Subdistrito de Santo Amaro, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.º de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01677",
+   "short": "Lei 1677/1978",
+   "title": "Lei nº 1.677, de 01/06/1978 (Dá denominação de \"Frederico Rincão\" à EEPG do Bairro do Rincão, no Município de Tanabi.)",
+   "url": "https://www.al.sp.gov.br/norma/30446",
+   "first_law": "lei-1978-01677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1677-01.06.1978.html",
+     "sha256": "f8335b88b10c840d7b728c1ed4189028441bec71598c5c884b2bc5f20e624d50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.677, DE 1.º DE JUNHO DE 1978\nDá a\ndenominação de\n«Frederico Rincão» à Escola Estadual de\n1.° Grau do Bairro do Rincão, no Município de Tanabi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Frederico\nRincão» a Escola Estadual de 1.° Grau do Bairro do\nRincão, no Município de Tanabi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.° de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, a 1.° de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01679",
+   "short": "Lei 1679/1978",
+   "title": "Lei nº 1.679, de 07/06/1978 (Dá denominação de \"Prof. José Carlos João\" à EEPG de Vila Formosa, em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/30450",
+   "first_law": "lei-1978-01679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1679-07.06.1978.html",
+     "sha256": "215091f39e5233af01803e58135d005f47fab2216307c654d616a1ec3293a903",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.679, DE 7 DE JUNHO DE 1978\nDá a\ndenominação de «Prof. José Carlos\nJoão» à Escola Estadual de 1.° Grau de Vila\nFormosa, em Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. José\nCarlos João» a Escola Estadual de 1.º Grau de Vila\nFormosa, em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de junho de 1978.\nPAULO EGYDIO MARTINS\nJos Bonifácio Coutimho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01680",
+   "short": "Lei 1680/1978",
+   "title": "Lei nº 1.680, de 07/06/1978 (Institui o \"Dia do Instalador Hidráulico\", a ser comemorado, anualmente, aos 27 de setembro.)",
+   "url": "https://www.al.sp.gov.br/norma/30456",
+   "first_law": "lei-1978-01680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/original-lei-1680-07.06.1978.html",
+     "sha256": "063f140418dc624ccc36bf064e10040908f1dca65b673c46eb2e410c29c40b8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.680, DE 07 DE JUNHO DE 1978\nInstitui o \"Dia do Instalador Hidráulico\", a ser comemorado, anualmente, aos 27 de setembro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É instituído o «Dia do Instalador Hidráulico», a ser comemorado, anualmente, em 27 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de junho de 1978.\nPAULO EGYDIO MARTINS\nRoberto Augusto Ferreira de Barros Galvão\nSecretário de Relações do Trabalho\nPublicada na Assessoria Técnico-Legislativa, aos 7 de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\nLEI N. 1.680, DE 7 DE JUNHO DE 1978\nInstitui o «Dia do Instalador Hidráulico»\nRetificação\nArtigo 1º -\nOnde se lê:\n« ... anualmente, 27 de ... »\nLeia-se:\n« ... anualmente, em 27 de ... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01681",
+   "short": "Lei 1681/1978",
+   "title": "Lei nº 1.681, de 07/06/1978 (Dá denominação de \"Prof. José Augusto de Oliveira\" à EEPG de Vila Sândalo, em Ourinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/30458",
+   "first_law": "lei-1978-01681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1681-07.06.1978.html",
+     "sha256": "8f60f4b432c5fb30ae9632de0235268114289f5d56f3fbfdfee24716c6e66e07",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.681, DE 7 DE JUNHO DE 1978\nDá a\ndenominação de «Prof. José Augusto de\nOliveira» à Escola Estadual de 1.° Grau de Vila\nSândano, em Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. José\nAugusto de Oliveira» a Escola Estadual de 1.° Grau de Vila\nSândano, em Ourinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01682",
+   "short": "Lei 1682/1978",
+   "title": "Lei nº 1.682, de 07/06/1978 (Dá denominação de \"José Antonio Borelli\" à EEPG(A) do Km. 7, no Município de Catanduva.)",
+   "url": "https://www.al.sp.gov.br/norma/30460",
+   "first_law": "lei-1978-01682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1682-07.06.1978.html",
+     "sha256": "7f45f92a6fdfcee741abdd2ea6f962d6daa59b359cce369b39aaa6fd05fff3bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.682, DE 7 DE JUNHO DE 1978\nDá a\ndenominação de «José Antonio Borelli»\nà Escola Estadual de 1.° Grau (Agrupada) do Km 7, no\nmunicípio de Catanduva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «José Antonio\nBorelli» a Escola Estadual de 1.° Grau (Agrupada) do Km 7, no\nmunicípio de Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de junho de 1978.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01683",
+   "short": "Lei 1683/1978",
+   "title": "Lei nº 1.683, de 14/06/1978 (Declara de utilidade pública a \"Associação de Serviço e Assistência Social de Tietê\", com sede em Tietê.)",
+   "url": "https://www.al.sp.gov.br/norma/30462",
+   "first_law": "lei-1978-01683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1683-14.06.1978.html",
+     "sha256": "922f8886f565d6c94d5372d7134337416587dc0b063e82b02557a8f4241cc1f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.683, DE 14 DE JUNHO DE 1978\nDeclara\nde utilidade pública a Associação de\nServiço e Assistência Social de Tietê, com sede em\nTietê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada de\nutilidade pública a Associação de Serviço\ne Assistência Social de Tietê, com sede em Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 14 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\nLEI N. 1.683, DE 14 DE JUNHO DE 1978\nDeclara\nde utilidade pública a Associação de\nServiço e Assistência Social de Tietê, com sede em\nTietê\nRetificação\nOnde\nse lê.\n«Publicado\nna Assessoria ...»\nLeia-se:\n«Publicada\nna Assessoria ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01684",
+   "short": "Lei 1684/1978",
+   "title": "Lei nº 1.684, de 14/06/1978 (Dá denominação de \"Prof. Thales Castanho de Andrade\" à EEPG(A) da Casa da Divina Providência, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30464",
+   "first_law": "lei-1978-01684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1684-14.06.1978.html",
+     "sha256": "88b6c15e7dac0e338b3ce9d04dd708199aaade91834bceff5eee2b790efe1a8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.684, DE 14 DE JUNHO DE 1978\nDá\na denominação de «Prof. Thales Castanho de Andrade»\nà Escola Estadual de 1.º Grau (Agrupada) da Casa da Divina\nProvidência, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se «Prof. Thales Castanho de Andrade» a Escola\nEstadual de 1.º Grau (Agrupada) da Casa da Divina Providência,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Continho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 14 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\nLEI N. 1.684, DE 14 DE JUNHO DE 1978\nRetificação\nLeia-se a ementa como segue e não como foi publicada:\nDá a denominação de «Prof. Thales Castanho\nde Andrade» à Escola Estadual de 1.º Grau (Agrupada)\nda Casa da Divina Providência, na Capital\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01685",
+   "short": "Lei 1685/1978",
+   "title": "Lei nº 1.685, de 14/06/1978 (Dá denominação de \"Davi Pimentel\" ao Fórum da Comarca de Igarapava.)",
+   "url": "https://www.al.sp.gov.br/norma/30466",
+   "first_law": "lei-1978-01685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1685-14.06.1978.html",
+     "sha256": "4735cf77289a86cba11ef5f201c31db1de37ad0c21bca8b67da19d9e805caa52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.685, DE 14 DE JUNHO DE 1978\nDá a denominação de «Davi Pimentel» ao Fórum da Comarca de Igarapava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Davi Pimentel» o Forum da Comarca de Igarapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 14 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01686",
+   "short": "Lei 1686/1978",
+   "title": "Lei nº 1.686, de 14/06/1978 (Dá denominação de \"Dr. Jahyr de Paula Ribeiro\" ao Centro de Saúde de Guará.)",
+   "url": "https://www.al.sp.gov.br/norma/30468",
+   "first_law": "lei-1978-01686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1686-14.06.1978.html",
+     "sha256": "6f65fe563f9657fa4dc1483dc1bc804a40c667f7f5540482564a2f25c6eb3bde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.686, DE 14 DE JUNHO DE 1978\nDá\na denominação de «Doutor Jahyr de Paula Ribeiro»\nao Centro de Saúde de Guará\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nPassa a denominar-se «Dr. Jahyr de Paula Ribeiro»\no\nCentro de Saúde de Guará.\nArtigo\n2.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de junho de 1978.\nPAULO\nEGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário\nda Saúde\nPublicada na Assessoria Técnico-Legislativa,\naos 14 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão\nde Nível II) - Subst.\nLEI\nN. 1.686, DE 14 DE JUNHO DE 1978\nDá a\ndenominação de «Dr. Jahyr de Paula Ribeiro»\nao Centro de Saúde de Guará\nRetificação\nLeia-se o\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - como segue e não como foi publicado:\nArtigo\n1.° - Passa a denominar-se «Dr. Jahyr de Paula Ribeiro»\no Centro de Saúde de Guará.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01687",
+   "short": "Lei 1687/1978",
+   "title": "Lei nº 1.687, de 20/06/1978 (Declara de utilidade pública a \"Sociedade Beneficente São Lázaro\", com sede em Tatuí.)",
+   "url": "https://www.al.sp.gov.br/norma/30470",
+   "first_law": "lei-1978-01687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1687-20.06.1978.html",
+     "sha256": "4b4473b36a08c88e0ccecdb2e6af9d8d053945a59481f6578e574be897170a67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.687, DE 20 DE JUNHO DE 1978\nDeclara de utilidade pública a Sociedade Beneficente São Lázaro, com sede em Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Sociedade Beneficente São Lázaro, com sede em Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01688",
+   "short": "Lei 1688/1978",
+   "title": "Lei nº 1.688, de 20/06/1978 (Declara de utilidade pública o \"Clube de Mães de São Roque\", com sede em São Roque.)",
+   "url": "https://www.al.sp.gov.br/norma/30472",
+   "first_law": "lei-1978-01688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1688-20.06.1978.html",
+     "sha256": "26fd630a8aa189e07610d05511b92e797a53d82f314230d3bc1d797dafddb1a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.688, DE 20 DE JUNHO DE 1978\nDeclara de utilidade pública o Clube de Mães de São Roque, com sede em São Roque\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Clube de Mães de São Roque, com sede em São Roque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção\nPublicada na Assessoria Técnico-Legislativa, aos 20 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01689",
+   "short": "Lei 1689/1978",
+   "title": "Lei nº 1.689, de 20/06/1978 (Dá denominação de \"Prof. Joaquim Theodoro da Silva\" à EEPG de Bragança Paulista, no Bairro Jardim Júlio Mesquita Filho, em Bragança Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/30474",
+   "first_law": "lei-1978-01689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1689-20.06.1978.html",
+     "sha256": "1099c1567c7747f5e4e9b55ef1f1ecb8d28354bba0101dcfa8e612592daedb4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.689, DE 20 DE JUNHO DE 1978\nDá a\ndenominação de «Prof. Joaquim Theodoro da\nSilva» à Escola Estadual de 1.° Grau de\nBragança Paulista,\nno Bairro Jardim Júlio Mesquita Filho,\nem Bragança Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. Joaquim\nTheodoro da Silva» a Escola Estadual de 1.° Grau de\nBragança Paulista, no Bairro Jardim Júlio Mesquita Filho,\nem Bragança Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01690",
+   "short": "Lei 1690/1978",
+   "title": "Lei nº 1.690, de 20/06/1978 (Dá denominação de \"Dr. Samuel Barnsley Pessoa\" ao Centro de Saúde-Escola do Subdistrito do Butantã, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30480",
+   "first_law": "lei-1978-01690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1690-20.06.1978.html",
+     "sha256": "7a5137c8bb95f4c4e237e0a05906b29768603ca5e095563b17c5f4b2950ed56a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.690, DE 20 DE JUNHO DE 1978\nDá a denominação de\n«Dr. Samuel Barnsley Pessoa» ao Centro de\nSaúde-Escola do Subdistrito do Butantã, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. Samuel Barnsley\nPessoa» o Centro de Saúde-Escola do Subdistrito do\nButantã, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de junho de 1978.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 20 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01691",
+   "short": "Lei 1691/1978",
+   "title": "Lei nº 1.691, de 20/06/1978 (Dá denominação de \"Profª Jeni Apprilante\" à EEPSG de Rafard.)",
+   "url": "https://www.al.sp.gov.br/norma/30482",
+   "first_law": "lei-1978-01691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1691-20.06.1978.html",
+     "sha256": "7c7312e18a75a25986697b4f265b879ff8e6a575df2c48bf8cef0417f0ec8527",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.691, DE 20 DE JUNHO DE 1978\nDá a\ndenominação de «Prof.ª Jeni Apprilante»\nà Escola Estadual de 1.º e 2.º Graus de Rafard\nO GOVERNADOR DO ESTADO DE SÃO PAUO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Jeni Apprilante» a Escola Estadual de 1.º e 2.º Graus de Rafard.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de junho de 1978\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa aos 20 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\nLEI N. 1.691, DE 20 DE JUNHO DE 1978\nDá a\ndenominação de «Profª. Jeni Apprilante»\nà Escola Estadual de 1.º e 2.º Graus de Rafard\nRetificação\nOnde se lê: .\n«O Governador do Estado de São Pauo:»\nLeia-se:\n«O Governador do Estado de São Paulo:»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01692",
+   "short": "Lei 1692/1978",
+   "title": "Lei nº 1.692, de 23/06/1978 (Dá denominação de \"Prof. Cândido de Oliveira\" à EEPG do Jardim Aladim, sob jurisdição da 18ª Delegacia de Ensino, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30484",
+   "first_law": "lei-1978-01692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1692-23.06.1978.html",
+     "sha256": "1d86bcd887bca4701c647a1737ec9c4a611456bc07b8e2638aaea1ab355c9f55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.692, DE 23 DE JUNHO DE 1978\nDá a\ndenominação de \"Prof. Candido de Oliveira\" à Escola\nEstadual de 1.º Grau do Jardim Aladim, sob\njurisdição da 18.ª Delegacia de Ensino, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Candido de\nOliveira\" a Escola Estadual de 1.° Grau do Jardim Aladim, sob\njurisdição da 18.ª Delegacia de Ensino, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de junho de 1978.\nEsther Znsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01693",
+   "short": "Lei 1693/1978",
+   "title": "Lei nº 1.693, de 28/06/1978 (Dá nova redação ao Artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/42091'>Lei n. 682, de 17 de setembro de 1975</a> )",
+   "url": "https://www.al.sp.gov.br/norma/30486",
+   "first_law": "lei-1978-01693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1693-28.06.1978.html",
+     "sha256": "696539ea5f362487bbe06539b072572c6cb5be6f4fa3089b7f0c3998fe0b2d6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.693, DE 28 DE JUNHO DE 1978\nDá nova redação ao Artigo 1.° da Lei n. 682, de 17 de setembro de 1975\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a vigorar com a seguinte redação o Artigo 1.° da Lei n. 682, de 17 de setembro de 1975:\n«Artigo 1.° - Os caminhões utilizados no transporte de\nlenha usarão, obrigatoriamente, carroçarias da\nmesma altura da carga transportada, a qual será recoberta por\nencerados.\nParágrafo único - Os caminhões que\ntransportem cana-de-açúcar deverão usar carretilhas e\ncabos de aço para acondicionamento da carga transportada.»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 28 de junho de 1978.\nPAULO EGYDIO MARTINS\nThomaz Pompeu Borges Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 28 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01694",
+   "short": "Lei 1694/1978",
+   "title": "Lei nº 1.694, de 28/06/1978 (Declara de utilidade pública o \"Lar Escola Jesus de Nazaré\", com sede em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/30488",
+   "first_law": "lei-1978-01694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1694-28.06.1978.html",
+     "sha256": "19aed0a0e2e3991a9211a48616c2b005360fdfc6b16275ce5e53d16f7ac17fb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.694, DE 28 DE JUNHO DE 1978\nDeclara de utilidade pública o Lar Escola Jesus de Nazaré, com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarado de utilidade pública o Lar Escola Jesus de Nazaré, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 28 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01695",
+   "short": "Lei 1695/1978",
+   "title": "Lei nº 1.695, de 28/06/1978 (Declara de utilidade pública a \"Fundação Educacional de Andradina - FEA\", com sede em Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/30490",
+   "first_law": "lei-1978-01695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1695-28.06.1978.html",
+     "sha256": "71a90b0aae269e63bb2a7032f9a39e461d7261c5ed358627937719c2153abf43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.695, DE 28 DE JUNHO DE 1978\nDeclara de utilidade pública a Fundação Educacional de Andradina - FEA, com sede em Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Fundação Educacional de Andradina - FEA, com sede em\nAndradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de junho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 28 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01696",
+   "short": "Lei 1696/1978",
+   "title": "Lei nº 1.696, de 28/06/1978 (Dá denominação de \"Professora Elisabeth Steagall Pirtouscheg\" à EEPG do Bairro Molon, em Santa Bárbara D'Oeste)",
+   "url": "https://www.al.sp.gov.br/norma/46920",
+   "first_law": "lei-1978-01696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1696-28.06.1978.html",
+     "sha256": "867bc243bbd09f8f177e656de126f72c3960b3b9ba17c211c1b943ce8b54c343",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.696, DE 28 DE JUNHO DE 1978\nDá a denominação de\n\"Prof.ª Elisabeth Steagall Pirtouscheg\" à Escola Estadual de 1.º\nGrau do Bairro Molon, em Santa Bárbara d'Oeste\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Elisabeth Steagall\nPirtouscheg\" a Escola Estadual de 1.º Grau do Bairro Molon, em\nSanta Bárbara d'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 28 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01697",
+   "short": "Lei 1697/1978",
+   "title": "Lei nº 1.697, de 28/06/1978 (Dá denominação de \"Profª Edna Aparecida Bampa da Fonseca\" à EEPG da Fazenda Capivari, em Valinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/30493",
+   "first_law": "lei-1978-01697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-06-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1697-28.06.1978.html",
+     "sha256": "603c7453824cf0bf63eeafadc7096936e1e8505bf7a7998c04ba0b8e896ec05a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.697, DE 28 DE JUNHO DE 1978\nDá a denominação de\n\"Prof.ª Edna Aparecida Bampa da Fonseca\" à Escola Estadual do 1.º\nGrau da Fazenda Capivari, em Valinhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Edna Aparecida\nBampa da Fonseca\" a Escola Estadual de 1.º Grau da Fazenda\nCapivari, em Valinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de junho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 28 de junho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01698",
+   "short": "Lei 1698/1978",
+   "title": "Lei nº 1.698, de 05/07/1978 (Declara de utilidade pública a \"Associação Beneficente Virgínia Crivelenti\", com sede em Altinópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/30495",
+   "first_law": "lei-1978-01698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1698-05.07.1978.html",
+     "sha256": "a4e8bb09b186791b201b6f2486d52120a2cb877bd8a0218fe6bb5671b219f4ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.698, DE 5 DE JULHO DE 1978\nDeclara de utilidade\npública a Associação Beneficente \"Virginia\nCrivelenti\", com sede em Altinópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação Beneficente \"Virginia Crivelenti\", com sede em\nAltinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01699",
+   "short": "Lei 1699/1978",
+   "title": "Lei nº 1.699, de 05/07/1978 (Declara de utilidade pública a \"Casa da Criança de Jales\", com sede em Jales.)",
+   "url": "https://www.al.sp.gov.br/norma/30497",
+   "first_law": "lei-1978-01699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1699-05.07.1978.html",
+     "sha256": "69e88d3c45afb5a682d3150da8560b1ebe8ee62b43c5fc282e3dca73ada0ba82",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.699, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública a Casa da Criança de Jales, com sede em Jales\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - È declarada de utilidade pública a Casa da Criança de Jales, com sede em Jales.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01700",
+   "short": "Lei 1700/1978",
+   "title": "Lei nº 1.700, de 05/07/1978 (Declara de utilidade pública a \"Sociedade São Vicente de Paulo\", com sede em Cravinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/30512",
+   "first_law": "lei-1978-01700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1700-05.07.1978.html",
+     "sha256": "7bd6482ce43ed8bf379ad9fb7214b4af5ce1ac4014ce88fc632f910d566119c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.700, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública a Sociedade São Vicente de Paulo, com sede em Cravinhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Sociedade São Vicente de Paulo, com sede em Cravinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01701",
+   "short": "Lei 1701/1978",
+   "title": "Lei nº 1.701, de 05/07/1978 (Declara de utilidade pública a \"Associação de Proteção e Assistência à Maternidade e à Infância de Sertãozinho\", com sede em Sertãozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/30514",
+   "first_law": "lei-1978-01701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1701-05.07.1978.html",
+     "sha256": "1bf124a44de4e40376050a59a4419cfd52f6350b291199a46a9aa42d65da885d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.701, DE 5 DE JULHO DE 1978\nDeclara de utilidade\npública a Associação de Proteção e\nAssistência à Maternidade e à Infância de Sertãozinho, com sede em Sertãozinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação de Proteção e Assistência\nà Maternidade e à Infância de Sertãozinho,\ncom sede em Sertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01702",
+   "short": "Lei 1702/1978",
+   "title": "Lei nº 1.702, de 05/07/1978 (Declara de utilidade pública a Fundação Valeparaibana de Ensino, com sede em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/30516",
+   "first_law": "lei-1978-01702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1702-05.07.1978.html",
+     "sha256": "53f42960aaa529c84bac36c82590e3f83449fcf3874ba0aa9b9f015f6b255e3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.702, DE 5 DE JULHO DE 1978\nDeclara de utilidade\npública a Fundação Valeparaibana de Ensino, com\nsede em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Fundação Valeparaibana de Ensino, com sede em\nSão José dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01703",
+   "short": "Lei 1703/1978",
+   "title": "Lei nº 1.703, de 05/07/1978 (Declara de utilidade pública o \"Serviço Social da Redentora\", com sede em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/30519",
+   "first_law": "lei-1978-01703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1703-05.07.1978.html",
+     "sha256": "73f76ca147f881ea3361792c2d0c0e249006ee9d0073e304b0342c8f854d3329",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.703, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública o \"Serviço Social de Redentora\", com sede em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no \"Serviço Social da Redentora\", com sede em São\nJosé do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTIN\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\nLEI N. 1.703, DE 5 DE JULHO DE 1978\nRetificação\nLeia-se a Ementa como segue e não como foi publicada.\nDeclara de utilidade pública o \"Serviço\nSocial de Redentora\", com sede em São José do Rio Preto\nLEI N. 1.703, DE 5 DE JULHO DE 1978\nRetificação\nLeia-se a Ementa como segue e não como constou da publicação do D.O. de 15-7-78, pág. 4:\nDeclara de utilidade pública o \"Serviço Social da Redentora\", com sede em São José do Rio Preto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01704",
+   "short": "Lei 1704/1978",
+   "title": "Lei nº 1.704, de 05/07/1978 (Dá denominação de \"Prefeito José Ribeiro\" à EEPSG de Paranapuã.)",
+   "url": "https://www.al.sp.gov.br/norma/30521",
+   "first_law": "lei-1978-01704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1704-05.07.1978.html",
+     "sha256": "e760ab59bc2bac022d1c000c177e543e8876ae1e4216c481b9a9898000deaf95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.704, DE 5 DE JULHO DE 1978\nDá a denominação de\n«Prefeito José Ribeiro» à Escola Estadual de\n1.º e 2.º Graus de Paranapuã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prefeito\nJosé Ribeiro» a Escola Estadual de 1.º e 2.º\nGraus de Paranapuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01705",
+   "short": "Lei 1705/1978",
+   "title": "Lei nº 1.705, de 05/07/1978 (Dá denominação de \"Pedro Galrão do Nascimento\" à EEPG do Bairro Rio Acima, em Mairiporã.)",
+   "url": "https://www.al.sp.gov.br/norma/30523",
+   "first_law": "lei-1978-01705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1705-05.07.1978.html",
+     "sha256": "a1e6a5062baca9fb6a67c68f1145a7b4a7e0262860b07a26869b302d9a50a258",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.705, DE 5 DE JULHO DE 1978\nDá a\ndenominação de «Pedro Galrão do\nNascimento» à Escola Estadual de 1.º Grau do Bairro\nRio Acima, em Mairiporã\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Pedro\nGalrão do Nascimento» a Escola Estadual de 1.º Grau do\nBairro Rio Acima, em Mairiporã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de\n1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01706",
+   "short": "Lei 1706/1978",
+   "title": "Lei nº 1.706, de 05/07/1978 (Declara de utilidade pública o \"Centro Cultural Louis Braille\" de Campinas, com sede nessa localidade.)",
+   "url": "https://www.al.sp.gov.br/norma/30525",
+   "first_law": "lei-1978-01706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1706-05.07.1978.html",
+     "sha256": "918754eb32c310c729498acc9f5539962eff4e2159d98563cebed61fa0e1ac80",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.706, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública o Centro Cultural Louis Braille de Campinas, com sede nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro Cultural Louis Braille de Campinas, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 5 de julho\nde 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé\nBonifácio Coutinho Nogueira\nSecretário da\nEducação\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de\n1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) -\nSubst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01707",
+   "short": "Lei 1707/1978",
+   "title": "Lei nº 1.707, de 05/07/1978 (Declara de utilidade pública a \"Santa Casa de Misericórdia de Valparaíso\", com sede em Valparaíso.)",
+   "url": "https://www.al.sp.gov.br/norma/30527",
+   "first_law": "lei-1978-01707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1707-05.07.1978.html",
+     "sha256": "e241e32d51ddf5191f51ab4f8f9a7eae0fc362259bab2d1bfeb9fcf8dd0e2973",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.707, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública a Santa Casa de Misericórdia de Valparaíso, com sede em Valparaíso\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Santa Casa de Misericórdia de Valparaíso, com sede em\nValparaíso.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nWalter Sidney Pereira Leser\nSecretário da Saúde\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01708",
+   "short": "Lei 1708/1978",
+   "title": "Lei nº 1.708, de 05/07/1978 (Declara de utilidade pública a \"Irmandade de Misericórdia de Sertãozinho\", com sede em Sertãozinho.)",
+   "url": "https://www.al.sp.gov.br/norma/30529",
+   "first_law": "lei-1978-01708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1708-05.07.1978.html",
+     "sha256": "6a31b28c52b49958e0f8b119e1dcb40722187b8413ca9ef8654a325d7e09e58a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.708, DE 5 DE JULHO DE 1978\nDeclara de utilidade pública a Irmandade de Misericórdia de Sertãozinho, com sede em Sertãozinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Irmandade de Misericórdia de Sertãozinho, com sede em\nSertãozinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2 °",
+       "kind": "article",
+       "text": "Artigo 2 ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nWalter Sidney Pereira Leser\nSecretário da Saúde\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01709",
+   "short": "Lei 1709/1978",
+   "title": "Lei nº 1.709, de 05/07/1978 (Dá denominação de \"Ministro Aliomar Baleeiro\" ao Fórum da Comarca de Cândido Mota.)",
+   "url": "https://www.al.sp.gov.br/norma/30532",
+   "first_law": "lei-1978-01709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1709-05.07.1978.html",
+     "sha256": "cd14c5963a3e2fd34c0de4c2b0947b8c7f83a4ee4ff3d46181f680d2abe29f62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.709, DE 5 DE JULHO DE 1978\nDá a denominação de \"Ministro Aliomar Baleeiro\" ao Forum da Comarca de Cândido Mota\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber qua a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Ministro Aliomar Baleeiro\" o Forum da Comarca de Cândido Mota.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicaçãp.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\npublicado na Assessoria Técnico-Legislativa, aos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01710",
+   "short": "Lei 1710/1978",
+   "title": "Lei nº 1.710, de 05/07/1978 (Cria cargos destinados ao Ministério Público do Estado e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/30538",
+   "first_law": "lei-1978-01710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1710-05.07.1978.html",
+     "sha256": "e085a78550790e6ed0aad4a94525e2e23a45d148fd8e4a0ebd4944b886daf24f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.710, DE 5 DE JULHO DE 1978\nCria\ncargos destinados ao Ministério Público do Estado e dá\nprovidências correlatas\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Ficam criados, na Parte Permanente do Quadro da Justiça,\n30 (trinta) cargos de Promotor Público Substituto, Referência\nI, com as atribuições fixadas no Artigo 44 do\nDecreto-Lei Complementar n. 12, de 9 de março de 1970,\nnumerados ordinalmente e destinados às seguintes\nCircunscrições Judiciárias, previstas na tabela\na que se refere o Artigo 34 da Resolução n. 2, de 15 de\ndezembro de 1976, do Tribunal de Justiça do Estado:\nI -\n1 (um), o 8.º (oitavo), à 1.ª, com sede na Comarca\nde Santos;\nII - 1 (um), o 5.º (quinto), à 2.ª,\ncom sede na Comarca de São Bernardo do Campo;\nIII -\n2 (dois), o 5.º (quinto) e o 6.º (sexto), à 3.ª,\ncom sede na Comarca de Santo André;\nIV - 1 (um), o\n4.º (quarto), à 4.ª, com sede na Comarca de Osasco;\nV - 1 (um), o 4.º (quarto), à 5.ª, com\nsede na Comarca de Jundiaí;\nVI - 2 (dois), o 5.º\n(quinto), e o 6.º (sexto), à 8.ª, com sede na\nComarca de Campinas;\nVII - 1 (um), o 2.º (segundo), à\n10.ª, com sede na Comarca de Pirassununga;\nVIII - 1\n(um), o 3.º (terceiro), à 12.ª com sede na Comarca\nde Araraquara;\nIX - 2 (dois), o 3.º (terceiro) e o\n4.º (quarto), à 15.ª, com sede na Comarca de São\nJosé do Rio Preto;\nX - 2 (dois), o 3.º\n(terceiro) e o 4.º, à 20.ª, com sede na Comarca de\nSorocaba;\nXI - 1 (um), o 2.º (segundo), à\n22.ª, com sede na Comarca de Itapetininga;\nXII - 1\n(um), o 2.º (segundo), à 24.ª com sede na Comarca de\nAvaré;\nXIII - 1 (um), o 4.º (quarto), à\n27.ª, com sede na Comarca de Presidente Prudente;\nXIV -\n1 (um), o 3.º (terceiro), à 31.ª, com sede na\nComarca de Marília;\nXV - 1 (um), o 4.º\n(quarto), à 32.ª, com sede na Comarca de Bauru;\nXVI\n- 1 (um), o 4.º (quarto), à 34.ª, com sede na\nComarca de Piracicaba;\nXVII - 2 (dois), o 3.º\n(terceiro) e o 4.º (quarto) à 36.ª, com sede na\nComarca de Araçatuba;\nXVIII - 1 (um), o 2.º\n(segundo), à 38.ª, com sede na Comarca de Franca;\nXIX - 3 (três), o 4.º (quarto), o 5.º\n(quinto) e o 6.º (sexto), à 40.ª, com sede na\nComarca de Ribeirão Preto;\nXX - 1 (um), o 3.º\n(terceiro), à 46. ª, com sede na Comarca de São\nJosé dos Campos;\nXXI - 1 (um), o 3.º\n(terceiro), à 47.ª , com sede na Comarca de Taubaté;\nXXII - 1 (um), o 3.º (terceiro), à 50.ª,\ncom sede na Comarca de São Vicente, e\nXXIII - 1\n(um), o 3.º (terceiro), à 51.ª, com sede na Comarca\nde São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam\ncriados, na Parte Permanente do Quadro da Justiça, 24 (vinte e\nquatro) cargos de Promotor Público Auxiliar do Interior,\nReferência III, classificados em segunda entrância, com\nsede de exercício nas seguintes Comarcas de terceira\nentrância: 2 (dois), o 1.º (primeiro) e o 2.º\n(segundo), em Santos; 2 (dois), o 1.º (primeiro) e o 2.º\n(segundo), em Campinas; 2 (dois) o 1.º (primeiro) e o 2.º\n(segundo), em Santo André, 1 (um), em Guarulhos, em Ribeirão\nPreto, em São Bernardo do Campo, em Sorocaba, em Jundiaí,\nem São Caetano do Sul, em Osasco, em Araçatuba, em\nAraraquara, em Bauru, em Marília, em Piracicaba, em Presidente\nPrudente, em São José do Rio Preto, em São José\ndos Campos, em São Vicente, em Mogi das Cruzes e em Taubaté.\n§ 1.º - Os Promotores Públicos Auxiliares\nsubstituem ou auxiliam os Promotores Públicos e Curadores da\nrespectiva Comarca, exercendo idênticas atribuições,\nnos limites da designação que lhes faça o\nProcurador Geral da Justiça.\n§ 2.º - Se\nas necessidades do serviço o exigirem, o Procurador Geral da\nJustiça poderá designar Promotor Público\nAuxiliar para substituir ou auxiliar Promotores Públicos de\nComarcas de segunda entrância, da mesma ou de outra\nCircunscrição Judiciária.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º\n- Ficam criados, na Parte Permanente do Quadro da Justiça,\n18 (dezoito) cargos de Promotor Público Auxiliar da Capital,\nReferência IV, classificados em terceira entrância,\nnumerados, ordinalmente, de 11.º (décimo primeiro) a 28.º\n(vigésimo oitavo), com atribuições e vantagens\ndefinidas no Artigo 3.º da Lei n. 1, de 11 de julho de 1972, e\nsede de exercício na Comarca da Capital.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º\n- Os cargos de Promotor Público, Referência IV,\nclassificados em terceira entrância, criados pelo Artigo 2.º,\nn.º VI, da Lei n. 1, de 11 de julho de 1972, ficam numerados,\nordinalmente, de 1.º (primeiro) a 10.º (décimo), com\na denominação de Promotor Público Auxiliar da\nCapital, mantidas sua classificação, suas atribuições\ne suas vantagens, apostilando-se os títulos de nomeação\nde seus atuais titulares.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Respeitado o\ndisposto na Lei Complementar n. 140, de 4 de junho de 1976, fica\nuniformizada, nos termos do Artigo 159 do Decreto-lei Complementar n.\n12, de 9 de março de 1970, a denominação dos\ncargos do Ministério Público, criados posteriormente à\nvigência de sua Lei Orgânica.\nParágrafo\núnico - Para o fim de apostilamento dos títulos de\nnomeação de seus atuais ocupantes, o Procurador Geral\nda Justiça, nos 90 (noventa) dias seguintes à vigência\ndesta lei, encaminhará ao Secretário da Justiça\na relação dos cargos a que se refere este artigo,\nacompanhada da denominação que lhes deve corresponder,\nrespeitada a legislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º\n- Para o atendimento das despesas decorrentes da aplicação\ndesta lei, fica o Poder Executivo autorizado a abrir, na Secretaria\nda Justiça, crédito suplementar até o limite de\nCr$ 16.000.000,00 (dezesseis milhões de cruzeiros).\nParágrafo\núnico - O valor do crédito autorizado neste artigo\nserá coberto com recursos de que trata o Artigo 43, da Lei\nfederal n. 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de julho de 1978.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nMurillo Macêdo\nSecretário da\nFazenda\nJorge Wilheim\nSecretário de Economia e\nPlanejamento\nPublicada na Assessoria Técnico-Legislativa,\naos 5 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão\nde Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01711",
+   "short": "Lei 1711/1978",
+   "title": "Lei nº 1.711, de 07/07/1978 (Dá denominação de \"Prof. Lúcio Martins Rodrigues\" à EEPG do Jardim Primavera, em São Vicente.)",
+   "url": "https://www.al.sp.gov.br/norma/30540",
+   "first_law": "lei-1978-01711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1711-07.07.1978.html",
+     "sha256": "f0523ff43b5ed9c6ebe01a4707b15c2f7f1486d4adbab5225c63c1604f35f247",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.711, DE 7 DE JULHO DE 1978\nDá a\ndenominação de \"Prof. Lúcio Martins Rodrigues\"\nà Escola Estadual de 1.° Grau do Jardim Primavera, em\nSão Vicente\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Lúcio\nMartins Rodrigues\" a Escola Estadual de 1.° Grau do Jardim\nPrimavera, em São Vicente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 1978.\nPAULO EGYDIO MARTINS\nJose Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01712",
+   "short": "Lei 1712/1978",
+   "title": "Lei nº 1.712, de 07/07/1978 (Autoriza a Fazenda do Estado a contratar, com o Aeroclube de São Paulo, a concessão de uso de imóvel situado no Município de Franco da Rocha)",
+   "url": "https://www.al.sp.gov.br/norma/30542",
+   "first_law": "lei-1978-01712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1712-07.07.1978.html",
+     "sha256": "a0eca23bd466c115a920e517eae4b7a2dabff10d5c72f06987606ee18c03e6b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.712, DE 7 DE JULHO DE 1978\nAutoriza a Fazenda do Estado a\ncontratar, com o Aeroclube de São Paulo, a concessão de\nuso de imóvel situado no Município de Franco da Rocha\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a\ncontratar, nos termos do Artigo 7.º do Decreto-lei federal\nn. 271, de 28 de fevereiro de 1967, gratuitamente, com o Aeroclube de São Paulo, pelo prazo de 20\n(vinte) anos, a concessão de uso de imóvel situado no\nMunicípio de Franco da Rocha, caracterizado na Planta n.º\n4.689, da Procuradoria Geral do Estado, assim descrito e confrontado:\ninicia no ponto caracterizado pela letra \"A\", situado a 624,50m\n(seiscentos e vinte e quatro metros e cinquenta centímetros) com\no rumo de 61°50'NW da Torre da Igreja de Nossa Senhora de\nFátima, a 255m (duzentos e cinquenta a cinco metros) e com o\nrumo de 40°57'NW da ponte do Rio Juqueri e\na 480m (quatrocentos e oitenta metros) e rumo de 81°49'NW da\nponte do Rio Juqueri; daí, segue com o rumo de 53°18'SE,\nna\ndistância de 1.080m (um mil e oitenta metros) até\nencontrar o marco \"MC 2\"; daí,\ndeflete à direita e segue com o rumo 36°42'SW, na\ndistância de 300m (trezentos metros), até encontrar o\nponto \"MC 3\"; daí, deflete à direita e segue o rumo\n53°18'NW, na distância de 1.200m (um mil e duzentos\nmetros), até encontrar o ponto \"MC 4\"; daí, deflete\nà direita e segue com o rumo 36°42'NE, na distância\nde 300m (trezentos metros) até encontrar o ponto \"MC 1\";\ndaí, finalmente, deflete à direita e segue com o rumo\n53°18'SE, na distância de 120m (cento e vinte\nmetros) até encontrar o ponto \"A\"; origem desta\ndescrição, encerrando a área de 360.000m²\n(trezentos e sessenta mil metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel pela entidade\nbeneficiada, no cumprimento de suas finalidades, com absoluto respeito à\nlegislação de proteção ao meio ambiente,\nespecialmente quanto à poluição sonora, com a\nadoção de medidas de segurança visando à\nproteção dos usuários do aeroporto e dos pacientes\ndas colônias psiquiátricas, bem como que impeçam a\nsua transferência a qualquer título e que prevejam a\nrescisão imediata do contrato em caso de inobservância de\nqualquer das obrigações estipuladas, sem qualquer\nindenização ao cessionário por eventuais\nbenfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - O imóvel a que se refere esta lei\nserá restituído ao Estado, independentemente de\nindenização por quaisquer benfeitorias, ao término\ndo prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 1978.\nPAULO EGYDIO\nMARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJoão Baptista Barreto\nRespondendo pelo Expediente da Secretaria de Obras e do Meio Ambiente\nWalter Sidney Pereira Leser\nSecretário da Saúde\nRoberto Cerqueira Cesar\nSecretário dos Negócios Metropolitanos\nPublicada na\nAssessoria Técnico-Legislativa, aos 7 de julho de 1978.\nEsther\nZinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01713",
+   "short": "Lei 1713/1978",
+   "title": "Lei nº 1.713, de 07/07/1978 (Dá denominação de \"Prof. Dandolo Frediani\" à EEPG de Vila Mascote, no bairro do Jabaquara, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30544",
+   "first_law": "lei-1978-01713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1713-07.07.1978.html",
+     "sha256": "551152e09edd5b35c37876e439ef171cff0f5f33a33250b21a32e429b44addc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.713, DE 7 DE JULHO DE 1978\nDá a\ndenominação de \"Prof. Dandolo Frediani\" a Escola Estadual\nde 1.° Grau de Vila Mascote, no Bairro do Jabaquara, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Dandolo Frediani\" a\nEscola Estadual de 1.° Grau de Vila Mascote, no Bairro do\nJabaquara, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01714",
+   "short": "Lei 1714/1978",
+   "title": "Lei nº 1.714, de 07/07/1978 (Declara de utilidade pública a Fundação Riopretense de Assistência Social, com sede em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/30546",
+   "first_law": "lei-1978-01714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-07-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1714-07.07.1978.html",
+     "sha256": "d0ab0af4c42edb21055b5c83528f5ace980344ce8e9e96863d72a43b21021b13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.714, DE 7 DE JULHO DE 1978\nDeclara de utilidade\npública a Fundação Riopretense de\nAssistência Social, com sede em São José do Rio\nPreto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nFundação Riopretense de Assistência Social, com\nsede em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de julho de 1978.\nPAULO EGYDIO MARTINS\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de julho de 1978.\nEsther Zinsly\nDiretor (Divisão de Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2318 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1974-00523": {
+   "label": "Lei nº 523, de 26/11/1974",
+   "title": "Declara de utilidade pública o \"Lar Espírita Esperidião Prado\", com sede em Rio Claro.",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39961",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00524": {
+   "label": "Lei nº 524, de 26/11/1974",
+   "title": "Cria cargos no Quadro da Secretaria do Tribunal de Contas e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-11-26",
+   "published": "1974-11-27",
+   "url": "https://www.al.sp.gov.br/norma/39974",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00525": {
+   "label": "Lei nº 525, de 29/11/1974",
+   "title": "Declara de utilidade pública a Caixa de Pecúlio dos Militares - Beneficente - CAPEMI, com sede no Estado da Guanabara e Agência nesta Capital",
+   "kind": "law",
+   "enacted": "1974-11-29",
+   "published": "1974-11-30",
+   "url": "https://www.al.sp.gov.br/norma/39987",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00526": {
+   "label": "Lei nº 526, de 29/11/1974",
+   "title": "Autoriza a \"Fundação de Amparo à Pesquisa do Estado de São Paulo\" a alienar, por venda, imóvel situado na Capital",
+   "kind": "law",
+   "enacted": "1974-11-29",
+   "published": "1974-11-30",
+   "url": "https://www.al.sp.gov.br/norma/40000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00528": {
+   "label": "Lei nº 528, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"João Bueno Júnior\" à EEPG do Jardim Centenário, em Moji-Guaçu.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40026",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00529": {
+   "label": "Lei nº 529, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"Profª Aparecida Zélia Pelizari Lopes\" ao Ginásio Estadual de Anhumas.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40040",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00530": {
+   "label": "Lei nº 530, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Macaubal, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00531": {
+   "label": "Lei nº 531, de 03/12/1974",
+   "title": "Dá denominação de EESG \"Deputado Federal Hamilton Prado\" ao Colégio Estadual de Rio Claro.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00532": {
+   "label": "Lei nº 532, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"Prof. Dante Alighieri Vita\" ao Ginásio Estadual de Vila Teixeira, em Campinas.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00533": {
+   "label": "Lei nº 533, de 03/12/1974",
+   "title": "Dá denominação de EESG \"D. Aracy Leite Pereira Lopes\" ao Colégio Técnico Industrial de São Carlos.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00534": {
+   "label": "Lei nº 534, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Departamento de Estradas de Rodagem - DER, faixa de terra situada no Município de Pederneiras",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00535": {
+   "label": "Lei nº 535, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a contratar, com a Fundação Lusíada, a concessão de uso de imóvel no Município de Santos",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00536": {
+   "label": "Lei nº 536, de 03/12/1974",
+   "title": "Dá nova redação ao Artigo 7.° do <a target='_blank' class='anotacao-link' href='/norma/48819'>Decreto-lei n. 141, de 24 de julho de 1969</a>",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00537": {
+   "label": "Lei nº 537, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"Dr. Francisco Brasiliense Fusco\" ao Ginásio Estadual de Vila Ipojuca, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00538": {
+   "label": "Lei nº 538, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"Dr. Mário Tavares\" ao Grupo Escolar do Bairro de São Benedito, em Pindamonhangaba.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40163",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00539": {
+   "label": "Lei nº 539, de 03/12/1974",
+   "title": "Dá denominação de EEPG \"Profª Juventina Marcondes Domingues de Castro\" ao 2º Ginásio Estadual da Saúde, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40176",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00540": {
+   "label": "Lei nº 540, de 03/12/1974",
+   "title": "Estende o Regime de Dedicação Exclusiva aos cargos e funções de Auditor I e Auditor II das Autarquias",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00541": {
+   "label": "Lei nº 541, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, à Irmandade da Santa Casa de Misericórdia de Guarantã, imóvel situado no município",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00543": {
+   "label": "Lei nº 543, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Dr. Henrique Smith Bayma\" ao 3º Ginásio Estadual de Vila Gustavo, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00544": {
+   "label": "Lei nº 544, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Prof. José Benedito Averaldo Galhardo\" ao Grupo Escolar do bairro do Pedregulho, em Guaratinguetá.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00545": {
+   "label": "Lei nº 545, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Prof. Joaquim Ferreira Lima\" ao Ginásio Estadual de Vila Esmeralda, em Campinas.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00546": {
+   "label": "Lei nº 546, de 03/12/1974",
+   "title": "Dá a denominação de \"Dr. Alfredo Ellis Júnior\" ao Forum da Comarca de São Carlos.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40273",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00547": {
+   "label": "Lei nº 547, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Dr. Orsini Carneiro Giffoni\" ao Grupo Escolar do distrito de Roberto, em Pindorama.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00548": {
+   "label": "Lei nº 548, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Dr. Solon da Silva Varginha\" ao Grupo Escolar do bairro Jardim Paulista, em Fernandópolis.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00549": {
+   "label": "Lei nº 549, de 03/12/1974",
+   "title": "Dá nova redação ao artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/35665'>Lei n. 301, de 8 de julho de 1974</a>",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40312",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00550": {
+   "label": "Lei nº 550, de 03/12/1974",
+   "title": "Declara de utilidade pública a \"Organização Palavra da Vida\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40328",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00551": {
+   "label": "Lei nº 551, de 03/12/1974",
+   "title": "Integra cargo no Quadro da Secretaria da Assembléia Legislativa do Estado",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00552": {
+   "label": "Lei nº 552, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder em comodato, ao Município de Guararapes, imóvel situado na localidade",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00553": {
+   "label": "Lei nº 553, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao \"Lar Dona Mariquinha Amaral\" de Atibaia, imóvel situado no município",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40368",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00554": {
+   "label": "Lei nº 554, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Américo Brasiliense, imóveis ali situados",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40380",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00556": {
+   "label": "Lei nº 556, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Profª Josefina Maria Barbosa\" ao Ginásio Estadual de Lauzanne Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40405",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00557": {
+   "label": "Lei nº 557, de 03/12/1974",
+   "title": "Declara de utilidade pública a União \"Ancilla Domini\", com sede em Santos",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00558": {
+   "label": "Lei nº 558, de 03/12/1974",
+   "title": "Dá a denominação de EESG \"Eng. Herval Bellusci\" ao Colégio Técnico Agrícola Estadual de Adamantina",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00559": {
+   "label": "Lei nº 559, de 03/12/1974",
+   "title": "Cria cargos na Parte Permanente do Quadro da Secretaria da Agricultura, destinados à Coordenadoria de Assistência Técnica Integral, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40448",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00560": {
+   "label": "Lei nº 560, de 03/12/1974",
+   "title": "Cria cargos no Quadro da Secretaria da Segurança Pública",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00562": {
+   "label": "Lei nº 562, de 03/12/1974",
+   "title": "Dá a denominação de EEPG \"Dr. Carlos Lima Dias\" ao Ginásio Estadual de Vila Lambari, em Mococa.",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00563": {
+   "label": "Lei nº 563, de 03/12/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel ali situado",
+   "kind": "law",
+   "enacted": "1974-12-03",
+   "published": "1974-12-04",
+   "url": "https://www.al.sp.gov.br/norma/40507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00564": {
+   "label": "Lei nº 564, de 11/12/1974",
+   "title": "Dá a denominação de Rodovia do Açúcar à estrada que liga Piracicaba à Rodovia Castello Branco",
+   "kind": "law",
+   "enacted": "1974-12-11",
+   "published": "1974-12-12",
+   "url": "https://www.al.sp.gov.br/norma/40520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00565": {
+   "label": "Lei nº 565, de 11/12/1974",
+   "title": "Dá a denominação de EEPG \"Profª Suzana Ribeiro Sandoval\" ao Grupo Escolar da Boa Vista, em Franca.",
+   "kind": "law",
+   "enacted": "1974-12-11",
+   "published": "1974-12-12",
+   "url": "https://www.al.sp.gov.br/norma/40532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00566": {
+   "label": "Lei nº 566, de 11/12/1974",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Limeira, com sede em Limeira",
+   "kind": "law",
+   "enacted": "1974-12-11",
+   "published": "1974-12-12",
+   "url": "https://www.al.sp.gov.br/norma/40546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00568": {
+   "label": "Lei nº 568, de 11/12/1974",
+   "title": "Cria cargos na Parte Permanente do Quadro da Secretaria da Fazenda, destinados à Coordenação de Administração Financeira, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-12-11",
+   "published": "1974-12-12",
+   "url": "https://www.al.sp.gov.br/norma/40572",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00569": {
+   "label": "Lei nº 569, de 11/12/1974",
+   "title": "Autoriza o Poder Executivo a celebrar acordos com inativos das carreiras policiais e da Polícia Militar do Estado nas condições que especifica",
+   "kind": "law",
+   "enacted": "1974-12-11",
+   "published": "1974-12-12",
+   "url": "https://www.al.sp.gov.br/norma/40584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00570": {
+   "label": "Lei nº 570, de 12/12/1974",
+   "title": "Dá denominação de EEPG \"Profª Anna Rita Alves Ludke\" ao Grupo Escolar de Vila Alvorada, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40601",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00571": {
+   "label": "Lei nº 571, de 12/12/1974",
+   "title": "Dá denominação de EEPSG \"Engº Pedro Viriato Parigot de Souza\" ao Colégio Estadual do Itaim Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40615",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00572": {
+   "label": "Lei nº 572, de 12/12/1974",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Salto - APAE, com sede em Salto",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40628",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00573": {
+   "label": "Lei nº 573, de 12/12/1974",
+   "title": "Dá denominação de EESG \"Prof. José Fernandes\" ao Colégio Técnico Industrial de Rio Claro.",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40641",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00574": {
+   "label": "Lei nº 574, de 12/12/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, à Prefeitura Municipal de São Paulo, áreas situadas na Capital",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40654",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00575": {
+   "label": "Lei nº 575, de 12/12/1974",
+   "title": "Dá denominação de EEPG \"Prof. Nai Molina do Amaral\" ao 2º Grupo Escolar de Vila Dirce, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40667",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00576": {
+   "label": "Lei nº 576, de 12/12/1974",
+   "title": "Declara de utilidade pública a Associação Rural de Assistência à Infância e Juventude - ARAI-JU, com sede em Itapetininga",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40680",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00577": {
+   "label": "Lei nº 577, de 12/12/1974",
+   "title": "Dá denominação de  EEPG \"Profª Helena Lombardi Braga\" à antiga Unidade Integrada de 1º Grau - G.E. de Vila Santana - GESC de Vila Cristianópolis, na Capital.",
+   "kind": "law",
+   "enacted": "1974-12-12",
+   "published": "1974-12-13",
+   "url": "https://www.al.sp.gov.br/norma/40693",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1974-00523",
+   "short": "Lei 523/1974",
+   "title": "Lei nº 523, de 26/11/1974 (Declara de utilidade pública o \"Lar Espírita Esperidião Prado\", com sede em Rio Claro.)",
+   "url": "https://www.al.sp.gov.br/norma/39961",
+   "first_law": "lei-1974-00523",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-523-26.11.1974.html",
+     "sha256": "f44b9a084f786112f9beec6e2f571d05c38e0a141cfe0b44fbe27f569f4ddfc3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 523, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o \"Lar Espírita Esperidião Prado\", com sede em Rio Claro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Lar Espírita «Esperidião Prado», com sede em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 26 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 523, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o \"Lar Espírita Esperidião Prado\", com sede em Rio Claro.\n(Retificação)\nNa ementa -\nOnde se lê:\n\"... o Lar Espírita \"Espiridião Prado\"...\"\nLeia-se:\n\"... o Lar Espírita \"Esperidião Prado\" ...\"\nOnde se lê:\n\"Palácio dos Bandeirantes 26 de novembro de 1974\"\nLeia-se:\n\"Palácio dos Bandeirantes, 26 de novembro de 1974\".\nLEI Nº 523, DE 26 DE NOVEMBRO DE 1974\nDeclara de utilidade pública o \"Lar Espírita Esperidião Prado\", com sede em Rio Claro.\n(Retificação)\nNa ementa -\nOnde se lê:\n\"... o Lar Espírita \"Espiridião Prado\"...\"\nLeia-se:\n\"... o Lar Espírita \"Esperidião Prado\" ...\"\nOnde se lê:\n\"Palácio dos Bandeirantes 26 de novembro de 1974.\"\nLeia-se:\n\"Palácio dos Bandeirantes, 26 de novembro de 1974.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00524",
+   "short": "Lei 524/1974",
+   "title": "Lei nº 524, de 26/11/1974 (Cria cargos no Quadro da Secretaria do Tribunal de Contas e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/39974",
+   "first_law": "lei-1974-00524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-524-26.11.1974.html",
+     "sha256": "300c70a91110a2aca02fab3430c8be4b74b236232f7068287dfaba6a4bcf1bff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 524, DE 26 DE NOVEMBRO DE 1974\nCria cargos no Quadro da Secretaria do Tribunal de Contas e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Tabela I da Parte Permanente do Quadro da Secretaria do Tribunal de Contas do Estado, os seguintes cargos:\nI - 6 (seis) de Assistente Técnico de Gabinete II, referência \"CD-10\";\nII - 6 (seis) de Auxiliar de Gabinete, referência \"CD-4\";\nIII - 3 (três) de Secretário, referência \"CD-2\";\nParágrafo único - Para o provimento dos cargos referidos no inciso I deste artigo será exigido diploma de nível universitário.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Aplica-se, aos cargos criados pelo artigo anterior, o Regime de Dedicação Exclusiva, nos termos da legislação vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ficam transformadas em cargos e integrados na Tabela I da Parte Permanente do Quadro da Secretaria do Tribunal de Contas, conforme discriminado no Anexo I, que faz parte desta lei, as funções gratificadas da Tabela IV da mesma Parte e Quadro.\nParágrafo único - Nos cargos constantes do Anexo a que se refere este artigo, ficam mantidos os atuais ocupantes das funções gratificadas transformadas, sem prejuízo da eventual exoneração, a critério da autoridade competente.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Ficam extintas as funções gratificadas relacionadas no Anexo II, que integra esta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As despesas decorrentes da execução desta lei serão atendidas mediante crédito suplementar, que o Poder Executivo está autorizado a abrir na Secretaria da Fazenda, ao Tribunal de Contas do Estado, nos termos do Artigo 6.º da Lei n. 183, de 10 de dezembro de 1973, alterado pelo Artigo 1.º da Lei n. 334, de 8 de julho de 1974.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00525",
+   "short": "Lei 525/1974",
+   "title": "Lei nº 525, de 29/11/1974 (Declara de utilidade pública a Caixa de Pecúlio dos Militares - Beneficente - CAPEMI, com sede no Estado da Guanabara e Agência nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/39987",
+   "first_law": "lei-1974-00525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-525-29.11.1974.html",
+     "sha256": "000f060f79dbe242b7edf6eb68a793ddb275a684df16170120ae68d11d17b9d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 525, DE 29 DE NOVEMBRO DE 1974\nDeclara de\nutilidade pública a Caixa de Pecúlio dos Militares -\nBeneficente - CAPEMI, com sede no Estado da Guanabara e Agência\nnesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade publica a Caixa de Pecúlio dos Militares\n- Beneficente - CAPEMI, com sede no Estado da Guanabara e Agência\nnesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00526",
+   "short": "Lei 526/1974",
+   "title": "Lei nº 526, de 29/11/1974 (Autoriza a \"Fundação de Amparo à Pesquisa do Estado de São Paulo\" a alienar, por venda, imóvel situado na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/40000",
+   "first_law": "lei-1974-00526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-526-29.11.1974.html",
+     "sha256": "2f7f97fe76f8d63e581e3b5b12aa093335b83efc40779891c3d390b38dff0208",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 526,\nDE 29 DE NOVEMBRO DE 1974\nAutoriza a Fundação\nde Amparo à Pesquisa do Estado de São Paulo a alienar,\npor venda, imóvel situado na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fundação de Amparo à Pesquisa do Estado\nde São Paulo autorizada a alienar por venda, mediante\nconcorrência pública, à vista, ou a prazo, com\ncorreção monetária e por preço não\ninferior ao da avaliação imóvel situado à\nRua da Consolação n.º 268, na Capital, com a área\nde 2.300m² (dois mil e trezentos metros quadrados),\ncaracterizado na Planta n.º 3988 da Procuradoria Geral do\nEstado, assim descrito e confrontado:\ncomeça\nno ponto \"A\", situado no alinhamento direito da Rua da\nConsolação, junto ao muro divisório do imóvel\nn.º 274. Do ponto \"A\", segue em linha reta,\nperpendicular ao alinhamento da rua, na distância de 72,59m\n(setenta e dois metros e cinquenta e nove centímetros) até\no ponto \"B\"; deste ponto, deflete à esquerda, com um\nângulo interno de 269º56' e segue em linha reta na\ndistância de 8,60m (oito metros e sessenta centímetros)\naté o ponto \"C\"; deste ponto, deflete à\ndireita, com um ângulo interno de 82º43' e segue em linha\nreta na distância de 40,24m (quarenta metros e vinte e\nquatro centímetros) até o ponto \"D\"; deste\nponto, deflete à direita, com um ângulo interno de\n120º30' e segue em linha reta na distância de 6,28m (seis\nmetros e vinte e oito centímetros) até o ponto \"E\";\ndeste ponto, deflete à direita, com um ângulo interno de\n92º06' e segue em linha reta na distância de 6m (seis\nmetros) até o ponto \"F\"; deste ponto, deflete à\nesquerda, com um ângulo interno de 268º20' e segue em\nlinha reta na distância de 0,15m (quinze centímetros)\naté o ponto \"G\"; confrontando do ponto \"A\"\nao ponto \"G\" com propriedade de Sílvio Penteado ou\nsucessores; do ponto \"G\"; deflete à direita, com um\nângulo interno de 93º00' e segue em linha reta na\ndistância de 38,84m (trinta e oito metros e oitenta e quatro\ncentímetros) até o ponto \"H\"; deste ponto,\ndeflete à direita, com ângulo interno de 85º04' e\nsegue em linha reta na distância de 2,15m (dois metros e quinze\ncentímetros) até o ponto \"I\"; deste ponto,\ndeflete à esquerda, com um ângulo interno de 260º00'\ne segue em linha reta na distância de 2,30m (dois metros e\ntrinta centímetros) até o ponto \"J\"; deste\nponto, deflete à direita, com um ângulo interno de\n170º17' e segue em linha reta na distância de 28,59m\n(vinte e oito metros e cinquenta e nove centímetros) até\no ponto \"K\"; deste ponto, deflete à esquerda, com um\nângulo interno de 179º46' e segue em linha reta na\ndistância de 43,32m (quarenta e três metros e trinta e\ndois centímetros) até o ponto \"L\", situado ao\npropriedade de Ana Carolina Jordão ou sucessores; do ponto \"L\"\ndeflete à direita, com um ângulo interno de 88º14'\ne segue em linha reta pelo alinhamento da Rua da Consolação,\nna distância de 23,13m (vinte e três metros e treze\ncentímetros) até o ponto \"A\", onde teve\ninício a presente descrição.\n1.º - A venda a prazo se fará\nmediante o pagamento inicial, efetivado de uma só vez no ato\nda escritura, de 50% (cinquenta por cento) do valor do imóvel,\npodendo o saldo devedor ser pago em até 24 (vinte e quatro)\nprestações mensais, iguais e consecutivas, cujo valor\nserá corrigido monetariamente, de acordo com os coeficientes\nadotados para atualização do valor das Obrigações\nReajustáveis do Tesouro Nacional, e juros de 12% (doze por\ncento) ao ano.\n§ 2.º -\nO valor do imóvel constante do laudo que faz parte do Processo\nn.º 73.055/73, da Fundação de Amparo à\nPesquisa do Estado de São Paulo, será atualizado, até\na abertura da licitação, mediante a aplicação\ndos coeficientes a que se refere o parágrafo anterior.\nArtigo\n2.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 29 de novembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira\nJúnior\nSecretário da Justiça\nPublicada na\nAssessoria Técnico-Legislativa, aos 29 de novembro de\n1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nN. 526, DE 29 DE NOVEMBRO DE 1974\nAutoriza\na Fundação de Amparo à Pesquisa do Estado de São\nPaulo a alienar, por venda, imóvel situado na Capital\nRetificação\nArtigo. 1.º\nNa\n17.ª linha\nOnde se lê: \"... com um ângulo\nde 92º 06' e...\"\nLeia-se: \"... com um ângulo\ninterno de 92º 06' e...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00528",
+   "short": "Lei 528/1974",
+   "title": "Lei nº 528, de 03/12/1974 (Dá denominação de EEPG \"João Bueno Júnior\" à EEPG do Jardim Centenário, em Moji-Guaçu.)",
+   "url": "https://www.al.sp.gov.br/norma/40026",
+   "first_law": "lei-1974-00528",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-528-03.12.1974.html",
+     "sha256": "b22df34488545c9e7eb00b9751d8e9052e7f4610b2c532f84514e08139980ced",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 528, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"João Bueno Junior\" à Escola Estadual de 1.° Grau do Jardim\nCentenário, em Moji-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.º\nGrau \"João Bueno Junior\" a Escola Estadual de 1.º Grau do\nJardim Centenário, em Moji-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00529",
+   "short": "Lei 529/1974",
+   "title": "Lei nº 529, de 03/12/1974 (Dá denominação de EEPG \"Profª Aparecida Zélia Pelizari Lopes\" ao Ginásio Estadual de Anhumas.)",
+   "url": "https://www.al.sp.gov.br/norma/40040",
+   "first_law": "lei-1974-00529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-529-03.12.1974.html",
+     "sha256": "562495960867b5114c0a37a2f4d998db6c3afbb04dac219bb2727c4a5cdcb761",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 529, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nAparecida Zélia Pelizari Lopes\" ao Ginásio Estadual de\nAnhumas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof.ª Aparecida Zélia Pelizari Lopes\" o\nGinásio Estadual de Anhumas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPálacio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00530",
+   "short": "Lei 530/1974",
+   "title": "Lei nº 530, de 03/12/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Macaubal, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/40058",
+   "first_law": "lei-1974-00530",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-530-03.12.1974.html",
+     "sha256": "b18f474a10b43d14c3577d27a2b09c61c848dbcbff56961c37b948fd2805085b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 530, DE 3 DE DEZEMBRO DE 1974\nAutoriza\na Fazenda do Estado a ceder, em comodato, ao Município de\nMacaubal, imóvel nele situado\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber\nque a Assembléia Legislativa decreta e eu promulgo seguinte\nlei:\nArtigo\n1.° -\nFica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo\nde 20 (vinte) anos, ao Município de Macaubal, imóvel\ncom 579,72m²\n(quinhentos\ne setenta e nove metros quadrados e setenta e dois decímetros\nquadrados) de área construída, caracterizado no desenho\nn. 3.523 da Procuradoria Geral do Estado, sendo o terreno, com\n6.150m² (seis mil, cento e cinquenta metros quadrados), assim\ndescrito e confrontado:\ncomeça no ponto \"A\",\nsituado no alinhamento da Avenida Independência na interseção\ndo alinhamento da rua Santo Antônio (antiga rua Narciso Alves),\nseguindo, daí, pelo alinhamento da Avenida Independência,\nna distância de 75m (setenta e cinco metros) até o ponto\n\"B\", localizado no alinhamento da Rua São Bento.\nDeste ponto, segue, pelo alinhamento desta última rua, na\ndistância de 82m (oitenta e dois metros) até o ponto\n\"C\", localizado no alinhamento da Avenida Isidora Silveira.\nDeste ponto, segue, pelo alinhamento da referida avenida, na\ndistância de 75m (setenta e cinco metros) até o ponto\n\"D\", situado no alinhamento da rua Santo Antônio\n(antiga rua Narciso Alves), seguindo, daí pelo alinhamento da\nmencionada rua, na distância de 82m (oitenta e dois metros) até\no ponto \"A\" inicial.\nParágrafo\núnico -\nO imóvel destina-se à instalação de\ndependências de comodatária.\nArtigo\n2.° -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncasa de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.° -\nO imóvel a que se refere esta lei será restituído\nao Estado sem indenização por quaisquer benfeitorias,\nao término do prazo contratual.\nArtigo\n4.° -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário\nda Justiça\nPaulo Gomes Romeo\nSecretário da\nEducação\nPublicada na Assessoria\nTécnico-Legislativa, aos 3 de dezembro de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00531",
+   "short": "Lei 531/1974",
+   "title": "Lei nº 531, de 03/12/1974 (Dá denominação de EESG \"Deputado Federal Hamilton Prado\" ao Colégio Estadual de Rio Claro.)",
+   "url": "https://www.al.sp.gov.br/norma/40071",
+   "first_law": "lei-1974-00531",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-531-03.12.1974.html",
+     "sha256": "c0fd6bf2f61e98a2a76de90b746219e2775a54b8e2c2b3e2a2e1990a8239758e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 531, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EESG \"Deputado Federal Hamilton Prado\" ao Colégio Estadual de Rio Claro.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 2.º Grau \"Deputado Hamilton Prado\" o Colégio Estadual de Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 531, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EESG \"Deputado Federal Hamilton Prado\" ao Colégio Estadual de Rio Claro.\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\n\"... Deputado Federal Hamilton Prado...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00532",
+   "short": "Lei 532/1974",
+   "title": "Lei nº 532, de 03/12/1974 (Dá denominação de EEPG \"Prof. Dante Alighieri Vita\" ao Ginásio Estadual de Vila Teixeira, em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/40084",
+   "first_law": "lei-1974-00532",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-532-03.12.1974.html",
+     "sha256": "b436d23d01c24006ed49a3f118c25082677de5691572e78026c40b3d6becb430",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 532, DE 3 DE DEZEMBRO DE 1974\nDá\ndenominação de Escola Estadual de 1.º Grau \"Prof.\nDante Alighieri Vita\" ao Ginásio Estadual de Vila Teixeira, em\nCampinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof. Dante Alighieri Vita\" o Ginásio Estadual de\nVila Teixeira, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00533",
+   "short": "Lei 533/1974",
+   "title": "Lei nº 533, de 03/12/1974 (Dá denominação de EESG \"D. Aracy Leite Pereira Lopes\" ao Colégio Técnico Industrial de São Carlos.)",
+   "url": "https://www.al.sp.gov.br/norma/40097",
+   "first_law": "lei-1974-00533",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-533-03.12.1974.html",
+     "sha256": "50d124b2c884f4fc8385ba90cd631b715fabff7fa7198f9ffc1eeafc23e717d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 533, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 2.° Grau \"D. Aracy\nLeite Pereira Lopes\" ao Colégio Técnico Industrial de\nSão Carlos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 2.°\nGrau \"D. Aracy Leite Pereira Lopes\" o Colégio Técnico\nIndustrial de São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00534",
+   "short": "Lei 534/1974",
+   "title": "Lei nº 534, de 03/12/1974 (Autoriza a Fazenda do Estado a alienar, por doação, ao Departamento de Estradas de Rodagem - DER, faixa de terra situada no Município de Pederneiras)",
+   "url": "https://www.al.sp.gov.br/norma/40110",
+   "first_law": "lei-1974-00534",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-534-03.12.1974.html",
+     "sha256": "47c095207000ea8874e296700b029d3f17e55b2bf27053809c96fc8fbb82690d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 534, DE 3 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Departamento de Estradas de\nRodagem - DER, faixa de terras situada no Município de Pederneiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Departamento de Estradas de Rodagem, faixa\nde terras situada no Município de Pederneiras, destinada à construção da Rodovia SP-225, trecho\nJaú-Pederneiras, caracterizada no Desenho n.° 3.960 da\nProcuradoria Geral do Estado, assim descrita e confrontada:\ninicia no ponto \"A\", situado junto à cerca de divisa; desse\nponto segue\nna distância de 2.130m (dois mil, cento e trinta metros),\nconfrontando com próprio estadual, até o ponto \"B\"; dai,\ndeflete à direita e segue em linha reta na distância de\n91m\n(noventa e um metros), confrontando com João Vitorino Lopes,\naté o ponto \"C\"; dai, deflete à direita e segue na\ndistância de 2.037m (dois mil e trinta e sete metros),\nconfrontando com próprio estadual, até o ponto \"D\"; dai,\ndeflete à direita e segue em linha reta na distância de\n53m (cinquenta e três metros), confrontando com herdeiros de\nSebastião Agostinho de Lima, até o ponto \"A\", inicial\ndesta descrição, encerrando a área de 104.175m²\n(cento e quatro mil, cento e setenta e cinco metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nRubens Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00535",
+   "short": "Lei 535/1974",
+   "title": "Lei nº 535, de 03/12/1974 (Autoriza a Fazenda do Estado a contratar, com a Fundação Lusíada, a concessão de uso de imóvel no Município de Santos)",
+   "url": "https://www.al.sp.gov.br/norma/40124",
+   "first_law": "lei-1974-00535",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-535-03.12.1974.html",
+     "sha256": "fe4b1a105d6f5018843d249cdd5be014b2aca8cc89daf0cbbab26bf646efc08a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 535, DE 3 DE DEZEMBRO DE 1974\nAutoriza\na Fazenda do Estado a contratar, com a Fundação\nLusíada, a concessão de uso de imóvel situado no\nMunicípio de Santos\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a contratar, nos termos do Artigo\n7.º do Decreto-lei Federal n. 271, de 28 de fevereiro de 1967,\ncom a Fundação Lusíada, de Santos, pelo prazo de\n20 (vinte) anos, a concessão de uso de imóvel destinado\nà construção de prédio para a Faculdade\nde Ciências Médicas de Santos, caracterizado no Desenho\nn. 3.896 da Procuradoria Geral do Estado, assim descrito e\nconfrontado:\npartindo do ponto «A» segue pela Rua\nOswaldo Cruz até uma distância de 93m (noventa e três\nmetros) onde se encontra o ponto «B»; deste ponto, segue\nà esquerda com ângulo de 90º até uma\ndistância de 30m (trinta metros) onde se encontra o ponto «C»;\ndeste ponto, segue à esquerda até uma distância\nde 26,50m (vinte e seis metros e cinquenta centímetros) onde\nse encontra o ponto «D»; deste ponto, segue à\ndireita até uma distância de 17,50m (dezessete metros e\ncinquenta centímetros) onde se encontra o ponto «E»;\ndeste ponto, segue à direita até uma distância de\n28m (vinte e oito metros) onde se encontra o ponto «F»;\ndeste ponto, segue à esquerda até uma distância\nde 16m (dezesseis metros) onde se encontra o ponto «G»;\ndeste ponto, segue pelo muro que divide o próprio estadual com\nterras de quem de direito, até uma distância de 92m\n(noventa e dois metros) onde se encontra o ponto de partida «A».\nEstas divisas formam um polígono irregular e encerram a área\nde 3.335,50m²\n(três\nmil, trezentos e trinta e cinco metros quadrados e cinquenta\ndecímetros quadrados)\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam, a\nqualquer título, sua transferência, estipulando-se que,\nno caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nO imóvel a que se refere esta lei será restituído\nao Estado, independentemente de indenização por\nquaisquer benfeitorias, ao término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário\nda Justiça\nGetúlio Lima Júnior\nSecretário\nda Saúde\nPublicada na Assessoria Técnico-Legislativa,\naos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00536",
+   "short": "Lei 536/1974",
+   "title": "Lei nº 536, de 03/12/1974 (Dá nova redação ao Artigo 7.° do <a target='_blank' class='anotacao-link' href='/norma/48819'>Decreto-lei n. 141, de 24 de julho de 1969</a>)",
+   "url": "https://www.al.sp.gov.br/norma/40137",
+   "first_law": "lei-1974-00536",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-536-03.12.1974.html",
+     "sha256": "d4f4bb8a361d4a4b9d6678b4a5d24468cba1984ac0cecebb98807ee31b0c8315",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 536, DE 3 DE DEZEMBRO DE 1974\nDá nova redação ao Artigo 7.°, do Decreto-lei n. 141, de 24 de julho de 1969\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 7.° do Decreto-lei n. 141, de 24 de julho de 1969, passa a vigorar com a seguinte redação:\n«Artigo 7.° - O servidor policial que ficar inválido\nou vier a falecer, em consequência de lesões recebidas em\nserviço, será promovido à classe, grau, posto ou\ngraduação imediatamente superior, com todos os direitos e\nvantagens.\n§ 1.° - A promoção será precedida de\ncompetente apuração, retroagindo seus efeitos,\nentretanto, à data da invalidez ou morte.\n§ 2.° - O servidor invalidado, nos termos deste artigo,\nserá aposentado ou reformado com proventos correspondentes\nà classe, grau, posto ou graduação, decorrente da\npromoção, acrescidos de todas as vantagens a que teria\ndireito se em atividade, observado o disposto no parágrafo\nanterior.\n§ 3.° - Aos beneficiários do servidor falecido,\nnos termos deste artigo, será paga pensão mensal\nintegral, observado o disposto nos parágrafos anteriores.»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, retroagindo seus efeitos a 1.° de\nmarço de 1970.\nPalácio dos Bandeirantes, 3 de dezembro de 1974\nLAUDO NATEL\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00537",
+   "short": "Lei 537/1974",
+   "title": "Lei nº 537, de 03/12/1974 (Dá denominação de EEPG \"Dr. Francisco Brasiliense Fusco\" ao Ginásio Estadual de Vila Ipojuca, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40150",
+   "first_law": "lei-1974-00537",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-537-03.12.1974.html",
+     "sha256": "8410d232ffb734037ac1789ec4436adab57f8c64ca48833d9ba787a7b3ced3cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 537, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr.\nFrancisco Brasiliense Fusco\" ao Ginásio Estadual de Vila\nIpojuca, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Dr. Francisco Brasiliense Fusco» o Ginásio Estadual\nde Vila Ipojuca, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00538",
+   "short": "Lei 538/1974",
+   "title": "Lei nº 538, de 03/12/1974 (Dá denominação de EEPG \"Dr. Mário Tavares\" ao Grupo Escolar do Bairro de São Benedito, em Pindamonhangaba.)",
+   "url": "https://www.al.sp.gov.br/norma/40163",
+   "first_law": "lei-1974-00538",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-538-03.12.1974.html",
+     "sha256": "442aaa786821e8d1b4a5d752d43a37809033ba271ffef865063d184ef03731ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 538, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EEPG \"Dr. Mário Tavares\" ao Grupo Escolar do Bairro de São Benedito, em Pindamonhangaba.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadua de 1.° Grau \"Dr. Mário Tavares\" o Grupo Escolar do Bairro de São Benedito, em Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 538, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EEPG \"Dr. Mário Tavares\" ao Grupo Escolar do Bairro de São Benedito, em Pindamonhangaba.\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\n\"...Escola Estadual de...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00539",
+   "short": "Lei 539/1974",
+   "title": "Lei nº 539, de 03/12/1974 (Dá denominação de EEPG \"Profª Juventina Marcondes Domingues de Castro\" ao 2º Ginásio Estadual da Saúde, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40176",
+   "first_law": "lei-1974-00539",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-539-03.12.1974.html",
+     "sha256": "1cf531d55e8d9a35deb51fbc0f2236ee965ee8b83c55a2a81d4731cde7e5f8f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 539, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EEPG \"Profª Juventina Marcondes Domingues de Castro\" ao 2º Ginásio Estadual da Saúde, na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Juventina Marcondes Domingues de Castro\" o 2.° Ginásio Estadual da Saúde, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 539, DE 03 DE DEZEMBRO DE 1974\nDá denominação de EEPG \"Profª Juventina Marcondes Domingues de Castro\" ao 2º Ginásio Estadual da Saúde, na Capital.\nRetificação\nLeia-se como segue e não como foi publicado:\nNa ementa: -\n\"... de 1.º Grau \"Prof.ª Juventina Marcondes...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00540",
+   "short": "Lei 540/1974",
+   "title": "Lei nº 540, de 03/12/1974 (Estende o Regime de Dedicação Exclusiva aos cargos e funções de Auditor I e Auditor II das Autarquias)",
+   "url": "https://www.al.sp.gov.br/norma/40193",
+   "first_law": "lei-1974-00540",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-540-03.12.1974.html",
+     "sha256": "4aada0c91f3e5eaa69eef52b5b95995b4a8617189b281b958ee29b88322426e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 540, DE 3 DE DEZEMBRO DE 1974\nEstende o Regime de\nDedicação Exclusiva aos cargos e funções de\nAuditor I e Auditor II das autarquias\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Regime de Dedicação Exclusiva\na que alude o Artigo 2.º da Lei n. 9.717, de 30 de janeiro de\n1967, com as alterações da legislação\nposterior, é aplicável, nas mesmas bases e\ncondições, aos cargos e funções de\nAuditor l e Auditor II das autarquias.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Serão nulas as\nconvocações para o Regime de Dedicação\nExclusiva sem que haja recursos suficientes para o atendimento da\nrespectiva despesa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - As despesas provenientes da\nexecução desta lei correrão à conta das\ndotações próprias dos orçamentos das\nautarquias.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00541",
+   "short": "Lei 541/1974",
+   "title": "Lei nº 541, de 03/12/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, à Irmandade da Santa Casa de Misericórdia de Guarantã, imóvel situado no município)",
+   "url": "https://www.al.sp.gov.br/norma/40206",
+   "first_law": "lei-1974-00541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-541-03.12.1974.html",
+     "sha256": "33f341d75438c9fbc700bebfd52038abe4a041822c4d10f162d66341569db917",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 541, DE 3 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a\nceder, em comodato, à Irmandade da Santa Casa de\nMisericórdia de Guarantã, imóvel situado no\nmunicípio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica a Fazenda do Estado autorizada a ceder, em\ncomodato, pelo prazo de 20 (vinte) anos, à Irmandade da Santa\nCasa de Misericórdia de Guarantã, imóvel com\nbenfeitorias, situado no Município de Guarantã, destinado\nà instalação de dependências da entidade,\ncaracterizado no Desenho n.° 3792 da Procuradoria Geral do Estado,\nassim descrito e confrontado:\ninicia no ponto \"A\", situado no cruzamento do alinhamento da Rua Manoel\nAdonias com o alinhamento da Rua Beraldo Arruda. Do ponto \"A\", segue\npelo alinhamento da Rua Manoel Adonias, na distância de 20m\n(vinte metros) até o ponto \"B\"; daí, deflete à\ndireita e segue em linha reta, na distância de 22,50m (vinte e\ndois metros e cinquenta centímetros) até o ponto \"C\",\nconfrontando neste trecho com a propriedade de João Ricci. Do\nponto \"C\", deflete à direita e segue em linha reta, na\ndistância de 20m (vinte metros), até o ponto \"D\", situado\nno alinhamento da Rua Beraldo Arruda, confrontando neste trecho com a\npropriedade de José Gomes da Silva. Do ponto \"D\", deflete\nà direita e segue pelo alinhamento da Rua Beraldo Arruda, na\ndistância de 22,50m (vinte e dois metros e cinquenta\ncentímetros) até o ponto \"A\" onde teve início a\npresente descrição, encerrando a área de 450m²\n(quatrocentos e cinquenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da escritura deverão constar\ncláusulas, termos e condições que assegurem a\nefetiva utilização do imóvel para o fim a que se\ndestina e que impeçam sua transferência, a qualquer\ntítulo, estipulando-se que, em caso de inadimplemento,\nserá o ajuste rescindido independentemente de\nindenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel a que se refere esta lei\nserá restituído ao Estado, independentemente de\nindenização por quaisquer benfeitorias, ao término\ndo prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00543",
+   "short": "Lei 543/1974",
+   "title": "Lei nº 543, de 03/12/1974 (Dá a denominação de EEPG \"Dr. Henrique Smith Bayma\" ao 3º Ginásio Estadual de Vila Gustavo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40234",
+   "first_law": "lei-1974-00543",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-543-03.12.1974.html",
+     "sha256": "46d78cda8594e548b2cf812fea1da38e2be3f0c550b2381bc152f8b2f52bf45f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 543, DE 3 DE DEZEMBRO DE 1974\nDá\ndenominação de Escola Estadual de 1.° Grau \"Dr.\nHenrique Smith Bayma\" ao 3.° Ginásio Estadual de Vila\nGustavo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual do 1.°\nGrau \"Dr. Henrique Smith Bayma\" o 3.° Ginásio Estadual de\nVila Gustavo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00544",
+   "short": "Lei 544/1974",
+   "title": "Lei nº 544, de 03/12/1974 (Dá a denominação de EEPG \"Prof. José Benedito Averaldo Galhardo\" ao Grupo Escolar do bairro do Pedregulho, em Guaratinguetá.)",
+   "url": "https://www.al.sp.gov.br/norma/40247",
+   "first_law": "lei-1974-00544",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-544-03.12.1974.html",
+     "sha256": "812fd9f0da0d8d2c31a10325a1940d00d9b02869853d594ba36a7b548b182998",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 544, DE 03 DE DEZEMBRO DE 1974\nDá a denominação de EEPG \"Prof. José Benedito Averaldo Galhardo\" ao Grupo Escolar do bairro do Pedregulho, em Guaratinguetá.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau «Prof. José Benedito Averaldo Galhardo» o Grupo Escolar do bairro de Pedregulho, em Guaratinguetá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL.\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Admimstrativo - Subst.\nLEI Nº 544, DE 03 DE DEZEMBRO DE 1974\nDá a denominação de EEPG \"Prof. José Benedito Averaldo Galhardo\" ao Grupo Escolar do bairro do Pedregulho, em Guaratinguetá.\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\n\"...do bairro do Pedregulho...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00545",
+   "short": "Lei 545/1974",
+   "title": "Lei nº 545, de 03/12/1974 (Dá a denominação de EEPG \"Prof. Joaquim Ferreira Lima\" ao Ginásio Estadual de Vila Esmeralda, em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/40260",
+   "first_law": "lei-1974-00545",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-545-03.12.1974.html",
+     "sha256": "cb4dbf1f6d0f4000f6523bacdd2b9d9cb005ffe07f7edc41a911b909d6e2bbeb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 545, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de\nEscola Estadual de 1.° Grau «Prof. Joaquim Ferreira\nLima» ao Ginásio Estadual de Vila Esmeralda, em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof. Joaquim Ferreira Lima» o Ginásio\nEstadual de Vila Esmeralda, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Admimstrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00546",
+   "short": "Lei 546/1974",
+   "title": "Lei nº 546, de 03/12/1974 (Dá a denominação de \"Dr. Alfredo Ellis Júnior\" ao Forum da Comarca de São Carlos.)",
+   "url": "https://www.al.sp.gov.br/norma/40273",
+   "first_law": "lei-1974-00546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-546-03.12.1974.html",
+     "sha256": "8e59aa338d712a1d6572cc188a0232003f9cfdf19956be6349395794c498b5e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 546, DE 3 DE DEZEMBRO DE 1974\nDá a denominação de «Dr. Alfredo Ellis Júnior» ao Forum da Comarca de São Carlos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. Alfredo Ellis Júnior» o Forum da Comarca de São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00547",
+   "short": "Lei 547/1974",
+   "title": "Lei nº 547, de 03/12/1974 (Dá a denominação de EEPG \"Dr. Orsini Carneiro Giffoni\" ao Grupo Escolar do distrito de Roberto, em Pindorama.)",
+   "url": "https://www.al.sp.gov.br/norma/40286",
+   "first_law": "lei-1974-00547",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-547-03.12.1974.html",
+     "sha256": "6d6748f873ada6cfbeb9406b089b9a141c769b17d0d1af0302d1b64b9a542e4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 547, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau «Dr.\nOrsini Carneiro Giffoni» ao Grupo Escolar do distrito de Roberto,\nem Pindorama\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Dr. Orsini Carneiro Giffoni» o Grupo Escolar do\ndistrito de Roberto, em Pindorama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00548",
+   "short": "Lei 548/1974",
+   "title": "Lei nº 548, de 03/12/1974 (Dá a denominação de EEPG \"Dr. Solon da Silva Varginha\" ao Grupo Escolar do bairro Jardim Paulista, em Fernandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/40299",
+   "first_law": "lei-1974-00548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-548-03.12.1974.html",
+     "sha256": "36cdc75dbd4a21aaa992664e5ca47013ce965292e26330a82d10cfc0941acaee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 548, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr. Solon\nda Silva Varginha\" ao Grupo Escolar do Bairro Jardim Paulista, em\nFernandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Dr. Solon da Silva Varginha\" o Grupo Escolar do Bairro Jardim\nPaulista, em Fernandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00549",
+   "short": "Lei 549/1974",
+   "title": "Lei nº 549, de 03/12/1974 (Dá nova redação ao artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/35665'>Lei n. 301, de 8 de julho de 1974</a>)",
+   "url": "https://www.al.sp.gov.br/norma/40312",
+   "first_law": "lei-1974-00549",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-549-03.12.1974.html",
+     "sha256": "52468db573c4e30d391870d0369d75c43c744bba8edd748eadcaa00a751d7aea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 549, DE 03 DE DEZEMBRO DE 1974\nDá nova redação ao artigo 1.° da Lei n. 301, de 8 de julho de 1974\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 1.° da Lei n. 301, de 8 de julho de 1974, passa a vigorar com a seguinte redação:\n\"Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Catarina Martins Artero\" o Grupo Escolar do Alto da Vila Maristela, em Presidente Prudente\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Badeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Admimstrativo - Subst.\nLEI Nº 549, DE 03 DE DEZEMBRO DE 1974\nDá nova redação ao artigo 1.° da Lei n. 301, de 8 de julho de 1974\nRetificação\nLeia-se como segue e não como foi publicado:\n\"Lei n.º 549, de 3 de dezembro de 1974\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00550",
+   "short": "Lei 550/1974",
+   "title": "Lei nº 550, de 03/12/1974 (Declara de utilidade pública a \"Organização Palavra da Vida\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/40328",
+   "first_law": "lei-1974-00550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-550-03.12.1974.html",
+     "sha256": "3af7ba463fd54be48f065102c834f3d5b6857dcb2d1d944ef639dd3df66be9d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 550, DE 03 DE DEZEMBRO DE 1974\nDeclara de utilidade pública a \"Organização Palavra da Vida\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Organização Palavra da Vida, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.ª - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Badeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 550, DE 03 DE DEZEMBRO DE 1974\nDeclara de utilidade pública a \"Organização Palavra da Vida\", com sede na Capital.\nRetificação\nLeia-se como segue e não como foi publicado:\n\"Artigo 2.º - Esta...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00551",
+   "short": "Lei 551/1974",
+   "title": "Lei nº 551, de 03/12/1974 (Integra cargo no Quadro da Secretaria da Assembléia Legislativa do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/40342",
+   "first_law": "lei-1974-00551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-551-03.12.1974.html",
+     "sha256": "c3f539f9f090a7a2e73bf2d3b288ae54728955ce7249f77c7b7cb31cf6c77faf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 551, DE 3 DE DEZEMBRO DE 1974\nIntegra cargo no Quadro da Secretaria da Assembléia Legislativa do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1.° e 3.° do\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "Artigo 24 da Constituição do Estado (Emenda n. 2),\npromulgo a seguinte lei:\nArtigo 1.° - Passa a integrar a Tabela II, da Parte\nPermanente, do Quadro da Secretaria da Assembléia Legislativa,\num cargo de Professor Secundário, referência \"20\", de\niguais Tabela e Parte, do Quadro do Ensino, lotado no Instituto de\nEducação \"Padre Anchieta\" e ocupado por Salim Sedeh.\nArtigo 2.° - O título do funcionário cujo\ncargo é abrangido por esta lei será apostilado pela\nautoridade competente.\nArtigo 3.° - As despesas decorrentes da\nexecução desta lei serão atendidas, no corrente\nexercício, pelos recursos consignados no Código\n08-04-3.1.1.0 \"Secretaria da Educação - Coordenadoria do\nEnsino Básico e Normal - Pessoal, do Orçamento-Programa\".\nArtigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00552",
+   "short": "Lei 552/1974",
+   "title": "Lei nº 552, de 03/12/1974 (Autoriza a Fazenda do Estado a ceder em comodato, ao Município de Guararapes, imóvel situado na localidade)",
+   "url": "https://www.al.sp.gov.br/norma/40355",
+   "first_law": "lei-1974-00552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-552-03.12.1974.html",
+     "sha256": "a619a6202f1e58c464e69d591d1ee7b6f78a9723d8cff7d155eec60a9a670770",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 552, DE 03 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder em comodato, ao Município de Guararapes, imóvel situado na localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica a Fazenda do Estado autorizada a ceder em comodato, pelo prazo de 20 (vinte) anos, ao Município de Guararapes, imóvel com benfeitorias, situado à Rua Prudente de Moraes n.° 563, destinado à instalação do Serviço Social da localidade, caracterizado na Planta n.° 4.023, da Procuradoria Geral do Estado, sendo o terreno assim descrito e confrontado:\ninicia-se no ponto \"A\", situado no alinhamento da Rua Prudente de Moraes, a 33m (trinta e três metros) da Rua Quintino Bocaiuva; daí, segue confrontando com o terreno de dona Odete Ribeiro, numa distância de 50m (cinquenta metros), até o ponto \"B\"; daí, deflete a direita e segue confrontando com o terreno de Alfredo Marques da Costa, numa distancia de 16m (dezesseis metros), até o ponto \"C\"; daí, deflete à direita e segue confrontando com o terreno de propriedade do Sr. José Romão de Siqueira, numa distância de 50m (cinquenta metros), até o ponto \"D\"; daí, deflete à direita e segue pelo alinhamento da Rua Prudente de Moraes, numa distância de 16m (dezesseis metros), até o ponto \"A\", onde tiveram inicio estas divisas, encerrando a área de 800m² (oitocentos metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da escritura deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para os fins a que se destina, e que impeçam sua transferência, a qualquer título, estipulando-se que, em caso de inadimplemento, será o ajuste rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nAntônio Erasmo Dias\nSecretário da Segurança Pública\nPublieada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 552, DE 03 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder em comodato, ao Município de Guararapes, imóvel situado na localidade\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\nNa 9.ª linha -\n\"... daí, deflete à direita e segue...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00553",
+   "short": "Lei 553/1974",
+   "title": "Lei nº 553, de 03/12/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, ao \"Lar Dona Mariquinha Amaral\" de Atibaia, imóvel situado no município)",
+   "url": "https://www.al.sp.gov.br/norma/40368",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1974-00553"
+   ],
+   "versions": [
+    {
+     "from": "1991-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-553-03.12.1974.html",
+     "sha256": "34d6c0f17b04a4b13c378bf6417c602ed6d6ca1ffeae697bd77c31bf83a482b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 553, DE 03 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a ceder, em comodato, ao \"Lar Dona Mariquinha Amaral\" de Atibaia, imóvel situado no município\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1º e 3º do artigo 24 da Constituição do Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a ceder em comodato, pelo prazo de 20 (vinte) anos, ao Lar \"Dona Mariquinha Amaral\", de Atibaia, imóvel com benfeitorias, situado no município, destinado às instalações da entidade, caracterizado na Planta nº 4011, da Procuradoria Geral do Estado, sendo o terreno assim descrito e confrontado:\ninicia-se no ponto \"A\" localizado no alinhamento da Rua Manoel de Toledo, junto à faixa de domínio do leito da antiga Estrada de Ferro Bragantina; daí, segue pela faixa de domínio da referida Estrada (muro existente) por uma extensão de 208,50m (duzentos e oito metros e cinquenta centímetros) onde atinge o ponto \"B\"; daí, segue à direita em canto chanfrado na extensão de 3,50m (três metros e cinquenta centímetros) onde atinge o ponto \"C\" situado no alinhamento da Avenida São João; daí, deflete à direita e segue em linha reta pelo alinhamento da mencionada Avenida por uma extensão de 31m (trinta e um metros) onde atinge o ponto \"D'; daí, deflete à direita e segue em linha reta, pela cerca divisória, na extensão de 211,50m (duzentos e onze metros e cinquenta centímetros) onde atinge o ponto \"E\" situado no alinhamento da Rua Manoel de Toledo, divisando do ponto \"D\" ao ponto \"E\" com sucessores de Domingos Barca e outros; do ponto \"E\" deflete à direita e segue pelo alinhamento da mencionada rua, por uma extensão de 32,80m (trinta e dois metros e oitenta centímetros) onde atinge o ponto \"A\", início da presente descrição, encerrando este perímetro a área de 6.911,50m² (seis mil novecentos e onze metros quadrados e cinquenta decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura a ser lavrada deverão constar cláusulas, termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência, a qualquer título, estipulando-se, que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O imóvel a que se refere esta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias, ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 553, de 03/12/1974) was altered 1 time(s) by the dates the portal cites, the latest on 1991-04-30."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00554",
+   "short": "Lei 554/1974",
+   "title": "Lei nº 554, de 03/12/1974 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Américo Brasiliense, imóveis ali situados)",
+   "url": "https://www.al.sp.gov.br/norma/40380",
+   "first_law": "lei-1974-00554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-554-03.12.1974.html",
+     "sha256": "00798dd28a179d4ad3f7ac414af0c2796dbafb4bb309d20a2c05d56e5b771127",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 554, DE 3 DE DEZEMBRO DE 1974\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Município\nde Américo Brasiliense, imóveis ali situados\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.° -\nFica a Fazenda do Estado autorizada a alienar por doação\nao Município de Américo Brasiliense duas áreas\nde terreno situadas nesse município, caracterizadas no Desenho\nn.° 1.891 da Procuradoria Geral do Estado, destinadas ao\nalargamento da Avenida Dona Tereza Marcili e ao prolongamento da Rua\nFrancisco Martiniano de Oliveira, a saber:\nÁrea «A»\n- com 30m² (trinta metros quadrados) - tem início no\nponto «1» localizado no canto da divisa do próprio\nestadual com terras de propriedade de Vicente Balbino da Costa. Daí,\nsegue pela divisa entre os dois terrenos na distância de 1,50m\n(um metro e cinquenta centímetros), até alcançar\no ponto «2» Daí, deflete à direita, em\nângulo, reto, e segue acompanhando a Av. Dona Tereza Marcili,\nnuma distância de 30m (vinte metros), até alcançar\no ponto «3» localizado entre os terrenos da Delegacia de\nPolícia de Américo Brasiliense e de Matias Pavão\nou sucessores. Daí, deflete à direita, em ângulo\nreto, e segue em direção ao centro da Avenida Dona\nTereza Marcili, numa distância de 1,50m (um metro e cinquenta\ncentímetros), até encontrar o ponto «4».\nDaí deflete à direita, em ângulo reto, e segue\npela referida avenida numa distância de 20m (vinte metros), até\nalcançar o ponto «1», onde teve início a\npresente descrição.\nÁrea «B» -\ncom 62,70m²\n(sessenta\ne dois metros quadrados e setenta decímetros quadrados) - tem\ninício no ponto «I», localizado na divisa do\nterreno da Delegacia de Polícia e a propriedade de Matias\nPavão ou sucessores. Daí, segue pela divisa acima\nreferida em direção ao ponto «II», numa\ndistância de 28,50m (vinte e oito metros e cinquenta\ncentímetros). Daí, deflete à esquerda e segue em\nângulo reto, confrontando com terras de Matias Pavão ou\nsucessores, numa distância de 2,20m (dois metros e vinte\ncentímetros), até alcançar o ponto «III».\nDaí, deflete à esquerda e segue em ângulo reto,\nconfrontando com terras da Delegacia de Polícia, em direção\nà Avenida Dona Tereza Marcili, numa distância de 28,50m\n(vinte e oito metros e cinquenta centímetros) até\nalcançar o ponto «IV». Daí, deflete à\nesquerda, em ângulo reto, e segue na distância de 2,20m\n(dois metros e vinte centímetros), até alcançar\no ponto «I» onde teve início a presente descrição.\nArtigo\n2.° -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndas áreas para os fins a que se destinam e que impeçam\nsua transferência, a qualquer título, estipulando-se que\nem caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.° -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário\nda Justiça\nAntonio Erasmo Dias\nSecretário da\nSegurança Pública\nPublicada na Assessoria\nTécnico-Legislativa, aos 3 de dezembro de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00556",
+   "short": "Lei 556/1974",
+   "title": "Lei nº 556, de 03/12/1974 (Dá a denominação de EEPG \"Profª Josefina Maria Barbosa\" ao Ginásio Estadual de Lauzanne Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40405",
+   "first_law": "lei-1974-00556",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-556-03.12.1974.html",
+     "sha256": "dabfa0a8d6709feaf14b33238b133341d23f27c4b02a6130f3cdba36e9601888",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 556, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof.ª Josefina Maria Barbosa» ao Ginásio Estadual\nde Lauzanne Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof.ª Josefina Maria Barbosa» o Ginásio\nEstadual de Lauzanne Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00557",
+   "short": "Lei 557/1974",
+   "title": "Lei nº 557, de 03/12/1974 (Declara de utilidade pública a União \"Ancilla Domini\", com sede em Santos)",
+   "url": "https://www.al.sp.gov.br/norma/40420",
+   "first_law": "lei-1974-00557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-557-03.12.1974.html",
+     "sha256": "2d95bb5ff2075e2776ececb22f9b8e28ef4fc5c2c328fd6e357081aeec26d6a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 557, DE 3 DE DEZEMBRO DE 1974\nDeclara de utilidade pública a \"União Ancilla Domini\", com sede em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"União Ancilla Domini\", com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nLary Ramos Coutinho\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00558",
+   "short": "Lei 558/1974",
+   "title": "Lei nº 558, de 03/12/1974 (Dá a denominação de EESG \"Eng. Herval Bellusci\" ao Colégio Técnico Agrícola Estadual de Adamantina)",
+   "url": "https://www.al.sp.gov.br/norma/40434",
+   "first_law": "lei-1974-00558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-558-03.12.1974.html",
+     "sha256": "d6f93f4b13690468d0b641b482a76069a9d57ed5355308ca79a722a5dff5c38a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 558, DE 3 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 2.° Grau \"Eng.\nHerval Bellusci\" ao Colégio Técnico Agrícola\nEstadual de Adamantina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 2.°\nGrau \"Eng. Herval Bellusci\" o Colégio Técnico\nAgrícola Estadual de Adamantina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00559",
+   "short": "Lei 559/1974",
+   "title": "Lei nº 559, de 03/12/1974",
+   "url": "https://www.al.sp.gov.br/norma/40448",
+   "first_law": "lei-1974-00559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-559-03.12.1974.html",
+     "sha256": "95b088c4d45d1be0ed26b657be2a8a3f5a4a9c9e9823fa1b679bd54d8eb369b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 559, DE 03 DE DEZEMBRO DE 1974\nCria cargos na Parte Permanente do Quadro da Secretaria da Agricultura, destinados à Coordenadoria de Assistência Técnica Integral, e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1.º e 3.º do Artigo 24 da Constituição do Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Tabela I da Parte Permanente do Quadro da Secretaria da Agricultura e destinados à Coordenadoria de Assistência Técnica Integral, os seguintes cargos:\nI - 1 (um) de Diretor Técnico (Departamento - Nível II), referência \"CD-13\";\nII - 1 (um) de Diretor Técnico (Serviço - Nível I), referência \"CD-9\";\nIII - 11 (onze) de Assistente de Planejamento Agropecuário III, referência \"CD-12\";\nIV - 37 (trinta e sete) de Assistente de Planejamento Agropecuário II, referência \"CD-10\";\nV - 69 (sessenta e nove) de Assistente de Planejamento Agropecuário I, referência \"CD-8\";\nVI - 49 (quarenta e nove) de Delegado Agrícola, referência \"CD-9\";\nVII - 1 (um) de Supervisor de Posto de Classificação, referência \"CD-7\";\nVIII - 4 (quatro) de Supervisor de Campo de Produção, referência \"CD-7\";\nIX - 19 (dezenove) de Supervisor de Posto de Semente, referência\nX - 60 (sessenta) de Secretário, referência \"CD-2\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - No provimento dos cargos criados pelo artigo anterior será exigido:\nI - para os mencionados nos incisos III, IV e V:\na) diploma de Engenheiro Agrônomo, de Médico Veterinário ou habilitação legal correspondente ou diploma de curso superior, de cujo currículo, constem matérias relacionadas a sócio-economia rural, treinamento, planejamento e comunicação rural, de acordo com a área específica em que vier a atuar;\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas, na área de assistência técnica à agricultura de, no mínimo, 5 (cinco), 4 (quatro) e 3 (três) anos, respectivamente; e\nc) aprovação em processo seletivo, na forma a ser estabelecida em regulamento.\nII - para os mencionados no inciso VI:\na) diploma de Engenheiro Agrônomo ou de Médico Veterinário ou habilitação legal correspondente; e\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 3 (três) anos.\nIII - para os mencionados nos incisos II, VII, VIII e IX:\na) diploma de Engenheiro Agrônomo ou habilitação legal correspondente; e\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 2 (dois) anos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os cargos criados nos incisos III, IV e V do Artigo 1.º destinam-se à Assessoria Técnica de Planejamento da Assistência Técnica, ao Centro de Orientação Técnica, Centro de Assistência Supletiva, Centro de Comunicação Rural e Treinamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Aplica-se o Regime de Dedicação Exclusiva, a que se refere o Artigo 2.º da Lei n. 9717, de 30 de janeiro de 1967 e alterações subsequentes, aos cargos criados pelos incisos III, IV e V do Artigo 1.º.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Aplica-se o Regime de Dedicação Exclusiva, instituído pelo Artigo 26 da Dei n. 6.786, de 6 de abril de 1962 e restabelecido pelos Artigos 13 a 15 da Lei n. 8.478, de 11 de dezembro de 1964, aos cargos a que se referem os incisos VI, VII, VIII e IX do Artigo 1.º.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Aos cargos criados pelos incisos I, II e X do Artigo 1.º, aplica-se o Regime de Dedicação Exclusiva que lhes for peculiar.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Ficam extintos, no Quadro da Secretaria da Agricultura, os seguintes cargos:\nI - da Tabela I:\na) 9 (nove) de Diretor Técnico (Divisão - Nível III), referência «CD-12»;\nb) 1 (um) de Assistente Técnico de Direção III, referência «CD-11»;\nc) 7 (sete) de Assistente Técnico de Direção II, referência «CD-10»;\nd) 54 (cinquenta e quatro) de Assistente Técnico de Direção I, referência «CD-8»;\ne) 1 (um) de Supervisor de Sub-Regional, referência «CD-7»;\nf) 48 (quarenta e oito) de Assistente de Supervisor Sub-Regional, referência «CD-6»;\ng) 19 (dezenove) de Supervisor de Posto de Semente, referência «CD-6».\nII - da Tabela II:\na) 12 (doze) cargos vagos de Chefe de Seção Técnica;\nb) na vacância, 33 (trinta e três) cargos de Chefia de Seção Técnica, criados pela Lei n. 5.122, de 31 de dezembro de 1958.\nParágrafo único - A extinção dos cargos mencionados nas alíneas «a» a «d» do inciso I, desde que providos, e na alínea «a» do inciso II, dar-se-á automaticamente após o provimento dos cargos mencionados nos incisos III, IV e V do Artigo 1.º.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - As despesas decorrentes da execução desta lei serão atendidas mediante crédito suplementar, que o Poder Executivo está autorizado a abrir, nos termos do Artigo 6.º da Lei n. 183, de 10 de dezembro de 1973, modificado pelo Artigo 1.º da Lei n. 334, de 8 de julho de 1974.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nRubens Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 559, DE 03 DE DEZEMBRO DE 1974\nCria cargos na Parte Permanente do Quadro da Secretaria da Agricultura, destinados à Coordenadoria de Assistência Técnica Integral, e dá providências correlatas\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\n\"IX - ... referência \"CD-7\".\nArtigo 5.º -\n\"... artigo 26 da Lei n.º 6.786...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00560",
+   "short": "Lei 560/1974",
+   "title": "Lei nº 560, de 03/12/1974 (Cria cargos no Quadro da Secretaria da Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/40466",
+   "first_law": "lei-1974-00560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-560-03.12.1974.html",
+     "sha256": "f1f1ab1cf1e48ea6a210fdc67336445e0bbe34ab57e07c8058efe923c7d21fa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 560, DE 3 DE DEZEMBRO DE 1974\nCria cargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1.° e\n3.° do Artigo 24 da Constituição do Estado (Emenda\nn. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados, na Tabela III, da Parte\nPermanente do Quadro da Secretaria da Segurança Pública,\nos seguintes cargos:\nI - 51 (cinquenta e um) de Delegado de Polícia (5.ª classe) referência «20»;\nII - 51 (cinquenta e um) de Escrivão de Polícia referência «16»;\nIII - 51 (cinquenta e um) de Carcereiro referência «12».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas decorrentes da\nexecução desta Lei serão atendidas mediante\ncrédito suplementar que o Poder Executivo está autorizado\na abrir, nos termos do Artigo 6.° da Lei n. 183, de 10 de\ndezembro de 1973, modificado pelo Artigo 1.° da Lei n. 334, de\n8 de julho de 1974.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00562",
+   "short": "Lei 562/1974",
+   "title": "Lei nº 562, de 03/12/1974 (Dá a denominação de EEPG \"Dr. Carlos Lima Dias\" ao Ginásio Estadual de Vila Lambari, em Mococa.)",
+   "url": "https://www.al.sp.gov.br/norma/40494",
+   "first_law": "lei-1974-00562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-562-03.12.1974.html",
+     "sha256": "04b1f8cc7bd342ec6bdb7c41e7d38e917ffed71780c323bf8bff80cd7b69fe84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 562, DE 3 DE DEZEMBRO DE 1974\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO, DECRETA e eu Salvador Julianelli, na\nqualidade de seu Presidente, promulgo nos termos do §\n4.º do Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1968), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Dr. Carlos Lima Dias\" o Ginásio Estadual de Vila\nLambari, em Mococa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 3 de dezembro de 1974.\nSALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 3 de dezembro de 1974.\nAndyara Klopstok Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00563",
+   "short": "Lei 563/1974",
+   "title": "Lei nº 563, de 03/12/1974 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel ali situado)",
+   "url": "https://www.al.sp.gov.br/norma/40507",
+   "first_law": "lei-1974-00563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-563-03.12.1974.html",
+     "sha256": "8ca4f85adfb41c39eaebc43fedbc8cea8d4c4620a61a41589fde43ace5589a99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 563, DE 03 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel ali situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a alienar, por doação, ao Município de São José do Rio Preto, imóvel sob a denominação da Secretaria da Agricultura, com a área de 155ha 36a e 53,97ca (cento e cinquenta e cinco hectares, trinta e seis ares, cinquenta e três centiares e noventa e sete décimos), ou 64,20 alqueires, destinado à ampliação de distrito industrial e caracterizado na Planta nº 4.169, da Procuradoria Geral do Estado, assim descrito e confrontado:\ninicia-se no ponto \"A\", denominado em planta anexa, situado no alinhamento direito da Rodovia Estadual SP-310 (Rodovia São José do Rio Preto - Mirassol), na divisa com área pertencente ao DIRA; do ponto \"A\", segue em linha reta pelo alinhamento direito da referida rodovia com o rumo 66º26'NW na distância de 272,95m (duzentos e setenta e dois metros e noventa e cinco centímetros) até o ponto \"1\"; daí, segue em ligeira curva pelo referido alinhamento, na distância de 70m (setenta metros) até encontrar o ponto \"1A\", situado a margem direita da estrada municipal que separa as áreas do Horto do lnstituto de Zootecnia; daí, deflete à direita e segue em linha reta por essa estrada, na distância de 1.070m (hum mil e setenta metros), até encontrar o ponto \"8A\" situado na divisa com propriedade da FEPASA; daí deflete à direita e segue em linha reta, com o rumo 73º27 SE, na distância de 130m (cento e trinta metros), até encontrar o ponto \"9\", situado à margem esquerda da estrada municipal, daí, deflete à esquerda e segue em linha reta pela referida estrada, com o rumo de 83º34'SE na distância de 120m (cento e vinte metros), até encontrar o ponto \"10\"; daí, deflete á esquerda e segue em linha reta pela mencionada estrada, com o rumo 81º04'NE na distância de 100m (cem metros), até o ponto \"11\"; daí deflete à esquerda e segue em linha reta, com o rumo 66º29'NE na distância de 76,30m (setenta e seis metros e trinta centímetros), até encontrar o ponto \"12\"; daí, deflete à esquerda e segue em linha reta, com o rumo de 49º07'NE na distância de 120m (cento e vinte metros), até o ponto \"13\"; daí, deflete à esquerda e segue em linha reta com o rumo 48º32'NE na distância de 220m (duzentos e vinte metros), até encontrar o ponto \"14\"; daí, deflete à direita, com o rumo 74º07'NE na distância de 47,70m (quarenta e sete metros e setenta centímetros), até encontrar o ponto \"15\"; do ponto \"8A\" até o ponto \"15\", confronta com a área pertencente à Ferrovia Paulista S.A. - FEPASA. Do ponto \"15\", deflete à direita e segue em linha reta, confrontando com propriedade de José Mariano, com o rumo 27º37'SE na distância de 116,20 m (cento e dezesseis metres e vinte centímetros), até encontrar o ponto \"16\"; daí, deflete à esquerda e segue em linha reta confrontando com propriedade de Orlando da Cosca com o rumo 30º37'SE na distância de 95,45m (noventa e cinco metros e quarenta e cinco centímetros), até encontrar o ponto \"17\"; daí, deflete à esquerda, confrontando com áreas pertencentes à PRODEI, com os seguintes rumos e distâncias, até encontrar o ponto \"28\" situado na divisa com área pertencente ao DIRA:\nDo ponto \"28\", deflete à direita e segue em linha reta, na distância de 325,50 m (trezentos e vinte e cinco metros e cinquenta centímetros), pela divisa da área ocupada pelo DIRA (Secretaria da Agricultura), até encontrar o ponto \"29\"; dai deflete à esquerda e segue em linha reta na distância de 333,20m (trezentos e trinta e três metros e vinte centímetros), até encontrar o ponto \"30\"; dai, deflete à esquerda, segundo em linha reta na distância de 244,40m (duzentos e quarenta e quatro metros e quarenta centímetros). até encontrar o ponto \"A\", início da presente descrição, confrontando com propriedade do DIRA.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura de doação deverão constar cláusulas, termos e condições que assegurem a efetiva utilização da área para o fim a que se destina, só permitida a alienação de lotes para a instalação de estabelecimentos industriais e moradia de seus empregados.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Nas escrituras de alienação, pelo Município de São José do Rio Preto, dos lotes a que se refere o artigo anterior, deverão constar as cláusulas, termos e condições ali referidos, assecuratórios da destinação dada ao imóvel.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - O desvirtuamento das finalidades da doação dará ensejo à sua rescisão, revertendo o imóvel ao patrimônio da Fazenda do Estado independentemente de qualquer indenização.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nRubens Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 563, DE 03 DE DEZEMBRO DE 1974\nAutoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel ali situado\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\n\"... imóvel sob a administração da ...\"\nNa 12.ª linha da descrição do imóvel -\n\"... rumo 73º27', SE, ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00564",
+   "short": "Lei 564/1974",
+   "title": "Lei nº 564, de 11/12/1974 (Dá a denominação de Rodovia do Açúcar à estrada que liga Piracicaba à Rodovia Castello Branco)",
+   "url": "https://www.al.sp.gov.br/norma/40520",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1974-00564"
+   ],
+   "versions": [
+    {
+     "from": "1998-03-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-564-11.12.1974.html",
+     "sha256": "01607327dd80b85b8c435fce1810b3dcda15839e2e095ef930b307ec12a95209",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 564, DE 11 DE DEZEMBRO DE 1974\n(Projeto de Lei nº 400, de 1973, do Deputado Archimedes Lammoglia )\nDá a denominação de Rodovia do Açúcar à estrada que liga Piracicaba à Rodovia Castello Branco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Deputado Archimedes Lammoglia\" o trecho da SP-075 que liga o Município de Salto à Rodovia Castelo Branco. (NR)\n"
+      },
+      "art-0001-a": {
+       "label": "Artigo 1º-A",
+       "kind": "article",
+       "text": "Artigo 1º-A - Passa a denominar-se \"Rodovia do Açúcar Comendador Mário Dedini\" a SP-308, no trecho compreendido entre os Municípios de Piracicaba e Salto. (NR)\n- Artigo 1º-A acrescentado pela Lei nº 12.368, de 27/04/2006.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1974.\nLAUDO NATEL\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor-Administrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 564, de 11/12/1974) was altered 1 time(s) by the dates the portal cites, the latest on 1998-03-24."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00565",
+   "short": "Lei 565/1974",
+   "title": "Lei nº 565, de 11/12/1974 (Dá a denominação de EEPG \"Profª Suzana Ribeiro Sandoval\" ao Grupo Escolar da Boa Vista, em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/40532",
+   "first_law": "lei-1974-00565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-565-11.12.1974.html",
+     "sha256": "ea22443d9e49a64b2fa1d0d1bf8da6c3102cd4a937d7352dcde98f2b2a854dca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 565, DE 11 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof.ª Suzana Ribeiro Sandoval» ao Grupo Escolar da Boa\nVista, em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof.ª Suzana Ribeiro Sandoval» o Grupo Escolar da\nBoa Vista, em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor-Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00566",
+   "short": "Lei 566/1974",
+   "title": "Lei nº 566, de 11/12/1974 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Limeira, com sede em Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/40546",
+   "first_law": "lei-1974-00566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-566-11.12.1974.html",
+     "sha256": "db99e406752e8b8f5a731d1245fe777bd179e5fa8d82001c31daa5f601e18260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 566, DE 11 DE DEZEMBRO DE 1974\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Limeira, com sede em Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação de Pais e Amigos dos Excepcionais de\nLimeira, com sede em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor-Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00568",
+   "short": "Lei 568/1974",
+   "title": "Lei nº 568, de 11/12/1974 (Cria cargos na Parte Permanente do Quadro da Secretaria da Fazenda, destinados à Coordenação de Administração Financeira, e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/40572",
+   "first_law": "lei-1974-00568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-568-11.12.1974.html",
+     "sha256": "018dcf6b7f1c9960dd6dfd8fdd5267a7fc9f9d2b70ed4317e00c642c3d5d969c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 568, DE 11 DE DEZEMBRO DE 1974\nCria cargos na Parte Permanente do Quadro da Secretaria da Fazenda, destinados à Coordenação de Administração Financeira, e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1º e 3º do artigo 24 da Constituição do Estado (Emenda n. 2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam criados, na Parte Permanente do Quadro da Secretaria da Fazenda, e destinados à Coordenação de Administração Financeira, os seguintes cargos:\nI - na Tabela I:\na) 6 (seis) de Assistente Técnico de Coordenador, referência \"CD-12\";\nb) 26 (vinte e seis) de Assistente Técnico de Direção II referência \" CD-10\";\nc) 1 (um) de Diretor Técnico (Departamento Nível II), referência \"CD-13\" ;\nd) 1 (um) de Diretor Técnico (Divisão Nível III) referência \"CD-12\" ;\ne) 5 (cinco) de Assistente de Planejamento Financeiro III, referência \"CD-12\";\nf) 10 (dez) de Assistente de Planejamento Financeiro II, referência da \"CD-10\";\ng) 15 (quinze) de Assistente de Planejamento Financeiro I, referência \"CD-8\";\nh) 4 (quatro) de Supervisor de Equipe Técnica, referência \"CD-7\";\ni) 12 (doze) de Analista de Planejamento Financeiro, referência \"CD-6\";\nj) 3 (três) de Analista Supervisor, referência \"CD-7\";\nl) 18 (dezoito) de Analista para Finanças, referência \"CD-6\";\nm) 48 (quarenta e oito) de Auditor II, referência \"CD-6\";\nn) 70 (setenta) de Analista para Orçamento-Programa II, referência \"CD-6\";\no) 19 (dezenove) de Analista para Despesa de Pessoal, referência \"CD-6\";\np) 90 (noventa) de Analista Contábil, referência \"CD-6\";\nq) 20 (vinte) de Inspetor Contábil, referência \"CD-6\";\nII - na Tabela II:\na) 1 (um) de Chefe de Seção (Administração), referência \"19\";\nb) 1 (um) de Encarregado de Setor (Finanças), referência \"16\";\nc) 1 (um) de Encarregado de Setor (Atividades Complementares), referência \"16\";\nd) 1 (um) de Encarregado de Setor (Expediente), referência \"16\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - No provimento dos cargos criados pelo inciso I do artigo anterior será exigido:\nI - para os mencionados nas alíneas \"a\" e \"b\":\na) diploma de nível universitário ou habilitação legal correspondente; e\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 5 (cinco) e 3 (três) anos, respectivamente;\nII - para os mencionados nas alíneas \"e\", \"f\" e \"g\":\na) diploma de nível universitário ou habilitação legal correspondente, de acordo com de diversas áreas, na forma a ser disciplinada em regulamento;\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 5 (cinco) 4 (quatro) e 3 (três) anos respectivamente; e\nc) aprovação em processo seletivo, na forma a ser estabelecida em regulamento;\nIII - para os mencionados nas alíneas \"h\" e \"i\":\na) diploma de nível universitário ou habilitação legal correspondente de acordo com as diversas áreas e na forma a ser disciplinada em regulamento; e\nb) experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 2 (dois) anos.\nIV - para os mencionados nas alíneas \"j\" e \"l\";\na) diploma de nível universitário ou habilitação legal correspondente; e\nb) certificado de aprovação em cursos que versem sobre finanças ou experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 2 (dois) anos, em área financeira do setor público ou privado.\nV - para os mencionados na alínea \"m\";\na) ser servidor público estadual portador de diploma de nível universitário ou habilitação profissional correspondente; e\nb) certificado de aprovação em cursos que versem sobre técnicas de auditoria ou experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo, 2 (dois) anos.\nVI - para os mencionados na alínea \"n\":\na) diploma de nível universitário ou habilitação legal correspondente;e\nb) certificado de aprovação em cursos especiais ou de graduação, que versem sobre técnicas orçamentárias ou experiência profissional comprovada de, no mínimo, 2(dois) anos, no exercício de cargos ou funções relacionados com técnicas de Orçamento e Planejamento Governamental.\nVII - para os mencionados na alínea «o»:\na) diploma de nível universitário de Contador ou habilitação legal correspondente; e\nb) certificado de aprovação em cursos que versem sobre técnicas de análise de despesa ou de administração de pessoal ou experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas de, no mínimo 2 (dois) anos.\nVIII - para os mencionados nas alíneas «p» e «q»:\na) diploma de nível universitário de Contador ou habilitação legal correspondente; e\nb) certificado de aprovação em cursos que versem sobre técnicas contábeis ou experiência profissional comprovada em assuntos relacionados com as funções a serem desempenhadas no mínimo, 2 (dois) anos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Os cargos criados pelo artigo 1º ficam destinados na seguinte conformidade:\nI - os do inciso I:\na) ao Gabinete do Coordenador de Administração Financeira,os referidos nas alíneas «a» e «b»;\nb) ao Departamento de Informação e Planejamento Financeiro,os referidos nas alíneas «c»,«d»,«f»,«g»,«h» e «i»;\nc) ao Departamento de Finanças do Estado, aos referidos nas alíneas «j» e «l»;\nd) ao Departamento de Orçamento e Custos, os referidos na alínea «n»;\nf) ao Departamento de Despesa de Pessoal, os referidos na alínea «o»;\ng) à Contadoria Geral do Estado, os referidos nas alíneas «p» e «q».\nII - ao Departamento de Informações e Planejamento, os referidos no inciso II.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Aos cargos criados pelos incisos I e II do artigo 1º aplica-se, respectivamente, o Regime de Dedicação Exclusiva de que tratam o artigo 2º da Lei n. 9.717, de 30 de janeiro de 1967, e o artigo 1º da Lei n. 9.860, de 9 de outubro de 1967, observadas as alterações subsequentes.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Os futuros provimentos dos cargos criados pela alínea «c» do inciso I do artigo 1º do Decreto-lei n. 195, de 19 de fevereiro de 1970, e pelo inciso IV do artigo 1º do Decreto-lei n. 47, de 23 de abril de 1969, far-se-ão na conformidade do disposto nesta lei.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Nos futuros provimentos dos cargos criados pelos incisos I, II e III do artigo 1º do Decreto-lei n. 47, de 23 de abril de 1969, será exigido:\nI - para os mencionados no inciso I, diploma de nível universitário ou habilitação legal correspondente e inscrição no Cadastro Especial de Auditores Independentes do Conselho Regional de Contabilidade;\nII - para os mencionados nos incisos II e III:\na) diploma de nível universitário ou habilitação legal correspondente; e\nb) certificado de aprovação em cursos que versem sobre técnicas de auditoria ou experiência profissional comprovada de, no mínimo, 3 (três) anos, em assuntos relacionados com as funções a serem desempenhadas.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Ficam extintos os cargos vagos de Auditor I e Analista para Orçamento-Programa I, da Tabela I, da Parte Permanente, do Quadro da Secretaria da Fazenda, extinguindo-se automaticamente todos os cargos providos de mesma denominação, quando se der o provimento dos cargos referidos nas alíneas «m» e «n» do inciso I do artigo 1º.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Passam a integrar a Parte Suplementar do Quadro da Secretaria da Fazenda os cargos de Técnico de Contabilidade, referência «15» da Tabela III da Parte Permanente do mesmo Quadro.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - As despesas resultantes da execução desta lei correrão à conta das dotações consignadas no orçamento da Secretaria Financeira, Elemento 3.1.1.0 - Pessoal.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei entrará em vigor na data de sua publicação, ficando revogados os parágrafos 1º 2º, e 3º do artigo 1º do Decreto-lei n. 47, de 23 de abril de 1969.\nPalácio dos Bandeirantes, 11 de dezembro de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 11 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 568, DE 11 DE DEZEMBRO DE 1974\nCria cargos na Parte Permanente do Quadro da Secretaria da Fazenda, destinados à Coordenação de Administração Financeira, e dá providências correlatas\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 2º - IV -\n«b) ... financeira do setor público ...»\nartigo 4º -\n« ... as alterações subsequentes».\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00569",
+   "short": "Lei 569/1974",
+   "title": "Lei nº 569, de 11/12/1974 (Autoriza o Poder Executivo a celebrar acordos com inativos das carreiras policiais e da Polícia Militar do Estado nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/40584",
+   "first_law": "lei-1974-00569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-569-11.12.1974.html",
+     "sha256": "737a7c9d5f00519df6f86a4d8f2273e994d3459bea9b30780d6e22807fb3d19d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 569, DE 11 DE DEZEMBRO DE 1974\nAutoriza\no Poder Executivo a celebrar acordos com inativos das carreiras\npoliciais e da Polícia Militar do Estado nas condições\nque especifica\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Fica o Poder Executivo autorizado a celebrar, na\nSecretaria da Justiça, acordos com os inativos nos cargos,\nfunções, postos ou graduações enumerados\nno Aartigo 2.º da Lei n. 10.291, de 26 de novembro de 1968, que,\nna data de sua vigência, faziam jus à gratificação\nde guarnição especial, para o fim de atribuir-lhes\nrevalorização da vantagem pecuniária que\npercebem, com fundamento no disposto no § 3.º do\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º dessa mesma lei, em bases percentuais equivalentes às\nda gratificação do Regime Especial de Trabalho\nPolicial, fixadas na legislação em vigor, para os\ncargos, funções, postos ou graduações\ncorrespondentes.\nArtigo 2.º - Fica igualmente,\nautorizado o Poder Executivo a celebrar acordos com os inativos da\nPolícia Militar ao Estado, abrangidos pelo Regime Especial de\nTrabalho Policial, instituído pela Lei n. 10.291, de 26 de\nnovembro de 1968, e que hajam passado à inatividade até\na data da vigência da Lei de 30 de novembro de 1970, que\nreajustou a gratificação atribuída aos oficiais\nda Polícia Militar do Estado, para o fim de atribuir-lhes\nrevalorização da vantagem correspondente ao regime nas\nbases fixadas nessa última lei.\nArtigo 3.º -\nDo termo de acordo constará, entre outras cautelas, cláusula\npela qual renunciem os beneficiados por esta lei a pleitear\njudicialmente o benefício ou a prosseguir nos feitos já\nintentados com o mesmo objetivo.\nArtigo 4.º - Os\nacordos celebrados nos termos desta lei produzirão efeitos a\npartir da data em que forem firmados.\nArtigo 5.º - O\ndisposto nos Artigos 1.º e 2.º não se aplica aos que\nhajam obtido o benefício por decisão judicial\ntransitada em julgado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - É\ndispensada a reposição de importâncias já\npercebidas em virtude de decisão judicial, não\ntransitada em julgado.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - As\ndespesas decorrentes desta lei serão atendidas mediante\nabertura de créditos suplementares que o Poder Executivo está\nautorizado a abrir, na Secretaria da Fazenda, à Secretaria da\nSegurança Pública, de acordo com as disposições\nda Lei Orçamentária para 1975.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º -\nEsta lei entrará em vigor a partir de 1.º de janeiro de\n1975.\nPalácio dos Bandeirantes, 11 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário\nda Justiça\nCarlos Antonio Rocca\nSecretário da\nFazenda\nAntonio Erasmo Dias\nSecretário da Segurança\nPública\nPublicada na Assessoria Técnico-Legislativa,\naos 11 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Substituto\nLEI\nN. 569, DE 11 DE DEZEMBRO DE 1974\nAutoriza o\nPoder Executivo a celebrar acordos com inativos das carreiras\npoliciais e da Polícia Militar do Estado nas condições\nque especifica\nRetificação\nArtigo 3.º\nOnde se lê:\n\"Do termo do acordo...\"\nLeia-se:\n\"Do termo de acordo...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00570",
+   "short": "Lei 570/1974",
+   "title": "Lei nº 570, de 12/12/1974 (Dá denominação de EEPG \"Profª Anna Rita Alves Ludke\" ao Grupo Escolar de Vila Alvorada, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/40601",
+   "first_law": "lei-1974-00570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-570-12.12.1974.html",
+     "sha256": "7f821b789cab44f1468ac968695fdd3fbbbf4739690e17d3efdcc686ee104110",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 570, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nAnna Rita Alves Ludke\" ao Grupo Escolar de Vila Alvorada, em\nJundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Anna Rita Alves Ludke\" o Grupo Escolar de Vila Alvorada,\nem Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00571",
+   "short": "Lei 571/1974",
+   "title": "Lei nº 571, de 12/12/1974 (Dá denominação de EEPSG \"Engº Pedro Viriato Parigot de Souza\" ao Colégio Estadual do Itaim Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40615",
+   "first_law": "lei-1974-00571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-571-12.12.1974.html",
+     "sha256": "33d9472556b4864a55d428b860d5658eeaed6277e8441688d5afc95a5ea2a77a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 571, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º e 2.º\nGraus \"Eng.º Pedro Viriato Parigot de Souza\" ao Colégio Estadual\ndo Itaim Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º e 2.º Graus \"Eng.º Pedro Viriato Parigot de Souza\" o\nColégio Estadual do Itaim Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 571, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º e 2.º\nGraus «Eng.º Pedro Viriato Parigot de Souza» ao\nColégio Estadual do Itaim Paulista, na Capital\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º - «... do Itaim Paulista, na Capital».\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00572",
+   "short": "Lei 572/1974",
+   "title": "Lei nº 572, de 12/12/1974 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Salto - APAE, com sede em Salto)",
+   "url": "https://www.al.sp.gov.br/norma/40628",
+   "first_law": "lei-1974-00572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-572-12.12.1974.html",
+     "sha256": "c208334656ace15ea360d53ec999c272f54659e51eaa3fcde97a5d6c30a9ceaa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 572, DE 12 DE DEZEMBRO DE 1974\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Salto - APAE, com sede em Salto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\nà Associação de Pais e Amigos dos Excencionais de\nSalto - APAE, com sede em Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00573",
+   "short": "Lei 573/1974",
+   "title": "Lei nº 573, de 12/12/1974 (Dá denominação de EESG \"Prof. José Fernandes\" ao Colégio Técnico Industrial de Rio Claro.)",
+   "url": "https://www.al.sp.gov.br/norma/40641",
+   "first_law": "lei-1974-00573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-573-12.12.1974.html",
+     "sha256": "cf982b75c62408b851c65a2c8a6b6b4aea16f9e8f807f95a1a15400fec0144e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 573, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 2.° Grau \"Prof.\nJosé Fernandes\" ao Colégio Técnico Industrial de\nRio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 2.°\nGrau \"Prof. José Fernandes\" o Colégio Técnico\nIndustrial de Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00574",
+   "short": "Lei 574/1974",
+   "title": "Lei nº 574, de 12/12/1974 (Autoriza a Fazenda do Estado a alienar, por doação, à Prefeitura Municipal de São Paulo, áreas situadas na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/40654",
+   "first_law": "lei-1974-00574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-574-12.12.1974.html",
+     "sha256": "2ed422b5045ab7966d0d545fb19cff598bc830a9ab5fab5c7f24601b0cd9cd37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 574, DE 12 DE DEZEMBRO DE 1974\nAutoriza\na Fazenda do Estado a alienar, por doação, à\nPrefeitura Municipal de São Paulo, áreas situadas na\nCapital\nO GOVERNADOR\nDO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a alienar, por doação,\nà Prefeitura Municipal de São Paulo, imóveis\nsituados no Horto Florestal, na posse e administração\nda Secretaria da Agricultura, destinados ao alargamento da Estrada\nVelha da Cantareira e da Estrada Parada Pinto, a saber:\nI\nÁrea com 3.006m² (três mil e seis metros\nquadrados), caracterizada no Desenho n.º 3.123, da Procuradoria\nGeral do Estado, constituída de 5 (cinco) faixas de terreno,\nassim descritas e confrontadas:\nfaixa «A» -\ncomeça no ponto «1», situado no alinhamento da Rua\nLaerte, distante 17,50m (dezessete metros e cinquenta centímetros),\nmais ou menos, do eixo da Estrada Velha da Cantareira; daí,\nsegue pelo alinhamento da Rua Laerte, por 12m (doze metros), até\no ponto «2», no alinhamento da Estrada Velha da\nCantareira; daí, deflete à direita e segue em linha\nreta pelo alinhamento da Estrada Velha da Cantareira por 9,50m (nove\nmetros e cinquenta centímetros), até o ponto «3»;\ndaí, deflete à direita e segue em linha reta pelo\nalinhamento da Estrada Velha da Cantareira por 74,50m (setenta e\nquatro metros e cinquenta centímetros) até o ponto «4»;\ndaí, deflete à direita e segue em linha reta por 3,40m\n(três metros e quarenta centímetros), até o ponto\n«5», no alinhamento da Estrada Particular; daí,\ndeflete à direita e segue em linha reta pelo alinhamento da\nEstrada Particular por 7,50m (sete metros e cinquenta centímetros)\naté o ponto \"6\"; daí, deflete à\ndireita e segue em linha reta por 73m (setenta e três metros)\naté o ponto «8»; daí, deflete à\nesquerda e segue em curva, por 12m (doze metros), até o ponto\n«1», confrontando do ponto «6» ao ponto «l»\ncom o Horto Florestal, totalizando a área de 644m²\n(seiscentos e quarenta e quatro metros quadrados);\nfaixa «B»\n- começa no ponto «9», situado no alinhamento da\nEstrada Particular, distante, mais ou menos, 10m (dez metros) do eixo\nda Estrada Velha da Cantareira; daí, segue em linha reta pelo\nalinhamento da Estrada Particular, por 11,50m (onze metros e\ncinquenta centímetros), até o ponto «10»,\nno alinhamento da Estrada Velha da Cantareira; daí, deflete à\ndireita e segue em linha reta pelo alinhamento da Estrada Velha da\nCantareira, por 44m (quarenta e quatro metros), o ponto «11»;\ndaí, deflete à direita e segue em linha reta por 6m\n(seis metros), até o ponto «12»; daí,\ndeflete à esquerda e segue em linha reta por 84m (oitenta e\nquatro metros), até o ponto «13»; daí,\ndeflete à direita e segue em linha reta por 45m (quarenta e\ncinco metros), até o ponto «14»; daí,\ndeflete à direita e segue em linha reta por 35m (trinta e\ncinco metros), até o ponto \"15\"; daí, segue\nem curva à esquerda por 54m (cinquenta e quatro metros), até\no ponto «16»; daí, segue em linha reta por 82m\n(oitenta e dois metros), até o ponto «9»\nconfrontando do ponto \"14\" ao ponto \"9\", com o\nHorto Florestal, ponto de partida da presente descrição,\ntotalizando a área de 1.400m² (um mil e quatrocentos\nmetros quadrados);\nfaixa «C» - começa no ponto\n«17», distante 10m (dez metros) do eixo da Estrada Velha\nda Cantareira; daí, segue em linha reta pelo alinhamento da\nEstrada Velha da Cantareira, por 13m (treze metros), até o\nponto \"20\"; daí, deflete à direita e segue em\ncurva por 25m (vinte e cinco metros) até o ponto «21»;\ndaí segue em curva à direita por 15m (quinze metros),\naté o ponto «22»; daí, deflete à\ndireita e segue em linha reta por 25m (vinte e cinco metros) até\no ponto «23», situado no alinhamento da Estrada\nParticular; daí, deflete à direita e segue em curva por\n17,50m (dezessete metros e cinquenta centímetros) até o\nponto \"24\"; daí, segue em linha reta por 40m\n(quarenta metros) até o ponto «25»; daí,\nsegue em curva à esquerda por 17m (dezessete metros) até\no ponto «17» confrontando com o Horto Florestal, ponto de\npartida, totalizando a área de 330m² (trezentos e trinta\nmetros quadrados);\nfaixa «D» - começa no\nponto «26», situado no alinhamento da Estrada Particular,\ndistante 10m (dez metros) do eixo da Estrada Velha da Cantareira;\ndaí, segue em linha reta pelo alinhamento da Estrada\nParticular, por 5m (cinco metros) até o ponto «27»,\nno alinhamento da Estrada Velha da Cantareira; daí, deflete à\ndireita e segue em curva à direita, por 48m (quarenta e oito\nmetros), até o ponto «32»; daí, segue em\nlinha reta, por 32m (trinta e dois metros), até o ponto «33»;\ndaí, deflete à direita e segue em linha reta, por 17m\n(dezessete metros), até o ponto «34»; daí,\nsegue em curva à esquerda, por 53m (cinquenta e três\nmetros), até o ponto «26», confrontando, do ponto\n«33» ao ponto «26», com o Horto Florestal,\nponto de partida da presente descrição totalizando a\nárea de 504m² (quinhentos e quatro metros\nquadrados);\nfaixa «E» - começa no\nponto \"38\", situado no alinhamento da Estrada St.ª\nInês, distante 20m (vinte metros) do eixo da Estrada Velha da\nCantareira; daí, segue em curva à esquerda, por 19m\n(dezenove metros), até o ponto \"37\", no alinhamento\nda Estrada Velha da Cantareira; daí, segue em linha reta, por\n20m (vinte metros), até o ponto \"35\"; daí,\ndeflete à esquerda e segue em linha reta, por 17m (dezessete\nmetros), até o ponto \"40\"; daí, segue em\ncurva à esquerda, por 14m (quatorze metros), até o\nponto \"39\" confrontando do ponto \"35\" ao \"39\",\ncom o Horto Florestal; daí, deflete à esquerda e segue\nem linha reta por 5m (cinco metros) até o ponto \"38\"\nno alinhamento Estrada St.ª Inês ponto de partida,\ntotalizando a área de 128m²\n(cento\ne vinte e oito metros quadrados).\nII\nÁrea com 3.834,25m²\n(três\nmil, oitocentos e trinta e quatro metros quadrados e vinte e cinco\ndecímetros quadrados), caracterizada no Desenho n.º\n3.499, da Procuradoria Geral do Estado, e constituída de 4\n(quatro) faixas de terreno, assim descritas e confrontadas:\nfaixa\n\"A\" - começa no ponto \"8\", situado na\nEstrada Parada Pinto, distante 53m (cinquenta e três metros) da\nesquina da Rua Gal. Isidoro Dias Lopes; daí, segue em linha\nreta pelo alinhamento da Estrada Parada Pinto por 53,75m (cinquenta e\ntrês metros e setenta e cinco centímetros) até o\nponto \"7\"; daí, deflete à esquerda e segue em\nlinha reta por 22,25m (vinte e dois metros e vinte e cinco\ncentímetros) até o ponto \"6\"; daí,\nsegue em curva à esquerda por 36,50m (trinta e seis metros e\ncinquenta centímetros) até o ponto \"5\" ; daí\nsegue em linha reta por 51,50m (cinquenta e um metros e cinquenta\ncentímetros) até o ponto \"4\"; daí,\nsegue em curva à esquerda por 73m (setenta e três\nmetros) até o ponto \"3\"; daí, segue em curva\nà esquerda por 22,75m (vinte e dois metros e setenta e cinco\ncentímetros) até o ponto \"2\"; daí,\ndeflete à esquerda e segue em linha reta por 24m (vinte e\nquatro metros) até o ponto \"1\" (igual ao ponto \"18\"\nda faixa \"B\"); confrontando com a faixa \"B\" do\nponto \"8\" ao ponto \"1\" segue acompanhando o\nantigo alinhamento da Estrada Parada Pinto; daí, deflete à\nesquerda e segue por 2m (dois metros) até o ponto \"14\"\n(igual ao ponto \"19\" da faixa \"B\") confrontando\ncom a \"B\" no novo alinhamento da Estrada Parada Pinto; daí,\ndeflete à esquerda e segue em curva por 127,50m (cento e vinte\ne sete metros e cinquenta centímetros) até o ponto\n\"13\"; daí, segue em linha reta por 29m (vinte e nove\nmetros) até o ponto \"11\"; daí, segue em curva\nà direita por 64,20m (sessenta e quatro metros e vinte\ncentímetros) até o ponto \"10\"; dai, segue em\nlinha reta por 60,50m (sessenta metros e cinquenta centímetros)\naté o ponto \"9\"; do ponto \"14\" ao ponto\n\"9\" segue pelo novo alinhamento da Estrada Parada Pinto;\ndaí, deflete à esquerda e segue em linha reta pelo\nalinhamento da Estrada Particular por 5,50m (cinco metros e cinquenta\ncentímetros) até o ponto \"8\", ponto de\npartida, confrontando do ponto \"14\" ao ponto \"9\",\ncom o próprio estadual (Horto Florestal), totalizando a área\nde 1.182,30m²\n(mil,\ncento e oitenta e dois metros quadrados e trinta decímetros\nquadrados);\nfaixa \"B\" - começa no ponto\n\"18\" (igual ao ponto \"1\" da faixa \"A\")\nsituado no alinhamento da Estrada Parada Pinto; daí, segue em\ncurva à direita acompanhando o antigo alinhamento da Estrada\nParada Pinto por 30m (trinta metros) até o ponto \"17\";\ndai, segue em curva à direita por 26m (vinte e seis metros)\naté o ponto \"16\"; daí, segue em linha reta\npor 20m (vinte metros tros) até o ponto \"15\"; daí,\nsegue em curva à direita por 10m (dez metros) até o\nponto \"14\"; daí, segue em curva à direita por\n20m (vinte metros) até o ponto \"13\"; daí,\nsegue em linha reta por 39m (trinta e nove metros) até o ponto\n\"12\"; daí, segue em curva à esquerda por 26m\n(vinte e seis metros) até o ponto \"11\"; daí,\nsegue em curva à direita por 34m (trinta e quatro metros) até\no ponto \"10\"; daí, segue em linha reta por 30m\n(trinta metros) até o ponto \"9\"; daí, segue\nem linha reta por 26m (vinte e seis metros) até o ponto \"8\";\ndaí, segue em curva à direita por 17m (dezessete\nmetros) até o ponto \"7\"; daí, segue em curva\nà direita por 18m (dezoito metros) até o ponto \"6\";\ndaí, segue em curva à direita por 13m (treze metros)\naté o ponto \"5\"; daí, segue em linha reta por\n24m (vinte e quatro metros) até o ponto \"4\"; daí,\nsegue em curva à esquerda por 22m (vinte e dois metros) até\no ponto \"3\"; daí, segue em linha reta por 30m\n(trinta metros) até o ponto \"2\", igual ao ponto \"16\"\nda faixa \"B\"; daí, deflete à esquerda e segue\nem reta por 3,20m (três metros e vinte centímetros) até\no ponto \"1\" (igual ao ponto \"17\" da faixa \"C\");\ndaí, segue em linha reta pelo novo alinhamento da Estrada\nParada Pinto por 48,50m (quarenta e oito metros e einqiienta\ncentímetros) até o ponto \"25\"; daí,\nsegue em curva à esquerda por 76m (setenta e seis metros) até\no ponto \"24\"; dai, segue em linha reta por 49m (quarenta e\nnove metros) até o ponto \"23\"; daí, segue em\ncurva à esquerda com o raio de 500m (quinhentos metros) e\ndesenvolvimento de 82,50m (oitenta e dois metros e cinquenta\ncentímetros) até o ponto \"22\"; daí,\nsegue em linha reta por 8,50m (oito metros e cinquenta centímetros)\naté o ponto \"21\"; daí, segue em curva à\nesquerda por 113m (cento e treze metros) até o ponto \"20\";\ndaí, segue em linha reta por 18m (dezoito metros) até o\nponto \"19\", (igual ao ponto \"14\" da faixa \"A\");\ndaí, deflete à esquerda e segue em linha reta por 2,70m\n(dois metros e setenta centímetros) até o ponto \"18\",\nponto de partida, totalizando a área de 898,15m²\n(oitocentos\ne noventa e oito metros quadrados e quinze decímetros\nquadrados), confrontando do ponto \"19\" ao ponto \"1\"\ncom o Horto Florestal\";\nfaixa \"C\" - começa\nno ponto «16» (igual ao ponto «2» da faixa\n«B»), situado no antigo alinhamento da Estrada Parada\nPinto; daí, segue pelo antigo alinhamento da citada estrada\npor 40m (quarenta metros) até o ponto «15»; daí,\ndeflete à esquerda e segue em linha reta por 39,50m (trinta e\nnove metros e cinquenta centímetros) até o ponto «17»\n(igual ao ponto «1» da faixa «B»),\nconfrontando com o Horto Florestal; daí, deflete à\nesquerda e segue em linha reta por 3,50m (três metros e\ncinquenta centímetros) até o ponto «16»\n(igual ao ponto «2» da faixa «B»),\ntotalizando a área de 70m²\n(setenta\nmetros quadrados);\nfaixa \"D\" - começa no\nponto \"14\", situado no alinhamento da Estrada Parada Pinto,\ndistante 24m (vinte e quatro metros) do ponto «15»\npertencente à faixa «C»; daí, segue em\nlinha reta pelo antigo alinhamento da Estrada Parada Pinto por 39m\n(trinta e nove metros) até o ponto «13»; daí,\nsegue em linha reta por 80m (oitenta metros) até o ponto «12»;\ndaí, segue em curva à esquerda por 12m (doze metros)\naté o ponto \"11\"; daí, segue em curva à\nesquerda por 23m (vinte e três metros) até o ponto \"10\";\ndaí, segue em curva à esquerda por 20m (vinte metros)\naté o ponto \"9\"; daí, segue em linha reta por\n40m (quarenta metros) até o ponto «8»; daí,\nsegue em curva à direita por 11m (onze metros) até o\nponto «7»; daí, segue em curva à esquerda\npor 50m (cinquenta metros) até o ponto «6»; daí,\nsegue em curva à esquerda por 15m (quinze metros) até o\nponto «5»; daí, segue em curva à direita\npor 16m (dezesseis metros) até o ponto «4»; daí,\nsegue em linha reta por 43m (quarenta e três metros) até\no ponto «3»; daí, segue em linha reta por 27m\n(vinte e sete metros) até o ponto «2»; daí,\nsegue em curva à esquerda por 14,50m (quatorze metros e\ncinquenta centímetros) até o ponto «1», no\nalinhamento da Estrada Stª. Inês; daí, deflete à\nesquerda e segue em curva por 11m (onze metros) até o ponto\n«22»; daí, segue em linha reta por 116m (cento e\ndezesseis metros) até o ponto «21»; daí,\nsegue em curva à esquerda por 46,40m (quarenta e seis metros e\nquarenta centímetros) até o ponto «20»;\ndaí, segue em reta por 39m (trinta e nove metros) até o\nponto «19»; daí, segue em curva à direita\npor 46,70m (quarenta e seis metros e setenta centímetros) até\no ponto «18»; daí, segue em reta por 124m (cento e\nvinte e quatro metros) até o ponto «14», ponto de\npartida, confrontando do ponto «1» ao «14»\ncom próprio estadual (Horto Florestal), totalizando a área\nde 1.683,80m²\n(um\nmil, seiscentos e oitenta e três metros quadrados e oitenta\ndecímetros quadrados).\nArtigo\n2.º -\nDa escritura de doação deverá constar cláusula\ndispondo que a Prefeitura Municipal de São Paulo se compromete\na reconstruir, às suas expensas, os acessos e as cercas\ndivisórias do Horto Florestal.\nArtigo\n3.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário\nda Justiça\nRubens Araujo Dias\nSecretário da\nAgricultura\nPublicada na Assessoria Técnico-Legislativa,\naos 12 de dezembro de 1974\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nN. 574, DE 12 DE DEZEMBRO DE 1974\nAutoriza a\nFazenda do Estado a alienar, por doação, à\nPrefeitura Municipal de São Paulo, áreas situadas na\nCapital\nRetificação\nLeia-se\ncomo segue e não como foi publicado:\nArtigo\n1.°\nI -\nfaixa «B» ... por 44 m (quarenta e quatro metros), até\no ponto «11»; ...»\n«faixa\n«C» - ... da Estrada Velha da Cantareira, ...>\nII\n- faixa «B» - na 19.ª linha:\nda faixa «C»; dai, ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00575",
+   "short": "Lei 575/1974",
+   "title": "Lei nº 575, de 12/12/1974 (Dá denominação de EEPG \"Prof. Nai Molina do Amaral\" ao 2º Grupo Escolar de Vila Dirce, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/40667",
+   "first_law": "lei-1974-00575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-575-12.12.1974.html",
+     "sha256": "f523b2c09384feaee7334ac15e5a0d2feb9d773dac92019b5b0dd6f7c1d8e49d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 575, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. Nai Molina do Amaral» ao 2.º Grupo Escolar de\nVila Dirce, em Carapicuíba\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof. Nai Molina do Amaral» o 2.º Grupo\nEscolar de Vila Dirce, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Pertersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00576",
+   "short": "Lei 576/1974",
+   "title": "Lei nº 576, de 12/12/1974 (Declara de utilidade pública a Associação Rural de Assistência à Infância e Juventude - ARAI-JU, com sede em Itapetininga)",
+   "url": "https://www.al.sp.gov.br/norma/40680",
+   "first_law": "lei-1974-00576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-576-12.12.1974.html",
+     "sha256": "46ae87767ba822d08da489c1bc33582db9eaa8665a8e6a55802c24c6e8647da4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 576, DE 12 DE DEZEMBRO DE 1974\nDeclara de utilidade\npública a Associação Rural de Assistência\nà Infância e Juventude - ARAI-JU, com sede em\nItapetininga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação Rural de Assistência à\nInfância e Juventude - ARAI-JU, com sede em Itapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00577",
+   "short": "Lei 577/1974",
+   "title": "Lei nº 577, de 12/12/1974 (Dá denominação de  EEPG \"Profª Helena Lombardi Braga\" à antiga Unidade Integrada de 1º Grau - G.E. de Vila Santana - GESC de Vila Cristianópolis, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/40693",
+   "first_law": "lei-1974-00577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-577-12.12.1974.html",
+     "sha256": "87210bf1c0026e77d83277c5f56caf44e3b147dc6097ae7510903cf83ef473b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 577, DE 12 DE DEZEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Helena Lombardi Braga\", à antiga Unidade Integrada\nde 1.º Grau - G. E. de Vila Santana-GESC.\nde Vila\nCristianópolis, na Capital\nO GOVERNDOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Prof.ª Helena Lombardi Braga\" a antiga Unidade\nIntegrada de 1.° Grau - G. E. de Vila Santana-GESC. de Vila\nCristianópolis, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de dezembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

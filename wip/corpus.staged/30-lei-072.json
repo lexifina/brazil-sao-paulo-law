@@ -1,0 +1,2320 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1975-00631": {
+   "label": "Lei nº 631, de 06/05/1975",
+   "title": "Declara de utilidade pública a Associação Casa da Criança \"Santa Terezinha\", com sede em Limeira",
+   "kind": "law",
+   "enacted": "1975-05-06",
+   "published": "1975-05-07",
+   "url": "https://www.al.sp.gov.br/norma/41442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00632": {
+   "label": "Lei nº 632, de 09/05/1975",
+   "title": "Dá denominação de \"Leonardo Batista Duarte\" à Casa da Agricultura de Bofete.",
+   "kind": "law",
+   "enacted": "1975-05-09",
+   "published": "1975-05-10",
+   "url": "https://www.al.sp.gov.br/norma/41455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00633": {
+   "label": "Lei nº 633, de 09/05/1975",
+   "title": "Dá denominação de EESG \"João Otavio dos Santos\" ao Colégio Técnico Industrial de Santos.",
+   "kind": "law",
+   "enacted": "1975-05-09",
+   "published": "1975-05-10",
+   "url": "https://www.al.sp.gov.br/norma/41468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00634": {
+   "label": "Lei nº 634, de 13/05/1975",
+   "title": "Dá denominação de EEPG \"Senador José Ermírio de Moraes\" à Unidade Integrada de 1º Grau Votocel, de Votorantim.",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00635": {
+   "label": "Lei nº 635, de 13/05/1975",
+   "title": "Declara de utilidade pública a Creche e Berçário «João XXIII», com sede em Laranjal Paulista",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00636": {
+   "label": "Lei nº 636, de 13/05/1975",
+   "title": "Declara de utilidade pública a Sociedade Assistencial ao Menor de Dourado - «SALMER», com sede em Dourado",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00637": {
+   "label": "Lei nº 637, de 13/05/1975",
+   "title": "Dá denominação de EEPG \"Antônio Francisco d'Avila\" ao Ginásio Estadual de Ipuã.",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/46932",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00638": {
+   "label": "Lei nº 638, de 13/05/1975",
+   "title": "Declara de utilidade pública o S.O.S. - Serviço de Obras Sociais, com sede em Sorocaba",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00639": {
+   "label": "Lei nº 639, de 13/05/1975",
+   "title": "Dá denominação de \"Fausto Santomauro\" à rodovia que liga Rio Claro a Piracicaba.",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00640": {
+   "label": "Lei nº 640, de 13/05/1975",
+   "title": "Dá denominação de EEPSG \"Jacinto Pernas Gomato\" ao Ginásio Estadual de Nova Guataporanga.",
+   "kind": "law",
+   "enacted": "1975-05-13",
+   "published": "1975-05-14",
+   "url": "https://www.al.sp.gov.br/norma/41562",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00641": {
+   "label": "Lei nº 641, de 20/05/1975",
+   "title": "Institui a \"Semana Eleitoral\" a ser comemorada nos estabelecimentos de ensino, anualmente, de 1º a 7 de agosto.",
+   "kind": "law",
+   "enacted": "1975-05-20",
+   "published": "1975-05-21",
+   "url": "https://www.al.sp.gov.br/norma/41575",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00642": {
+   "label": "Lei nº 642, de 20/05/1975",
+   "title": "Dá denominação de EEPG \"Cesar Marengo\" ao Ginásio Estadual do Tatuapé, na Capital.",
+   "kind": "law",
+   "enacted": "1975-05-20",
+   "published": "1975-05-21",
+   "url": "https://www.al.sp.gov.br/norma/41588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00643": {
+   "label": "Lei nº 643, de 05/06/1975",
+   "title": "Revoga a <a target='_blank' class='anotacao-link' href='/norma/40013'>Lei n. 527, de 29 de novembro de 1974</a>, que autoriza o Poder Executivo a constituir Companhias de Pesquisa",
+   "kind": "law",
+   "enacted": "1975-06-05",
+   "published": "1975-06-06",
+   "url": "https://www.al.sp.gov.br/norma/41601",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00644": {
+   "label": "Lei nº 644, de 12/06/1975",
+   "title": "Dá denominação de \"Dr. José Xavier Soares\" à Casa da Agricultura de Birigui.",
+   "kind": "law",
+   "enacted": "1975-06-12",
+   "published": "1975-06-13",
+   "url": "https://www.al.sp.gov.br/norma/41614",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00645": {
+   "label": "Lei nº 645, de 17/06/1975",
+   "title": "Dá denominação de \"Dr. José Arthur da Motta Bicudo\" ao Pavilhão construído para instalação dos Ambulatórios do Hospital do Servidor Público do Estado - Capital (IAMSPE).",
+   "kind": "law",
+   "enacted": "1975-06-17",
+   "published": "1975-06-18",
+   "url": "https://www.al.sp.gov.br/norma/41627",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00648": {
+   "label": "Lei nº 648, de 27/06/1975",
+   "title": "Declara de utilidade pública a Sociedade Brasileira de Artes, Cultura e Ensino, de Campinas",
+   "kind": "law",
+   "enacted": "1975-06-27",
+   "published": "1975-06-28",
+   "url": "https://www.al.sp.gov.br/norma/41662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00650": {
+   "label": "Lei nº 650, de 08/07/1975",
+   "title": "Dá denominação de EEPG \"Profª Edith Maganini\" ao Grupo Escolar do Bairro Vossoroca de Cima, em Votorantim.",
+   "kind": "law",
+   "enacted": "1975-07-08",
+   "published": "1975-07-09",
+   "url": "https://www.al.sp.gov.br/norma/41690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00651": {
+   "label": "Lei nº 651, de 08/07/1975",
+   "title": "Declara de utilidade pública a \"Casas de Betânia\", com sede em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1975-07-08",
+   "published": "1975-07-09",
+   "url": "https://www.al.sp.gov.br/norma/41702",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00652": {
+   "label": "Lei nº 652, de 08/07/1975",
+   "title": "Dá denominação de EEPSG \"Prof. Dr. Antonio de Benedictis\" ao Colégio Estadual de Pedrinhas, em Cruzália.",
+   "kind": "law",
+   "enacted": "1975-07-08",
+   "published": "1975-07-09",
+   "url": "https://www.al.sp.gov.br/norma/41715",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00653": {
+   "label": "Lei nº 653, de 02/09/1975",
+   "title": "Dá denominação de \"Rui Nelson Rodrigues Arruda\" à Casa da Agricultura de Laranjal Paulista.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41728",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00654": {
+   "label": "Lei nº 654, de 02/09/1975",
+   "title": "Dá denominação de EEPG \"Prof. Arlindo Pinto da Silva\" ao Ginásio Estadual de Vila Brito, na Capital.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41740",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00655": {
+   "label": "Lei nº 655, de 02/09/1975",
+   "title": "Dá denominação de \"João Ometto\" à Casa da Agricultura de Iracemápolis",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41752",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00656": {
+   "label": "Lei nº 656, de 02/09/1975",
+   "title": "Dá denominação de \"Deputado Arlindo dos Santos\" à EEPG de Vila Raposo, em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41764",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00657": {
+   "label": "Lei nº 657, de 02/09/1975",
+   "title": "Declara de utilidade pública a entidade Associação de Pais e Amigos dos Excepcionais, em Batatais",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41775",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00658": {
+   "label": "Lei nº 658, de 02/09/1975",
+   "title": "Dá denominação de \"Oscar Ignácio de Souza\" à Casa da Agricultura de Americana.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00659": {
+   "label": "Lei nº 659, de 02/09/1975",
+   "title": "Dá denominação de EEPG \"Professora Ana Rosa Zuicker D'Annunziata\" à EEPG do Jardim Redentor, em Bauru",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/46931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00660": {
+   "label": "Lei nº 660, de 02/09/1975",
+   "title": "Dá denominação de EEPSG \"Dr. Francisco Marques Bonilha\" ao Colégio Estadual de Vila Alegrete, em Martinópolis.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00661": {
+   "label": "Lei nº 661, de 02/09/1975",
+   "title": "Dá denominação de EEPG \"Deputado Raniéri Mazzilli\" à EEPG da Vila Esperança, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00662": {
+   "label": "Lei nº 662, de 02/09/1975",
+   "title": "Dá denominação de \"Theotônio Monteiro de Barros Filho\" ao Fórum da Comarca de Mauá.",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00663": {
+   "label": "Lei nº 663, de 02/09/1975",
+   "title": "Altera a redação dos dispositivos, que especifica, da <a target='_blank' class='anotacao-link' href='/norma/41237'>Lei n. 616, de 17 de dezembro de 1974</a>",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00664": {
+   "label": "Lei nº 664, de 02/09/1975",
+   "title": "Reclassifica cargo do Quadro da Secretaria da Assembléia Legislativa",
+   "kind": "law",
+   "enacted": "1975-09-02",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00665": {
+   "label": "Lei nº 665, de 04/09/1975",
+   "title": "Dá denominação de \"Dr. José de Almeida Peixe Abbade\" ao Fórum da Comarca de Araras.",
+   "kind": "law",
+   "enacted": "1975-09-04",
+   "published": "1975-09-05",
+   "url": "https://www.al.sp.gov.br/norma/41876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00666": {
+   "label": "Lei nº 666, de 10/09/1975",
+   "title": "Dá denominação de EEPG \"Profª Alice Vilela Galvão\" à Unidade Integrada de Ensino de 1º Grau - GESC Profª \"Alice Vilela Galvão\" e Ginásio Estadual de Canas, em Lorena.",
+   "kind": "law",
+   "enacted": "1975-09-10",
+   "published": "1975-09-11",
+   "url": "https://www.al.sp.gov.br/norma/41888",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00667": {
+   "label": "Lei nº 667, de 10/09/1975",
+   "title": "Declara de utilidade pública o \"Centro SUVAG\", na Capital.",
+   "kind": "law",
+   "enacted": "1975-09-10",
+   "published": "1975-09-11",
+   "url": "https://www.al.sp.gov.br/norma/41900",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00669": {
+   "label": "Lei nº 669, de 11/09/1975",
+   "title": "Declara de utilidade pública a Casa da Criança de Mineiros do Tietê, com sede em Tietê",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41923",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00670": {
+   "label": "Lei nº 670, de 11/09/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau  \"Profª Maria Therezinha Besana\" ao antigo Grupo Escolar do Jardim Petroni, em São Bernardo do Campo",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41940",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00671": {
+   "label": "Lei nº 671, de 11/09/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Profª Maria Vera Quental Tamai\" ao Grupo Escolar de Vila Botega, em Andradina",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00672": {
+   "label": "Lei nº 672, de 11/09/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Horácio Ribeiro\" ao antigo Grupo Escolar do Bairro do Setubal, em Mairinque.",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41964",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00673": {
+   "label": "Lei nº 673, de 11/09/1975",
+   "title": "Dá denominação de \"Dr. Aniz Boneder\" ao Centro de Saúde de Tatuí",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41976",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00674": {
+   "label": "Lei nº 674, de 11/09/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Profª. Carolina Lopes de Almeida\" ao atual Grupo Escolar da Casa do Garoto e de Escola Estadual de 1.º Grau \"Prof. Ayrton Busch\" ao antigo Grupo Escolar de Vila Jaraguá, atualmente denominado \"Profª. Carolina Lopes de  Almeida\", ambos em Bauru",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/41988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00675": {
+   "label": "Lei nº 675, de 11/09/1975",
+   "title": "Dá a denominação de \"Arlindo Simon\" ao Forum da Comarca de Tupi Paulista",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/42000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00676": {
+   "label": "Lei nº 676, de 11/09/1975",
+   "title": "Adapta a denominação dos estabelecimentos de ensino que especifica às normas vigentes",
+   "kind": "law",
+   "enacted": "1975-09-11",
+   "published": "1975-09-12",
+   "url": "https://www.al.sp.gov.br/norma/42012",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00678": {
+   "label": "Lei nº 678, de 16/09/1975",
+   "title": "Dá denominação de EEPG \"Prof. Dorothoveo Gaspara Viana\" ao 4º Ginásio Estadual de Jacareí.",
+   "kind": "law",
+   "enacted": "1975-09-16",
+   "published": "1975-09-17",
+   "url": "https://www.al.sp.gov.br/norma/42037",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00679": {
+   "label": "Lei nº 679, de 16/09/1975",
+   "title": "Dá denominação de EEPG \"Dr. José Maria Rollemberg Sampaio\" à EEPG de Vila Eldorado, em São José do Rio Preto.",
+   "kind": "law",
+   "enacted": "1975-09-16",
+   "published": "1975-09-17",
+   "url": "https://www.al.sp.gov.br/norma/42049",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00680": {
+   "label": "Lei nº 680, de 16/09/1975",
+   "title": "Dá denominação de EEPG \"Carlos Barozzi\" ao Grupo Escolar Brasilândia, de Fernandópolis.",
+   "kind": "law",
+   "enacted": "1975-09-16",
+   "published": "1975-09-17",
+   "url": "https://www.al.sp.gov.br/norma/42066",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00681": {
+   "label": "Lei nº 681, de 16/09/1975",
+   "title": "Dá denominação de EEPG \"Profª Ossis Salvestrini Mendes\" ao 6º Ginásio Estadual de Sorocaba.",
+   "kind": "law",
+   "enacted": "1975-09-16",
+   "published": "1975-09-17",
+   "url": "https://www.al.sp.gov.br/norma/42079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00682": {
+   "label": "Lei nº 682, de 17/09/1975",
+   "title": "Torna obrigatório nos caminhões que transportam lenha ou cana, o uso de encerados ou outra forma de proteção",
+   "kind": "law",
+   "enacted": "1975-09-17",
+   "published": "1975-09-18",
+   "url": "https://www.al.sp.gov.br/norma/42091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00683": {
+   "label": "Lei nº 683, de 17/09/1975",
+   "title": "Cria cargos no Quadro da Secretaria de Estado dos Negócios de Esportes e Turismo, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1975-09-17",
+   "published": "1975-09-18",
+   "url": "https://www.al.sp.gov.br/norma/42103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00684": {
+   "label": "Lei nº 684, de 30/09/1975",
+   "title": "Autoriza o Poder Executivo a celebrar convênios com Municípios sobre serviços de bombeiros",
+   "kind": "law",
+   "enacted": "1975-09-30",
+   "published": "1975-10-01",
+   "url": "https://www.al.sp.gov.br/norma/42115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00685": {
+   "label": "Lei nº 685, de 03/10/1975",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Divinolândia, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1975-10-03",
+   "published": "1975-10-04",
+   "url": "https://www.al.sp.gov.br/norma/42127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1975-00631",
+   "short": "Lei 631/1975",
+   "title": "Lei nº 631, de 06/05/1975 (Declara de utilidade pública a Associação Casa da Criança \"Santa Terezinha\", com sede em Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/41442",
+   "first_law": "lei-1975-00631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-631-06.05.1975.html",
+     "sha256": "75354b1540231fb8641f7955380bec2bb9bfd79cc5cb1a23c98ee33ff4e04e1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 631, DE 6 DE MAIO DE 1975\nDeclara de utilidade pública a Associação Casa da Criança \"Santa Teresinha\" com sede em Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação Casa da Criança \"Santa Terezinha\",\ncom sede em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de maio de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 6 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00632",
+   "short": "Lei 632/1975",
+   "title": "Lei nº 632, de 09/05/1975 (Dá denominação de \"Leonardo Batista Duarte\" à Casa da Agricultura de Bofete.)",
+   "url": "https://www.al.sp.gov.br/norma/41455",
+   "first_law": "lei-1975-00632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-632-09.05.1975.html",
+     "sha256": "f5dcf55665bff1d7efdec226c89203d96b5cd4ce328ced1d1d650dda45b5b308",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 632, DE 9 DE MAIO DE 1975\nDá denominação à Casa da Agricultura de Bofete\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Leonel Júlio, na\nqualidade de seu Presidente,\npromulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969) a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Leonardo Batista Duarte\" a Casa da Agricultura de Bofete.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 9 de maio de 1975.\nLEONEL JULIO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 9 de maio de 1975.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00633",
+   "short": "Lei 633/1975",
+   "title": "Lei nº 633, de 09/05/1975 (Dá denominação de EESG \"João Otavio dos Santos\" ao Colégio Técnico Industrial de Santos.)",
+   "url": "https://www.al.sp.gov.br/norma/41468",
+   "first_law": "lei-1975-00633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-633-09.05.1975.html",
+     "sha256": "7c28bcae4d3c4c9963b51435081de6afa5cdd972c157d0698864595df85367d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 633, DE 9 DE MAIO DE 1975\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Leonel Júlio, na\nqualidade de seu presidente, promulgo nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Passa a denominar-se Escola Estadual de 2.°\nGrau \"João Otávio dos Santos\" o Colégio\nTécnico Industrial de Santos..\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 9 de maio de 1975.\nLEONEL JÚLIO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 9 de maio de 1975.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00634",
+   "short": "Lei 634/1975",
+   "title": "Lei nº 634, de 13/05/1975 (Dá denominação de EEPG \"Senador José Ermírio de Moraes\" à Unidade Integrada de 1º Grau Votocel, de Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/41481",
+   "first_law": "lei-1975-00634",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-634-13.05.1975.html",
+     "sha256": "da2e1fb900acd436dbbf45442421588df1be0af01a223b7c4bb9f98c387d7a9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 634, DE 13 DE MAIO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Senador José Ermírio de Moraes» à\nUnidade Integrada de 1.° Grau «Votocel» de Votorantim\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Senador José Ermírio de Moraes», a\nUnidade Integrada de 1.° Grau «Votocel», de Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de maio de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00635",
+   "short": "Lei 635/1975",
+   "title": "Lei nº 635, de 13/05/1975 (Declara de utilidade pública a Creche e Berçário «João XXIII», com sede em Laranjal Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/41494",
+   "first_law": "lei-1975-00635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-635-13.05.1975.html",
+     "sha256": "658046773f46bd26a096a426d150dfa60a30dc6c43e4a2400e69b94b094ec306",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 635, DE 13 DE MAIO DE 1975\nDeclara de utilidade\npública a Creche e Berçário «João\nXXIII», com sede em Laranjal Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Creche e Berçário «João XXIII», com\nsede em Laranjal Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de maio de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00636",
+   "short": "Lei 636/1975",
+   "title": "Lei nº 636, de 13/05/1975 (Declara de utilidade pública a Sociedade Assistencial ao Menor de Dourado - «SALMER», com sede em Dourado)",
+   "url": "https://www.al.sp.gov.br/norma/41507",
+   "first_law": "lei-1975-00636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-636-13.05.1975.html",
+     "sha256": "940534889f819b2f0eb282fe574504be2031e71926e97e1d0410712ebf2e0044",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 636, DE 13 DE MAIO DE 1975\nDeclara de utilidade pública a Sociedade Assistencial ao Menor de Dourado - «SALMER», com sede em Dourado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Sociedade Assistencial ao Menor de Dourado - «SALMER»,\ncom sede em Dourado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de maio de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00637",
+   "short": "Lei 637/1975",
+   "title": "Lei nº 637, de 13/05/1975 (Dá denominação de EEPG \"Antônio Francisco d'Avila\" ao Ginásio Estadual de Ipuã.)",
+   "url": "https://www.al.sp.gov.br/norma/46932",
+   "first_law": "lei-1975-00637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-637-13.05.1975.html",
+     "sha256": "f4973b09eef4badb832127ba8dae8e55d172e875d9fca943212050bc7e448bbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 637, DE 13 DE MAIO DE 1975\nDá\ndenominação de Escola Estadual de 1.º Grau \"Antonio\nFrancisco d'Ávila\" ao Ginásio Estadual de Ipuã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Antonio Francisco d'Ávila\" o Ginásio\nEstadual de Ipuã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de maio de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 13 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00638",
+   "short": "Lei 638/1975",
+   "title": "Lei nº 638, de 13/05/1975 (Declara de utilidade pública o S.O.S. - Serviço de Obras Sociais, com sede em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/41533",
+   "first_law": "lei-1975-00638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-638-13.05.1975.html",
+     "sha256": "053be77fa956708b74e13ba4136bb08f4b5aab3181d1eed81e0d0d2964f9ce66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 638, DE 13 DE MAIO DE 1975\nDeclara de utilidade pública o S.O.S. - Serviço de Obras Sociais, com sede em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o S.O.S. - Serviço de Obras Sociais, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de maio de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 13 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00639",
+   "short": "Lei 639/1975",
+   "title": "Lei nº 639, de 13/05/1975 (Dá denominação de \"Fausto Santomauro\" à rodovia que liga Rio Claro a Piracicaba.)",
+   "url": "https://www.al.sp.gov.br/norma/41546",
+   "first_law": "lei-1975-00639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-639-13.05.1975.html",
+     "sha256": "0adc9f3b7597b928294195e2d66a822585a8dd76f25fabf4bca2a2843eb45626",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 639, DE 13 DE MAIO DE 1975\nDá denominação à rodovia estadual que liga Rio Claro a Piracicaba\nA ASSEMBLÉIA LLGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Leonel Júlio, na\nqualidade de seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.º - Passa a denominar-se \"Fausto Santomauro\" a rodovia estadual que liga Rio Claro a Piracicaba.\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de maio de 1975.\nLEONEL JÚLIO, Presidente.\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de maio de 1975.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00640",
+   "short": "Lei 640/1975",
+   "title": "Lei nº 640, de 13/05/1975 (Dá denominação de EEPSG \"Jacinto Pernas Gomato\" ao Ginásio Estadual de Nova Guataporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/41562",
+   "first_law": "lei-1975-00640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-640-13.05.1975.html",
+     "sha256": "58f2ecb0fd57369f14012a789537c654f75ec69d19b746c3ce50fb35372aa1f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 640, DE 13 DE MAIO DE 1975\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Leonel Júlio, na\nqualidade de seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Passa\na denominar-se Escola Estadual de 1.° e 2.° Graus\n«Jacinto Pernas Gomato» o Ginásio Estadual de Nova\nGuataporanga.\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de maio de 1975.\nLEONEL JÚLIO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de maio de 1975.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00641",
+   "short": "Lei 641/1975",
+   "title": "Lei nº 641, de 20/05/1975 (Institui a \"Semana Eleitoral\" a ser comemorada nos estabelecimentos de ensino, anualmente, de 1º a 7 de agosto.)",
+   "url": "https://www.al.sp.gov.br/norma/41575",
+   "first_law": "lei-1975-00641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-641-20.05.1975.html",
+     "sha256": "1ade8a26e828c277807d5c510fc9be20711a8143349f03e586efb7dc167d1a6a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 641, DE 20 DE MAIO DE 1975\nInstitui a \"Semana Eleitoral\" a ser comemorada nos estabelecimentos de ensino do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É instituída a \"Semana Eleitoral\", a ser comemorada, anualmente, de 1.° a 7 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Constarão da comemoração,\na que se refere o artigo anterior, conferências a serem\nrealizadas nos estabelecimentos de ensino do Estado, divulgando a\nlegislação eleitoral e partidária, com o objetivo\nde estimular a participação na vida política\nnacional, através do execício do voto.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Para a execução dessa campanha\neducativa, será solicitada a colaboração do\nTribunal Regional Eleitoral.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de maio de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de maio de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00642",
+   "short": "Lei 642/1975",
+   "title": "Lei nº 642, de 20/05/1975 (Dá denominação de EEPG \"Cesar Marengo\" ao Ginásio Estadual do Tatuapé, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/41588",
+   "first_law": "lei-1975-00642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-05-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-642-20.05.1975.html",
+     "sha256": "61c80e9d10b1d3ea4f505f9c826d861ee5112f3958c5dd74b0a9e5b695ba522b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 642, DE 20 DE MAIO DE 1975\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Leonel Júlio, na\nqualidade de seu Presidente, promulgo nos termos do § 4.°\ndo Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Cesar Marengo» o Ginásio Estadual do\nTatuapé, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 20 de maio de 1975.\nLEONEL JÚLIO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 20 de maio de 1975.\nAndyara Kiopstock Sproesser - Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00643",
+   "short": "Lei 643/1975",
+   "title": "Lei nº 643, de 05/06/1975",
+   "url": "https://www.al.sp.gov.br/norma/41601",
+   "first_law": "lei-1975-00643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-06-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-643-05.06.1975.html",
+     "sha256": "8eeeec1e3e40027542d1bb0fbb331826b18958d68968fc93846c2b270304ca19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 643, DE 5 DE JUNHO DE 1975\nRevoga a Lei n. 527, de 29 de novembro de 1974, que autoriza o Poder Executivo a constituir Companhias de Pesquisa\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica revogada, em todos os seus termos, a Lei n. 527, de 29 de novembro de 1974.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Vetado.\nI - Vetado.\nII - Vetado.\nIII - Vetado.\nParágrafo único - Vetado\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 5 de junho de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nFernando Guedes Moraes\nRespondendo pelo Expediente da Secretaria da Fazenda\nPedro Tassinari Filho\nSecretário da Agricultura\nJosé Ephin Mindlin\nSecretário de Cultura, Ciência e Tecnologia\nPublicado na Assessoria Técnico-Legislativa, aos 5 de junho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00644",
+   "short": "Lei 644/1975",
+   "title": "Lei nº 644, de 12/06/1975 (Dá denominação de \"Dr. José Xavier Soares\" à Casa da Agricultura de Birigui.)",
+   "url": "https://www.al.sp.gov.br/norma/41614",
+   "first_law": "lei-1975-00644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-06-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-644-12.06.1975.html",
+     "sha256": "26379411bc10e5ef5d41261f96daab9672c1fc1be94416f36bce96acae7814f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 644, DE 12 DE JUNHO DE 1975\nDá a denominação de \"Dr. José Soares\" à Casa da Agricultura de Biriguí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. José Soares\" a Casa da Agricultura de Biriguí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 12 de junho de 1975.\nPAULO EGYDIO MARTINS\nPedro Tassinari Filho\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 12 de junho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00645",
+   "short": "Lei 645/1975",
+   "title": "Lei nº 645, de 17/06/1975",
+   "url": "https://www.al.sp.gov.br/norma/41627",
+   "first_law": "lei-1975-00645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-06-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-645-17.06.1975.html",
+     "sha256": "e8f7ec947cf73fa72dfc31510dfb6a8194978f746a09db97eb49ad02ee2652ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 645, DE 17 DE JUNHO DE 1975\nDenonima\n\"Dr. José Artur da Motta Bicudo\" o pavilhão\ncontruído para a instalação dos\nAmbulatórios do Hospital do Servidor Público do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° -\nPassa a denominar-se \"Dr José Artur da Motta Bicudo\" o novo\nPavilhão construído para servir aos ambulatórios\ndo Hospital do Servidor Público do Estado , na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de junho de 1975.\nPAULO EGYDIO MARTINS\nAdhemar de Barros Filho\nSecretário da Administração\nPublicada na Avessoria Técnico-Legislativa, aos 17 de junho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00648",
+   "short": "Lei 648/1975",
+   "title": "Lei nº 648, de 27/06/1975 (Declara de utilidade pública a Sociedade Brasileira de Artes, Cultura e Ensino, de Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/41662",
+   "first_law": "lei-1975-00648",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-06-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-648-27.06.1975.html",
+     "sha256": "57431ea41c59556fc62e317abd75851a7a170eb623e3ebd4e162e754f90d63da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 648, DE 27 DE JUNHO DE 1975\nDeclara de utilidade pública a Sociedade Brasileira de Artes, Cultura e Ensino, de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada de utilidade pública a Sociedade Brasileira de Artes, Cultura e Ensino de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de junho de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Ephin Mindlin\nSecretário de Cultura, Ciência e Tecnologia\nPublicada na Assessoria Técnico-Legislativa, aos 27 de junho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00650",
+   "short": "Lei 650/1975",
+   "title": "Lei nº 650, de 08/07/1975 (Dá denominação de EEPG \"Profª Edith Maganini\" ao Grupo Escolar do Bairro Vossoroca de Cima, em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/41690",
+   "first_law": "lei-1975-00650",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-650-08.07.1975.html",
+     "sha256": "3f0d7a23abf015cd228053733c0f677298c93f7c520b5438003c555cd1c2362d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 650, DE 8 DE JULHO DE 1975\nDá a denominação de\nEscola Estadual de 1.º Grau \"Prof.ª Edith Maganini\" ao Grupo\nEscolar do Bairro Vossoroca de Cima, em Votorantim\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º\nGrau \"Prof.ª Edith Maganini\" o Grupo Escolar do Bairro Vossoroca\nde Cima, em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 650, DE 8 DE JULHO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Prof.ª Edith Maganini\" ao Grupo Escolar do Bairro Vossoroca de\nCima, em Votorantim\nRetificação\nNo artigo 1.º -\nOnde se lê:\n\"... o Grupo Estadual do Bairro ...\"\nLeia-se:\n\"... o Grupo Escolar do Bairro ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00651",
+   "short": "Lei 651/1975",
+   "title": "Lei nº 651, de 08/07/1975 (Declara de utilidade pública a \"Casas de Betânia\", com sede em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/41702",
+   "first_law": "lei-1975-00651",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-651-08.07.1975.html",
+     "sha256": "1a44bc99973568e043440c191d52c2595d935f4d84c055ea3e10a4853292fac6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 651, DE 8 DE JULHO DE 1975\nDeclara de utilidade pública a \"Casas de Betânia\", com sede em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Casas de Betânia\", associação espírita,\ncom sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 651, DE 8 DE JULHO DE 1975\nDeclara de utilidade pública a \"Casas de Betânia\", com sede em Ribeirão Preto\nRetificação\nNo artigo 1.º\nOnde se lê:\n\"... a \"Casa de Betânia\", associação ...\"\nLeia-se:\n\"... a \"Casas de Betânia\", associação ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00652",
+   "short": "Lei 652/1975",
+   "title": "Lei nº 652, de 08/07/1975 (Dá denominação de EEPSG \"Prof. Dr. Antonio de Benedictis\" ao Colégio Estadual de Pedrinhas, em Cruzália.)",
+   "url": "https://www.al.sp.gov.br/norma/41715",
+   "first_law": "lei-1975-00652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-652-08.07.1975.html",
+     "sha256": "3e5663d28d978e0708ae3635eb0e818594ca641cb313a7717bc28b383973e7cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 652, DE 8 DE JULHO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º e 2.°\nGraus \"Prof. Dr. Antonio de Benedictis\" ao Colégio Estadual de\nPedrinhas, em Cruzália\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º e 2.º Graus \"Prof. Dr. Antonio de Benedictis\" o\nColégio Estadual de Pedrinhas, em Cruzália.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00653",
+   "short": "Lei 653/1975",
+   "title": "Lei nº 653, de 02/09/1975 (Dá denominação de \"Rui Nelson Rodrigues Arruda\" à Casa da Agricultura de Laranjal Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/41728",
+   "first_law": "lei-1975-00653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-653-02.09.1975.html",
+     "sha256": "28a4b0691483870439084b0a4a051c72de70c78bc86304ae05b86fa987ae6e1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 653, DE 2 DE SETEMBRO DE 1975\nDá\na denominação de \"Rui Nelson Rodrigues\nArruda\" à Casa da Agricultura de Laranjal Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Rui Nelson Rodrigues Arruda\" a Casa da Agricultura de Laranjal Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nPedro Tassinari Filho\nSecretário da Agricultura\nPublicada na acessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00654",
+   "short": "Lei 654/1975",
+   "title": "Lei nº 654, de 02/09/1975 (Dá denominação de EEPG \"Prof. Arlindo Pinto da Silva\" ao Ginásio Estadual de Vila Brito, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/41740",
+   "first_law": "lei-1975-00654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-654-02.09.1975.html",
+     "sha256": "dbd1e8ca8ad57982523cd7e2e33e8b9f51c2061bbb65226c83622c14cc7d1e79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 654, DE 2 DE SETEMBRO DE 1975\nDá a denominação de escola estadual de 1.° Grau \"Prof. Arlindo Pinto da Silva\" ao Ginásio Estadual de Vila Brito, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se Escola Estadual de 1.° Grau \"Prof. Arlindo Pinto da\nSilva\", o Ginásio Estadual de Vila Brito, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00655",
+   "short": "Lei 655/1975",
+   "title": "Lei nº 655, de 02/09/1975 (Dá denominação de \"João Ometto\" à Casa da Agricultura de Iracemápolis)",
+   "url": "https://www.al.sp.gov.br/norma/41752",
+   "first_law": "lei-1975-00655",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-655-02.09.1975.html",
+     "sha256": "b54caff211511b150b5c3c33b25032cf38e8dbd081d208f93e3bf390e6e41ae5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 655, DE 2 DE SETEMBRO DE 1975\nDá a denominação de \"João Ometto\" à Casa da Agricultura de Iracemápolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Casa da Agricultura João Ometto\" a Casa da Agricultura de Iracemápolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nPedro Tassinari Filho\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00656",
+   "short": "Lei 656/1975",
+   "title": "Lei nº 656, de 02/09/1975 (Dá denominação de \"Deputado Arlindo dos Santos\" à EEPG de Vila Raposo, em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/41764",
+   "first_law": "lei-1975-00656",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-656-02.09.1975.html",
+     "sha256": "14837ea1ec2e401da0eed9473377a2cfbb5cf2975416960f9e7278f1f677bfde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 656, DE 2 DE SETEMBRO DE 1975\nDá a denominação de Deputado Arlindo dos Santos à Escola Estadual e 1.º Grau de Vila Raposa, em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber qua a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se \"Deputado Arlindo dos Santos\" a Escola\nEstadual de 1.º Grau de Vila Raposa, em São José do\nRio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00657",
+   "short": "Lei 657/1975",
+   "title": "Lei nº 657, de 02/09/1975 (Declara de utilidade pública a entidade Associação de Pais e Amigos dos Excepcionais, em Batatais)",
+   "url": "https://www.al.sp.gov.br/norma/41775",
+   "first_law": "lei-1975-00657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-657-02.09.1975.html",
+     "sha256": "0b6d3ffbe477c6298d95bdea5aca9e5ac48b727f42e17afff6b987807a713d39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 657, DE 2 DE SETEMBRO DE 1975\nDeclara de utilidade pública a entidade Associação de Pais e Amigos dos Excepcionais, com sede em Batatais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É declarada de utilidade pública a entidade\nAssociação de Pais e Amigos dos Excepcionais, com sede em\nBatatais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico - Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00658",
+   "short": "Lei 658/1975",
+   "title": "Lei nº 658, de 02/09/1975 (Dá denominação de \"Oscar Ignácio de Souza\" à Casa da Agricultura de Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/41787",
+   "first_law": "lei-1975-00658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-658-02.09.1975.html",
+     "sha256": "c1c2a9acc00460e404861f4f5fadc4c511c76cccb9511b4ac40c164153a0d6eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 658, DE 2 DE SETEMBRO DE 1975\nDá a denominação de «Oscar Ignácio de Souza» à Casa da Agricultura de Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica denominada «Oscar Ignácio de Souza» a Casa da Agricultura de Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nPedro Tassinari Filho\nSecretário da Agricultura\nPublicada na Assessoria Técnico - Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00659",
+   "short": "Lei 659/1975",
+   "title": "Lei nº 659, de 02/09/1975 (Dá denominação de EEPG \"Professora Ana Rosa Zuicker D'Annunziata\" à EEPG do Jardim Redentor, em Bauru)",
+   "url": "https://www.al.sp.gov.br/norma/46931",
+   "first_law": "lei-1975-00659",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-659-02.09.1975.html",
+     "sha256": "466f65b74912d95ba88f156c0fd130c9b3b2a89c25d2c669870ffcae6842e079",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 659, DE 2 DE SETEMBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º Grau\n«Prof.ª Ana Rosa Zuicker D'Annunziata» à Escola Estadual de\n1.º Grau do Jardim Redentor, em Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se Escola Estadual de 1.º Grau\n«Prof.ª Ana Rosa Zuicker D'Annunziata» a Escola\nEstadual de\n1.º Grau do Jardim Redentor, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Petenson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00660",
+   "short": "Lei 660/1975",
+   "title": "Lei nº 660, de 02/09/1975 (Dá denominação de EEPSG \"Dr. Francisco Marques Bonilha\" ao Colégio Estadual de Vila Alegrete, em Martinópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/41814",
+   "first_law": "lei-1975-00660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-660-02.09.1975.html",
+     "sha256": "1e050170e2b728b6c9c9e493599be0d5b2e0c1197323450881235785b39303df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 660, DE 2 DE SETEMBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º e 2.º\nGraus «Dr. Francisco Marques Bonilha» ao Colégio Estadual\nde Vila Alegrete, na cidade de Martinópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se Escola Estadual de 1.º e 2.º Graus «Dr.\nFrancisco Marques Bonilha» o Colégio Estadual de Vila\nAlegrete, em Martinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00661",
+   "short": "Lei 661/1975",
+   "title": "Lei nº 661, de 02/09/1975 (Dá denominação de EEPG \"Deputado Raniéri Mazzilli\" à EEPG da Vila Esperança, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/41827",
+   "first_law": "lei-1975-00661",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-661-02.09.1975.html",
+     "sha256": "eeedd0d39ad866f829bb460e675e8c4d02b05125fe6df9e7667ea13aaf33b7dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 661, DE 2 DE SETEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.°\nGrau «Deputado Ranieri Mazzilli» à Escola Estadual\nde 1.° Grau da Vila Esperança, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau\n«Deputado Ranieri Mazzilli» a Escola Estadual de 1.°\nGrau da Vila Esperança, em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 2 de\nsetembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00662",
+   "short": "Lei 662/1975",
+   "title": "Lei nº 662, de 02/09/1975 (Dá denominação de \"Theotônio Monteiro de Barros Filho\" ao Fórum da Comarca de Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/41840",
+   "first_law": "lei-1975-00662",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-662-02.09.1975.html",
+     "sha256": "d3bd2ede40785d51f7425cbc41ea8888e4d57c4f85d749c22d39c321c6eeb6c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 662, DE 2 DE SETEMBRO DE 1975\nDá a denominação de \"Theotonio Monteiro de Barros Filho\" ao Fórum da Comarca de Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Theotonio Monteiro de Barros Filho\" o Forum da Comarca de Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00663",
+   "short": "Lei 663/1975",
+   "title": "Lei nº 663, de 02/09/1975 (Altera a redação dos dispositivos, que especifica, da <a target='_blank' class='anotacao-link' href='/norma/41237'>Lei n. 616, de 17 de dezembro de 1974</a>)",
+   "url": "https://www.al.sp.gov.br/norma/41852",
+   "first_law": "lei-1975-00663",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-663-02.09.1975.html",
+     "sha256": "0b3ccfda4960d4b2b448613222946f593fc4fd8c848f63ea07499920452dd48d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 663, DE 2 DE SETEMBRO DE 1975\nAltera\na redação dos dispositivos, que especifica, da Lei n.\n616, de 17 de dezembro de 1974\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- A alínea \"c\" do item 3 do § 1.º do\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12; o parágrafo único do Artigo 29; o § 1.º\ne o item 4 do § 2.º do Artigo 40 acrescido a este o inciso\nV; o \"caput\" do\n"
+      },
+      "art-0043": {
+       "label": "Artigo 43",
+       "kind": "article",
+       "text": "Artigo 43, mantido o seu parágrafo único; o § 2.º\ndo Artigo 47 e o § 2.º do Artigo 48, da Lei n. 616, de 17\nde dezembro de 1974, passam a vigorar com a seguinte redação:\n\"Artigo\n12 - .......................................................\n1.º -\n3.\nc)\n3.ª Seção (PM-3): assuntos relativos a\norganização, operações e\nensino\".\n\"Artigo\n29 -\nParágrafo\núnico - O Comandante do Policiamento da Capital será um\nCoronel PM, que disporá de Estado Maior, Centro de Operações\nPoliciais Militares (COPOM) e órgãos administrativos\nindispensáveis\".\n\"Artigo 40 -\nV\n- Centro de Comunicações do Corpo de Bombeiros\n(CC/CB).\n§ 1.º - O Comandante\ndo Corpo de Bombeiros será um Coronel PM.\n2.º -\n4.\n3.ª Seção (B/3): organização\ninstrução e operações\".\n\"Artigo\n43 - O Corpo de Bombeiros terá como órgãos de\napoio:\nI - O Centro de Instruções\ne Adestramento (ClAd) destinado a possibilitar o adestramento e\ninstrução da tropa do Corpo, bem como a preparação\nde bombeiros civis de entidades privadas.\nII\n- O Centro de Suprimento e Manutenção do Material\nOperacional (CSM/ MOp), incumbido do recebimento, estocagem e\ndistribuição dos suprimentos e da execução\nda manutenção no que concerne ao material\nespecializado\".\n\"Artigo 47\n1.º - .......................................................\n2.º - O Grupo Policial Militar (Cp PM); menor unidade\noperacional, será constituído de um Segundo ou Terceiro\nSargento PM, de até dois Cabos PM e de três a quinze\nSoldados PM.\"\n\"Artigo 48 -\n1.º - ........................................\n2.º - O Subdestacamento Policial Militar será comandado\npor um Cabo PM e terá a composição mínima\nde três Soldados PM.\"\nArtigo\n2.º - Fica acrescido ao Artigo 42\nda Lei n. 616, de 17 de dezembro de 1974, o seguinte § 4.º:\n4.º - Os Grupamentos de Incêndio ou de Busca e Salvamento\ndisporão de Estado Maior para assessoramento dos respectivos\nComandantes\".\nArtigo 3.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 2 de setembro de 1975.\nPAULO\nEGYDIO MARTINS\nAntonio Erasmo\nDias\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 4 de\nsetembro de 1975.\nNelson Petersen da\nCosta\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00664",
+   "short": "Lei 664/1975",
+   "title": "Lei nº 664, de 02/09/1975 (Reclassifica cargo do Quadro da Secretaria da Assembléia Legislativa)",
+   "url": "https://www.al.sp.gov.br/norma/41864",
+   "first_law": "lei-1975-00664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-664-02.09.1975.html",
+     "sha256": "6e752defc60788af027d864ff5a50c5fc8308fcdcd7fe90ca48a788c9022136e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 664, DE 2 DE SETEMBRO DE 1975\nReclassifica cargo do Quadro da Secretaria da Assembléia Legislativa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nFica reclassificado para Redator, PP-III, referência 20, um cargo\nde Oficial Legislativo, PP-III, referência 16, do Quadro da\nSecretaria da Assembléia Legislativa, ocupado por Victor de\nAzevedo Pinheiro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º -\nA despesa com a execução desta lei correrá\nà conta das dotações próprias do\norçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de julho de 1975.\nPalácio dos Bandeirantes, 2 de setembro de 1975.\nPAULO EGYDIO MARTINS\nNelson Gomes Teixeira\nSecretário da Fazenda\nAdhemar de Barros Filho\nSecretário da Administração\nPublicada na Assessoria Técnico-Legislativa, aos 4 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\nLEI N. 664, DE 2 DE SETEMBRO DE 1975\nReclassifica cargo do Quadro da Secretaria da Assembléia Legislativa\nRetificação\nOnde se lê :\n\"Palácio dos Bandeirantes, .....................................\nPAULO EGYDIO MARTINS\nNelson Gomes Teixeira, Secretário da Fazenda\nAdhemar de Barros Filho, Secretário da Administração\"\nLeia-se :\n\"Palácio dos Bandeirantes, ...................................\nPAULO EGYDIO MARTINS\nFernando Guedes de Moraes, Respondendo pelo expediente da Secretaria da Fazenda\nAdhemar de Barros Filho, Secretário da Administração\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00665",
+   "short": "Lei 665/1975",
+   "title": "Lei nº 665, de 04/09/1975 (Dá denominação de \"Dr. José de Almeida Peixe Abbade\" ao Fórum da Comarca de Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/41876",
+   "first_law": "lei-1975-00665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-665-04.09.1975.html",
+     "sha256": "70082cd8f5d83512f453997140c057ca734fd6219feb5f51c32c427d68f4580f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 665, DE 4 DE SETEMBRO DE 1975\nDá a denominação de \"Dr. José de Almeida Peixe Abbade\" ao Forum da Comarca de Araras\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Leonel Júlio, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.º do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. José de Almeida Peixe Abbade\" o Forum da Comarca de Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º -\nEsta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, aos 4 de setembro de 1975.\na) LEONEL JULIO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 4 de setembro de 1975.\na) Andyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00666",
+   "short": "Lei 666/1975",
+   "title": "Lei nº 666, de 10/09/1975",
+   "url": "https://www.al.sp.gov.br/norma/41888",
+   "first_law": "lei-1975-00666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-666-10.09.1975.html",
+     "sha256": "41f78cbfb5b386dfbce0c4f0bb8aeaf326e97b36e49e35511635ed908cfce24b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 666, DE 10 DE SETEMBRO DE 1975\nDá\ndenominação a Escolas Estaduais de 1.° Grau do\ndistrito de Canas, em Lorena, e do Bairro de Americanópolis, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof.ª Alice Vilela Galvão» a Unidade\nIntegrada de Ensino de 1.° Grau - GESC «Prof.ª Alice Vilela\nGalvão» e Ginásio Estadual de Canas, situada no\ndistrito de Canas, em Lorena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof.ª Edméa Attab» o atual Grupo\nEscolar do Jardim Sul - São Paulo, no Bairro de\nAmericanópolis, na Capital.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 10 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00667",
+   "short": "Lei 667/1975",
+   "title": "Lei nº 667, de 10/09/1975 (Declara de utilidade pública o \"Centro SUVAG\", na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/41900",
+   "first_law": "lei-1975-00667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-667-10.09.1975.html",
+     "sha256": "545fb0282e245c599efb3473ebdc16fbdf70b28e128543d962b6b8426c77a964",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 667, DE 10 DE SETEMBRO DE 1975\nDeclara de utilidade pública o \"Centro SUVAG\", na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É declarado de utilidade pública o Centro «Suvag», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de setembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 10 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00669",
+   "short": "Lei 669/1975",
+   "title": "Lei nº 669, de 11/09/1975 (Declara de utilidade pública a Casa da Criança de Mineiros do Tietê, com sede em Tietê)",
+   "url": "https://www.al.sp.gov.br/norma/41923",
+   "first_law": "lei-1975-00669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-669-11.09.1975.html",
+     "sha256": "532c5fb785576b5ae65df10a1eb0554a45cf520f1f3d6ae5a13539842b911c35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 669, DE 11 DE SETEMBRO DE 1975\nDeclara de utilidade pública a Casa da Criança de Mineiros do Tietê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Casa da Criança de Mineiros do Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00670",
+   "short": "Lei 670/1975",
+   "title": "Lei nº 670, de 11/09/1975 (Dá a denominação de Escola Estadual de 1.º Grau  \"Profª Maria Therezinha Besana\" ao antigo Grupo Escolar do Jardim Petroni, em São Bernardo do Campo)",
+   "url": "https://www.al.sp.gov.br/norma/41940",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00670"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-670-11.09.1975.html",
+     "sha256": "69ee0d513253f51072e5cf183bea7fffab91c7da084226d71f0528540c024fb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 670, DE 11 DE SETEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau \"Profª Maria Therezinha Besana\" ao antigo Grupo Escolar do Jardim Petroni, em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Maria Therezinha Besana\" o antigo Grupo Escolar do Jardim Petroni, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira, Secretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975\nNelson Petersen da Costa, Diretor Administrativo - Subst.o\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 670, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00671",
+   "short": "Lei 671/1975",
+   "title": "Lei nº 671, de 11/09/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Profª Maria Vera Quental Tamai\" ao Grupo Escolar de Vila Botega, em Andradina)",
+   "url": "https://www.al.sp.gov.br/norma/41952",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00671"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-671-11.09.1975.html",
+     "sha256": "c8459f064a4358e6142179677ac89e9e38887be061fd11de933ae4449024b8a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 671, DE 11 DE SETEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau \"Profª Maria Vera Quental Tamai\" ao Grupo Escolar de Vila Botega, em Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Maria Vera Quental Tamai\" o Grupo Escolar de Vila Botega, em Andradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira, Secretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 11 de setembro de 1975.\nNelson Petersen da Costa, Diretor Administrativo - Subst.o\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 671, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00672",
+   "short": "Lei 672/1975",
+   "title": "Lei nº 672, de 11/09/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Horácio Ribeiro\" ao antigo Grupo Escolar do Bairro do Setubal, em Mairinque.)",
+   "url": "https://www.al.sp.gov.br/norma/41964",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00672"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-672-11.09.1975.html",
+     "sha256": "e7c57efc6cc949c0de12f0985dc7879566ddc002dbf2ba96d850d872f93ec971",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 672, DE 11 DE SETEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau \"Prof. Horácio Ribeiro\" ao antigo Grupo Escolar do Bairro do Setubal, em Mairinque.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau «Prof. Horacio Ribeiro» o antigo Grupo Escolar do Bairro do Setubal, em Mairinque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira, Secretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975.\nNelson Petersen da Costa, Diretor Administrativo - Subst.o\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 672, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00673",
+   "short": "Lei 673/1975",
+   "title": "Lei nº 673, de 11/09/1975 (Dá denominação de \"Dr. Aniz Boneder\" ao Centro de Saúde de Tatuí)",
+   "url": "https://www.al.sp.gov.br/norma/41976",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00673"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-673-11.09.1975.html",
+     "sha256": "b45ae733c81f046e74117bf913c5ae389fccefdb91d438d820f27cc349f7a136",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 673, DE 11 DE SETEMBRO DE 1975\nDá denominação de \"Dr. Aniz Boneder\" ao Centro de Saúde de Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1,° - Passa a denominar-se «Dr. Aniz Boneder» o Centro de Saúde de Tatui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da placa a ser colocada para que se dê cumprimento ao disposto no artigo 1.° deverão constar os seguintes dizeres: «dignificou a sua profissão e enobreceu este Centro».\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser, Secretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975.\nNelson Petersen da Costa, Diretor Administrativo - Substo.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 673, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00674",
+   "short": "Lei 674/1975",
+   "title": "Lei nº 674, de 11/09/1975",
+   "url": "https://www.al.sp.gov.br/norma/41988",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00674"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-674-11.09.1975.html",
+     "sha256": "c69916e5f67490c7211b12d109413537c5aab97ea3f0a266cc38d8ed50ac3063",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 674, DE 11 DE SETEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau \"Profª. Carolina Lopes de Almeida\" ao atual Grupo Escolar da Casa do Garoto e de Escola Estadual de 1.° Grau \"Prof. Ayrton Busch\" ao antigo Grupo Escolar de Vila Jaraguá, atualmente denominado \"Profª. Carolina Lopes de Almeida\", ambos em Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau «Profª. Carolina Lopes de Almeida» o atual Grupo Escolar da Casa do Garoto, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Passa a denominar-se Escola Estadual de 1.° Grau «Prof. Ayrton Busch» o antigo Grupo Escolar de Vila Jaraguá, atualmente denominado «Profª. Carolina Lopes de Almeida», em Bauru.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira, Secretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975.\nNelson Petersen da Costa, Diretor Administrativo - Substo.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 674, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00675",
+   "short": "Lei 675/1975",
+   "title": "Lei nº 675, de 11/09/1975 (Dá a denominação de \"Arlindo Simon\" ao Forum da Comarca de Tupi Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/42000",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00675"
+   ],
+   "versions": [
+    {
+     "from": "1975-09-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-675-11.09.1975.html",
+     "sha256": "c02d159c18cafdb9f967ecfb08548f41362fbb4fa0dd034f875b72bc90873bce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 675, DE 11 DE SETEMBRO DE 1975\nDá a denominação de \"Arlindo Simon\" ao Forum da Comarca de Tupi Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Arlindo Simon\" o Forum da Comarca de Tupi Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel, Secretário da Justiça.\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975\nNelson Petersen da Costa, Diretor Administrativo-Subst.o\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 675, de 11/09/1975) was altered 1 time(s) by the dates the portal cites, the latest on 1975-09-13."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00676",
+   "short": "Lei 676/1975",
+   "title": "Lei nº 676, de 11/09/1975 (Adapta a denominação dos estabelecimentos de ensino que especifica às normas vigentes)",
+   "url": "https://www.al.sp.gov.br/norma/42012",
+   "first_law": "lei-1975-00676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-676-11.09.1975.html",
+     "sha256": "971d4b28f469546b33080f849dba87435cfc0c6cf43ffbbb2e967e7c417ff3b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N. 776, DE 11 DE SETEMBRO DE 1975\nAdapta a denominação dos estabelecimentos de ensino que especifica às normas vigentes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passam a denominar-se Escola Estadual de 1.° Grau, mantidos os atuais patronímicos, os seguintes Grupos Escolares, situados no município de Americana:\nI - Grupo Escolar \"Prof.ª Risoleta Lopes Aranha\";\nII - Grupo Escolar \"Dr. Heitor Penteado\";\nIII - Grupo Escolar \"Comendador Muller\";\nIV - Grupo Escolar \"Prof. João Solidário Pedroso\";\nV - Grupo Escolar \"Dr. João de Castro Gonçalves\";\nVI - Grupo Escolar \"Prof. Mário Patarra Frattini\";\nVII - Grupo Escolar \"Profª. Delmira de Oliveira Lopes\";\nVIII - Grupo Escolar \"Prof. Silvino José de Oliveira\";\nIX - Grupo Escolar \"Prof. Octavio Soares de Arruda\";\nX - Grupo Escolar \"Profª. Olympia Barth de Oliveira\";\nXI - Grupo Escolar \"Profª. Dilecta Ceneviva Martinelli\";\nXII - Grupo Escolar \"Profª. Maria José de Mattos Gobbo\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Passam a denominar-se Escola Estadual de 1.° e 2.° Graus, mantidos os atuais patronímicos, os seguintes estabelecimentos de ensino, situados no município de Americana:\nI - Ginásio Estadual \"Profª. Sinézia Martini\";\nII - Colégio Estadual \"João XXIII\";\nIII - Instituto Estadual de Educação \"Presidente Kennedy\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - O Grupo Escolar da \"Creche São Vicente de Paulo\", no município de Americana, passa a denominar-se Escola Estadual de 1.° Grau \"São Vicente de Paulo\".\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira, Secretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 11 de setembro de 1975\nNelson Petersen da Costa, Diretor Administrativo - Subst.o\nRetificação - Diário Oficial Executivo 13/09/1975, p. 1\nLEI N.° 776, DE 11 DE SETEMBRO DE 1975\nAdapta a denominação dos estabelecimentos de ensino que especifica às normas vigentes\nRetificação\nOnde se lê:\n\"Lei n.° 776, de 11 de setembro de 1975.\nAdapta a denominação …… …… …… …… …… …… …… às normas vigentes\".\nLeia-se:\n\"Lei n.° 676, de 11 de setembro de 1975.\nAdapta a denominação …… …… …… …… …… …… …… às normas vigentes\".\nRetificação - Diário Oficial Executivo 16/09/1975, p. 1\nLEI N° 676, DE 11 DE SETEMBRO DE 1975\nAdapta a denominação dos estabelecimentos de ensino que especifica às normas vigentes\nRetificação\nOnde se lê:\n\"Artigo 2° … … … … … … … … … … … … … … …\nI - … \"Profª. Sinézia Martini\";\"\nLeia-se:\n\"Artigo 2° … … … … … … … … … … … … … … …\nI - … \"Profª. Sinésia Martini\";\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00678",
+   "short": "Lei 678/1975",
+   "title": "Lei nº 678, de 16/09/1975 (Dá denominação de EEPG \"Prof. Dorothoveo Gaspara Viana\" ao 4º Ginásio Estadual de Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/42037",
+   "first_law": "lei-1975-00678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-678-16.09.1975.html",
+     "sha256": "41796f9a4c48a38ab1d84d4a630075951c55d94a63134cb1beb472d65dfdd5a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 678, DE 16 DE SETEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Prof. Dorothoveo Gaspar Vianna\" ao 4.º Ginásio Estadual de\nJacareí\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof. Dorothoveo Gaspar Vianna\" o 4.º\nGinásio Estadual de Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1976.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00679",
+   "short": "Lei 679/1975",
+   "title": "Lei nº 679, de 16/09/1975 (Dá denominação de EEPG \"Dr. José Maria Rollemberg Sampaio\" à EEPG de Vila Eldorado, em São José do Rio Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/42049",
+   "first_law": "lei-1975-00679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-679-16.09.1975.html",
+     "sha256": "8c16b37adab3ec44bb1561c3682a17a7cb6e0393e633e7ab7ae6076cbf564312",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 679, DE 16 DE SETEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr.\nJosé Maria Rollemberg Sampaio\" à Escola Estadual de\n1.° Grau de Vila Eldorado, de São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Dr. José Maria Rollemberg Sampaio\" a Escola Estadual de\n1.° Grau de Vila Eldorado, de São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Continho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00680",
+   "short": "Lei 680/1975",
+   "title": "Lei nº 680, de 16/09/1975 (Dá denominação de EEPG \"Carlos Barozzi\" ao Grupo Escolar Brasilândia, de Fernandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/42066",
+   "first_law": "lei-1975-00680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-680-16.09.1975.html",
+     "sha256": "c5fe7c641d7707b7835b744a8af61f7b026b12b1a703985b926d20f48c4caa6b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 680, DE 16 DE SETEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Carlos\nBarozzi\" ao Grupo Escolar \"Brasilândia\", de Fernandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Carlos Barozzi\" o Grupo Escolar \"Brasilândia\", de\nFernandópolis.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00681",
+   "short": "Lei 681/1975",
+   "title": "Lei nº 681, de 16/09/1975 (Dá denominação de EEPG \"Profª Ossis Salvestrini Mendes\" ao 6º Ginásio Estadual de Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/42079",
+   "first_law": "lei-1975-00681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-681-16.09.1975.html",
+     "sha256": "fd63ba0beb72d74bd83cf1f44f16d553b37d989a0973be076aa81d7cad770fd3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 681, DE 16 DE SETEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nOssis Salvestrini Mendes\" ao 6.° Ginásio Estadual de\nSorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Ossis Salvestrini Mendes\" o 6.° Ginásio\nEstadual de Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Continho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00682",
+   "short": "Lei 682/1975",
+   "title": "Lei nº 682, de 17/09/1975 (Torna obrigatório nos caminhões que transportam lenha ou cana, o uso de encerados ou outra forma de proteção)",
+   "url": "https://www.al.sp.gov.br/norma/42091",
+   "first_law": "lei-1975-00682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-682-17.09.1975.html",
+     "sha256": "8f010d58fc910f0f734e604b21888003ca820f3f158449d37d9589a6f1def8ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 682, DE 17 DE SETEMBRO DE 1975\nTorna obrigatório nos caminhões que transportam lenha ou cana, o uso de encerados ou outra forma de proteção\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os caminhões que transportem lenha ou cana-de-açúcar devem usar, obrigatoriamente, carroçarias da mesma altura da carga que transportam, que deve ser devidamente recoberta por encerados.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para o necessário cumprimento do que se estabelece no artigo 1º desta lei, o Poder Executivo baixará, no prazo de 60 (sessenta) dias, o competente decreto regulamentando-a.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio dos Bandeirantes, 17 de setembro de 1975.\nPAULO EGYDIO MARTINS\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nPublicado na Assessoria Técnico-Legislativa, aos 17 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00683",
+   "short": "Lei 683/1975",
+   "title": "Lei nº 683, de 17/09/1975 (Cria cargos no Quadro da Secretaria de Estado dos Negócios de Esportes e Turismo, e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/42103",
+   "first_law": "lei-1975-00683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-09-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-683-17.09.1975.html",
+     "sha256": "8ced303d4088599f0c3965a0bbc4bdad591edc724b991b1110c893e984355230",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 683, DE 17 DE SETEMBRO DE 1975\nCria\ncargos no Quadro da Secretaria de Estado dos Negócios de\nEsportes e Turismo e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É criado, na Tabela I da Parte Permanente do Quadro da Secretaria de\nEstado dos Negócios de Esportes e Turismo, o cargo de Secretário de\nEstado, referência «CD-15».\nParágrafo único -\nAplicam-se ao cargo a que se refere este artigo os direitos e vantagens\natribuídos aos de idêntica denominação.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam\ncriados, na Parte Permanente do Quadro da Secretaria de Estado dos\nNegócios de Esportes e Turismo, os seguintes cargos:\nI - na Tabela I:\na) 1 (um) de Chefe de Gabinete, referência «CD-14»;\nb) 4 (quatro) de Assessor Técnico de Gabinete, referência «CD-13»;\nc) 6 (seis) de Assistente Técnico de Direção III, referência «CD-11»;\nd) 2 (dois) de Oficial de Gabinete, referência «CD-7»;\ne) 2 (dois) de Auxiliar de Gabinete, referência «CD-4»;\nf) 1 (um) de Diretor (Divisão - Nível II), referência «CD-9»;\ng) 1 (um) de Diretor (Serviço - Nível II), referência «CD-7»;\nh) 2 (dois) de Secretário, referência «CD-2»;\nII - na Tabela II:\na) 2 (dois) de Chefe de Seção (Finanças), referência «19»;\nb) 1 (um) de Chefe de Seção (Pessoal), referência «19»;\nc) 1 (um) de Chefe de Seção (Material), referência «19»;\nd) 1 (um) de Chefe de Seção (Comunicações), referência «19»;\ne) 1 (um) de Encarregado de Setor (Transportes), referência «16»;\nf) 1 (um) de Encarregado de Setor (Comunicações) referência «16»;\ng) 1 (um) de Técnico de Relações Públicas Encarregado, referência «22».\nIII - na Tabela III:\na) 2 (dois) de Técnico de Relações Públicas, referência \"20\";\nb) 60 (sessenta) de Escriturário (Nível l), referência \"11\";\nc) 20 (vinte) de Motorista, referência \"10\";\nd) 5 (cinco) de Contínuo-Porteiro, referência \"5\";\ne) 15 (quinze) de Servente, referência \"4\".\n§ 1.º\n- No provimento dos cargos a que se refere a alínea \"b\" do inciso I\ndeste artigo serão atendidas as exigências constantes do Artigo 12 da\nLei n. 10.087, 25 de abril de 1968, observando o disposto no parágrafo\núnico do Artigo 13 da mesma lei.\n§ 2.º\n- Para o provimento dos cargos de Assistente Técnico de Direção III,\ncriados pela alínea \"c\" do inciso I, exigir-se-á diploma ou habilitação\nprofissional de nível universitário e 5 (cinco) anos de experiência na\nárea em que seus titulares venham a atuar.\n§ 3.º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os cargos de\nque trata o artigo anterior serão exercidos no Regime de\nDedicação Exclusiva, nos termos da\nlegislação em vigor.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º\n- As despesas decorrentes desta lei serão atendidas mediante créditos\nsuplementares que o Poder Executivo está autorizado a abrir, nos termos\ndos Artigos 6.º e 7.º da Lei n. 567, de 11 de dezembro de 1974.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de setembro de 1975\nPAULO EGYDIO MARTINS\nNelson Gomes Teixeira\nSecretário da Fazenda\nAdhemar de Barros Filho\nSecretário da Administração\nRuy Silva\nSecretário Extraordinário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa aos 17 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 683, DE 17 DE SETEMBRO DE 1975\nParte vetada pelo Governador do\nEstado e mantida pela Assembléia Legislativa, do projeto que se\ntransformou na Lei n. 683, de 17 de setembro de 1975, que cria\ncargos no Quadro da Secretaria de Estado dos Negócios de\nEsportes e Turismo e dá providências correlatas.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu, Vicente Botta, na qualidade de seu\nPresidente em exercício, promulgo, nos termos do § 4.º do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado, o seguinte dispositivo da Lei\nn. 683, de 17 de setembro de 1975, da qual passa a fazer parte\nintegrante:\nArtigo 2.° -\n§ 3.° - Os cargos criados pelo inciso III do Artigo\n2.° serão providos em caráter efetivo, mediante\nconcurso público a ser realizado no prazo de 90 (noventa) dias.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de novembro de 1975.\na) VICENTE BOTTA, Presidente em exercício.\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 4 de novembro de 1975.\na) Ary de Oliveira Santos, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00684",
+   "short": "Lei 684/1975",
+   "title": "Lei nº 684, de 30/09/1975 (Autoriza o Poder Executivo a celebrar convênios com Municípios sobre serviços de bombeiros)",
+   "url": "https://www.al.sp.gov.br/norma/42115",
+   "first_law": "lei-1975-00684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-684-30.09.1975.html",
+     "sha256": "ae2a491bfd5edcc51c756bb8502e6ccafe8f66f6ee74b11f438ea52778d14b88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 684, DE 30 DE SETEMBRO DE 1975\nAutoriza o Poder Executivo a celebrar convênios com Municípios sobre serviços de bombeiros\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica o Poder Executivo autorizado a celebrar com os Municípios, inclusive o da Capital, convênios sobre serviços de prevenção e extinção de incêndios, de busca e salvamento e de prevenção de acidentes, estabelecendo as correspondentes normas de fiscalização e as sanções a que estarão sujeitos os infratores.\nParágrafo único - Os convênios a que se refere este artigo obedecerão, formalmente, ao mesmo padrão e terão em vista as normas que regulam, no Estado, os serviços afetos ao Corpo de Bombeiros da Polícia Militar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Constituem encargos a serem assumidos pelas partes convenentes:\nI - Pelo Estado:\na) o efetivo que se tornar necessário, em cada caso, tecnicamente habilitado para o exercício das funções que lhe competirem;\nb) os uniformes e o material de expediente;\nc) a remuneração do efetivo e os encargos previdenciários correspondentes.\nII - Pelos Municípios:\na) a aquisição de combustíveis, lubrificantes e material do mesmo gênero;\nb) os serviços de manutenção, em geral;\nc) a construção, adaptação ou locação dos imóveis necessários às unidades operacionais de bombeiros, mediante aprovação prévia do órgão competente da Polícia Militar;\nd) a aquisição e a manutenção do material necessário à limpeza do alojamento e da administração;\ne) o fornecimento da alimentação destinada aos elementos escalados de prontidão;\nf) a instalação de válvulas de incêndio, de acordo com plano de cuja elaboração deverá participar o órgão técnico da Polícia Militar.\n§ 1º - Os encargos com a aquisição e a substituição dos equipamentos especializados, do material de consumo durável, das viaturas e do material de comunicação serão atendidos, em cada caso, de acordo com o que for convencionado entre as partes no convênio que firmarem.\n§ 2º - A aquisição e a substituição a que se refere o parágrafo anterior obedecerão às especificações determinadas pelo órgão técnico do Corpo de Bombeiros da Polícia Militar.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Os municípios se obrigarão a autorizar o órgão competente do Corpo de Bombeiros, da Polícia Militar, a pronunciar-se nos processos referentes à aprovação de projetos e à concessão de alvarás para construção, reforma ou conservação de imóveis, os quais, à exceção dos que se destinarem às residências unifamiliares, somente serão aprovados ou expedidos se verificada, pelo órgão, a fiel observância das normas técnicas de prevenção e segurança contra incêndios.\nParágrafo único - A autorização de que trata este artigo é extensiva à vistoria para a concessão de alvará de \"habite-se\" e de funcionamento, bem assim à verificação da efetiva observância das normas técnicas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Os municípios estabelecerão, por atos próprios de maneira uniforme, de acordo com o que for convencionado, o elenco das infrações puníveis e das sanções correspondentes a que estarão sujeitos os infratores.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Para execução dos convênios que firmarem as partes convenentes se obrigarão a fazer consignar, em seus orçamentos, as dotações que se tornarem necessárias.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - O prazo de vigência dos convênios não será inferior a 10 (dez) nem superior a 30 (trinta) anos.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Ficam mantidos os convênios ora em vigor, firmados com fundamento nas Leis n. 6.235 e 8.563, respectivamente de 28 de agosto de 1961 e 31 de dezembro de 1964, facultando-se, porém, aos Municípios seus signatários, renová-los, antes do termo final dos prazos previstos, de acordo com o disposto nesta lei.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Esta lei entrará em vigor na data de sua publicação, revogadas as Leis n. 6.235, de 28 de agosto de 1961, e 8.563, de 31 de dezembro de 1964.\nPalácio dos Bandeirantes, 30 de setembro de 1975.\nPAULO EGYDIO MARTINS\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nJorge Wilheim\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico Legislativa, aos 30 de setembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00685",
+   "short": "Lei 685/1975",
+   "title": "Lei nº 685, de 03/10/1975 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Divinolândia, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/42127",
+   "first_law": "lei-1975-00685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-685-03.10.1975.html",
+     "sha256": "a9a797ea08533ee96c29e06245ecf2e4e48afd3fa5364c3981103a0c5c50fff7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 685, DE 03 DE OUTUBRO DE 1975\nAutoriza a Fazenda do Estado a ceder, em comodato, ao Município de Divinolândia, imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo de 20 (vinte) anos, ao Município de Divinolândia, imóvel com benfeitorias, situado nessa localidade destinado à instalação de hospital, caracterizado na planta nº 4156, da Procuradoria Geral do Estado, assim descrito e confrontado.\nInicia no ponto «0» (localizado no cruzamento dos alinhamentos das Ruas 7 de Setembro e Leonor Mendes de Barros, antiga Rua Espírito Santo); daí, segue pelo alinhamento desta última, por uma extensão de 46,90m (quarenta e seis metros e noventa centímetros) onde atinge o ponto «1»; daí, deflete à direita e segue em canto chanfrado por uma extensão de 2,21m (dois metros e vinte e um centímetros) onde atinge o ponto «2» (localizado no alinhamento da Rua José Augusto Machado, antiga Rua Pedro de Toledo); daí, deflete à direita e segue pelo alinhamento desta por uma extensão de 38,27m (trinta e oito metros e vinte e sete centímetros) onde atinge o ponto «3»; daí, deflete à direta e segue por uma extensão de 48m (quarenta e oito metros), confrontando com Nelson Faustino e outros, onde atinge o ponto «4» (localizado no alinhamento das Rua 7 de Setembro); daí, deflete à direita e segue pelo alinhamento desta por uma extensão de 40,10m (quarenta metros e dez centímetros) onde atinge o ponto «0» inicial encerrando este perímetro a área de 1.922,79m² (um mil novecentos e vinte e dois metros quadrados e setenta e nove decímetros quadrados),\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura deverão constar cláusulas. termos e condições que assegurem a efetiva utilização do imóvel para o fim a que se destina e que impeçam sua transferência. a qualquer título, estipulando-se que, em caso de inadimplemento, será o contrato rescindido independentemente de indenização por benfeitorias realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O imóvel objeto desta lei será restituído ao Estado, independentemente de indenização por quaisquer benfeitorias ao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 3 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

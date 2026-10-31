@@ -1,0 +1,2520 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1955-02978": {
+   "label": "Lei nº 2.978, de 17/05/1955",
+   "title": "Declara de utilidade pública a \"Sociedade de São Vicente de Paulo\" com sede em Capivari",
+   "kind": "law",
+   "enacted": "1955-05-17",
+   "published": "1955-05-19",
+   "url": "https://www.al.sp.gov.br/norma/35370",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-02988": {
+   "label": "Lei nº 2.988, de 21/05/1955",
+   "title": "Declara de utilidade pública a \"Associação Comercial de Presidente Prudente\", com sede em Presidente Prudente\r\n",
+   "kind": "law",
+   "enacted": "1955-05-21",
+   "published": "1955-05-24",
+   "url": "https://www.al.sp.gov.br/norma/35493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03003": {
+   "label": "Lei nº 3.003, de 21/05/1955",
+   "title": "DÁ A DENOMINAÇÃO DE \"DR. ORLIK LUIZ\" AO GRUPO ESCOLAR DE MIRAMONTES, MUNICÍPIO DE FRANCA.",
+   "kind": "law",
+   "enacted": "1955-05-21",
+   "published": "1955-05-24",
+   "url": "https://www.al.sp.gov.br/norma/35651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03020": {
+   "label": "Lei nº 3.020, de 21/06/1955",
+   "title": "Declara de utilidade pública a \"Assistência Vicentina aos Mendigos\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-06-21",
+   "published": "1955-06-23",
+   "url": "https://www.al.sp.gov.br/norma/35693",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03032": {
+   "label": "Lei nº 3.032, de 21/06/1955",
+   "title": "DENOMINA \"ADEMAR VIEIRA PISCO\" AO GRUPO ESCOLAR DO DISTRITO DE SANTA MARIA DA SERRA, MUNICÍPIO DE SÃO PEDRO.",
+   "kind": "law",
+   "enacted": "1955-06-21",
+   "published": "1955-06-23",
+   "url": "https://www.al.sp.gov.br/norma/35721",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03033": {
+   "label": "Lei nº 3.033, de 21/06/1955",
+   "title": "DENOMINA \"VALENTIM GENTIL\" AO GRUPO ESCOLAR DO BAIRRO NOVA IORQUE, DESTA CAPITAL.",
+   "kind": "law",
+   "enacted": "1955-06-21",
+   "published": "1955-06-23",
+   "url": "https://www.al.sp.gov.br/norma/35723",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03043": {
+   "label": "Lei nº 3.043, de 01/07/1955",
+   "title": "Dispõe sobre a criação de cargos no Quadro da Secretaria da Fazenda",
+   "kind": "law",
+   "enacted": "1955-07-01",
+   "published": "1955-07-02",
+   "url": "https://www.al.sp.gov.br/norma/35747",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03044": {
+   "label": "Lei nº 3.044, de 05/07/1955",
+   "title": "Declara de utilidade pública a \"Associação das Ex-Alunas do Colégio Nossa Senhora de Sion\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35749",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03045": {
+   "label": "Lei nº 3.045, de 05/07/1955",
+   "title": "Declara de utilidade pública a \"União Geral dos Trabalhadores de Ribeirão Preto\", com sede em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35751",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03047": {
+   "label": "Lei nº 3.047, de 05/07/1955",
+   "title": "Declara de utilidade pública a \"União de Viajantes e Representantes Comerciais\", com sede em Campinas",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03048": {
+   "label": "Lei nº 3.048, de 05/07/1955",
+   "title": "Declara de utilidade pública a \"Associação Atlética Itatinguense\", com sede em Itatinga.",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03054": {
+   "label": "Lei nº 3.054, de 05/07/1955",
+   "title": "DÁ DENOMINAÇÃO DE \"GRUPO ESCOLAR LUIZ CHRISOSTOMO DE OLIVEIRA\", AO ATUAL 1º GRUPO ESCOLAR DE PENÁPOLIS.",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35773",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03056": {
+   "label": "Lei nº 3.056, de 05/07/1955",
+   "title": "DÁ DENOMINAÇÃO DE \"AZARIAS RIBEIRO\" AO GRUPO ESCOLAR DE MARACAÍ.",
+   "kind": "law",
+   "enacted": "1955-07-05",
+   "published": "1955-07-07",
+   "url": "https://www.al.sp.gov.br/norma/35777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03059": {
+   "label": "Lei nº 3.059, de 07/07/1955",
+   "title": "Dispõe sobre criação de cargos no Quadro da Secretaria da Viação e Obras Públicas",
+   "kind": "law",
+   "enacted": "1955-07-07",
+   "published": "1955-07-09",
+   "url": "https://www.al.sp.gov.br/norma/35783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03062": {
+   "label": "Lei nº 3.062, de 07/07/1955",
+   "title": "Dispõe sobre criação de cargos na Secretaria da Segurança Pública, e dá outras providências",
+   "kind": "law",
+   "enacted": "1955-07-07",
+   "published": "1955-07-09",
+   "url": "https://www.al.sp.gov.br/norma/35793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03065": {
+   "label": "Lei nº 3.065, de 12/07/1955",
+   "title": "DÁ A DENOMINAÇÃO DE \"PROF. EDUARDO VELHO FILHO\", AO GINÁSIO ESTADUAL DE PIRATININGA.",
+   "kind": "law",
+   "enacted": "1955-07-12",
+   "published": "1955-07-14",
+   "url": "https://www.al.sp.gov.br/norma/35799",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03066": {
+   "label": "Lei nº 3.066, de 14/07/1955",
+   "title": "Declara de utilidade pública a \"Bolsa de Cereais de São Paulo\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-07-14",
+   "published": "1955-07-16",
+   "url": "https://www.al.sp.gov.br/norma/35801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03067": {
+   "label": "Lei nº 3.067, de 14/07/1955",
+   "title": "Declara de utilidade pública o Centro de Estudo \"Franco da Rocha\", com sede em Franco da Rocha",
+   "kind": "law",
+   "enacted": "1955-07-14",
+   "published": "1955-07-16",
+   "url": "https://www.al.sp.gov.br/norma/35803",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03070": {
+   "label": "Lei nº 3.070, de 19/07/1955",
+   "title": "Altera a redação do artigo 16 da Lei n. 558, de 31 de dezembro de 1949",
+   "kind": "law",
+   "enacted": "1955-07-19",
+   "published": "1955-07-20",
+   "url": "https://www.al.sp.gov.br/norma/35813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03076": {
+   "label": "Lei nº 3.076, de 26/07/1955",
+   "title": "Confere o título honorífico de \"Cidadão Paulista\" ao cientista britânico Sir Alexander Fleming",
+   "kind": "law",
+   "enacted": "1955-07-26",
+   "published": "1955-07-27",
+   "url": "https://www.al.sp.gov.br/norma/35825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03077": {
+   "label": "Lei nº 3.077, de 29/07/1955",
+   "title": "DÁ A DENOMINAÇÃO DE \"DR. GAMA RODRIGUES\" AO POSTO DE PUERICULTURA DE LORENA.",
+   "kind": "law",
+   "enacted": "1955-07-29",
+   "published": "1955-07-30",
+   "url": "https://www.al.sp.gov.br/norma/35827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03082": {
+   "label": "Lei nº 3.082, de 02/08/1955",
+   "title": "Dispõe sobre anexação de cartórios, na Comarca de Adamantina",
+   "kind": "law",
+   "enacted": "1955-08-02",
+   "published": "1955-08-04",
+   "url": "https://www.al.sp.gov.br/norma/35841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03083": {
+   "label": "Lei nº 3.083, de 02/08/1955",
+   "title": "Declara de utilidade pública o \"Clube de Xadrez Independente\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-08-02",
+   "published": "1955-08-05",
+   "url": "https://www.al.sp.gov.br/norma/35843",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03090": {
+   "label": "Lei nº 3.090, de 02/08/1955",
+   "title": "DENOMINA \"Dr.CENOBELINO DE BARROS SERRA\" O 4º GRUPO ESCOLAR DE SÃO JOSÉ DO RIO PRETO.",
+   "kind": "law",
+   "enacted": "1955-08-02",
+   "published": "1955-08-04",
+   "url": "https://www.al.sp.gov.br/norma/35862",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03100": {
+   "label": "Lei nº 3.100, de 16/08/1955",
+   "title": "DENOMINA \"PROFESSOR JOSÉ ODIN DE ARRUDA\" AO GRUPO ESCOLAR DE VILA LAGEADO, EM SOROCABA.",
+   "kind": "law",
+   "enacted": "1955-08-16",
+   "published": "1955-08-18",
+   "url": "https://www.al.sp.gov.br/norma/35891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03101": {
+   "label": "Lei nº 3.101, de 16/08/1955",
+   "title": "DENOMINA \"PROFESSORA ESCOLÁSTICA ROSA DE ALMEIDA\" AO GRUPO ESCOLAR DE VILA MARQUES, EM SOROCABA.",
+   "kind": "law",
+   "enacted": "1955-08-16",
+   "published": "1955-08-18",
+   "url": "https://www.al.sp.gov.br/norma/35893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03103": {
+   "label": "Lei nº 3.103, de 16/08/1955",
+   "title": "DENOMINA \"MONSENHOR MACHADO\" AO POSTO DE PUERICULTURA DE CACHOEIRA PAULISTA.",
+   "kind": "law",
+   "enacted": "1955-08-16",
+   "published": "1955-08-18",
+   "url": "https://www.al.sp.gov.br/norma/35897",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03105": {
+   "label": "Lei nº 3.105, de 18/08/1955",
+   "title": "INSTITUI, MEDIANTE OFICIALIZAÇÃO, A FESTA DO CAQUI, A REALIZAR-SE ANUAMENTE, EM MOGI DAS CRUZES, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "1955-08-18",
+   "published": "1955-08-19",
+   "url": "https://www.al.sp.gov.br/norma/35901",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03108": {
+   "label": "Lei nº 3.108, de 23/08/1955",
+   "title": "Eleva de primeira para segunda entrância a comarca de Campos do Jordão",
+   "kind": "law",
+   "enacted": "1955-08-23",
+   "published": "1955-08-25",
+   "url": "https://www.al.sp.gov.br/norma/35907",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03109": {
+   "label": "Lei nº 3.109, de 23/08/1955",
+   "title": "Declara de utilidade pública a \"Sociedade São Vicente de Paulo\", com séde em Amparo.",
+   "kind": "law",
+   "enacted": "1955-08-23",
+   "published": "1955-08-25",
+   "url": "https://www.al.sp.gov.br/norma/35909",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03121": {
+   "label": "Lei nº 3.121, de 26/08/1955",
+   "title": "Dispõe sobre a reorganização do Conselho Penitenciário do Estado e dá outras providências",
+   "kind": "law",
+   "enacted": "1955-08-26",
+   "published": "1955-08-28",
+   "url": "https://www.al.sp.gov.br/norma/35941",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03131": {
+   "label": "Lei nº 3.131, de 30/08/1955",
+   "title": "Declara de utilidade pública a \"Associação das Damas de Caridade\", com sede em Amparo",
+   "kind": "law",
+   "enacted": "1955-08-30",
+   "published": "1955-09-01",
+   "url": "https://www.al.sp.gov.br/norma/35965",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03132": {
+   "label": "Lei nº 3.132, de 30/08/1955",
+   "title": "Declara de utilidade pública o \"Asilo de Mendigos de Amparo\", com sede em Amparo",
+   "kind": "law",
+   "enacted": "1955-08-30",
+   "published": "1955-09-01",
+   "url": "https://www.al.sp.gov.br/norma/35967",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03137": {
+   "label": "Lei nº 3.137, de 30/08/1955",
+   "title": "DENOMINA \"LAMOUNIER DE ANDRADE\", O GINÁSIO ESTADUAL DE COLINA.",
+   "kind": "law",
+   "enacted": "1955-08-30",
+   "published": "1955-09-01",
+   "url": "https://www.al.sp.gov.br/norma/35977",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03139": {
+   "label": "Lei nº 3.139, de 30/08/1955",
+   "title": "DENOMINA \"CESÁRIO CARLOS DE ALMEIDA\" AO GINÁSIO ESTADUAL DE LARANJAL PAULISTA.",
+   "kind": "law",
+   "enacted": "1955-08-30",
+   "published": "1955-09-01",
+   "url": "https://www.al.sp.gov.br/norma/35981",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03140": {
+   "label": "Lei nº 3.140, de 30/08/1955",
+   "title": "CRIA DELEGACIA DE POLÍCIA NA REGIÃO POLICIAL DE CASA BRANCA, MUNICÍPIO DE SANTO ANTÔNIO DO JARDIM.",
+   "kind": "law",
+   "enacted": "1955-08-30",
+   "published": "1955-09-01",
+   "url": "https://www.al.sp.gov.br/norma/35988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03147": {
+   "label": "Lei nº 3.147, de 16/09/1955",
+   "title": "Declara de utilidade pública a \"Associação Paulista de Combate ao Câncer\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-09-16",
+   "published": "1955-09-17",
+   "url": "https://www.al.sp.gov.br/norma/36002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03150": {
+   "label": "Lei nº 3.150, de 22/09/1955",
+   "title": "Declara de utilidade pública a Associação Amiga dos Pobres de Birigui\", com sede em Birigui.",
+   "kind": "law",
+   "enacted": "1955-09-22",
+   "published": "1955-09-23",
+   "url": "https://www.al.sp.gov.br/norma/36012",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03151": {
+   "label": "Lei nº 3.151, de 22/09/1955",
+   "title": "Declara de utilidade pública o \"Educandário Nossa Senhora do Amparo\", com sede em Amparo",
+   "kind": "law",
+   "enacted": "1955-09-22",
+   "published": "1955-09-23",
+   "url": "https://www.al.sp.gov.br/norma/36014",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03152": {
+   "label": "Lei nº 3.152, de 22/09/1955",
+   "title": "Declara de utilidade pública a \"Associação dos Cronistas Esportivos do Estado de São Paulo\" (ACEESP), com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-09-22",
+   "published": "1955-09-23",
+   "url": "https://www.al.sp.gov.br/norma/36016",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03154": {
+   "label": "Lei nº 3.154, de 22/09/1955",
+   "title": "Declara de utilidade pública o \"Clube das Mães\", com sede em São Carlos",
+   "kind": "law",
+   "enacted": "1955-09-22",
+   "published": "1955-09-23",
+   "url": "https://www.al.sp.gov.br/norma/36020",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03159": {
+   "label": "Lei nº 3.159, de 22/09/1955",
+   "title": "Regula as promoções de Praças da Fôrça Pública do Estado de São Paulo e dá outras providências",
+   "kind": "law",
+   "enacted": "1955-09-22",
+   "published": "1955-09-23",
+   "url": "https://www.al.sp.gov.br/norma/36030",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03166": {
+   "label": "Lei nº 3.166, de 28/09/1955",
+   "title": "Dispõe sobre elevação de vencimentos de cargos de Oficial de Justiça",
+   "kind": "law",
+   "enacted": "1955-09-28",
+   "published": "1955-09-29",
+   "url": "https://www.al.sp.gov.br/norma/36047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03171": {
+   "label": "Lei nº 3.171, de 05/10/1955",
+   "title": "Declara de utilidade pública a \"Sociedade Amigos dos Pobres\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-10-05",
+   "published": "1955-10-07",
+   "url": "https://www.al.sp.gov.br/norma/36061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03172": {
+   "label": "Lei nº 3.172, de 05/10/1955",
+   "title": "Declara de utilidade pública a \"Guarda de Automóveis de Campinas\", com sede naquela cidade",
+   "kind": "law",
+   "enacted": "1955-10-05",
+   "published": "1955-10-07",
+   "url": "https://www.al.sp.gov.br/norma/36063",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03174": {
+   "label": "Lei nº 3.174, de 05/10/1955",
+   "title": "Declara de utilidade pública a \"Associação Paulista de Amparo à Mulher\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1955-10-05",
+   "published": "1955-10-07",
+   "url": "https://www.al.sp.gov.br/norma/36067",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03199": {
+   "label": "Lei nº 3.199, de 25/10/1955",
+   "title": "Declara de utilidade pública a Associação dos Funcionários Municipais de Taubaté",
+   "kind": "law",
+   "enacted": "1955-10-25",
+   "published": "1955-10-27",
+   "url": "https://www.al.sp.gov.br/norma/36127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03202": {
+   "label": "Lei nº 3.202, de 25/10/1955",
+   "title": "Declara de utilidade pública a União da Mocidade Espírita de São Paulo",
+   "kind": "law",
+   "enacted": "1955-10-25",
+   "published": "1955-10-27",
+   "url": "https://www.al.sp.gov.br/norma/36144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03227": {
+   "label": "Lei nº 3.227, de 25/10/1955",
+   "title": "DENOMINA \"DESEMBARGADOR AFFONSO DE CARVALHO\" AO GRUPO ESCOLAR DO DISTRITO DE SANTO ANTÔNIO DO PINHAL, MUNICÍPIO DE SÃO BENTO DO SAPUCAÍ.",
+   "kind": "law",
+   "enacted": "1955-10-25",
+   "published": "1955-10-27",
+   "url": "https://www.al.sp.gov.br/norma/36203",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1955-03228": {
+   "label": "Lei nº 3.228, de 25/10/1955",
+   "title": "DENOMINA \"ALEXANDRE FLEMING\" AO GINÁSIO ESTADUAL DE VARGEM GRANDE DO SUL",
+   "kind": "law",
+   "enacted": "1955-10-25",
+   "published": "1955-10-27",
+   "url": "https://www.al.sp.gov.br/norma/36205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1955-02978",
+   "short": "Lei 2978/1955",
+   "title": "Lei nº 2.978, de 17/05/1955 (Declara de utilidade pública a \"Sociedade de São Vicente de Paulo\" com sede em Capivari)",
+   "url": "https://www.al.sp.gov.br/norma/35370",
+   "first_law": "lei-1955-02978",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-05-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-2978-17.05.1955.html",
+     "sha256": "54b9b06af14aa1f3a9c64f78005e013577da796f7999565b385c76902266a5e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.978, DE 17 DE MAIO DE 1955\nDeclara de utilidade pública a \"Sociedade de São Vicente de Paulo\" com sede em Capivari.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta o promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade de São Vicente de Paulo\" com sede em Capivari\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 17 de maio de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Júnior\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno ao 18 de Maio de 1955\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-02988",
+   "short": "Lei 2988/1955",
+   "title": "Lei nº 2.988, de 21/05/1955 (Declara de utilidade pública a \"Associação Comercial de Presidente Prudente\", com sede em Presidente Prudente\r\n)",
+   "url": "https://www.al.sp.gov.br/norma/35493",
+   "first_law": "lei-1955-02988",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-2988-21.05.1955.html",
+     "sha256": "aee2450772e8fca5b3c01fd0314f7d7007328a4d29423a75b6e90f62e60d3836",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2.988, DE 21 DE MAIO DE 1955\nDeclara de utilidade pública a\n\"Associação Comercial de Presidente Prudente\", com sede em\nPresidente Prudente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO.\nFaço Saber que Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- E declarade utiilidade pública a\nAssociação Comercial de Presidente Prudente\", com sede em\nPresidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 21 de maio de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 23 de maio de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03003",
+   "short": "Lei 3003/1955",
+   "title": "Lei nº 3.003, de 21/05/1955 (DÁ A DENOMINAÇÃO DE \"DR. ORLIK LUIZ\" AO GRUPO ESCOLAR DE MIRAMONTES, MUNICÍPIO DE FRANCA.)",
+   "url": "https://www.al.sp.gov.br/norma/35651",
+   "first_law": "lei-1955-03003",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3003-21.05.1955.html",
+     "sha256": "e23681c9df79e8ca655e742b6424195083f2bcf863ecfa6ca469a67fb5d3dbb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.003, DE 21 DE MAIO DE 1955\nAltera denominação de grupo escolar.\nO GOVERNADOR DO ESTADO DS SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Orlik Luiz\" o Grupo Escolar de Miramontes, munic�pio de Franca\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno de Estado de\nSão Paulo, aos 21 de maio de 1955.\nJÂNIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral de Secretaria de Estado dos Negócios do Govêrno, aos 23 de maio de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral .\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03020",
+   "short": "Lei 3020/1955",
+   "title": "Lei nº 3.020, de 21/06/1955 (Declara de utilidade pública a \"Assistência Vicentina aos Mendigos\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/35693",
+   "first_law": "lei-1955-03020",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-06-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3020-21.06.1955.html",
+     "sha256": "875223c31455b010903fe2c8dd47fce748d9b3b076306b5f74cf5256204773f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.020, DE 21 DE JUNHO DE 1955\nDeclara de utilidade pública a \"Assistência Vicentina aos Mendigos\", com sede na Capital.\nO GOVÊRNADOR DO ESTADO DE SÃO PAULO :\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Assistência Vicentina aos Mendigos\" com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 21 de junho de 1955\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Gerall da Secretaria de Estado dos Negócios do Govêrno, aos 22 de Junho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03032",
+   "short": "Lei 3032/1955",
+   "title": "Lei nº 3.032, de 21/06/1955 (DENOMINA \"ADEMAR VIEIRA PISCO\" AO GRUPO ESCOLAR DO DISTRITO DE SANTA MARIA DA SERRA, MUNICÍPIO DE SÃO PEDRO.)",
+   "url": "https://www.al.sp.gov.br/norma/35721",
+   "first_law": "lei-1955-03032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-06-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3032-21.06.1955.html",
+     "sha256": "f87a80d9a87acb214ceff0236c96a460d3d15c89193b1ac432e0c63cd6293050",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.032, DE 21 DE JUNHO DE 1955\nDispõe sôbre mudança de denominação de Grupo Escolar.\nO GOVERNADOR DO ESTADO DE SÃO PAULO :\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Ademar Vieira Pisco\" o Grupo Escolar do distrito de Santa\nMaria da Serra, município de São Pedro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 21 de junho de 1955.\nJÂNIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno aos 22 de junho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03033",
+   "short": "Lei 3033/1955",
+   "title": "Lei nº 3.033, de 21/06/1955 (DENOMINA \"VALENTIM GENTIL\" AO GRUPO ESCOLAR DO BAIRRO NOVA IORQUE, DESTA CAPITAL.)",
+   "url": "https://www.al.sp.gov.br/norma/35723",
+   "first_law": "lei-1955-03033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-06-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3033-21.06.1955.html",
+     "sha256": "9bc9ae4cd8e5cfe876044c535d8a4be923b8a1e8d1cc92c3c5b8d802d5463a39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.033, DE 21 DE JUNHO DE 1955\nDá nova denominação ao Grupo Escolar do bairro de Nova Iorque. nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Caramuru\" o Grupo Escolar de bairro de Nova Iorque. nesta Capital\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data da\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 21 de Junho de 1955\nJ�NIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Governo. aos 22 de junho de 1955\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03043",
+   "short": "Lei 3043/1955",
+   "title": "Lei nº 3.043, de 01/07/1955 (Dispõe sobre a criação de cargos no Quadro da Secretaria da Fazenda)",
+   "url": "https://www.al.sp.gov.br/norma/35747",
+   "first_law": "lei-1955-03043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3043-01.07.1955.html",
+     "sha256": "0efaeb2150b1e52e9dc0ebd453ce5e5e1f356046a10cc58c9bb4be08003bfd1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.043, DE 1 DE JULHO DE 1955\nDispõe sôbre a criação de cargos no Quadro da Secretaria da Fazenda.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO, decreta, e eu, André Franco\nMontoro, na qualidade de seu Presidente, promulgo nos têrmos do artigo 25, parágrafo único, da Constituição Estadual, a\nseguinte lei :\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Tabela II da Parte Permanente do Quadro da\nSecretaria da Fazenda, 91 (noventa e um) cargos de Julgador,\npadrão \"P\", e 21\n(vinte e um) cargos de Julgador-Encarregado, padrão \"R\", de classificação\nobrigatória no Departamento da Receita e Departamento dos Serviços do\nInterior e mantida, em proporção, a atual distribuição por êsses dois\nórgãos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os cargos de Julgador, ora criados serão providos por concurso.\nParágrafo único - Os cargos de Julgador-Encarregado só poderão ser providos\npor funcionário ocupante de cargo de Julgador.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O primeiro provimento independe de concurso, devendo os cargos\ncriados pelo artigo 1.° ser providos, em caráter efetivo, pelos atuais titulares das funções gratificadas de julgador, referências FG-4 e\nFG-5, que não optarem, no prazo de 10 (dez) dias contados da publicação desta\nlei, pela permanência nos cargos de que são ocupantes.\n§ 1.º - Os funcionários nomeados nos têrmos dêste artigo não ficam sujeitos às\nformalidades de posse e exercício, sendo êste considerado em continuação.\n§ 2.º - O funcionário que fizer uso de opção ficará mantido na função gratificada\nde que é titular.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Ficam extintas as funções gratificadas de Julgador , referências\nFG-4 e FG-5, da Tabela IV da Parte Permanente do Quadro da Secretaria da\nFazenda a partir da data em que se verificar o provimento dos cargos criados\npor esta lei.\n§ 1.º - As funções gratificadas remanescentes do uso da opção a que se\nrefere o artigo 3.°, continuarão a existir até que se dê sua vacância, ocasião em\nque serão extintas, podendo ser provido, por concurso, o cargo correspondente\ncriado pelo artigo 1.° desta lei.\n§ 2.º -\nAs funções gratificadas referidas no § 1.° dêste\nartigo passarão, a partir da vigência da presente\nlei, de FG4 e FG5 para, respectivamente, FG-7 e FG-8.\n§ 3.º - Aos funcionários que fizerem uso da opção prevista no artigo 3.° ficam\nassegurados, para todos os efeitos legais:.\na) a integração, no seu patrimônio, da vantagem pecuniária correspondente à\ngratificação que vêm percebendo em caso de dispensa da função, salvo na\nhipótese do disposto no artigo 94 do Decreto-lei n. 12.273, de 23 de outubro de 1.941,\nem suas alíneas \"a\" e \"d\"; e\nb)\no provimento posterior nos cargos nos cargos ora criados, pela forma\nestabelecida do artigo 3.° e seu § 1.° de que\ncontinuem no exercício da função gratificada\nremanescente até a data em que o mesmo ocorrer.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º\n- Complementadas as formalidades necessárias ao provimento dos\ncargos\nora criados, serão extintos os cargos das carreiras de\nEscriturário, Exator e Estatístico, da Tabela\nIII, da\nParte Permanente do Quadro da Secretaria da Fazenda, que se\nvagarem com a\nnomeação nos têrmos desta lei.\nParágrafo único - As extinções, de que trata êste artigo, deverão ocorrer sempre\nem cargos da classe inicial das carreiras abrangidas por esta lei.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - A despesa decorrente da execução desta lei correrá à conta das\nverbas próprias do orçamento.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de sua publicação, prevalecendo\nseus efeitos a partir de 1.° de janeiro de 1955.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Revogam-se as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, em 1.° de\njulho de 1955.\nA.Franco Montoro, Presidente.\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, em 1.° de julho de 1955.\nOswaldo P. da Fonseca, Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03044",
+   "short": "Lei 3044/1955",
+   "title": "Lei nº 3.044, de 05/07/1955 (Declara de utilidade pública a \"Associação das Ex-Alunas do Colégio Nossa Senhora de Sion\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/35749",
+   "first_law": "lei-1955-03044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3044-05.07.1955.html",
+     "sha256": "f9bb59db00a746b67799e9a78e9f38317bd56f05f01c33c3b3b741ea22939685",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.044, DE 5 DE JULHO DE 1955\n- Declara de utilidade\npública a \"Associação das Ex-Alunas do\nColégio Nossa Senhora de Sion\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\n\"Associação das Ex-Alunas do Colégio Nossa Senhora\nde Sion\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Gov�rno do Estado de São Paulo, aos 5 de julho de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03045",
+   "short": "Lei 3045/1955",
+   "title": "Lei nº 3.045, de 05/07/1955 (Declara de utilidade pública a \"União Geral dos Trabalhadores de Ribeirão Preto\", com sede em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/35751",
+   "first_law": "lei-1955-03045",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3045-05.07.1955.html",
+     "sha256": "c63123e6e1173785e693c6db57a33fddbfba63f47581cceab61778948d4223b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.045, DE 5 DE JULHO DE 1955\n- Declara de utilidade\npública a \"União Geral dos Trabalhadores de\nRibeirão Preto\", com sede em Ribeirão Preto.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada\nde utilidade pública a \"União Geral dos Trabalhadores de\nRibeirão Preto com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de julho de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03047",
+   "short": "Lei 3047/1955",
+   "title": "Lei nº 3.047, de 05/07/1955 (Declara de utilidade pública a \"União de Viajantes e Representantes Comerciais\", com sede em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/35755",
+   "first_law": "lei-1955-03047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3047-05.07.1955.html",
+     "sha256": "a0677eb4b56d816598e36c02f679350be3d0c6a34453235af8a762da040a763b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.047, DE 5 DE JULHO DE 1955\n- Declara de utilidade pública a \"União de Viajantes e Representantes Comerciais\", com sede em Campinas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"União de Viajantes e Representantes Comerciais\". com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de julho de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03048",
+   "short": "Lei 3048/1955",
+   "title": "Lei nº 3.048, de 05/07/1955 (Declara de utilidade pública a \"Associação Atlética Itatinguense\", com sede em Itatinga.)",
+   "url": "https://www.al.sp.gov.br/norma/35757",
+   "first_law": "lei-1955-03048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3048-05.07.1955.html",
+     "sha256": "1362576d5254027c72bf00de5006e425e0d5d4bc4156924f3186a64172fcaae7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.048, DE 5 DE JULHO DE 1955\n- Declara de utilidade pública a \"Associação Atlética Itatinguense\" com sede em Itatinga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a \"Associação\nAtlética Itatinguense\" com sede em Itatinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de julho de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03054",
+   "short": "Lei 3054/1955",
+   "title": "Lei nº 3.054, de 05/07/1955 (DÁ DENOMINAÇÃO DE \"GRUPO ESCOLAR LUIZ CHRISOSTOMO DE OLIVEIRA\", AO ATUAL 1º GRUPO ESCOLAR DE PENÁPOLIS.)",
+   "url": "https://www.al.sp.gov.br/norma/35773",
+   "first_law": "lei-1955-03054",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3054-05.07.1955.html",
+     "sha256": "e7569677d57ba01d150ba8a0c689f7a0e5d1c1e6c8c20d2bb774edf124e302bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.054, DE 5 DE JULHO DE 1955\n- Altera a denominação do 1.° Grupo Escolar de Penápolis.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Luiz Chrisostomo de Oliveira \" o 1.° Grupo escolar de Penápolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 5 de junho de 1955.\nJÂNIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 6 de junho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03056",
+   "short": "Lei 3056/1955",
+   "title": "Lei nº 3.056, de 05/07/1955 (DÁ DENOMINAÇÃO DE \"AZARIAS RIBEIRO\" AO GRUPO ESCOLAR DE MARACAÍ.)",
+   "url": "https://www.al.sp.gov.br/norma/35777",
+   "first_law": "lei-1955-03056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3056-05.07.1955.html",
+     "sha256": "73000b1357a4538bd5c73e1c4cf76cce2db4e93b93a2263a1b904ac6b5236a76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.056, DE 5 DE JULHO DE 1955\n- Dá nova denominação ao Grupo Escolar das Laranjeiras, munic�pio de Maracai.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Azarias Ribeiro\" o Grupo Escolar das Laranjeiras, munic�pio de Maracai.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Gov�rno do Estado de São Paulo, aos 5 de julho de 1955.\nJ�NIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno aos 6 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03059",
+   "short": "Lei 3059/1955",
+   "title": "Lei nº 3.059, de 07/07/1955 (Dispõe sobre criação de cargos no Quadro da Secretaria da Viação e Obras Públicas)",
+   "url": "https://www.al.sp.gov.br/norma/35783",
+   "first_law": "lei-1955-03059",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3059-07.07.1955.html",
+     "sha256": "36424a68baf59e8cef5c3d2a6d217a87c7eda57e9f06482aed07c31e1036a7dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.059, DE 7 DE JULHO DE 1955\nDispõe s�bre criação de cargos no Quadro da Secretaria da Viação e Obras Públicas.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados\nna Tabela II, da Parte Permanente, do Quadro da Secretaria da\nViação e Obras Públicas, 1 (um) cargo de\nAssistente e outro de Tesoureiro ambos do padrão \"Q\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A despesa com a execução da presente lei correrá por conta da verba própria do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 7 de julho de 1955.\nJÂNIO QUADROS\nJoão Caetano Alvares Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 8 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03062",
+   "short": "Lei 3062/1955",
+   "title": "Lei nº 3.062, de 07/07/1955 (Dispõe sobre criação de cargos na Secretaria da Segurança Pública, e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/35793",
+   "first_law": "lei-1955-03062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3062-07.07.1955.html",
+     "sha256": "06e026e24332ad07c629de70ade0c8f4692548fa371da315a9eed5bb0333f35e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.062, DE 7 DE JULHO DE 1955\nDispõe sôbre\ncriação de cargos na Secretaria da Segurança\nP�blica, e dá outras providências.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Parte Permanente do Quadro da Secretaria da Segurança P�blica, os seguintes cargos:\nI - na Tabela I: 20 (vinte) cargos de Delegado de Pol�cia Substituta, padrão \"O\"; e\nII - na Tabela III: 11 (onze) cargos de Delegado de 1.ª Classe, classe \"Z -1\".\nParágrafo único -\nOs cargos de Delegado de Pol�cia Substituto, ora criados se destinam as\nDelegacias Regionais de Pol�cia e Delegacias Auxiliares da 1.ª e\nda 7.ª Divisões Policiais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os ocupantes\nde cargos de Delegado de Pol�cia Substituto terão por\nfunção substituir, em seus impedimentos os delegados de\npol�cia em exercício nas delegacias de pol�cia de região ou nas\nsubordinadas as 1.ª e 7.ª Divisões Policiais. sem\ndireito a qualquer diferença de vencimentos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os delegados de pol�cia substitutos quando em\nexercício na sede de divisão ou região\ndesempenharão as funções que lhes forem cometidas\npelo respectivo Delegado Auxiliar ou Regional.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Os delegados de pol�cia Substitutos quando em\nexercício fora da sede da sua divisão ou região\nfarão jús as diárias e transportes de conformidade\ncom a legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Nos concursos para ingresso na carreira de\nDelegado de Pol�cia, aos delegados de pol�cia substituto em igualdade\nde condições serão atribuídas as mesmas vantagens\nde que gozarem os delegados de pol�cia interinos\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - As despesas com a execução da\npresente lei correrão por conta da verba n. 82-8.24.0 - Pessoal\nFixo, do orçamento.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de\nsua publicação retroagindo seus efeitos a 1.º de\nJaneiro de 1955, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 7 de Julho de 1955.\nJÂNIO QUADROS\nHonorato Pradel\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 8 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03065",
+   "short": "Lei 3065/1955",
+   "title": "Lei nº 3.065, de 12/07/1955 (DÁ A DENOMINAÇÃO DE \"PROF. EDUARDO VELHO FILHO\", AO GINÁSIO ESTADUAL DE PIRATININGA.)",
+   "url": "https://www.al.sp.gov.br/norma/35799",
+   "first_law": "lei-1955-03065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3065-12.07.1955.html",
+     "sha256": "738154da68c4d8c5a9a48e972a4044d162cd089fd7f1ef7f9c299231d8bf9ceb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.065, DE 12 DE JULHO DE 1955\nDá nova denominação ao Ginásio Estadual de Piratininga.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Eduardo Velho Filho\" O Ginásio Estadual de Piratininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 12 julho de 1955.\nJÂNIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 13 de julho de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03066",
+   "short": "Lei 3066/1955",
+   "title": "Lei nº 3.066, de 14/07/1955 (Declara de utilidade pública a \"Bolsa de Cereais de São Paulo\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/35801",
+   "first_law": "lei-1955-03066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3066-14.07.1955.html",
+     "sha256": "b294613d56fb418966b1afe424be4a26daf7f5d9ed3c84d2e81c4265c32b0e66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.066, DE 14 DE JULHO DE 1955\nDeclara de utilidade pública a \"Bolsa de Cereais de São Paulo\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço Saber que a Assembléia Legislativa decreta e\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Bolsa de Cereais de São Paulo\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 14 de julho de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 15 de julho de 1955.\nAltino Santarem - Diretor Geral Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03067",
+   "short": "Lei 3067/1955",
+   "title": "Lei nº 3.067, de 14/07/1955 (Declara de utilidade pública o Centro de Estudo \"Franco da Rocha\", com sede em Franco da Rocha)",
+   "url": "https://www.al.sp.gov.br/norma/35803",
+   "first_law": "lei-1955-03067",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3067-14.07.1955.html",
+     "sha256": "da14b4c3c1b66a83ff4d651488eeb6caf4fbecadeeb2f2831bda5e9215067c6a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.067, DE 14 DE JULHO DE 1955\nDeclara de utilidade pública o Centro de Estudo \"Franco da Rocha\", com sede em Franco da Rocha.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promungo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -E declarado de utilidade pública o Centro de Estudo Franco da Rocha\", com sede em Franco da Rocha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 14 de junho de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Gov�rno aos 15 de julho de 1955.\nAltino Santarem - Diretor Geral Substituto.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03070",
+   "short": "Lei 3070/1955",
+   "title": "Lei nº 3.070, de 19/07/1955 (Altera a redação do artigo 16 da Lei n. 558, de 31 de dezembro de 1949)",
+   "url": "https://www.al.sp.gov.br/norma/35813",
+   "first_law": "lei-1955-03070",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3070-19.07.1955.html",
+     "sha256": "735a971bf22aa68ff7c7e892f2af911facf45d297a1dcf0981f938ef8d865e18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.070, DE 19 DE JULHO DE 1955\nAltera a redação do artigo 16 da Lei n. 558, de 31 de dezembro de 1949.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a vigorar com a seguinte redação o artigo 16 da lei n. 588, de 31 de dezembro de 1949:\n\"Artigo 16 - A nomeação para o cargo de Inspetor de\nPol�cia fica na dependência do certificado de\naprovação em curso de aperfeiçoamento na Escola de\nPol�cia do Estado.\nParágrafo único - Para a promoção\nà classe final da carreira de Investigador de Polícia,\nterão preferência os portadores de certificado de\nconclusão do curso de aperfeiçoamento da Escola de\nPol�cia do Estado\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 19 de julho de 1955.\nJ�NIO QUADROS\nHonorato Pradel\nPublicada na Diretoria Geral da Secretaria de Estado dos negócios do Govêrno, aos 19 de julho de 1955.\nAltino Santarem - Diretor Geral. Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03076",
+   "short": "Lei 3076/1955",
+   "title": "Lei nº 3.076, de 26/07/1955 (Confere o título honorífico de \"Cidadão Paulista\" ao cientista britânico Sir Alexander Fleming)",
+   "url": "https://www.al.sp.gov.br/norma/35825",
+   "first_law": "lei-1955-03076",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3076-26.07.1955.html",
+     "sha256": "9bfed147a76241f2e8fcefe1aaaf68757228b5f318b1a4fbd5868a482e7a484d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.076, DE 26 DE JULHO DE 1955\nConfere o título honorífico de \"Cidadão Paulista\" ao cientista britânico \"Sir\" Alexander Fleming,\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É conferido\nao cientista britânico \"Sir\" Alexander Fleming, descobridor da\npenicilina, o título honorífico de \"Cidadão\nPaulista\".\nParágrafo único -\nO título de que trata êste artigo será entregue em\nsessão solene pela Assembléia Legislativa do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 26 de julho de 1855,\nJOSÉ PORPHYRIO DA PAZ\nRui Nogueira Martina - Respondendo pelo expediente da Secretaria do Govêrno\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno. aos 26 de julho de 1955\nAltino Santareim - Diretor Geral Substituto.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03077",
+   "short": "Lei 3077/1955",
+   "title": "Lei nº 3.077, de 29/07/1955 (DÁ A DENOMINAÇÃO DE \"DR. GAMA RODRIGUES\" AO POSTO DE PUERICULTURA DE LORENA.)",
+   "url": "https://www.al.sp.gov.br/norma/35827",
+   "first_law": "lei-1955-03077",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3077-29.07.1955.html",
+     "sha256": "7f9b0e5bc397c65f62e573060d7deef41ee6d11d1c8a111fc5d9f805c9b62eb0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.077, DE 29 DE JULHO DE 1955\nDá denominação de \"Dr. Gama Rodrigues\", ao Pôsto de Puericultura de Lorena.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, EM EXERCÍCIO NO CARGO DE GOVERNADOR:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Gama Rodrigues\", o Pôsto de Puericultura de Lorena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 29 de julho de 1955.\nJOSÉ PORPHYRIO DA PAZ\nFrancisco Scalamandré Sobrinho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 29 de julho de 1955.\nAltino Santarem, Diretor Geral, subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03082",
+   "short": "Lei 3082/1955",
+   "title": "Lei nº 3.082, de 02/08/1955 (Dispõe sobre anexação de cartórios, na Comarca de Adamantina)",
+   "url": "https://www.al.sp.gov.br/norma/35841",
+   "first_law": "lei-1955-03082",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3082-02.08.1955.html",
+     "sha256": "b7ce1dc567d5b1f7b034893af2cfb5519dbac52e0053b1da8f0013f8f5c1fabe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.082, DE 2 DE AGÔSTO DE 1955\n- Dispõe sôbre anexação de cartórios, na Comarca de Adamantina.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica anexado ao cartório do Registro\nCivil das Pessoas Naturais, o cartório do Distribuidor,\nAvaliador, Ccntador, Partidor e Depoitário Público, ambas\ndo distrito da sede da comarca de Adamantina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, em 2 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de Agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03083",
+   "short": "Lei 3083/1955",
+   "title": "Lei nº 3.083, de 02/08/1955 (Declara de utilidade pública o \"Clube de Xadrez Independente\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/35843",
+   "first_law": "lei-1955-03083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3083-02.08.1955.html",
+     "sha256": "3249700ee2b4eed457696a84c1ac81ac8c0072b26bd8a405c79bd30659cc96f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.083, DE 2 DE AGÔSTO DE 1955\nDeclara de utilidade pública o \"Clube de Xadrez Independente\", com sede na Capital.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, EM EXERCÍCIO NO CARGO DE GOVERNADOR:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Clube de Xadrez Independente\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 2 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03090",
+   "short": "Lei 3090/1955",
+   "title": "Lei nº 3.090, de 02/08/1955 (DENOMINA \"Dr.CENOBELINO DE BARROS SERRA\" O 4º GRUPO ESCOLAR DE SÃO JOSÉ DO RIO PRETO.)",
+   "url": "https://www.al.sp.gov.br/norma/35862",
+   "first_law": "lei-1955-03090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3090-02.08.1955.html",
+     "sha256": "80c1eab4d77e8fd838237083957121e0a6501134d308a39690100cd946dd56ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.090, DE 2 DE AGÔSTO DE 1955\nAltera a denominação do 4.° Grupo Escolar de São José do Rio Preto.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo do Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O 4.°\nGrupo Escolar de São José do Rio Preto passa a\ndenominar-se Grupo Escolar \"Dr. Cenobelino de Barros Serra\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 2 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nCecília Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado e Negócios do Govêrno, aos 3 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03100",
+   "short": "Lei 3100/1955",
+   "title": "Lei nº 3.100, de 16/08/1955 (DENOMINA \"PROFESSOR JOSÉ ODIN DE ARRUDA\" AO GRUPO ESCOLAR DE VILA LAGEADO, EM SOROCABA.)",
+   "url": "https://www.al.sp.gov.br/norma/35891",
+   "first_law": "lei-1955-03100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3100-16.08.1955.html",
+     "sha256": "d4aab97314257225d325e7410ffb9393ecde61b4289b4608d24000d7d5feb50f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.100, DE 16 DE AGÔSTO DE 1955\nDá a denominação de \"Professor José Odin de Arruda\" ao Grupo Escolar de Vila Lajeado, em Sorocaba.\nO VICE-GOVERNADOR DO ESTADO DE\nSÃO PAULO, em exercício no cargo de Governador\nFaço saber\nque a Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor José Odin de Arruda\" o Grupo Escolar de Vila Lajeado, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2 .º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições\nem contrário\nPalácio do Gov�rno do Estado de São Paulo, aos 16 de agôsto de 1955.\nJOSÉ POPPHYRIO DA PAZ\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno aos 17,de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03101",
+   "short": "Lei 3101/1955",
+   "title": "Lei nº 3.101, de 16/08/1955 (DENOMINA \"PROFESSORA ESCOLÁSTICA ROSA DE ALMEIDA\" AO GRUPO ESCOLAR DE VILA MARQUES, EM SOROCABA.)",
+   "url": "https://www.al.sp.gov.br/norma/35893",
+   "first_law": "lei-1955-03101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3101-16.08.1955.html",
+     "sha256": "340fbbffd699ea1244009f5e7bcab8a21b9ea9f409f12be07149fa8f411d2575",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.101, DE 16 DE AGÔSTO DE 1955\nDa a denominação de\n\"Professora Escolástica Rosa de Almeida\" ao Grupo Escolar de\nVila Marques, em Sorocaba.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Escolástica Rosa de Almeida\" o Grupo Escolar de Vila Marques, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário\nPalácio do Govêrno do Estado de São Paulo, aos 16 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03103",
+   "short": "Lei 3103/1955",
+   "title": "Lei nº 3.103, de 16/08/1955 (DENOMINA \"MONSENHOR MACHADO\" AO POSTO DE PUERICULTURA DE CACHOEIRA PAULISTA.)",
+   "url": "https://www.al.sp.gov.br/norma/35897",
+   "first_law": "lei-1955-03103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3103-16.08.1955.html",
+     "sha256": "67c5efe4feec8b131ce36c02b6daeda573a734d2014a4f75c73c52fc2f1636cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.103, DE 16 DE AGÔSTO DE 1955\nDá a denominação de \"Monsenhor Machado\" ao Pôsto de Puericultura de Cachoeira Paulista.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exerc�cio no cargo de Governador:\nFaço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Monsenhor Machado\" o Posto de Puericultura de Cachoeira Paulista\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrá em vigor na data de sua\npublicação, revogadas as disposções em\ncontrário\nPalácio do Govêrno do Estado de São Paulo, aos 16 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nFrancisco Scalamandré Sobrinho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03105",
+   "short": "Lei 3105/1955",
+   "title": "Lei nº 3.105, de 18/08/1955 (INSTITUI, MEDIANTE OFICIALIZAÇÃO, A FESTA DO CAQUI, A REALIZAR-SE ANUAMENTE, EM MOGI DAS CRUZES, E DÁ OUTRAS PROVIDÊNCIAS)",
+   "url": "https://www.al.sp.gov.br/norma/35901",
+   "first_law": "lei-1955-03105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3105-18.08.1955.html",
+     "sha256": "d2b08697abe73a67a627b0b4ad073167d54403d60ae23e6bae6a9f30f2445ebf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.105, DE 18 DE AGOSTO DE 1955\nINSTITUI, MEDIANTE OFICIALIZAÇÃO, A FESTA DO CAQUI, A REALIZAR-SE ANUAMENTE, EM MOGI DAS CRUZES, E DÁ OUTRAS PROVIDÊNCIAS\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituída, mediante oficialização, a Festa do Caqui, a realizar-se anualmente em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A Secretaria da Agricultura encarregar-se-á da elaboração do programa das festividades, fixando a data em que deverão ser realizadas.\nParágrafo único - O programa deverá obrigatóriamente instituir certames com o objetivo de selecionar e premiar os lavradores ao Estado que tenham produzido o fruto de melhor qualidade.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O orçamento do Estado consignará, anualmente, verba própria para ocorrer às despesas com a execução da presente lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nRaimundo Firmino Cruz Martins\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 18 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03108",
+   "short": "Lei 3108/1955",
+   "title": "Lei nº 3.108, de 23/08/1955 (Eleva de primeira para segunda entrância a comarca de Campos do Jordão)",
+   "url": "https://www.al.sp.gov.br/norma/35907",
+   "first_law": "lei-1955-03108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3108-23.08.1955.html",
+     "sha256": "e6706e92ec2d515def0e5e52656a0f429ecb5540efb042927c226379d1154c2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.108, DE 23 DE AGÔSTO DE 1955\nEleva de primeira para segunda entrância a comarca de Campos do Jordão.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica elevada de primeira para segunda entrância a comarca de Campos do Jordão.\nParágrafo único -\nO disposto n�ste artigo não importará na\npromoção dos ocupantes dos cargos de Juiz de Direito e de\nPromotor Público da comarca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação,\nrevogadas as disposições em contrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 23 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 24 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03109",
+   "short": "Lei 3109/1955",
+   "title": "Lei nº 3.109, de 23/08/1955 (Declara de utilidade pública a \"Sociedade São Vicente de Paulo\", com séde em Amparo.)",
+   "url": "https://www.al.sp.gov.br/norma/35909",
+   "first_law": "lei-1955-03109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3109-23.08.1955.html",
+     "sha256": "c9deed496187ed5a560ed3d395d6ea0a6c8a6d78e63d09264d0a86c2535dee23",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.109, DE 23 DE AGÔSTO DE 1955\nDeclara de utilidade pública a \"Sociedade São Vicente de Paulo\", com séde em Amparo.\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO, em exercício no cargo de Governador:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Sociedade São Vicente de Paulo\", com sede em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 23 de agôsto de 1955.\nJOSÉ PORPHYRIO DA PAZ\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 24 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03121",
+   "short": "Lei 3121/1955",
+   "title": "Lei nº 3.121, de 26/08/1955 (Dispõe sobre a reorganização do Conselho Penitenciário do Estado e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/35941",
+   "first_law": "lei-1955-03121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-08-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3121-26.08.1955.html",
+     "sha256": "bc76a8be6a71e73fa5eb0147aea031eed0a2c918e2710c2ceff6fd3ac51a900a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.121, DE 26 DE AGÔSTO DE 1955\nDispõe s�bre a\nreorganização do Conselho Penitenciário do Estado\ne dá outras providências.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Conselho\nPenitenciário do Estado, instituido pela Lei n. 2.168-A, de 24\nde dezembro de 1926, compõe-se de 7 (sete) membros efetivos e 3\n(três) suplentes, sendo efetivos 1 (um) dos procuradores da\nRepública, 1 (um) membro do Ministério Público de\n2.ª instância, designado pelo Procurador-Geral da\nJustiça e 5 (cinco) profissionais, sendo 3 (três)\ndiplomados em medicina, professores, clínicos ou militantes, e\nsuplentes, 2 (dois) juristas e 1 (um) médico que servirão\nindistintamente em relação às profissões dos\nefetivos substituídos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os 5 (cinco) profissionais efetivos e os 3\n(três) suplentes são de nomeação do\nGovernador do Estado, devendo 1 (um) dos diplomados em Direito ser\nindicado pelo Conselho da Ordem dos Advogados - Secção de\nSão Paulo.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A presidência do Conselho será\nexercida por um dos seus membros designados pelo Govêrno, cabendo a\nsubstituição ao mais antigo, conforme a posse no cargo ao\nmais idoso, entre os de posse na mesma data.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - São mantidos no exercício de\nsuas funções, na forma da legislação\nanterior os atuais membros efetivos e suplentes do Conselho\nPenitenciário.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - O Conselho Penitenciário\nfuncionará pelo menos 4 (quatro) vêzes por mês com a\npresença mínima de 5 (cinco)membros (... Vetado...).\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Vetado.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - São atribuições do Conselho Penitenciário:\nI - verificar a conveniência da concessão do\nlivramento condicional, redução ou\ncomutação de pena, indulto ou perdão, em processos\na êle submetidos para dar parecer, ou por iniciativa própria\ncabendo-lhe determinar diligência e requisitar os autos originais\ndo processo, se julgar necessário;\nII - tomar a iniciativa quando julgar conveniente, para que\nsejam cumpridos na forma da legislação em vigor, os\ndecretos que concederem redução ou\ncomutação de penas, indulto, perdão ou anistia;\nIII - dirigir, pelo seu Presidente ou por qualquer de seus\nmembros para isso designado as cerimônias do livramento\ncondicional nos presídios da Capital:\nIV - representar ao iuiz para o efeito de revogar-se o\nlivramento condicional usando o liberado houver infringido qualquer das\ncondições constantes da sentença que concedeu a\nmedida:\nV - visitar periodicamente os estabelecimentos penais do Estado,\npor seus membros ou por seus delegados, para verificar a boa\nexecução do regime penitenciário, cuja\nsupervisão lhe cabe, representando ao Secretário da\nJustiça e Negócios do Interior sempre que entender\nconveniente qualquer providência;\nVI - verificar, através de relatórios dos fiscais\ndos liberados ou por outros meios, a fiel observância das\ncondições impostas a êsses egressos e sua\nsituação;\nVII - orientar as atividades dos patronatos de egressos, fiscalizando e dirigindo aqueles que lhe forem subordinados;\nVIII - promover conferências, inclusive de alcance\npopular, s�bre a profilaxia do crime, trabalhos científicos,\npesquisas e congressos s�bre matérias relacionadas com a sua\natividade, bem como viagens de estudos e intercâmbio cultural por\nparte de seus membros deliberantes ou informantes;\nIX - responder as consultas sôbre questões pertinentes a sua competência;\nX - apresentar anualmente relatórios circunstanciado de\nsuas atividades ao Secretário da Justiça e\nNegócios do Interior; e\nXI - organizar e aprovar, dentro de 90 (noventa) dias, o seu Regimento Interno\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Vetado.\n§ 1.º - Vetado.\n§ 2.º - Vetado.\n§ 3.º - Vetado.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Esta lei\nentrará em vigor na data de sua publicação,\nrevogadas as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 26 de agôsto de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 27 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03131",
+   "short": "Lei 3131/1955",
+   "title": "Lei nº 3.131, de 30/08/1955 (Declara de utilidade pública a \"Associação das Damas de Caridade\", com sede em Amparo)",
+   "url": "https://www.al.sp.gov.br/norma/35965",
+   "first_law": "lei-1955-03131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3131-30.08.1955.html",
+     "sha256": "aa8197c30e5195141c6668dde87f52fd1d2f0e674696f64118d11cd799d1e090",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.131, DE 30 DE AGÔSTO DE 1955\nDeclara de utilidade pública a \"Associação das Damas de Caridade\", com sede em Amparo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade púiblica a \"Associação das Damas de Caridade\", com sede em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 30 de agôsto de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 31 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03132",
+   "short": "Lei 3132/1955",
+   "title": "Lei nº 3.132, de 30/08/1955 (Declara de utilidade pública o \"Asilo de Mendigos de Amparo\", com sede em Amparo)",
+   "url": "https://www.al.sp.gov.br/norma/35967",
+   "first_law": "lei-1955-03132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3132-30.08.1955.html",
+     "sha256": "d76df3c7ffb086cfdbbb53649e42d27e4a9b384b96e6239fd969507020c9ae65",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.132, DE 30 DE AGÔSTO DE 1955\nDeclara de utilidade pública o \"Asilo de Mendigos de Amparo\", com sede em Amparo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Asilo de Mendigos de Amparo\", com sede em Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Gov�rno do Estado de São Paulo, aos 30 de agdsto de 1955.\nJ�NIO QUADROS\nJose Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 31 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03137",
+   "short": "Lei 3137/1955",
+   "title": "Lei nº 3.137, de 30/08/1955 (DENOMINA \"LAMOUNIER DE ANDRADE\", O GINÁSIO ESTADUAL DE COLINA.)",
+   "url": "https://www.al.sp.gov.br/norma/35977",
+   "first_law": "lei-1955-03137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3137-30.08.1955.html",
+     "sha256": "a070d6ecd5ff77b878c21df11fd2ffdacf46deecce04fe4d56e2612217a7836f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.137, DE 30 DE AGÔSTO DE 1955\nDá nova denominação Ginásio Estadual de Colina.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Ginásio Estadual de Colina passa a denominar-se \"Ginásio Estadual Lamounier de Andrade\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 30 de agôsto de 1955.\nJÂNIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 31 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03139",
+   "short": "Lei 3139/1955",
+   "title": "Lei nº 3.139, de 30/08/1955 (DENOMINA \"CESÁRIO CARLOS DE ALMEIDA\" AO GINÁSIO ESTADUAL DE LARANJAL PAULISTA.)",
+   "url": "https://www.al.sp.gov.br/norma/35981",
+   "first_law": "lei-1955-03139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3139-30.08.1955.html",
+     "sha256": "517d35ff2e903b524ab95270c5a317f9eca9f9a775833f91e2116cb0bc539c89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.139, DE 30 DE AGÔSTO DE 1955\n- Da nova denominação ao Ginásio Estadual de Laranjal Paulista.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cesário Carlos de Almeida\" o Ginásio Estadual de Laranjal Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 30 de agdsto de 1955.\nJ�NIO QUADROS\nCarolina Ribeiro\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 31 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03140",
+   "short": "Lei 3140/1955",
+   "title": "Lei nº 3.140, de 30/08/1955 (CRIA DELEGACIA DE POLÍCIA NA REGIÃO POLICIAL DE CASA BRANCA, MUNICÍPIO DE SANTO ANTÔNIO DO JARDIM.)",
+   "url": "https://www.al.sp.gov.br/norma/35988",
+   "first_law": "lei-1955-03140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3140-30.08.1955.html",
+     "sha256": "6f4dc6940505adc4ab7e3cf7c145e6ae62d2faa9d13557170f42b8090c3ff983",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.140, DE 30 DE AGÔSTO DE 1955\nDispõe sôbre criação de delegacias de polícia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criadas\ndelegacias de polícia de 5.ª classe nos municípios\ncriados ou restabelecidos pela Lei n. 2.456, de 30 de dezembro de 1953.\nParágrafo único -\nO Chefe do Poder Executivo, mediante decreto, determinará as\nregiões policiais a que pertencerão as delegacias de\npolícia ora criadas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A lei\norçamentária do exercício em que se der a\ninstalação das delegacias referidas no artigo anterior\nconsignará dotações destinadas a ocorrer ás\nrespectivas despesas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 30 de agôsto de 1955.\nJ�NIO QUADROS\nHonorato Pradel\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 31 de agôsto de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03147",
+   "short": "Lei 3147/1955",
+   "title": "Lei nº 3.147, de 16/09/1955 (Declara de utilidade pública a \"Associação Paulista de Combate ao Câncer\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/36002",
+   "first_law": "lei-1955-03147",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3147-16.09.1955.html",
+     "sha256": "3cb98a7f6fef238232c025c2328ea546f80a434c3329bc160765aa0ca65a942f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.147, DE 16 DE SETEMBRO DE 1955\nDeclara de utilidade pública a \"Associação Paulista de Combate ao Câncer\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço sabar que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada\nde utilidade pública a \"Associação Paulista de\nCombate ao Câncer\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de setembro de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de setembro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03150",
+   "short": "Lei 3150/1955",
+   "title": "Lei nº 3.150, de 22/09/1955 (Declara de utilidade pública a Associação Amiga dos Pobres de Birigui\", com sede em Birigui.)",
+   "url": "https://www.al.sp.gov.br/norma/36012",
+   "first_law": "lei-1955-03150",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3150-22.09.1955.html",
+     "sha256": "bff173cc09f396db09112959056696a815d07ae229d6239cda35efd4e85e8fe0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.150, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade pública a Associação Amiga dos Pobres de Birigui\", com sede em Birigui.\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFAÇO SABER que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Associação Amiga dos Pobres de Birigui\", com sede em Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 22 de setembro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Júnior\nPublicada na Drretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955.\nCarlos de Albuquerque Seiffarth, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03151",
+   "short": "Lei 3151/1955",
+   "title": "Lei nº 3.151, de 22/09/1955 (Declara de utilidade pública o \"Educandário Nossa Senhora do Amparo\", com sede em Amparo)",
+   "url": "https://www.al.sp.gov.br/norma/36014",
+   "first_law": "lei-1955-03151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3151-22.09.1955.html",
+     "sha256": "77ceacb2be71ce93400153d78a99141edc4d1d19ff45657bb655e851bf8949c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.151, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade pública o \"Educandário Nossa Senhora do Amparo\", com sede em Amparo.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO SABER que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Educandário\" Nossa Senhora do Amparo\", com sede em Ampara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Júnior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955.\nCarlos de Albuquerque Seiffarth, Diretor Geral\nLEI N. 3.151, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade pública o \"Educandário Nossa Senhora do Amparo\", com sede em Amparo.\nRetificação\nNo final da Lei, onde se lê:\n\"Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPublicada na Diretoria Geral da Secretaria de Estado dos Neg�cios do Govêrno, aos 22 de setembro de 1955 \";\nleia-se:\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Gov�rno do Estado de São Paulo, aos 22 de setembro de 1955.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03152",
+   "short": "Lei 3152/1955",
+   "title": "Lei nº 3.152, de 22/09/1955 (Declara de utilidade pública a \"Associação dos Cronistas Esportivos do Estado de São Paulo\" (ACEESP), com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/36016",
+   "first_law": "lei-1955-03152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3152-22.09.1955.html",
+     "sha256": "80a1a5689763ed56b684d33ee0fb74b426436dc121959b1c168b07d1797f1976",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.152, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade pública a\n\"associação dos Cronistas Esportivas do Estado de São Paulo\"\n(ACEESP),com sede na Capital.\nO GOVERNADOR DO ESTADO DE S�O PAULO:\nFACO SABER que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada\nde utilidade pública a \"Associação dos Cronistas Esportivos do\nEstado de São Paulo\" (ACEESP), com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estados Negócios do Govêrno, aos 22 de setembro de 1955.\nCarlos de Albuquerque Seiffarth, Diretor Geral\nLEI N. 3.152, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade\npública a \"Associação dos Cronistas Esportivos do\nEstado de São Paulo\" (ACEESP),com sede na Capital.\nRetificação\nNo Artigo 2.° - onde se lê:\n\"Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955 \";\nleia-se:\n\"Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 22 de setembro de 1955.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03154",
+   "short": "Lei 3154/1955",
+   "title": "Lei nº 3.154, de 22/09/1955 (Declara de utilidade pública o \"Clube das Mães\", com sede em São Carlos)",
+   "url": "https://www.al.sp.gov.br/norma/36020",
+   "first_law": "lei-1955-03154",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3154-22.09.1955.html",
+     "sha256": "79b07bbdf35c241ba4ec0d86bce897c08fe3df452e9ea227b53087610714a3f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.154, DE 22 DE SETEMBRO DE 1955\nDeclara de utilidade pública o \"Clube das Mães\", com sede em São Carlos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o \"Clube das Mães\", com sede em São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 22 de setembro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Decretaria Geral da Secretaria do Estado dos Negócios do Govêrno aos 22 de setembro de 1955.\nCarlos de Albuquerque Seiffarth Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03159",
+   "short": "Lei 3159/1955",
+   "title": "Lei nº 3.159, de 22/09/1955 (Regula as promoções de Praças da Fôrça Pública do Estado de São Paulo e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/36030",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1955-03159"
+   ],
+   "versions": [
+    {
+     "from": "2026-04-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3159-22.09.1955.html",
+     "sha256": "1e8fa45661ecf3df6de460c7be8d9a6ad33c4cb3a034b06ad0a011e86eb10016",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.159, DE 22 DE SETEMBRO DE 1955\nRegula as promoções de Praças da Fôrça Pública do Estado de São Paulo e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - As promoções de praças da Fôrça Pública do Estado, far-se-ão de acôrdo com as normas estabelecidas nesta lei.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - As promoções de Praças serão efetuadas mediante curso de formação ou concurso, por merecimento e antiguidade, e, eventualmente, por bravura, nas condições previstas nesta lei, por portaria do Comandante-Geral da Polícia Militar. (NR)\nI - a subtenente, por nomeação e portaria do Secretário da Segurança Pública; e\nII - a 1.°, 2.° e 3.° sargento e a cabo, pelo Comando Geral da Fôrça Pública.\nParágrafo único - Revogado.\n"
+      },
+      "art-0002-a": {
+       "label": "Artigo 2°-A",
+       "kind": "article",
+       "text": "Artigo 2°-A - A promoção por bravura, forma excepcional de ascensão na carreira profissional, resulta de atos incomuns de coragem e audácia que, ultrapassando os limites normais de cumprimento do dever, representam extremo perigo à vida e feitos indispensáveis ou úteis às operações policial-militares, pelos resultados alcançados ou pelo exemplo positivo deles emanados. (NR)\n§ 1° - A Praça PM poderá ser promovida por ato de bravura realizado: (NR)\n1 - em caso de guerra externa ou interna, empregada a Polícia Militar do Estado de São Paulo como força auxiliar, reserva do Exército Brasileiro, em missão de interesse da Segurança Nacional; (NR)\n2 - nas atividades de polícia ostensiva, preservação da ordem pública e de proteção à incolumidade das pessoas e do patrimônio, em ações de defesa civil e de combate a incêndio e salvamento. (NR)\n§ 2° - A promoção de que trata este artigo ocorrerá independentemente da existência de vaga e a Praça PM permanecerá excedente na graduação até a abertura de vaga. (NR)\n§ 3° - O ato de bravura será apurado em investigação criteriosa determinada somente pelo Presidente da Comissão de Promoções de Praças. (NR)\n§ 4° - Concluso o procedimento investigativo, caberá à Comissão de Promoções de Praças: (NR)\n1 - avaliar se, em razão do que foi apurado, é devida à Praça PM a promoção por ato de bravura; (NR)\n2 - avaliar se, devido à inabilitação para o exercício de cargos e funções típicas da graduação pretendida, há óbice para a promoção da Praça PM, condicionando a promoção à conclusão de curso que o habilite ao exercício de cargos e funções típicas da graduação superior. (NR)\n3 - decidir: (NR)\na) pela promoção da Praça PM, por ato de bravura, quando inexistir óbice ao deferimento da promoção, retroagindo esta imediatamente à data do fato que lhe deu causa; ou (NR)\nb) pela promoção da Praça PM por ato de bravura, condicionada à conclusão de curso que o habilite ao exercício de cargos e funções típicas da graduação superior, retroagindo a promoção à data do fato que lhe deu causa. (NR)\n§ 5° - A promoção de que trata este artigo será efetivada pelo Comandante-Geral, a contar da data em que ocorreu o ato de bravura. (NR)\n§ 6° - Caso a Praça PM já tenha sido promovida, após a data do ato de bravura, segundo as regras ordinárias de promoções, não haverá nova promoção, contudo, aquela já havida retroagirá à data do ato de bravura, não cabendo promoção por ressarcimento de preterição a terceiros interessados. (NR)\n§ 7° - A Praça PM poderá ser promovida por bravura somente 1 (uma) vez em sua carreira. (NR)\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Os subtenentes e sargentos de qualquer arma, quadro, arte ou especialidade, serão relacionados obrigatoriamente, em almanaque anual, por ordem de graduação e antiguidade\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - O acesso às graduações dentro de cada quadro, arte ou especialidade é feito sucessivamente.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.° - Os terceiros sargentos serão colocados no almanaque, na ordem decrescente da classificação final, obtida em curso de formação ou concurso.\n§ 1.° - A antiguidade para as demais graduações será contada a partir da data da última promoção, prevalecendo em caso de igualdade a antiguidade da graduação anterior.\n§ 2.° - O acesso na colocação do almanaque é automático em conseqüência de promoções, exclusões ou impedimentos verificados nos respectivos quadros, artes ou especialidades.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° - Ressalvado o disposto no parágrafo único do artigo 2° desta lei, as promoções serão efetuadas nas seguintes bases: (NR)\nI - a Cabo, metade por antiguidade e metade por concurso; (NR)\nII - a 3° Sargento, por aprovação em Curso de Formação de Sargentos; (NR)\nIII - a 2° Sargento, por antiguidade; (NR)\nIV - a Subtenente e 1° Sargento, metade por merecimento e metade por antiguidade. (NR)\nParágrafo único - As promoções serão efetuadas em 21 de abril, 9 de julho, 7 de setembro e 15 de dezembro, exceto as de 3° Sargento que serão a contar da data de conclusão do respectivo curso. (NR)\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7°",
+       "kind": "article",
+       "text": "Artigo 7° - Para as promoções por merecimento é necessário também que os Primeiros-Sargentos PM tenham atingido, por ordem de antiguidade, no almanaque, o primeiro terço mais antigo. (NR)\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.° - Para promoção por merecimento ou antiguidade é indispensável que a praça tenha sido incluída na relação de acesso correspondente.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.° - Por qualquer dos critérios, ressalvado o de bravura, a promoção sòmente poderá ser processada quando o candidato houver satisfeito os seguintes requisitos:\nI - estar no efetivo exercício das funções policial-militares; (NR)\nII - comprovar idoneidade moral; (NR)\nIII - ter, no mínimo, bom comportamento; (NR)\nIV - ter sido considerado apto em inspeção de saúde, atestado por meio de parecer médico de integrante do órgão de saúde da Polícia Militar; (NR)\nV - ter, o Primeiro-Sargento PM, no mínimo, o interstício de 5 (cinco) anos; (NR)\nVI - estar, o Primeiro-Sargento PM, no terço mais antigo; (NR)\nVII - possuir o Curso de Formação de Sargentos; (NR)\nVIII - ter, o Segundo-Sargento PM concluído, com aproveitamento, o Curso de Aperfeiçoamento de Sargentos. (NR)\n§ 1° - A idoneidade moral será aferida pela Comissão de Promoções de Praças, que utilizará como subsídios o conceito emitido pelo Comandante da unidade da Praça PM cogitada, bem como as informações funcionais. (NR)\n§ 2° - Na falta de candidatos que satisfaçam a exigência do inciso V deste artigo, o Comandante-Geral PM, estritamente para aquele processo de promoção, poderá reduzir até a metade o interstício. (NR)\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Revogado.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Em cada relação de acesso (antigüidade e merecimento) deverá constar um número de candidatos habilitados à promoção, na ordem em que devem ser promovidos, equivalente ao número de vagas existentes. (NR)\n§ 1.° - As relações serão organizadas duas vezes por ano, nas segundas quinzenas de março e agosto, a primeira para as promoções de 21 de abril e 9 de julho e a última para as promoções de 7 de setembro e 15 de dezembro. (NR)\n§ 2.° - Sempre que a 15 de junho e 15 de novembro, o número de nomes constantes das relações de acesso seja insuficiente para prover as vagas existentes, será procedida a complementação dessas relações nas segundas quinzenas de junho e novembro. (NR)\n§ 3° - Para a organização das Relações de Acesso complementares poderão ser cogitados Sargentos PM suplementares, cujas informações utilizadas pela Comissão de Promoções deverão estar atualizadas, tendo como referência as datas de formação das Relações de Acesso ordinárias. (NR)\n§ 4.° - Constará nas relações de que trata este artigo (merecimento) a soma geral dos pontos obtidos pelos candidatos. (NR)\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Não concorrerá à promoção, nem será promovida, mesmo que incluída em relação de acesso, a Praça PM que for submetida a processo administrativo de caráter demissório ou que tenha constatada a perda dos requisitos previstos nos incisos I, II ou III do artigo 9° desta lei. (NR)\n§ 1° - A Praça PM incluída nas relações de acesso que for submetida a processo regular, nos termos do \"caput\" deste artigo e, posteriormente, tiver, em sede de decisão final da autoridade competente, a acusação declarada procedente em parte ou improcedente será promovida, a seu requerimento, com direito à retroação. (NR)\n§ 2° - O disposto no § 1° deste artigo também se aplica à Praça PM que não for promovida pela ausência de comprovação do requisito previsto no inciso I do artigo 9° desta lei, em decorrência de agregação, nos termos dos incisos VIII e X do artigo 5° do Decreto-lei n° 260, de 29 de maio de 1970, e ao final da apuração: (NR)\n1 - tiver o inquérito policial-militar, ou inquérito policial, arquivado; (NR)\n2 - for absolvido por negativa de autoria; (NR)\n3 - for absolvido por inexistência do fato; (NR)\n4 - for absolvido por não constituir o fato infração penal; (NR)\n5 - for absolvido por existir circunstância que exclua a ilicitude do fato ou a culpabilidade ou imputabilidade do agente. (NR)\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13. - Se após as promoções relativas a 21 de abril, 9 de julho 7 de setembro e 15 de dezembro, as relações (merecimento) apresentarem candidatos remanescentes, não promovidos por falta de vaga, serão estes incluídos nas primeiras colocações das relações subsequentes.\nParágrafo único - No caso do presente artigo os candidatos deverão constar na respectiva relação de acesso com a observação: \"vindos da relação anterior\".\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Revogado.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - O merecimento para promoção de Subtenente e 1° Sargento será aferido pelo conjunto de informações pessoais e funcionais dos policiais militares, de acordo com os critérios fixados por portaria do Comandante-Geral da Polícia Militar. (NR)\n§ 1° - Para aferição do merecimento de que trata este artigo deverão ser observados, no mínimo, os seguintes quesitos, aos quais atribuir-se-ão pontos positivos ou negativos: (NR)\n1 - avaliação de desempenho; (NR)\n2 - elogios; (NR)\n3 - cursos realizados na Polícia Militar; (NR)\n4 - cursos realizados em outras instituições oficiais; (NR)\n5 e 6 - Revogados.\n7 - resultado do Teste de Aptidão Física (TAF); (NR)\n8 - média final de aprovação em cursos de formação e aperfeiçoamento; (NR)\n9 - punições disciplinares; (NR)\n10 - condenações de natureza penal com trânsito em julgado. (NR)\n§ 2° - Do conceito emitido pelo respectivo comandante, chefe ou diretor e do grau de merecimento atribuído pela Comissão de Promoções, serão graduados de 0 (zero) a 10 (dez) pontos, considerados os seguintes aspectos: (NR)\n1 - caráter; (NR)\n2 - capacidade de ação e de trabalho; (NR)\n3 - cultura profissional e geral; (NR)\n4 - conduta militar e civil; (NR)\n5 - capacidade de comando e de administrador. (NR)\n§ 3° - A ordem de classificação final do merecimento será resultante do somatório dos pontos atribuídos aos aspectos e quesitos discriminados nos §§ 1° e 2° deste artigo, nos termos do regulamento baixado pelo Comandante-Geral. (NR)\n§ 4° - A antiguidade do militar será utilizada como critério de desempate na apuração do merecimento. (NR)\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16. - A antiguidade e o intersticio dos sargentos, para efeito de promoção, são contados da data em que foram promovidos à graduação que ocupam, obedecida a colocação no almanaque e feito os descontos seguintes:\nI - tempo de exercício em qualquer função pública não privativa de militar ou que não seja relativa a Fôça Pública;\nII - tempo de licença para tratar de interêsse particular;\nIII - tempo de prisão por sentença passada em julgado\nIV - tempo de privação do exercício da função, em face de sentença judicial; e\nV - tempo de prisão disciplinar sem fazer serviço\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17. - A promoção por antiguidade ou merecimento em cada quadro, arte ou especialidade compete ao sargento que tenha atingido o primeiro lugar na relação de acesso respectiva satisfeitas as condições do art 9.°\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18. - Para a contagem de antiguidade e do interstício tomar-se-ão por base os dias 31 de março e 31 de agôsto para as relações a serem organizadas respectivamente, na segunda quinzena daqueles meses.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - Para o preparo das promoções, os Comandantes de unidades remeterão à Comissão de Promoções de Praças as informações relativas às Praças PM que participarão do processo de promoção. (NR)\nParágrafo único - A quantidade de Praças PM a serem cogitadas será definida pelo Presidente da Comissão de Promoções de Praças, quando da deflagração do processo, e deverá atender as necessidades específicas de cada processo de promoção, de modo que a quantidade estabelecida seja o suficiente para prover as vagas em aberto no período de vigência do certame. (NR)\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20. - Os graduados só poderão ser transferidos de quadro, arte ou especialidade, mediante curso de formação ou concurso.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - Revogado.\n"
+      },
+      "art-0022": {
+       "label": "Artigo 22",
+       "kind": "article",
+       "text": "Artigo 22. - Os cursos de formação e concurso serão feitos sempre que haja vagas e quando não existam candidatos habilitados.\n"
+      },
+      "art-0023": {
+       "label": "Artigo 23",
+       "kind": "article",
+       "text": "Artigo 23. - Os programas e diretrizes para os cursos de formação e concursos serão organizados pela Diretoria Geral de Instrução e baixados pelo Comando Geral.\nParágrafo único - Os programas de que trata o presente artigo deverão ser elaborados de forma que a praça ao atingir à graduação de terceiro sargento, esteja capacitada a ser promovida até subtenente independentemente de concurso.\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "Artigo 24. - Ao termino de qualquer dos cursos de formação para sargento, será dado um conceito de aptidão revelada pelo aluno, o qual terá a classificação geral de \"ótimo\", \"bom\" e \"regular\".\n"
+      },
+      "art-0025": {
+       "label": "Artigo 25",
+       "kind": "article",
+       "text": "Artigo 25. - As comissões examinadoras serão nomeadas pelo Comando Geral mediante proposta da Diretoria Geral de Instrução.\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26. - No concurso será considerado aprovado em concurso o candidato que alcançar, no mínimo, 5 (cinco) em cada matéria, e classificado aquêle que além de aprovado estiver dentro do numero de vagas.\n§ 1.° - Não poderá prosseguir no concurso o candidato que obtiver nota inferior a 3 (três) em qualquer prova escrita.\n§ 2.° - Os concursos só terão validade por 18 (dezoito) meses, contados da data da publicação do resultado correspondente.\n"
+      },
+      "art-0027": {
+       "label": "Artigo 27",
+       "kind": "article",
+       "text": "Artigo 27. - As atas de julgamento final e de inspeção de saúde serão enviadas à 3.ª Secção do Estado Maior, e, após sua publicação em Boletim Geral encaminhadas à Comissão de Promoções de Praças.\n"
+      },
+      "art-0028": {
+       "label": "Artigo 28",
+       "kind": "article",
+       "text": "Artigo 28. - O orgão encarregado de preparar as promoções é a Comissão de Promoções de Praças (C.P.P.), o qual exerce a função de elemento regulador e principal fator da formação de uma hierarquia eficiente nos quadros de praça.\n"
+      },
+      "art-0029": {
+       "label": "Artigo 29",
+       "kind": "article",
+       "text": "Artigo 29. - A Comissão de Promoções de Praças será composta pelos seguintes membros:\nI - Chefe do Estado-Maior, como Presidente;\nII - 3 (três) Oficiais, sendo pelo menos 1 (um) Oficial Superior; e (NR)\nIII - 1 (um) Oficial do Estado-Maior da Polícia Militar, como Secretário. (NR)\n§ 1.° - Os membros da Comissão de Promoções de Praça serão nomeados pelo Comando Geral por indicação do Chefe do Estado Maior.\n§ 2.° - Com exceção do Presidente e Secretário, os demais membros da Comissão de Promoções de Praças, serão substituídos anualmente na primeira quinzena de janeiro.\n"
+      },
+      "art-0030": {
+       "label": "Artigo 30",
+       "kind": "article",
+       "text": "Artigo 30. - Compete à Comissão de Promoções de Praças:\nI - organizar as relações de acesso para promoções pelos princípios de MERECIMENTO E ANTIGUIDADE, de acôrdo com as normas consignadas neste regulamento e consoante as instruções expressas na ficha número 2, em anexo.\nII - estudar e dar parecer sôbre os processos relativos a promoções de praças:\nIII - propor ao Comando Geral, sempre que necessário a realização de concursos para terceiro sargento e cabo para preechimento de vagas em cada quadro, arte ou especialidade.\n"
+      },
+      "art-0031": {
+       "label": "Artigo 31",
+       "kind": "article",
+       "text": "Artigo 31. - Ao Presidente da Comissão de Promoções de Praças incumbe, particularmente:\nI - fixar as datas das reuniões ordinárias e convocar as extraordinárias;\nII - propor ao Comando Geral a nomeação dos membros da Comissão de Promoções de Praças;\nIII - designar, por escala, os relatores de processos, excluído daquela o Secretário da Comissão de Promoções de Praças; e\nIV - encaminhar ao Comando Geral as relações de acesso, até 10 (dez) dias antes das datas fixadas para promoção.\n"
+      },
+      "art-0032": {
+       "label": "Artigo 32",
+       "kind": "article",
+       "text": "Artigo 32. - Aos membros da Comissão de Promoções de Praças compete:\nI - tomar parte nas sessões, proferindo voto sôbre a matéria discutida; e\nII - relatar os processos distribuídos.\n"
+      },
+      "art-0033": {
+       "label": "Artigo 33",
+       "kind": "article",
+       "text": "Artigo 33. - Ao Secretário da Comissão de Promoções de Praças compete:\nI - secretariar as sessões, lavrando atas de todos os trabalhos realizados e registrando os votos vencidos;\nII - organizar a escala de distribuição de processos;\nIII - despachar diretamente com o Presidente,\nIV - preparar tôda a correspondencia necessaria à Comissão de Promoçoes de Praças e submetê-la a despacho do Presidente ou assinatura dos membros;\nV - tomar as medidas necessárias para o preparo e estudo das promoções de praças; e\nVI - organizar e manter em dia o fichário e arquivo da Comissão de Promoções de Praças.\n"
+      },
+      "art-0034": {
+       "label": "Artigo 34",
+       "kind": "article",
+       "text": "Artigo 34. - As primeiras relações de acesso e as promoções consequentes serão feitas dentro dos prazos e datas estabelecidos, após a vigência desta lei.\n"
+      },
+      "art-0035": {
+       "label": "Artigo 35",
+       "kind": "article",
+       "text": "Artigo 35. - Fica permitido à praça, quando prejudicada em promoção ou classificação no almanaque, pleitear junto ao Comando Geral reparação do ato que a tenha prejudicado, mediante requerimento em têrmos.\nParágrafo único - Uma vez comprovado o direito liquido do recorrente, será alterada sua classificação, se fôr o caso ou promovido ao pôsto que lhe competir, independentemente da existência de vaga, com ressarcimento da preterição.\n"
+      },
+      "art-0036": {
+       "label": "Artigo 36",
+       "kind": "article",
+       "text": "Artigo 36. - Fica assegurado às praças nos têrmos de disposições e regulamentos anteriores, o direito já adquirido, relativo a promoções.\n"
+      },
+      "art-0037": {
+       "label": "Artigo 37",
+       "kind": "article",
+       "text": "Artigo 37. - Aos sargentos de qualquer arma, quadro, arte ou especialidade, que possuírem o respectivo curso de formação ou concurso bem como aos músicos que ja tenham prestado concurso para músico, fica assegurada a promoção até o pôsto e subtenente. independentemente de concursos ou outras condições além das estabelecidas na presente lei.\n"
+      },
+      "art-0038": {
+       "label": "Artigo 38",
+       "kind": "article",
+       "text": "Artigo 38. - Serão tambem relacionados no almanaque os sargentos de cada quadro, arte ou especialidade que estejam afastados por licença-prêmio, férias, ou tratamento de saúde, inclusive por fôrça do que dispõe a letra \"b\" do Item \"I\" do art. 5.° da Lei 237, de 29 de dezembro de 1948.\n"
+      },
+      "art-0039": {
+       "label": "Artigo 39",
+       "kind": "article",
+       "text": "Artigo 39. - A Comissão de Promoções de Praças, dentro de 30 (trinta) dias após sua designação, baixará seu Regimento Interno, o qual será submetido à aprovação do Comando Geral\n"
+      },
+      "art-0040": {
+       "label": "Artigo 40",
+       "kind": "article",
+       "text": "Artigo 40. - Os casos omissos serão resolvidos pelo Comando Geral da Fôrça Pública.\n"
+      },
+      "art-0041": {
+       "label": "Artigo 41",
+       "kind": "article",
+       "text": "Artigo 41. - Ficam revogados, com os respectivos parágrafos e alíneas, os artigos 20 a 23 e26 a 38 do Regulamento do Corpo Musical da Fôrça Pública do Estado de São Paulo, aprovado pelo Decreto n. 20.261-E, de 29 de janeiro de 1951.\n"
+      },
+      "art-0042": {
+       "label": "Artigo 42",
+       "kind": "article",
+       "text": "Artigo 42. - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 22 de setembro de 1955.\nJÂNIO QUADROS\nHonorato Pradel\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 22 de setembro de 1955.\nCarlos de Albuquerque Seiffarth\nDiretor Geral\nOBSERVAÇÕES\n1) - Esta ficha deve vir acompanhada dos documentos de que trata o art. 19. § 2°, da L.P.P.\n2) - O tempo de serviço em campanha, deve ser dado em anos meses e dias.\n3) - Dizer a respectivas média final de aprovação (inclusive a dos antigos 2°s e 1°s cabos).\n4) - Mencionar se \"tem o não\".\n5) - O conceito poderá ser \"SUPERIOR\" \"NORMAL\" ou \"INSUFICIENTE\". Os conceitos \"superior e insuficiente\", devem ser justificados em separado, sendo que os não justificados, serão considerados \"normais\".\n6) - A autoridade deverá declarar justificando, se o candidato tem idoneidade moral; se fôr declarado que a praça não tem a homologação do conceito pela C.P.P., o fato impedirá a promoção do candidato. A juízo da C.P.P o caso poderá ainda ser submetido à apreciação do Comando Geral para outros fins.\n7) Declarar o respectivo conceito emitido por ocasião do término dos cursos de formação (\"ótimo\" ou \"Regular\").\nQuartel em ..............................…………………………\n……………………...., de..............................., de……..\n……………………………...............................195\nCmt. ou Chefe\n1) - 0,5 ponto para cada mês ou fração superiores a 15 dias\n2) - 2 pontos para cada ano ou fração superior a 6 meses.\n3) - 1 ponto para cada ano ou fração superior a 6 meses\n4) - 2 vêzes a média final.\n5) - 3 pontos para Curso de Educação Física e 2 pontos para o Curso de Armeiro.\n6) - 5 pontos para o casado\n7) - 3 pontos para cada elogio por serviço relevante ou ação meritória\n8) - Excepcional10 pontos; ótimo 5 pontos; e bom 2,5 pontos\n9) - Atribuem-se 20 pontos ao candidato e descontam-se 4,2 e 1 pontos, por prisão, detenção e repreensão respectivamente, nos últimos 5 anos de serviço\n10) - A cada conceito \"superior\" \"normal\" e \"insuficiente\" atribuem-se 5, 3 e 1 pontos respectivamente.\n11) - A cada conceito \"Ótimo\", \"Bom\" ou \"Regular\", atribuem-se, 3, 2 e 1 pontos respectivamente\n12) - A soma dos pontos expressa o merecimento dos primeiros, segundos e terceiros sargentos. A inclusão nas relações de merecimento deve efetuar-se para cada graduação em ordem decrescente.\n13) - A reclassificação indica o número final para inclusão por ordem decrescente na relação de acesso por antiguidade\nQuartel General em ..............................……………….\n……………………...., de..............................., de……..\n……………………………...............................195\nA Comissão\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 3.159, de 22/09/1955) was altered 7 time(s) by the dates the portal cites, the latest on 2026-04-02."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03166",
+   "short": "Lei 3166/1955",
+   "title": "Lei nº 3.166, de 28/09/1955 (Dispõe sobre elevação de vencimentos de cargos de Oficial de Justiça)",
+   "url": "https://www.al.sp.gov.br/norma/36047",
+   "first_law": "lei-1955-03166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-09-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3166-28.09.1955.html",
+     "sha256": "ca0bc564428b6267f47bebebd07d3a5d828c4ff4dbbc37f6dfea33ccebed8e88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.166, DE 28 DE SETEMBRO DE 1955\nDispõe s�bre elevação de vencimentos de cargos de oficial de Justiça\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, André Franco Montoro,\nna qualidade de seu Presidente promulgo nos têrmos do artigo 25,\nparágrafo único, da Constituição Estadual,\nà seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam elevados ao padrão \"P\" os vencimentos dos cargos\nde Oficial de Justiça, padrão \"I\" da Parte Permanente, do\nQuadro da Justiça.\nParágrafo único - Para os cargos abrangidos por , êste artigo fica extinto o\nregime de remuneração previsto no artigo 3.º da Lei\nn. 593, de 31 de dezembro de 1948.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As vantagens de que trata a presente lei são extensivas são oficiais de justiça inativos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - As\ndespesas com a execução da presente lei correrão\npor conta das verbas próprias do orçamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas às disposições\nem contrário.\nAssembléia Legislativa do Estado de São Paulo, em 28 de setembro de 1955.\nA. FRANCO MONTORO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 28 de setembro de 1955.\nOswaldo P. da Fonseca, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03171",
+   "short": "Lei 3171/1955",
+   "title": "Lei nº 3.171, de 05/10/1955 (Declara de utilidade pública a \"Sociedade Amigos dos Pobres\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/36061",
+   "first_law": "lei-1955-03171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3171-05.10.1955.html",
+     "sha256": "9f7ee075fee58a1879d4859d7c62075a0324a3335c7f3435d94e7f1ce2f1d792",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.171, DE 5 DE OUTUBRO DE 1955\nDeclara de utilidade pública a \"Sociedade Amigos dos Pobres\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO SABER que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Sociedade Amigos dos Pobres\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de outubro de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Júnior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03172",
+   "short": "Lei 3172/1955",
+   "title": "Lei nº 3.172, de 05/10/1955 (Declara de utilidade pública a \"Guarda de Automóveis de Campinas\", com sede naquela cidade)",
+   "url": "https://www.al.sp.gov.br/norma/36063",
+   "first_law": "lei-1955-03172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3172-05.10.1955.html",
+     "sha256": "e09806af7df48c2b140012b7dfe5e81f12ef02dca679385b6a1987b7f92e20be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.172, DE 5 DE OUTUBRO DE 1955\nDeclara de utilidade pública a \"Guarda de Automóveis de Campinas\", com sede naquela cidade.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO SABER que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Guarda de Automóveis de Campinas\", com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de outubro de 1955.\nJ�NIO QUADROS\nJosé Adriano Marrey Júnior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03174",
+   "short": "Lei 3174/1955",
+   "title": "Lei nº 3.174, de 05/10/1955 (Declara de utilidade pública a \"Associação Paulista de Amparo à Mulher\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/36067",
+   "first_law": "lei-1955-03174",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3174-05.10.1955.html",
+     "sha256": "e44ae81c3ecc11798793dba3b85eb29fd13e24dbe4edc5c2aa3bc7921da334ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.174, DE 5 DE OUTUBRO DE 1955\nDeclara de utilidade pública a \"Associação Paulista de Amparo à Mulher\", com sede na Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\n\"Associação Paulista de Amparo à Mulher\", com sede\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de outubro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno aos 6 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03199",
+   "short": "Lei 3199/1955",
+   "title": "Lei nº 3.199, de 25/10/1955 (Declara de utilidade pública a Associação dos Funcionários Municipais de Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/36127",
+   "first_law": "lei-1955-03199",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3199-25.10.1955.html",
+     "sha256": "13a73a08801c17b50cdfe4c9d50e8ff4efb3f32db215fae1e649d64a37dd89cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.199, DE 25 DE OUTUBRO DE 1955\nDeclara de utilidade pública a Associação dos Funcionários Municipais de Taubaté.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação dos Funcionários Municipais de Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 25 de outubro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 26 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03202",
+   "short": "Lei 3202/1955",
+   "title": "Lei nº 3.202, de 25/10/1955 (Declara de utilidade pública a União da Mocidade Espírita de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/36144",
+   "first_law": "lei-1955-03202",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3202-25.10.1955.html",
+     "sha256": "2a1afc96f91f3acf0bb02686affd970e9b5ae17e3ece6b91bdf40dacaf987d88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.202, DE 25 DE OUTUBRO DE 1955\nDeclara de utilidade pública a União da Mocidade Espírita de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° -\nÉ declarada de utilidade pública a União da\nMocidade Espírita de São Paulo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio do Govêrno do Estado de São Paulo, aos 25 de outubro de 1955.\nJÂNIO QUADROS\nJosé Adriano Marrey Junior\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 26 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\nLEI N. 3.202, DE 25 DE OUTUBRO DE 1955\nDeclara de utilidade pública a União da Mocidade Espírita de São Paulo.\nRetificação\nNo artigo 1.º, onde se lê:\n\"É declarada de utilidace pública a União da Mocidade Esprita de São Paulo, com sede na Capital.\";\nleia-se.\n\"É declarada de utilidade pública a União da Mocidade Espiriita de Paulo, com sede na Capital.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03227",
+   "short": "Lei 3227/1955",
+   "title": "Lei nº 3.227, de 25/10/1955 (DENOMINA \"DESEMBARGADOR AFFONSO DE CARVALHO\" AO GRUPO ESCOLAR DO DISTRITO DE SANTO ANTÔNIO DO PINHAL, MUNICÍPIO DE SÃO BENTO DO SAPUCAÍ.)",
+   "url": "https://www.al.sp.gov.br/norma/36203",
+   "first_law": "lei-1955-03227",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3227-25.10.1955.html",
+     "sha256": "699e34a1932b3cf55efa914e233cf9d7d85314deff336680555823477f26dcc8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.227, DE 25 DE OUTUBRO DE 1955\nDá a\ndenominação de Grupo Escolar \"Desembargador Affonso de\nCarvalho\" ao grupo escolar do distrito de Santo Antonio do Pinhal, do\nmunicípio de São Bento do Sapucai\".\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenoninar-se Grupo Escolar \"Desembargador Affonso de Carvalho\" o grupo\nescolar do distrito de Santo Antonio do Pinhal, do município de\nSão Bento do Sapucaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 25 de outubro de 1955.\nJÂNIO QUADROS\nVicente de Paula Lima\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govrno, aos 26 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1955-03228",
+   "short": "Lei 3228/1955",
+   "title": "Lei nº 3.228, de 25/10/1955 (DENOMINA \"ALEXANDRE FLEMING\" AO GINÁSIO ESTADUAL DE VARGEM GRANDE DO SUL)",
+   "url": "https://www.al.sp.gov.br/norma/36205",
+   "first_law": "lei-1955-03228",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1955-10-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1955/lei-3228-25.10.1955.html",
+     "sha256": "f85a53b7d3817ba214ecd28802a243721cba285e1826e8097fe2921410dc104c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 3.228, DE 25 DE OUTUBRO DE 1955\nDispõe sôbre denominação de estabelecimento de ensíno.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Ginásio Estadual \"Alexandre Fleming\" o Ginásio Estadual de Vargem Grande do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio do Gov�rno do Estado de São Paulo, aos 25 de outubro de 1955.\nJÂNIO QUADROS\nVicente de Paula Lima\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Gov�rno aos 26 de outubro de 1955.\nCarlos de Albuquerque Seiffarth - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

@@ -1,0 +1,2237 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1971-sn-72420": {
+   "label": "Lei de 15/12/1971",
+   "title": "Dá a denominação de \"Profª Maria Adelaide Camargo Cardoso\" ao Grupo Escolar do Jardim Nova Iorque, em Araçatuba",
+   "kind": "law",
+   "enacted": "1971-12-15",
+   "published": "1971-12-16",
+   "url": "https://www.al.sp.gov.br/norma/72420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72421": {
+   "label": "Lei de 15/12/1971",
+   "title": "Dá a denominação de \"Prof. Paschoal de Muzio\" ao Ginásio Estadual de Vila Hortolândia, em Jundiaí",
+   "kind": "law",
+   "enacted": "1971-12-15",
+   "published": "1971-12-16",
+   "url": "https://www.al.sp.gov.br/norma/72421",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72422": {
+   "label": "Lei de 15/12/1971",
+   "title": "Dá a denominação de \"Profª Maria Luíza Bastos\" ao Colégio Estadual (1ª Unidade) de Presidente Prudente",
+   "kind": "law",
+   "enacted": "1971-12-15",
+   "published": "1971-12-16",
+   "url": "https://www.al.sp.gov.br/norma/72422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28213": {
+   "label": "Lei de 17/12/1971",
+   "title": "Declara de utilidade pública a Creche \"Menino Jesus\", com sede em Santos",
+   "kind": "law",
+   "enacted": "1971-12-17",
+   "published": "1971-12-18",
+   "url": "https://www.al.sp.gov.br/norma/28213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28211": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Aníbal Vitor Fava\" ao Grupo Escolar de Santo Expedito",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/28211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72423": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Mons. João Alves\" ao Ginásio Estadual de Taubaté (Centro)",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72424": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Profª Maria Auxiliadora Ramos Pompéia\" ao Grupo Escolar de Vila Matilde, de Ourinhos",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72425": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Prof. Silvio Xavier Antunes\" ao Grupo Escolar de Vila Hermínia, na Capital",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72427": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Profª Sônia Ibanhez Soares\" ao Ginásio Estadual do Distrito de Nova Pátria, em Presidente Bernardes",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72427",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72428": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Profª Licolina Villela Reis Alves\" ao 2º Colégio Estadual de Araçatuba",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72437": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"Prof. Antônio Lisboa\" ao Ginásio Estadual do Jardim São Paulo, na Capital",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72439": {
+   "label": "Lei de 20/12/1971",
+   "title": "Dá a denominação de \"José dos Santos Almeida\" ao 2º Grupo Escolar de Cândido Mota",
+   "kind": "law",
+   "enacted": "1971-12-20",
+   "published": "1971-12-21",
+   "url": "https://www.al.sp.gov.br/norma/72439",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28212": {
+   "label": "Lei de 21/12/1971",
+   "title": "Declara de utilidade pública o Instituto Cultural Brasil-Estados Unidos, com sede em Bauru",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/28212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72440": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá nova redação ao artigo 1º da Lei de 14 publicada a 15 de dezembro de 1970, que atribuiu a denominação a estabelecimento de ensino",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72441": {
+   "label": "Lei de 21/12/1971",
+   "title": "Declara de utilidade pública a entidade \"Lar Redenção\", com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72441",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72443": {
+   "label": "Lei de 21/12/1971",
+   "title": "Declara de utilidade pública a Congregação Evangélica Luterana Ebenézer, com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72444": {
+   "label": "Lei de 21/12/1971",
+   "title": "Declara de utilidade pública a \"Irmandade da Santa Casa de Misericórdia de São Joaquim da Barra\", com sede em São Joaquim da Barra",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72445": {
+   "label": "Lei de 21/12/1971",
+   "title": "Declara de utilidade pública a Irmandade de Misericórdia de Campinas",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72446": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Profª Ebe Aurora Fernandes Marcos\" ao 3º Grupo Escolar de Mirandópolis",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72449": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Dr. Armando Prandi\" ao Ginásio Estadual do Jardim Bela Vista, em Catanduva",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72450": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Indaiá\" ao Grupo Escolar de Vila Indaiá, em Rio Claro",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72451": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Sérgio Rossetti\" ao Grupo Escolar de Pradópolis",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72452": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Prof. Silvio Almeida\" ao 3º Grupo Escolar de Promissão",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72453": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"Dr. Tolentino Miraglia\" ao Ginásio Estadual de Jaú, criado pelo <a target='_blank' class='anotacao-link' href='/norma/80837'>Decreto n. 52.597, de 30 de dezembro de 1970</a>",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72453",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72454": {
+   "label": "Lei de 21/12/1971",
+   "title": "Dá a denominação de \"João Baptista da Silva\" ao Ginásio Estadual de Oscar Bressane",
+   "kind": "law",
+   "enacted": "1971-12-21",
+   "published": "1971-12-22",
+   "url": "https://www.al.sp.gov.br/norma/72454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28216": {
+   "label": "Lei de 23/12/1971",
+   "title": "Dá a denominação de \"Prof. Alípio de Oliveira e Silva\" ao Grupo Escolar de Vila Pazzini, em Taboão da Serra",
+   "kind": "law",
+   "enacted": "1971-12-23",
+   "published": "1971-12-24",
+   "url": "https://www.al.sp.gov.br/norma/28216",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10431": {
+   "label": "Lei nº 10.431, de 23/12/1971",
+   "title": "Reestrutura a Secretaria de Tribunal de Justiça e dá outras providências ",
+   "kind": "law",
+   "enacted": "1971-12-23",
+   "published": "1971-12-24",
+   "url": "https://www.al.sp.gov.br/norma/28806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28214": {
+   "label": "Lei de 27/12/1971",
+   "title": "Institui o \"Dia do Médico\"",
+   "kind": "law",
+   "enacted": "1971-12-27",
+   "published": "1971-12-28",
+   "url": "https://www.al.sp.gov.br/norma/28214",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72455": {
+   "label": "Lei de 27/12/1971",
+   "title": "Dá a denominação de \"Profª Honorina Holtz do Amaral\" ao Ginásio Estadual de Sarapuí",
+   "kind": "law",
+   "enacted": "1971-12-27",
+   "published": "1971-12-28",
+   "url": "https://www.al.sp.gov.br/norma/72455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72456": {
+   "label": "Lei de 27/12/1971",
+   "title": "Dá a denominação de \"Cícero Castilho Cunha\" ao Ginásio Estadual de Sud Mennucci",
+   "kind": "law",
+   "enacted": "1971-12-27",
+   "published": "1971-12-28",
+   "url": "https://www.al.sp.gov.br/norma/72456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72457": {
+   "label": "Lei de 27/12/1971",
+   "title": "Dá a denominação de \"Margarida de Camillis\" ao Grupo Escolar de Vila Varela, em Poá",
+   "kind": "law",
+   "enacted": "1971-12-27",
+   "published": "1971-12-28",
+   "url": "https://www.al.sp.gov.br/norma/72457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72458": {
+   "label": "Lei de 27/12/1971",
+   "title": "Declara de utilidade pública o \"Lar dos Pobres de Itirapina\", com sede em Itirapina",
+   "kind": "law",
+   "enacted": "1971-12-27",
+   "published": "1971-12-28",
+   "url": "https://www.al.sp.gov.br/norma/72458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28166": {
+   "label": "Lei de 08/05/1972",
+   "title": "Declara de utilidade pública a \"Assistência ao Pequeno Caiçara\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1972-05-08",
+   "published": "1972-05-09",
+   "url": "https://www.al.sp.gov.br/norma/28166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28160": {
+   "label": "Lei de 09/05/1972",
+   "title": "Declara de utilidade pública a Maternidade de Guaimbê, em Guaimbê",
+   "kind": "law",
+   "enacted": "1972-05-09",
+   "published": "1972-05-10",
+   "url": "https://www.al.sp.gov.br/norma/28160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28163": {
+   "label": "Lei de 15/05/1972",
+   "title": "Dispõe sobre a oficialização da exposição de orquídeas realizada, anualmente, pelo Círculo Rioclarense de Orquidófilos",
+   "kind": "law",
+   "enacted": "1972-05-15",
+   "published": "1972-05-17",
+   "url": "https://www.al.sp.gov.br/norma/28163",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72211": {
+   "label": "Lei de 15/05/1972",
+   "title": "Declara de utilidade pública a Associação Protetora dos Insanos de Sorocaba, com sede em Sorocaba",
+   "kind": "law",
+   "enacted": "1972-05-15",
+   "published": "1972-05-16",
+   "url": "https://www.al.sp.gov.br/norma/72211",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28165": {
+   "label": "Lei de 17/05/1972",
+   "title": "Declara de utilidade pública a Sociedade Civil Colégio \"Anjo da Guarda\", em Bebedouro",
+   "kind": "law",
+   "enacted": "1972-05-17",
+   "published": "1972-05-18",
+   "url": "https://www.al.sp.gov.br/norma/28165",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72212": {
+   "label": "Lei de 31/05/1972",
+   "title": "Declara de utilidade pública a Cooperação Social Feminina, com sede na Capital",
+   "kind": "law",
+   "enacted": "1972-05-31",
+   "published": "1972-06-01",
+   "url": "https://www.al.sp.gov.br/norma/72212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28164": {
+   "label": "Lei de 08/06/1972",
+   "title": "Declara de utilidade pública a Casa da Criança Santa Elisabeth, em Avaré",
+   "kind": "law",
+   "enacted": "1972-06-08",
+   "published": "1972-06-09",
+   "url": "https://www.al.sp.gov.br/norma/28164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72217": {
+   "label": "Lei de 08/06/1972",
+   "title": "Dá a denominação de \"Dr. José Sadalla\" ao Centro de Saúde de Pradópolis",
+   "kind": "law",
+   "enacted": "1972-06-08",
+   "published": "1972-06-09",
+   "url": "https://www.al.sp.gov.br/norma/72217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-28162": {
+   "label": "Lei de 19/06/1972",
+   "title": "Declara de utilidade pública a creche \"A. Nelson Zancaner\", com sede em Catanduva",
+   "kind": "law",
+   "enacted": "1972-06-19",
+   "published": "1972-06-20",
+   "url": "https://www.al.sp.gov.br/norma/28162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72218": {
+   "label": "Lei de 19/06/1972",
+   "title": "Declara de utilidade pública o Círculo Esportivo Israelita Brasileiro Macabi, com sede na Capital",
+   "kind": "law",
+   "enacted": "1972-06-19",
+   "published": "1972-06-20",
+   "url": "https://www.al.sp.gov.br/norma/72218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72219": {
+   "label": "Lei de 19/06/1972",
+   "title": "Declara de utilidade pública o \"Lar das Moças Cegas\" de Santos",
+   "kind": "law",
+   "enacted": "1972-06-19",
+   "published": "1972-06-20",
+   "url": "https://www.al.sp.gov.br/norma/72219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72222": {
+   "label": "Lei de 26/06/1972",
+   "title": "Cria cargos na Secretaria do Tribunal de Contas do Estado",
+   "kind": "law",
+   "enacted": "1972-06-26",
+   "published": "1972-06-27",
+   "url": "https://www.al.sp.gov.br/norma/72222",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72224": {
+   "label": "Lei de 26/06/1972",
+   "title": "Dá a denominação de \"João de Arruda Pestana\" à Casa da Agricultura de Amparo",
+   "kind": "law",
+   "enacted": "1972-06-26",
+   "published": "1972-06-27",
+   "url": "https://www.al.sp.gov.br/norma/72224",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72225": {
+   "label": "Lei de 03/07/1972",
+   "title": "Declara de utilidade pública a \"Associação das Empresas de Serviços Contábeis do Estado de São Paulo\", com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1972-07-03",
+   "published": "1972-07-04",
+   "url": "https://www.al.sp.gov.br/norma/72225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72229": {
+   "label": "Lei de 03/07/1972",
+   "title": "Declara de utilidade pública o abrigo \"Padre Vitor\" de Itobi",
+   "kind": "law",
+   "enacted": "1972-07-03",
+   "published": "1972-07-04",
+   "url": "https://www.al.sp.gov.br/norma/72229",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72231": {
+   "label": "Lei de 10/07/1972",
+   "title": "Cria cargos no Quadro da Secretaria da Segurança Pública",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/72231",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72233": {
+   "label": "Lei de 10/07/1972",
+   "title": "Aplica, ao cargo de Orientador Artístico, o Regime de Dedicação Exclusiva",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/72233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-sn-72234": {
+   "label": "Lei de 10/07/1972",
+   "title": "Declara de utilidade pública a Associação Auxiliadora das Classes Laboriosas, com sede na Capital",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/72234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1971-sn-72420",
+   "short": "Lei s/n de 15/12/1971",
+   "title": "Lei de 15/12/1971 (Dá a denominação de \"Profª Maria Adelaide Camargo Cardoso\" ao Grupo Escolar do Jardim Nova Iorque, em Araçatuba)",
+   "url": "https://www.al.sp.gov.br/norma/72420",
+   "first_law": "lei-1971-sn-72420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-15.12.1971.html",
+     "sha256": "825434dec0e1d801d80bf3a25f4c6f6ae5f5e728f76c3eb2673bb310bf37df81",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Maria Adelaide Camargo Cardoso\" ao\nGrupo Escolar do Jardim Nova Iorque, em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Adelaide Camargo Cardoso\" o Grupo Escolar do Jardim Nova Iorque, em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 15 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72421",
+   "short": "Lei s/n de 15/12/1971",
+   "title": "Lei de 15/12/1971 (Dá a denominação de \"Prof. Paschoal de Muzio\" ao Ginásio Estadual de Vila Hortolândia, em Jundiaí)",
+   "url": "https://www.al.sp.gov.br/norma/72421",
+   "first_law": "lei-1971-sn-72421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-15.12.1971.html",
+     "sha256": "37e97a78158ab6f37a80b1e7775dcdc275d9f9df1ed4d0db612a5ad8703f54cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE DEZEMBRO DE 1971\nDá a denominação de\n\"Prof. Paschoal De Muzio\" ao Ginásio Estadual de Vila\nHortolândia, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Paschoal De Muzio\" o Ginásio Estadual de Vila Hortolândia, em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1971.\nLAUDO NATEL\nEsther de figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72422",
+   "short": "Lei s/n de 15/12/1971",
+   "title": "Lei de 15/12/1971 (Dá a denominação de \"Profª Maria Luíza Bastos\" ao Colégio Estadual (1ª Unidade) de Presidente Prudente)",
+   "url": "https://www.al.sp.gov.br/norma/72422",
+   "first_law": "lei-1971-sn-72422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-15.12.1971.html",
+     "sha256": "379c91082f473f9eec344c7af4ca3db5e88d9f5acac17ffd659a24e1b17c75b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Maria Luiza Bastos\" ao\nColégio Estadual (1.ª Unidade) de Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Luiza Bastos\" o Colégio Estadual (1.ª Unidade) de Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28213",
+   "short": "Lei s/n de 17/12/1971",
+   "title": "Lei de 17/12/1971 (Declara de utilidade pública a Creche \"Menino Jesus\", com sede em Santos)",
+   "url": "https://www.al.sp.gov.br/norma/28213",
+   "first_law": "lei-1971-sn-28213",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-17.12.1971.html",
+     "sha256": "687d34a3a3829c9188e3efa9f101c0228ad8187f9fd4f8cdf170f82cf7abe0dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 17 DE DEZEMBRO DE 1971\nDeclara de utilidade publica a Creche «Menino Jesus», com sede em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Creche «Menino Jesus», com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28211",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Aníbal Vitor Fava\" ao Grupo Escolar de Santo Expedito)",
+   "url": "https://www.al.sp.gov.br/norma/28211",
+   "first_law": "lei-1971-sn-28211",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-20.12.1971.html",
+     "sha256": "d2ccba1c6b322bf442166934598c2d76eaa03d2e400ebb0a40c7032f7aead799",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a denominação de \"Anibal Vítor Fava\" ao Grupo Escolar de Santo Expedito\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Anibal Vítor Fava\" o Grupo Escolar de Santo Expedito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72423",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Mons. João Alves\" ao Ginásio Estadual de Taubaté (Centro))",
+   "url": "https://www.al.sp.gov.br/norma/72423",
+   "first_law": "lei-1971-sn-72423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-20.12.1971.html",
+     "sha256": "6ad92cc68ce7c2635a44b251b98ebdc0c9cfa7858a4ac899fbfb2099eb4557b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a denominação de \"Mons. João Alves\" ao Ginásio Estadual de Taubaté (Centro)\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Mons. João Alves\" o Ginásio Estadual de Taubaté (Centro).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72424",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Profª Maria Auxiliadora Ramos Pompéia\" ao Grupo Escolar de Vila Matilde, de Ourinhos)",
+   "url": "https://www.al.sp.gov.br/norma/72424",
+   "first_law": "lei-1971-sn-72424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-20.12.1971.html",
+     "sha256": "73ff8f12152f0448385ea0bdb29d5146571252d7d21850682f5af119849a60e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a denominação de\n\"Prof.ª Maria Auxiliadora Ramos Pompéia\", ao Grupo Escolar de\nVila Matilde, de Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Auxiliadora Ramos Pompéia\" o Grupo Escolar de Vila Matilde, em Ourinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72425",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Prof. Silvio Xavier Antunes\" ao Grupo Escolar de Vila Hermínia, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72425",
+   "first_law": "lei-1971-sn-72425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-20.12.1971.html",
+     "sha256": "9b4de42abd7e1c3aa250f814c4ba809c11b0ec2162be35cd2eeaab4bb57acca0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a denominação de \"Prof. Silvio Xavier Antunes\" ao Grupo Escolar de Vila Hermínia, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Silvio Xavier Antunes\" o Grupo Escolar de Vila Hermínia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72427",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Profª Sônia Ibanhez Soares\" ao Ginásio Estadual do Distrito de Nova Pátria, em Presidente Bernardes)",
+   "url": "https://www.al.sp.gov.br/norma/72427",
+   "first_law": "lei-1971-sn-72427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-20.12.1971.html",
+     "sha256": "891c6cf408b858a2c9ac8e4fd79aa7358f755fc46ed53465a5bf50e16b076839",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá\ndenominação de \"Profa. Sônia Ibanhez Soares\" ao\nGinásio Estadual do distrito de Nova Pátria, em\nPresidente Bernardes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Profa. Sônia\nIbanhez Soares\" o Ginásio Estadual do distrito de Nova\nPátria, em Presidente Bernardes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72428",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Profª Licolina Villela Reis Alves\" ao 2º Colégio Estadual de Araçatuba)",
+   "url": "https://www.al.sp.gov.br/norma/72428",
+   "first_law": "lei-1971-sn-72428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-20.12.1971.html",
+     "sha256": "80bd5f92900ad8cbdf6dc3bebe3bd99c116fcd01d4dd322b875ed1d63ee2bb31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Licolina Villela Reis Alves\" ao\n2.º Colégio Estadual de Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Licolina Villela Reis Alves\" o 2.º Colégio Estadual de Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72437",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"Prof. Antônio Lisboa\" ao Ginásio Estadual do Jardim São Paulo, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72437",
+   "first_law": "lei-1971-sn-72437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-20.12.1971.html",
+     "sha256": "18be79996454ad2e76cc05de4ab795723767650ce30ea93bcd082823a63a2a3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá a denominação de\n\"Prof. Antônio Lisboa\" ao Ginásio Estadual do Jardim\nSão Paulo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e que promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Antônio Lisboa\" o Ginásio Estadual do Jardim São Paulo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72439",
+   "short": "Lei s/n de 20/12/1971",
+   "title": "Lei de 20/12/1971 (Dá a denominação de \"José dos Santos Almeida\" ao 2º Grupo Escolar de Cândido Mota)",
+   "url": "https://www.al.sp.gov.br/norma/72439",
+   "first_law": "lei-1971-sn-72439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-20.12.1971.html",
+     "sha256": "20d58fa632e0489c7d547b2b9fa9a8be81fd43b5fba46508d61f8e4ef6b2e1b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE DEZEMBRO DE 1971\nDá\na denominação de «José dos Santos\nAlmeida» ao 2.º Grupo Escolar de Cândido Mota\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se ''José dos Santos Almeida'' o 2.º Grupo Escolar de Cândido Mota.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28212",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Declara de utilidade pública o Instituto Cultural Brasil-Estados Unidos, com sede em Bauru)",
+   "url": "https://www.al.sp.gov.br/norma/28212",
+   "first_law": "lei-1971-sn-28212",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-21.12.1971.html",
+     "sha256": "efbf68339b21a4514d3bcf2a112558cd28ad099c5e277ce3b804bf396e4e2b99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDeclara de utilidade pública o Instituto Cultural Brasil-Estados Unidos, com sede em Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Instituto Cultural Brasil-Estados Unidos, com sede em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nEsther de Figueiredo Ferraz, Secretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72440",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá nova redação ao artigo 1º da Lei de 14 publicada a 15 de dezembro de 1970, que atribuiu a denominação a estabelecimento de ensino)",
+   "url": "https://www.al.sp.gov.br/norma/72440",
+   "first_law": "lei-1971-sn-72440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-21.12.1971.html",
+     "sha256": "bb5b18b9e95a6203831fe87dea6ab50b5b41165cb959da767f15e657697191fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá nova redação ao\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º da Lei de 14, publicada a 15 de dezembro de 1970,\nque atribuiu denominação a estabelecimento de ensino\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.º - O Artigo 1.º da Lei de 14 de dezembro de 1970, passa a ter a seguinte redação:\n\"Artigo 1.º - Passa a denominar-se \"Dr. Custódio Ângelo de Lima\" o Ginasio Estadual de Leme.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72441",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Declara de utilidade pública a entidade \"Lar Redenção\", com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72441",
+   "first_law": "lei-1971-sn-72441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-21.12.1971.html",
+     "sha256": "42b8f11b7d7a618849dce39e883211f6cbedd7c4b3c426e1f59b2279f49e36ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a entidade \"Lar Redenção\", com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lar Redenção'', com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72443",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Declara de utilidade pública a Congregação Evangélica Luterana Ebenézer, com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72443",
+   "first_law": "lei-1971-sn-72443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-21.12.1971.html",
+     "sha256": "2b7917f915b696a4f591bfe8477ec7a7808bfa7406e7ebe7f6fe6cb9febf3659",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a Congregação Evangélica Luterana Ebenézer, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Congregação Evangélica Luterana Ebenézer, com\nsede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72444",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Declara de utilidade pública a \"Irmandade da Santa Casa de Misericórdia de São Joaquim da Barra\", com sede em São Joaquim da Barra)",
+   "url": "https://www.al.sp.gov.br/norma/72444",
+   "first_law": "lei-1971-sn-72444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-21.12.1971.html",
+     "sha256": "2b2e597ca36c81ea9e1b557cfd756566dae08fd6d10ff6aa677760cf58e7a535",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a\n\"Irmandade da Santa Casa de Misericórdia de São Joaquim\nda Barra\", com sede em São Joaquim da Barra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Irmandade da Santa Casa de Misericórdia de São Joaquim\nda Barra, com sede em São Joaquim da Barra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLANDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72445",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Declara de utilidade pública a Irmandade de Misericórdia de Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/72445",
+   "first_law": "lei-1971-sn-72445",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-21.12.1971.html",
+     "sha256": "97bda01324b00e06af892664d25d5ee7b8b43aab051b25f9de772c18622dfcf0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a Irmandade de Misericórdia de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembiéia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Irmandade de Misericórdia de Campinas, com sede em Campinas..\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72446",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"Profª Ebe Aurora Fernandes Marcos\" ao 3º Grupo Escolar de Mirandópolis)",
+   "url": "https://www.al.sp.gov.br/norma/72446",
+   "first_law": "lei-1971-sn-72446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-21.12.1971.html",
+     "sha256": "98d4cf15ae546e85db5282e66a3ef2b3333c4c9c7ce0efa481962ca0f84070b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Ebe Aurora Fernandes Marcos\",\nao 3.º Grupo Escolar de Mirandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ebe Aurora Fernandes Marcos\" o 3.º Grupo Escolar de Mirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72449",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"Dr. Armando Prandi\" ao Ginásio Estadual do Jardim Bela Vista, em Catanduva)",
+   "url": "https://www.al.sp.gov.br/norma/72449",
+   "first_law": "lei-1971-sn-72449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-21.12.1971.html",
+     "sha256": "db92db7ef901ce807c27f9fd3dac9593136aa30cc9a7ac7cc84880aed1860457",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a denominação de \"Dr. Armando Prandi\" ao Ginásio Estadual do Jardim Bela Vista, em Catanduva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Asssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Armando Prandi\" o Ginásio Estadual do Jardim Bela Vista, em Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72450",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"Indaiá\" ao Grupo Escolar de Vila Indaiá, em Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/72450",
+   "first_law": "lei-1971-sn-72450",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0I-21.12.1971.html",
+     "sha256": "56e55e6bccce270b6be635bcadb94e5f57f81fa5cb33ac5c9886a2a757bf47c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a denominação de \"Indaiá\" ao Grupo Escolar de Vila Indaiá, em Rio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Indaiá\" o Grupo Escolar de Vila Indaiá, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueredo Ferraz\nSecretária da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72451",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"Sérgio Rossetti\" ao Grupo Escolar de Pradópolis)",
+   "url": "https://www.al.sp.gov.br/norma/72451",
+   "first_law": "lei-1971-sn-72451",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0J-21.12.1971.html",
+     "sha256": "c845e97474a01691b57609900572d6d95edb834487e6835a48e0f172fff1ea25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a denominação de \"Sérgio Rossetti\" ao Grupo Escolar de Pradópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Sérgio Rosetti\" o Grupo Escolar de Pradópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72452",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"Prof. Silvio Almeida\" ao 3º Grupo Escolar de Promissão)",
+   "url": "https://www.al.sp.gov.br/norma/72452",
+   "first_law": "lei-1971-sn-72452",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0K-21.12.1971.html",
+     "sha256": "0f368501e686b98e0702f690b974a6e86517b11969492653b621e184b11d12dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a denominagção de \"Prof. Silvio de Almeida\", ao 3.º Grupo Escolar de Promissão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Silvio de Almeida\" o 3.º Grupo Escolar de Promissão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72453",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971",
+   "url": "https://www.al.sp.gov.br/norma/72453",
+   "first_law": "lei-1971-sn-72453",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0L-21.12.1971.html",
+     "sha256": "125ecf94e7945c2000336485ab07fb914383f02f0252c52b77cc9abc6ba8f0e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Dr. Tolentino Miraglia\" ao Ginásio\nEstadual de Jaú criado pelo Decreto n. 52.597, de 30 de dezembro\nde 1970\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Tolentino Miraglia\" o\nGinágio Estadual de Jaú, criado pelo Decreto n. 52.597,\nde 30 de dezembro de 1970.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nFigueiredo Ferraz\nSecretária da Educação\nPublicada na Assesoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72454",
+   "short": "Lei s/n de 21/12/1971",
+   "title": "Lei de 21/12/1971 (Dá a denominação de \"João Baptista da Silva\" ao Ginásio Estadual de Oscar Bressane)",
+   "url": "https://www.al.sp.gov.br/norma/72454",
+   "first_law": "lei-1971-sn-72454",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0M-21.12.1971.html",
+     "sha256": "c27d93d688ff28b2c8940fa2bb0a7b7d3c53391d855f2bb089a421a8035f53c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 21 DE DEZEMBRO DE 1971\nDá a denominaçã de \"João Baptista da Silva\" ao Ginásio Estadual de Oscar Bressane\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João Baptista da Silva\" o Ginásio Estadual de Oscar Bressane.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28216",
+   "short": "Lei s/n de 23/12/1971",
+   "title": "Lei de 23/12/1971 (Dá a denominação de \"Prof. Alípio de Oliveira e Silva\" ao Grupo Escolar de Vila Pazzini, em Taboão da Serra)",
+   "url": "https://www.al.sp.gov.br/norma/28216",
+   "first_law": "lei-1971-sn-28216",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-23.12.1971.html",
+     "sha256": "7728562c4bbf644505d92e906c64dab3f37dad91f5e0358e2ebf549124d173cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE DEZEMBRO DE 1971\nDá a\ndenominação de «Prof. Alipio de Oliveira e\nSilva» ao Grupo Escolar de Vila Pazzini, em Taboão da Serra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Alípio\nde Oliveira e Silva» o Grupo Escolar de Vila Pazzini, em\nTaboão da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10431",
+   "short": "Lei 10431/1971",
+   "title": "Lei nº 10.431, de 23/12/1971 (Reestrutura a Secretaria de Tribunal de Justiça e dá outras providências )",
+   "url": "https://www.al.sp.gov.br/norma/28806",
+   "first_law": "lei-1971-10431",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/original-lei-10431-23.12.1971.html",
+     "sha256": "1d75197e0524c063a1733c0ea3606f47e7803e6747e79a7773ce01f2405e443e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 10.431, DE 23 DE DEZEMBRO DE 1971\nReestrutura a Secretaria de Tribunal de Justiça e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - A Secretaria do Tribunal de Justiça, órgão auxiliar administrativo do Tribunal de Justiça, passa a ter a seguinte estrutura:\nI - Departamento da Judiciária - Processamento (DEPRO)\na) Divisão da 1ª Judiciária (DEPRO 1.)\n1. Serviço do Protocolo Judicial de 2ª Instância\n1.1. Seção de Expediente\n1.2. Seção de Informação\n2. Serviço de Registro de Autos\n2.1. Seção de Entrada de Autos\n2.2. Seção de Custas e Preparo\n3. Serviço de Distribuição Geral\n3.1. Seção de Distribuição Civil\n3.2. Seção de Distribuição Criminal\n4. Serviço Passagem de Autos\n4.1. Seção de Expediente\n4.2. Seção Passagem de Autos\nb) Divisão da 2ª Judiciária (DEPRO 2.)\n1. Serviço do Conselho Superior da Magistratura\n1.1. Seção do Conselho Superior da Magistratura\n1.2. Seção do 1º Grupo\n2. Serviço da Seção Civil\n2.1. Seção Civil\n2.2. Seção do 2º Grupo\n3. Serviço do Tribunal Pleno\n3.1. Seção do Tribunal Pleno\n3.2. Seção do 3º Grupo\n4. Serviço das Câmaras Criminais\n4.1. Seção das Câmaras Criminais\n4.2. Seção de Expediente\nc) Divisão da 3ª Judiciária (DEPRO 3.)\n1. Serviço de Julgamento\n1.1. Seção de Expediente\n1.2. Seção de Processamento\n2. Serviço de Acórdãos\n2.1. Seção de Expediente\n2.2. Seção de Processamento\n3. Serviço de Reprodução de Votos\n3.1. Seção de Expediente\n3.2. Seção de Processamento\nd) Divisão Técnica da Biblioteca - (DEPRO 4.)\n1. Serviço Técnico Biblioteca\n1.1. Seção Técnica Biblioteca\n1.2. Seção Técnica Classificação\n2. Serviço Administrativo da Biblioteca\n2.1. Seção de Consultas\n2.1.1. Setor de Consultas\n2.1.2. Setor de Circulação de Livros\n2.1.3. Setor de Bibliografia e Textos\n2.2. Seção de Expediente\n2.2.1. Setor de Aquisição e Assinaturas\n2.2.2. Setor de Tombamento\n2.2.3. Setor de Manutenção do Acervo\n3. Serviço Revista de Jurisprudência\n3.1. Seção de Fornecimento de Dados\n3.3. Seção de Expediente\nII - DEPARTAMENTO DE ADMINISTRAÇÃO DO PESSOAL (DEPE)\na) 1ª Divisão de Pessoal (DEPE 1.)\n1. Serviço de Expediente e Promoção\n1.1. Seção de Expediente\n1.2. Seção de Promoção e Acesso\n2. Serviço de Legislação e Cadastro\n2.1. Seção de Legislação\n2.2. Seção de Cadastro\n3. Serviço de Movimento e Licenças\n3.1. Seção de Fôlhas de Pagamento\n3.2. Seção de Licenças em Geral\nb) 2ª Divisão de Pessoal (DEPE 2.)\n1. Serviço de Prontuário de Pessoal da Capital\n1.1. Seção de Expediente\n1.2. Seção de Prontuário\n2. Serviço de Prontuário de Pessoal do Interior\n2.1. Seção de Expediente\n2.2. Seção de Prontuário\n3. Serviço de Contagem de Tempo - Estudos\n3.1. Seção de Informações\n3.2. Seção de Contagem\n4. Serviço de Contagem de Tempo - Revisão\n4.1. Seção de Revisão\n4.2. Seção de Arquivo\nc) Divisão de Pessoal da Corregedoria (DEPE 3.)\n1. Serviço de Movimento\n1.1. Seção de Folhas de Pagamento\n1.2. Seção de Licenças em Geral\n2. Serviço de Expediente e Promoção\n2.1. Seção de Expediente\n2.2. Seção de Promoção e Acesso\n3. Serviço de Legislação e Cadastro\n3.1. Seção de Legislação\n3.2. Seção de Cadastro\n4. Serviço de Prontuário\n4.1. Seção de Prontuário-Capital\n4.2. Seção de Prontuário-Interior\nIII - DEPARTAMENTO DE ADMINISTRAÇÃO (DEPA)\na) Divisão do Material (DEPA 1.)\n1. Serviço de Almoxarifado\n1.1. Seção de Contrôle de Estoque\n1.1.1. Setor de Material Permanente\n1.1.2. Setor de Material de Consumo\n1.1.3. Setor de Distribuição\n1.2. Seção de Armazenamento\n2. Serviço de Compras\n2.1. Seção de Material Permanente\n2.2. Seção de Material de Consumo\n3. Serviço de Artes Gráficas\n3.1. Seção de Serviços Gráficos\n3.1.1. Setor de Encadernação e Carimbos\n3.1.2. Setor Gráfico\n3.2. Seção de Expediente\n4. Serviço de Patrimônio\n4.1. Seção de Patrimônio-Sede\n4.2. Seção de Patrimônio-Interior\nb) Divisão dos Serviços Administrativos (DEPA 2.)\n1. Serviço de Conservação\n1.1. Seção das Oficinas do 1º Grupo\n1.1.1. Setor de Limpeza de Máquinas\n1.1.2. Setor de Mecanografia\n1.1.3. Setor de Lustração\n1.1.4. Setor de Marcenaria\n1.1.5. Setor de Tôrno e Chaveiro\n1.1.6. Setor de Manutenção (Relógios)\n1.1.7. Setor de Fiscalização de Serviços de Terceiros\n1.2. Seção das Oficinas do 2º Grupo\n1.2.1. Setor de Serralheria\n1.2.2. Setor de Pintura\n1.2.3. Setor de Eletricidade\n1.2.4. Setor de Tapeçaria\n1.2.5. Setor de Alfaiataria\n1.2.6. Setor de Vidraçaria\n1.2.7. Setor de Hidráulica e Alvenaria\n2. Serviço de Protocolo\n2.1. Seção de Protocolo Geral\n2.2. Seção de Protocolo de 1ª Instância\n3. Serviço Expediente e Comunicações\n3.1. Seção de Expediente\n3.1.1. Setor de Correspondência\n3.1.2. Setor de Mensageiros\n3.2. Seção de Comunicações\n4. Serviço de Foto-Documentação\n4.1. Seção de Cópias\n4.8. Seção de Autenticação\n5. Serviço de Zeladoria\n5.1. Seção do Palácio da Justiça\n5.2. Seção do Forum João Mendes Júnior\n5.2.1. Setor de Copa\n5.2.2. Setor de Vigilância e Manutenção\n5.2.3. Setor de Distribuição de Material\nIV - DEPARTAMENTO TÉCNICO DE CONTABILIDADE E ORÇAMENTO (DECO)\na) Divisão Técnica de Contabilidade - (DECO 1).\n1. Serviço Técnico Orçamento\n1.1. Seção Técnica Programação Orçamentária\n1.2. Seção Técnica de Custo\n2. Serviço Técnico Execução Orçamentária\n2.1. Seção Técnica Empenhamento da Despesa\n2.2. Seção Técnica de Processamento\n3. Serviço Técnico de Averbação\n3.1. Seção Técnica de Fichas de Assentamentos Individuais\n3.2. Seção Técnica de Despesa de Pessoal\n4. Serviço Técnico de Tomada de Contas\n4.1. Seção Técnica de Adiantamentos e Suprimentos\n4.2. Seção Técnica de Tomada de Contas\n5. Serviço Técnico de Escrituração\n5.1. Seção Técnica de Escrituração\n5.2. Seção Técnica de Balanços\nb) Divisão Administrativa da Contabilidade (DECO 2.)\n1. Serviço de Expediente e Arquivo\n1.1. Seção de Expediente\n1.2. Seção de Arquivo\n2. Serviço de Fichas Financeiras\n2.1. Seção de Preparo - QSTJ\n2.2. Seção de Preparo - QJ\n3. Serviço de Tesouraria\n3.1. Seção de Pagamentos\n3.2. Seção de Expediente de Caixa\nV - DIVISÃO DO GABINETE CIVIL DA PRESIDÊNClA (GAPRE)\n1. Serviço Expediente do Conselho Superior da Magistratura\n1.1. Seção de Expediente\n1.2. Seção de Informações\n2. Serviço de Gabinete dos Desembargadores\n2.1. Seção de Expediente\n2.2. Seção de Informações\n2.2.1. Setor de Conservação de Becas\n3. Serviço da Magistratura\n3.1. Seção de Expediente\n3.2. Seção de Movimento\n3.3. Seção de Prontuário e Arquivo\n4. Serviço de Concursos\n4.1. Seção de Seleção\n4.2. Seção de Concursos\nVI - DIVISÃO DO GABINETE DO SECRETÁRIO DIRETOR GERAL (GADI)\n1. Serviço de Relações Públicas\n1.1. Seção de Informações\n1.2. Seção de Expediente\n2. Serviço de Controle de Imóveis\n2.1. Seção de Cadastro\n2.2. Seção de Informações\n3. Serviço de Arquivo Geral\n3.1. Seção de Arquivo\n3.2. Seção de Micro-Filmagem\n4. Serviço de Transporte\n4.1. Seção de Mecânica e Manutenção\n4.1.1. Setor de Funilaria\n4.2. Seção de Ascensores e Manutenção\n4.2.1. Setor do Palácio da Justiça\n4.2.2. Setor do Forum João Mendes Jr.\n4.3. Seção de Entregas\n5. Serviço de Expediente e Processamento\n5.1. Seção de Expediente\n5.2. Seção de Socorros Médicos\n5.2.1. Setor de Ambulatório\nVII - DIVISÃO DO GABINETE DO ESCRIVÃO DA CORREGEDORIA (GAECO)\n1. Serviço de Expediente\n1.1. Seção de Expediente\n1.2. Seção de Informações\n2. Serviço Judiciário\n2.1. Seção de Informações\n2.2. Seção de Protocolo Geral\n3. Serviço de Distribuição\n3.1. Seção de Distribuição Civil\n3.2. Seção de Distribuição Criminal\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Ficam criados, na Parte Permanente do Quadro da Secretaria do Tribunal de Justiça, os seguintes cargos:\nI - Na Tabela I\na) 1 cargo de Diretor Técnico (Departamento-Nível II) referência CD-13;\nb) 3 cargos de Diretor (Departamento-Nível II) referência CD-12;\nc) 2 cargos de Diretor (Serviço-Nível III) referência CD-3;\nII - Na Tabela II:\na) 3 cargos de Diretor Técnico (Serviço-Nível II) referência CD-10;\nb) 6 cargos de Diretor (Divisão-Nível II) referência CD-9;\nc) 26 cargos de Diretor (Serviço-Nível III) referência CD-8;\nd) 1 cargo de Bibliotecário-Chefe, referência \"23\";\ne) 5 cargos de Contador-Chefe referência \"23\";\nf) 44 cargos de Chefe de Seção (Administração) referência \"19\";\ng) 19 cargos de Chefe de Seção (Pessoal) referência \"19\";\nh) 3 cargos de Chefe de Seção (Transportes) referência \"19\";\ni) 1 cargo de Chefe de Seção (Material) referência \"19\";\nj) 1 cargo de Chefe de Seção (Patrimônio) referência \"19\";\nk) 2 cargos de Chefe de Seção (Comunicações) referência \"19\";\nl) 1 cargo de Chefe de Seção (Oficina) referência \"18\";\nm) 1 cargo de Encarregado de Setor (Oficina) referência \"16\";\nn) 4 cargos de Encarregado de Setor (Material) referência \"16\";\no) 9 cargos de Encarregado de Setor (Administração) referência \"16\";\np) 1 cargo de Encarregado de Setor (Ambulatório) referência \"16\";\nq) 15 cargos de Zelador, referência \"12\",\nIII - Na Tabela III:\na) 1 cargo de Médico, referência \"20\";\nb) 10 cargos de Contador, referência \"20\";\nc) 1 cargo de Engenheiro, referência \"20\";\nd) 2 cargos de Enfermeiro, referência \"20\";\ne) 5 cargos de Oficial de Sessão, referência \"11\";\nI) 177 cargos de Escriturário (Nível I) referência \"11\";\ng) 54 cargos de Motoristas, referência \"10\";\nh) 3 cargos de Alfaiate, referência \"10\"\ni) 10 cargos de Eletricista, referência \"10\";\nl) 5 cargos de Encanador, referência \"10\";\nk) 9 cargos de Mecânico de Máquina de Escritório, referência \"10\";\nl) 5 cargos de Lustrador, referência \"10\";\nm) 7 cargos de Marceneiro, referência \"10\";\nn) 3 cargos de Pedreiro, referência \"10\";\no) 5 cargos de Pintor, referência \"10\";\np) 3 cargos de Relojoeiro, referência \"10\";\nq) 3 cargos de Serralheiro, referência \"10\";\nr) 4 cargos de Tapeceiro, referência \"10\";\ns) 3 cargos de Vidraceiro referência \"10\";\nt) 4 cargos de Mecânico, referência \"10\";\nu) 1 cargo de Funileiro, referência \"10\";\nv) 4 cargos de Impressor, referência \"10\";\nx) 3 cargos de Carimbeiro, referência \"10\";\ny) 5 cargos de Encadernador, referência \"10\";\nw) 3 cargos de Garagista, referência «8»;\nz) 8 cargos de Vigia, referência \"7\";\nz-1) 2 cargos de Borracheiro, referência \"5\";\nz-2) 33 cargos de Ascensorista, referência «5»;\nz-3) 331 cargos de Contínuo-Porteiro, referência \"5\";\nz-4) 1 cargo de Cozinheiro, referência \"5\"; e\nz-5) 42 cargos de Servente, referência \"4\".\nParágrafo único - Ficam criados, em número correspondente aos do Escriturário (Nível I), referência \"11\", previstos na alínea \"f\" do inciso III, deste artigo, cargos da classe de Estagiário, referência \"9\", para atender ao disposto no Artigo 27 e seus parágrafos do Decreto-lei Complementar n. 11, de 2 de março de 1970.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Ficam transformados os seguintes cargos da Parte Permanente do Quadro da Secretaria do Tribunal de Justiça:\nI - Da Tabela I para a Tabela II:\na) 2 cargos de Diretor Técnico (Divisão) CD-10 em Diretor Técnico (Divisão-Nível II) CD-11;\nb) 3 cargos de Diretor (Divisão) CB-9 em Diretor (Divisão-Nível II) CD-9;\nII - Na Tabela II:\na) 3 cargos de Diretor Técnico (Serviço) CD-9 em Diretor Técnico (Serviço-Nível II) CD-10;\nb) 19 cargos de Diretor (Serviço) CD-7, em Diretor (Serviço-Nível III) CD-8;\nc) 1 cargo de Tesoureiro-Chefe, referência \"19\", em Diretor (Serviço-Nível III) CD-8;\nd) 1 cargo de Encarregado de Setor (Oficina) referência «16» em Chefe de Seção (Oficina) referência «18»;\ne) 1 cargo de Encarregado de Setor (Costura) referência «12» em Encarregado de Setor (Alfaiataria) referência «16»;\nf) 1 cargo de Encarregado de Setor (Garagem) referência «16» em Encarregado de Setor (Oficina) referência «16».\nIII - Da Tabela III para a Tabela II:\na) 1 cargo de Tesoureiro, referência «15» em Tesoureiro-Chefe, referência «19».\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - O cargo de Secretário Diretor Geral, de provimento em comissão, será exercido por Bacharel em Direito, por livre escolha do Presidente do Tribunal de Justiça, mediante aprovação do Tribunal Pleno.\nParágrafo único - Os cargos de direção, criados ou transformados por esta lei, serão providos de acôrdo com o que dispõe o Decreto-lei Complementar n. 11, de 2 de março de 1970.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Os títulos de nomeação dos servidores, cuja situação for alterada por esta lei, serão apostilados pelo Secretário Diretor Geral.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - As despesas decorrentes da execução desta lei correrão à conta dos recursos consignados no Código 83 - 3.0.0.0 - 3.1.0.0 - 3.1.1.0 - Tribunal de Justiça - Despesas Correntes - Despesas de Custeio - Pessoal.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 23 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 10.431, DE 23 DE DEZEMBRO DE 1971\nReestrutura a Secretaria do Tribunal de Justiça e dá outras providências\nRetificação\nArtigo 1º -\nOnde se lê: \".......................\nV - Divisão do Gabinete Civil da Presidência (GAPRE)\n2. Serviço de Gabinete dos Desembargadores\n3.1. Seção de Expediente\"\nLeia-se:..................\nV - Divisão do Gabinete Civil da Presidência (GAPRE)\n2. Serviço do Gabinete dos Desembargadores\n3.1. Seção do Expediente\" Onde se lê: \" 'VI - Divisão do Gabinete do Secretário Diretor Geral\"\n(CADI)\"\nLeia-se: \"VI - Divisão do Gabinete do Secretário Diretor Geral\nArtigo 2° -\nOnde se lê:\"..................\nNa Tabela I:\nc) 2 cargos de Diretor (Serviço-Nível III) referência CD-3\"\nLeia-se:\"...................\nNa Tabela I:\nc) 2 cargos de Diretor' (Serviço-Nível III) referência CD-8\"\nonde se lê: \"x-l ...\nx-2 ...\nx-3 ...\nx-4 ...\nx-5 ...\"\nLeia-se:\n\"z-2 ...\n\"z-3 ...\n\"Z-4 ...\n\"z-5 ...\"\nParagráfo único - Onde\nse lê: \"... correspondente aos do Escriturário ...\"\nleia-se: \"... correspondente aos de Escriturário ...\"\nArtigo 3º -\nOnde se lê:\nI - Da Tabela I para a Tabela II\nb) 3 cargos de Diretor (Divisão) CB-9 em...\"\nLeia-se:\" ...............\nI - Da Tabela I para a Tabela II:\nb) 3 cargos de Diretor (Divisão) CD-9 em .\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28214",
+   "short": "Lei s/n de 27/12/1971",
+   "title": "Lei de 27/12/1971 (Institui o \"Dia do Médico\")",
+   "url": "https://www.al.sp.gov.br/norma/28214",
+   "first_law": "lei-1971-sn-28214",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-27.12.1971.html",
+     "sha256": "e2771ba4867da9d49b54a486ac5dd43513c1601e5369c5a3c5807f9b98a23ab7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE DEZEMBRO DE 1971\nInstitui o \"Dia do Médico\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguite lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É instituído o \"Dia do Médico\", a ser comemorado anualmente a 18 de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As unidades médico-sanitárias\nestaduais evocarão, pelo transcurso do \"Dia do Médico\",\nos grandes nomes da Medicina brasileira, prestando-lhes as homenagens\ndevidas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de dezembro de 1971.\nLAUDO NATEL\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo Subst.\nMario Machado de Lemos\nSecretário da Saúde\nLEI DE 27 DE DEZEMBRO DE 1971\nInstitui o \"Dia do Médico\"\nRetificação\nLeia-se como se segue e não como foi publicado:\nPalácio dos Bandeirantes, 27 de dezembro de 1971\nLAUDO NATEL\nMario Machado de Lemos, Secretário da Saude\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1971.\nNelson Petersen da Costa, Diretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72455",
+   "short": "Lei s/n de 27/12/1971",
+   "title": "Lei de 27/12/1971 (Dá a denominação de \"Profª Honorina Holtz do Amaral\" ao Ginásio Estadual de Sarapuí)",
+   "url": "https://www.al.sp.gov.br/norma/72455",
+   "first_law": "lei-1971-sn-72455",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-27.12.1971.html",
+     "sha256": "9fc60a123437e85086467cf28e6263ecc795263705421e4eed138708c995cfa7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE DEZEMBRO DE 1971\nDá a denominação de \"Prof.ª Honorina Holtz do Amaral\" ao Ginásio Estadual de Sarapuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Honorina Holtz do Amaral\" o Ginásio Estadual de Sarapuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa. aos 27 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI DE 27 DE DEZEMBRO DE 1971\nDa a denominação de \"Prof.ª Honorina Holtz do Amaral\" ao Ginásio Estadual de Sarapuí\nRetificação\nLeia-se como se segue e não como foi publicado: \"Palácio dos Bandeirantes, 27 de dezembro de 1971\nLAUDO NATEL\nEsther de Figueiredo Ferraz, Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1971.\nNelson Petersen da Costa, Diretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72456",
+   "short": "Lei s/n de 27/12/1971",
+   "title": "Lei de 27/12/1971 (Dá a denominação de \"Cícero Castilho Cunha\" ao Ginásio Estadual de Sud Mennucci)",
+   "url": "https://www.al.sp.gov.br/norma/72456",
+   "first_law": "lei-1971-sn-72456",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-27.12.1971.html",
+     "sha256": "9a73b935ac6b688e4dd960a30a5a5d59d4fece3be3b6e05789573359380cd775",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE DEZEMBRO DE 1971\nDá a denominação de \"Cícero Castilho Cunha\" ao Ginásio Estadual de Sud Mennucci\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Cícero Castilho Cunha\" o Ginásio Estadual de Sud Mennucci.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro da 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72457",
+   "short": "Lei s/n de 27/12/1971",
+   "title": "Lei de 27/12/1971 (Dá a denominação de \"Margarida de Camillis\" ao Grupo Escolar de Vila Varela, em Poá)",
+   "url": "https://www.al.sp.gov.br/norma/72457",
+   "first_law": "lei-1971-sn-72457",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-27.12.1971.html",
+     "sha256": "2c452cac2c7b62b3422189558aec40dbddaeae061a4f8d103fa3289017ebb792",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE DEZEMBRO DE 1971\nDá a denominação de \"Margarida de Camillis\" ao Grupo Escolar de Vila Varela, em Poá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Margarida de Camillis\" o Grupo Escolar de Vila Varela, em Poá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de dezembro de 1971.\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72458",
+   "short": "Lei s/n de 27/12/1971",
+   "title": "Lei de 27/12/1971 (Declara de utilidade pública o \"Lar dos Pobres de Itirapina\", com sede em Itirapina)",
+   "url": "https://www.al.sp.gov.br/norma/72458",
+   "first_law": "lei-1971-sn-72458",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-27.12.1971.html",
+     "sha256": "e11ad028147f4bd833a5a6707b3bc38f56373a154f3a90ca9e5aecbdac476b41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE DEZEMBRO DE 1971\nDeclara de utilidade pública o «Lar dos Pobres de Itirapina», com sede em Itirapina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o «Lar dos Pobres de Itirapina», com sede em Itirapina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28166",
+   "short": "Lei s/n de 08/05/1972",
+   "title": "Lei de 08/05/1972 (Declara de utilidade pública a \"Assistência ao Pequeno Caiçara\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/28166",
+   "first_law": "lei-1972-sn-28166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-05-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-08.05.1972.html",
+     "sha256": "a06c14fe0dbf17ea2918e146756520baa6945c0e0945018097ab6f47e003b84b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE MAIO DE 1972\nDeclara de utilidade pública a \"Assistência ao Pequeno Caiçara\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Assistência ao Pequeno Caiçara\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de maio de 1972.\nLAUDO NATEL\nOswaldo Müler da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 8 de maio de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28160",
+   "short": "Lei s/n de 09/05/1972",
+   "title": "Lei de 09/05/1972 (Declara de utilidade pública a Maternidade de Guaimbê, em Guaimbê)",
+   "url": "https://www.al.sp.gov.br/norma/28160",
+   "first_law": "lei-1972-sn-28160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-05-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-09.05.1972.html",
+     "sha256": "09de1a2c4958f8c45601fa62ed3e9069d71e6df118d8e844cb9b1b37841e883a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 9 DE MAIO DE 1972\nDeclara de utilidade pública a Maternidade de Guaimbê, em Guaimbê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Maternidade de Guaimbê, com sede em Guaimbê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de maio de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 9 de maio de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28163",
+   "short": "Lei s/n de 15/05/1972",
+   "title": "Lei de 15/05/1972 (Dispõe sobre a oficialização da exposição de orquídeas realizada, anualmente, pelo Círculo Rioclarense de Orquidófilos)",
+   "url": "https://www.al.sp.gov.br/norma/28163",
+   "first_law": "lei-1972-sn-28163",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0B-15.05.1972.html",
+     "sha256": "899ac2b3d92d7dee020af936f432290d9781bd93ef04117b318645a56604642f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI, DE 15 DE MAIO DE 1972\nDispõe sobre a oficialização da exposição de orquídeas realizada, anualmente, pelo Círculo Rioclarense de Orquidófilos\nA Assembléia Legislativa do Estado de São Paulo decreta e eu, Jacob Pedro Carolo, na qualidade de seu Presidente, promulgo nos termos do parágrafo 3.° do Artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É oficializada, para o fim de ser incluída no calendário turístico, a Exposição de Orquídeas realizada, anualmente, pelo Círculo Rioclarense de Orquidófilos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 15 de maio de 1972.\nJACOB PEDRO CAROLO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de maio de 1972.\nCarlos Macruz, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72211",
+   "short": "Lei s/n de 15/05/1972",
+   "title": "Lei de 15/05/1972 (Declara de utilidade pública a Associação Protetora dos Insanos de Sorocaba, com sede em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/72211",
+   "first_law": "lei-1972-sn-72211",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-05-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-15.05.1972.html",
+     "sha256": "cdc17007abad23db58df14cb0a8cca97d123d0a14dd44627261358a1cd160ed0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE MAIO DE 1922\nDeclara de utilidade pública a Associação Protetora dos Insanos de Sorocaba, com sede em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Associação\nProtetora dos Insanos de Sorocaba, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de maio de 1972.\nLAUDO NATEL\nOswaldo Müler da Silva\nSecretário da Justiça\nMário Machado de Lemos, Secretário da Saúde\nPublicado na Assessoria Técnico-Legislativa, aos 15 de maio de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28165",
+   "short": "Lei s/n de 17/05/1972",
+   "title": "Lei de 17/05/1972 (Declara de utilidade pública a Sociedade Civil Colégio \"Anjo da Guarda\", em Bebedouro)",
+   "url": "https://www.al.sp.gov.br/norma/28165",
+   "first_law": "lei-1972-sn-28165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-05-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-17.05.1972.html",
+     "sha256": "6b73ec2cdb224fd42d600bc7d0ff8ce1eca4aad275bdbadfef230894cdac93c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 17 DE MAIO DE 1972\nDeclara de utilidade pública a Sociedade Civil Colégio \"Anjo da Guarda\", com sede em Bebedouro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade Civil Colégio \"Anjo da Guarda\", com sede em Bebedouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de maio de 1972.\nLAUDO NATEL\nOswaldo Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de maio de 1972.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72212",
+   "short": "Lei s/n de 31/05/1972",
+   "title": "Lei de 31/05/1972 (Declara de utilidade pública a Cooperação Social Feminina, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72212",
+   "first_law": "lei-1972-sn-72212",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0B-31.05.1972.html",
+     "sha256": "f749442f1df1bf78e09beaf572a3245dc94b9834603eed175f36d3b51d8b77c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 31 DE MAIO DE 1972\nDeclara de utilidade pública a Cooperação Social Feminina, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Cooperação Social Feminina, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de maio de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 31 de maio de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28164",
+   "short": "Lei s/n de 08/06/1972",
+   "title": "Lei de 08/06/1972 (Declara de utilidade pública a Casa da Criança Santa Elisabeth, em Avaré)",
+   "url": "https://www.al.sp.gov.br/norma/28164",
+   "first_law": "lei-1972-sn-28164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0C-08.06.1972.html",
+     "sha256": "4600d9f08d95a5877a6608b7b0c54d98408af57afabea1b0d7c798cf73838502",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE JUNHO DE 1972\nDeclara de utilidade pública a «Casa da Criança Santa Elisabeth», com sede em Avaré\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa da Criança Santa Elisabeth, com sede em Avaré.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de junho de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário ROmeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 8 de junho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72217",
+   "short": "Lei s/n de 08/06/1972",
+   "title": "Lei de 08/06/1972 (Dá a denominação de \"Dr. José Sadalla\" ao Centro de Saúde de Pradópolis)",
+   "url": "https://www.al.sp.gov.br/norma/72217",
+   "first_law": "lei-1972-sn-72217",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0D-08.06.1972.html",
+     "sha256": "377c55b4db4c8d49d0a3ebd7916be0f545ab22625893b2f0bb1a63d4bd1af4b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE JUNHO DE 1972\nDá a denominação de «Dr. José Sadalla» ao Centro de Saúde de Pradópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. José Sadalla\" o Centro de Saúde de Pradópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de junho de 1972.\nLAUDO NATEL\nMario Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 8 de junho de 1972.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-28162",
+   "short": "Lei s/n de 19/06/1972",
+   "title": "Lei de 19/06/1972 (Declara de utilidade pública a creche \"A. Nelson Zancaner\", com sede em Catanduva)",
+   "url": "https://www.al.sp.gov.br/norma/28162",
+   "first_law": "lei-1972-sn-28162",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-19.06.1972.html",
+     "sha256": "fca553ffa62bb1bbbe58f07f713990c40368f59343060c5bd8be67793646a1bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE JUNHO DE 1972\nDeclara de utilidade pública a Creche \"A. Nelson Zancaner\", com sede em Catanduva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Creche \"A. Nelson Zancaner\", com sede em Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de junho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social.\nPublicado na Assessoria Técnico-Legislativa, aos 19 de junho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72218",
+   "short": "Lei s/n de 19/06/1972",
+   "title": "Lei de 19/06/1972 (Declara de utilidade pública o Círculo Esportivo Israelita Brasileiro Macabi, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72218",
+   "first_law": "lei-1972-sn-72218",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0B-19.06.1972.html",
+     "sha256": "22d5c7b947fef75b51ccb5944222a68bd3b16399d38e1898dccc11a50983a8ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE JUNHO DE 1972\nDeclara de utilidade pública o Círculo Esportivo Israelita Brasileiro Macabi, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Círculo Esportivo Israelita Brasileiro Macabi, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de junho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicado na Assessoria Técnico-Legislativa, aos 19 de junho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72219",
+   "short": "Lei s/n de 19/06/1972",
+   "title": "Lei de 19/06/1972 (Declara de utilidade pública o \"Lar das Moças Cegas\" de Santos)",
+   "url": "https://www.al.sp.gov.br/norma/72219",
+   "first_law": "lei-1972-sn-72219",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0C-19.06.1972.html",
+     "sha256": "21e912ec8a745444dc151c48f3a20742d21dd1804bb4b819993da932485ac712",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE JUNHO DE 1972\nDeclara de utilidade pública o \"Lar das Moças Cegas\" de Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lar das Moças Cegas\", com sede em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de junho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 19 de junho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72222",
+   "short": "Lei s/n de 26/06/1972",
+   "title": "Lei de 26/06/1972 (Cria cargos na Secretaria do Tribunal de Contas do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/72222",
+   "first_law": "lei-1972-sn-72222",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-26.06.1972.html",
+     "sha256": "370ca0522b6a4bab9766ec54b33330e195d1158390356a7d46f55eb99bd2a18f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE JUNHO DE 1972\nCria cargos no Quadro da Secretaria do Tribunal de Contas do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que, nos termos dos §§ 1.º e 3.º\ndo Artigo 24 da Constituição do Estado (Emenda n.\n2), promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados 50 (cinquenta) cargos de\nContador, referência \"20\", na Tabela III, da Parte Permanente do\nQuadro da Secretaria do Tribunal de Contas do Estado.\nParágrafo único - Os ocupantes dos cargos ora\ncriados ficam sujeitos ao Regime de Dedicação Exclusiva,\nnos termos da legislação em vigor.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da\naplicação desta lei correrão à conta dos\nrecursos consignados no Código 02-01-3.0.0.0 - 3.1.0.0 - 3.1.1.0\n- Tribunal de Contas do Estado - Despesas Correntes - Despesas de\nCusteio - Pessoal, do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico Legislativa, aos 26 de junho de\n1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72224",
+   "short": "Lei s/n de 26/06/1972",
+   "title": "Lei de 26/06/1972 (Dá a denominação de \"João de Arruda Pestana\" à Casa da Agricultura de Amparo)",
+   "url": "https://www.al.sp.gov.br/norma/72224",
+   "first_law": "lei-1972-sn-72224",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-06-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0D-26.06.1972.html",
+     "sha256": "7601659dc420e84cfdeb29b2e5fc05c1db310730a62461c313887d0efc12aae2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE JUNHO DE 1972\nDá a denominação de \"João de Arruda Pestana\" à Casa da Agricultura de Amparo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"João de Arruda Pestana\" a Casa da Agricultura de Amparo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de junho de 1972.\nLAUDO NATEL\nRubens de Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico Legislativa, aos 26 de junho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72225",
+   "short": "Lei s/n de 03/07/1972",
+   "title": "Lei de 03/07/1972 (Declara de utilidade pública a \"Associação das Empresas de Serviços Contábeis do Estado de São Paulo\", com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72225",
+   "first_law": "lei-1972-sn-72225",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0B-03.07.1972.html",
+     "sha256": "b34fdce9777863a0c654b110ad4a8ce5489aaa833016ed8566443fa6eacffbbe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 3 DE JULHO DE 1972\nDeclara de utilidade pública a\nAssociação das Empresas de Serviços Contábeis do\nEstado de São Paulo, com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nAssociação das Empresas de Serviços Contábeis do\nEstado de São Paulo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPublicado na Assessoria Técnico-Legislativa, aos 3 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72229",
+   "short": "Lei s/n de 03/07/1972",
+   "title": "Lei de 03/07/1972 (Declara de utilidade pública o abrigo \"Padre Vitor\" de Itobi)",
+   "url": "https://www.al.sp.gov.br/norma/72229",
+   "first_law": "lei-1972-sn-72229",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0F-03.07.1972.html",
+     "sha256": "83a682c93c16ec9bab5e9936bee59332e0cce05a2eabf285496e99def42510ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 3 DE JULHO DE 1972\nDeclara de utilidade publica o Abrigo \"Padre Vitor\", de Itobi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Abrigo \"Padre Vitor\", com sede em Itobi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de julho de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 3 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72231",
+   "short": "Lei s/n de 10/07/1972",
+   "title": "Lei de 10/07/1972 (Cria cargos no Quadro da Secretaria da Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/72231",
+   "first_law": "lei-1972-sn-72231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0A-10.07.1972.html",
+     "sha256": "0ebcbd66b4d89ad07d084a36497680f36751e77cd4b432c1410ac3a062705781",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI, DE 10 DE JULHO DE 1972\nCria cargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Parte Permanente do Quadro da Secretaria da Segurança Pública, os seguintes cargos:\nI - Na Tabela II:\n1(um) de Delegado Regional de Polícia, referência \"CD-12\";\nII - Na Tabela III:\na) 1 (um) de Delegado de Polícia de Classe Especial, referência \"25\";\nb) 1 (um) de Delegado de Polícia de 1.º Classe, referência \"24\";\nc) 1 (um) de Delegado de Polícia de 2.ª classe, referência \"23';\nd) 2 (dois) de Médico Legista, referência \"20\";\ne) 8 (oito) de Perito Criminal, referência \"20\";\nf) 1 (um) de Escrivão de Polícia, referência \"15\";\ng) 1 (um) de lnvestigador de Policia, referência \"15\";\nh) 2 (dois) de Técnico de Telecomunicações, referência \"15\";\ni) 4 (quatro) de Operador de Telecomunicações, referência \"12\";\nj) 2 (dois) de Motorista, referência \"10\";\nl) 3 (três) de Servente, referência \"4\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A despesa resultante da execução desta lei correrá à conta dos Códigos 18-02 - Classificação Econômica 3.0.0.0 - 3.1.0.0. 5. 1.1.0 - Secretaria da Segurança Pública - Delegacia Geral de Policia Despesas Correntes - Despesas de Custeio - Pessoal - do Orçamento Programa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nRespondendo pelo Expediente da Secretaria da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nRetificação\nOnde se lê:\nLEI DE 10 DE JULHO DE 1972\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.º - Ficam criados, na Parte Permanente do Quadro da Secretaria da Segurança Pública,..............\"\nLeia-se:\nLEI DE 10 DE JULHO DE 1972\nCria cargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.° - Ficam criados, na Parte Permanente do Quadro da Secretaria da Segurança Pública, ..............\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72233",
+   "short": "Lei s/n de 10/07/1972",
+   "title": "Lei de 10/07/1972 (Aplica, ao cargo de Orientador Artístico, o Regime de Dedicação Exclusiva)",
+   "url": "https://www.al.sp.gov.br/norma/72233",
+   "first_law": "lei-1972-sn-72233",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0C-10.07.1972.html",
+     "sha256": "5ecc33fabbaca0491f789cc27203d3908c08a3f1a5824995a266df2f2d13ff3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 10 DE JULHO DE 1972\nAplica, ao cargo de Orientador Artístico, o Regime de Dedicação Exclusiva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Regime de Dedicação Exclusiva\nde que trata a Lei n. 10.059, de 8 de fevereiro de 1968, observadas as\nalterações subsequentes, é aplicável ao cargo de\nOrientador Artístico, referência \"CD-7\" criado pelo Artigo\n1.º, inciso I, do Decreto-lei Complementar n. 15, de 25 de\nmarço de 1970.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Na convocação do titular do cargo\na que se refere o artigo anterior, observar-se-á o disposto no Artigo\n3.º da Lei n. 10.422, de 3 de dezembro de 1971.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 10 de julho de 1972.\nLAUDO NATEL\nPedro de Magalhaes Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1972.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\nLEI DE 10 DE JULHO DE 1972\nAplica, ao cargo de Orientador Artístico, o Regime de Dedicação Exclusiva\nRetificação\nArtigo 1.º -\nOnde se lê:\n\".... referência \"CD-7\", criada pelo artigo.....\"\nLeia-se:\n\".... referência \"CD-7\", criado pelo artigo.....\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-sn-72234",
+   "short": "Lei s/n de 10/07/1972",
+   "title": "Lei de 10/07/1972 (Declara de utilidade pública a Associação Auxiliadora das Classes Laboriosas, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72234",
+   "first_law": "lei-1972-sn-72234",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-0D-10.07.1972.html",
+     "sha256": "cd12d77cfa53f68e38b2e837f43c4ca8e593ceacbaaead65ad453ab13237d63d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 10 DE JULHO DE 1972\nDeclara de utilidade pública a Associação Auxiliadora das Classes Laboriosas, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada de utilidade pública a\nAssociação Auxiliadora das Classes Laboriosas, com sede\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

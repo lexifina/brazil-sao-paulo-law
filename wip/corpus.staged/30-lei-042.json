@@ -1,0 +1,2395 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1965-09076": {
+   "label": "Lei nº 9.076, de 08/11/1965",
+   "title": "Dispõe sobre denominação de estabelecimento de ensino",
+   "kind": "law",
+   "enacted": "1965-11-08",
+   "published": "1965-11-09",
+   "url": "https://www.al.sp.gov.br/norma/44964",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09081": {
+   "label": "Lei nº 9.081, de 11/11/1965",
+   "title": "Dispõe sobre a concessão de pensões a beneficiários de servidores e ferroviários, que especifica, afastados ou demitidos em decorrência do Ato Institucional",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44971",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09083": {
+   "label": "Lei nº 9.083, de 11/11/1965",
+   "title": "Institui o \"Dia das Santas Casas de Misericórdias\", a ser comemorado no dia 2 de julho",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44973",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09085": {
+   "label": "Lei nº 9.085, de 11/11/1965",
+   "title": "Declara de utilidade pública a \"Associação Espírita Apóstolo Matheus e Lar da Criança Irmã Maria Teresa\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09086": {
+   "label": "Lei nº 9.086, de 11/11/1965",
+   "title": "Declara de utilidade pública o \"Lions Clube de Mogi das Cruzes\"",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44976",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09088": {
+   "label": "Lei nº 9.088, de 11/11/1965",
+   "title": "Dispõe sobre a criação de Coletorias do Estado, nas localidades que, nos termos da <a target='_blank' class='anotacao-link' href='/norma/43716'>Lei n. 8.092, de 28 de fevereiro de 1964</a>, foram elevadas a município e dá outras providências",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44978",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09089": {
+   "label": "Lei nº 9.089, de 11/11/1965",
+   "title": "Dispõe sobre concessão de pensão mensal",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44979",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09090": {
+   "label": "Lei nº 9.090, de 11/11/1965",
+   "title": "Declara de utilidade pública o Asilo de São Vicente de Paulo, com sede em Descalvado",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44983",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09092": {
+   "label": "Lei nº 9.092, de 11/11/1965",
+   "title": "Dispõe sobre a criação de Delegacias de Polícia, nos municípios que especifica",
+   "kind": "law",
+   "enacted": "1965-11-11",
+   "published": "1965-11-13",
+   "url": "https://www.al.sp.gov.br/norma/44985",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09094": {
+   "label": "Lei nº 9.094, de 16/11/1965",
+   "title": "Dá a denominação de \"Lucia Silva de Assumpção\" ao Ginásio Estadual de Pirapozinho",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44987",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09095": {
+   "label": "Lei nº 9.095, de 16/11/1965",
+   "title": "Dá a denominação de \"Maria Luiza de Guimarães Medeiros\" a Ginásio Estadual de São José dos Campos",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/51485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09096": {
+   "label": "Lei nº 9.096, de 16/11/1965",
+   "title": "Dá a denominação de \"Prof. Homero Calvoso\" ao Ginásio Estadual de São Pedro do Turvo",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09097": {
+   "label": "Lei nº 9.097, de 16/11/1965",
+   "title": "Dá denominação de \"Prof. Colombo de Almeida\", ao Ginásio Estadual da Casa Verde Alta, na Capital",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44989",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09098": {
+   "label": "Lei nº 9.098, de 16/11/1965",
+   "title": "Denomina \"Professor José Pedro Moreira\" o Grupo Escolar do Alto do Ipiranga, em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44990",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09099": {
+   "label": "Lei nº 9.099, de 16/11/1965",
+   "title": "Dá a denominação de \"Professor André Xavier Gallicho\" a Grupo Escolar da Capital",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09100": {
+   "label": "Lei nº 9.100, de 16/11/1965",
+   "title": "Dá denominação de \"Professor Marciano Toledo Piza\" ao Grupo Escolar do Bairro da Cidade Nova, em Rio Claro",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44998",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09101": {
+   "label": "Lei nº 9.101, de 16/11/1965",
+   "title": "Dá a denominação de \"Professora Luiza Lopes de Oliveira\" ao Grupo Escolar de Vila Leopoldina, na Capital",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/44999",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09102": {
+   "label": "Lei nº 9.102, de 16/11/1965",
+   "title": "Dá a denominação de \"Professora Adelaide Escobar Bueno\" ao Grupo Escolar do Jardim Santa Lídia, em Mauá",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09103": {
+   "label": "Lei nº 9.103, de 16/11/1965",
+   "title": "Dá a denominação de \"Professora Lucinda Araújo Pereira Giampietro\" ao Grupo Escolar do Bairro de Santo Antônio, em Birigui",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09104": {
+   "label": "Lei nº 9.104, de 16/11/1965",
+   "title": "Dá a denominação de \"Prof. Roque de Castro Reis\", a Grupo Escolar de Taubaté",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09105": {
+   "label": "Lei nº 9.105, de 16/11/1965",
+   "title": "Dá a denominação de '\"Professora Maria Julia Bueno\" a Grupo Escolar de Mogi Guaçu",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45003",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09106": {
+   "label": "Lei nº 9.106, de 16/11/1965",
+   "title": "Dá a denominação de \"Professora Dioguina de Moraes Bertone\" a Grupo Escolar de São Manuel",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45004",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09107": {
+   "label": "Lei nº 9.107, de 16/11/1965",
+   "title": "Dá a denominação de \"Professora Zulmira da Silva Salles\" a Grupo Escolar de São José do Rio Preto",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45005",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09108": {
+   "label": "Lei nº 9.108, de 16/11/1965",
+   "title": "Dá a denominação de \"Prof. Lauro Rocha\" ao 3.° Grupo Escolar de Mirassol",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45006",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09109": {
+   "label": "Lei nº 9.109, de 16/11/1965",
+   "title": "Dá a denominação de \"Professor Akio Satoru\" ao Grupo Escolar de Urânia",
+   "kind": "law",
+   "enacted": "1965-11-16",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09112": {
+   "label": "Lei nº 9.112, de 17/11/1965",
+   "title": "Dispõe sobre transformação de Ginásio Estadual em Colégio Estadual e Escola Normal, e dá outras providências",
+   "kind": "law",
+   "enacted": "1965-11-17",
+   "published": "1965-11-18",
+   "url": "https://www.al.sp.gov.br/norma/45012",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09116": {
+   "label": "Lei nº 9.116, de 18/11/1965",
+   "title": "Dá a denominação de \"Professor Wolny Carvalho Ramos\" ao Colégio Estadual da Água Rasa, na Capital",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45016",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09117": {
+   "label": "Lei nº 9.117, de 18/11/1965",
+   "title": "Dá a denominação de \"Professor Sílvio Silveira Mello Filho\" a Grupo Escolar Rural, de Jacareí ",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45017",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09118": {
+   "label": "Lei nº 9.118, de 18/11/1965",
+   "title": "Dá a denominação de \"Professor Luiz Amaral Wagner\", ao Grupo Escolar de Vila Constança, na Capital ",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45018",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09119": {
+   "label": "Lei nº 9.119, de 18/11/1965",
+   "title": "Dá a denominação de \"Professora Delmira de Oliveira Lopes\" a Grupo Escolar de Americana",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45019",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09120": {
+   "label": "Lei nº 9.120, de 18/11/1965",
+   "title": "Dá a denominação de \"Professora Amenaide Braga de Queiroz\" a Grupo Escolar da Capital ",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45022",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09121": {
+   "label": "Lei nº 9.121, de 18/11/1965",
+   "title": "Dá a denominação de \"Professor José Clozel\" a Grupo Escolar de Araraquara",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45023",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09122": {
+   "label": "Lei nº 9.122, de 18/11/1965",
+   "title": "Dá a denominação de \"Prof. Francisco Roswell Freire\" a Ginásio Estadual da Capital",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45024",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09123": {
+   "label": "Lei nº 9.123, de 18/11/1965",
+   "title": "Dá a denominação de \"Professor Benedito Pereira Cardoso\" a Grupo Escolar de Barretos ",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45025",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09124": {
+   "label": "Lei nº 9.124, de 18/11/1965",
+   "title": "Dá a denominação de \"Prof. Nestor Gomes de Araújo\" a Grupo Escolar de Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1965-11-18",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45026",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09126": {
+   "label": "Lei nº 9.126, de 19/11/1965",
+   "title": "Dispõe sobre denominação de estabelecimento de ensino",
+   "kind": "law",
+   "enacted": "1965-11-19",
+   "published": "1965-11-20",
+   "url": "https://www.al.sp.gov.br/norma/45028",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09131": {
+   "label": "Lei nº 9.131, de 23/11/1965",
+   "title": "Declara de utilidade pública a \"Ação Social Gonçalves Lêdo\", desta Capital",
+   "kind": "law",
+   "enacted": "1965-11-23",
+   "published": "1965-11-26",
+   "url": "https://www.al.sp.gov.br/norma/45035",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09133": {
+   "label": "Lei nº 9.133, de 23/11/1965",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Santo André",
+   "kind": "law",
+   "enacted": "1965-11-23",
+   "published": "1965-11-26",
+   "url": "https://www.al.sp.gov.br/norma/45037",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09134": {
+   "label": "Lei nº 9.134, de 23/11/1965",
+   "title": "Dá a denominação de \"Prof.ª Stella Couvert Ribeiro\" a Grupo Escolar de São José do Rio Pardo",
+   "kind": "law",
+   "enacted": "1965-11-23",
+   "published": "1965-11-26",
+   "url": "https://www.al.sp.gov.br/norma/45038",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09139": {
+   "label": "Lei nº 9.139, de 01/12/1965",
+   "title": "Declara de utilidade pública a Liga de Amadores Brasileiros de Rádio Emissão - \"LABRE\"",
+   "kind": "law",
+   "enacted": "1965-12-01",
+   "published": "1965-12-02",
+   "url": "https://www.al.sp.gov.br/norma/45043",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09140": {
+   "label": "Lei nº 9.140, de 01/12/1965",
+   "title": "Declara de utilidade pública a Sociedade Maçônica Loja Capitular \"Piratininga\", com sede na Capital ",
+   "kind": "law",
+   "enacted": "1965-12-01",
+   "published": "1965-12-02",
+   "url": "https://www.al.sp.gov.br/norma/45046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09148": {
+   "label": "Lei nº 9.148, de 01/12/1965",
+   "title": "Dispõe sobre concessão de pensão mensal",
+   "kind": "law",
+   "enacted": "1965-12-01",
+   "published": "1965-12-02",
+   "url": "https://www.al.sp.gov.br/norma/45054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09159": {
+   "label": "Lei nº 9.159, de 08/12/1965",
+   "title": "Declara de utilidade pública o \"Educandário Nossa Senhora das Graças e Escola Industrial Nossa Senhora de Salette\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1965-12-08",
+   "published": "1965-12-10",
+   "url": "https://www.al.sp.gov.br/norma/45067",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09160": {
+   "label": "Lei nº 9.160, de 08/12/1965",
+   "title": "Declara de utilidade pública a Venerável Ordem Terceira de Nossa Senhora do Monte do Carmo, com sede na Capital",
+   "kind": "law",
+   "enacted": "1965-12-08",
+   "published": "1965-12-10",
+   "url": "https://www.al.sp.gov.br/norma/45070",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09163": {
+   "label": "Lei nº 9.163, de 08/12/1965",
+   "title": "Dispõe sobre o funcionamento, como Colégio, do Ginásio Estadual \"Infante D. Henrique\", da Capital, e dá outras providências",
+   "kind": "law",
+   "enacted": "1965-12-08",
+   "published": "1965-12-10",
+   "url": "https://www.al.sp.gov.br/norma/45073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09164": {
+   "label": "Lei nº 9.164, de 08/12/1965",
+   "title": "Dispõe sobre a criação de uma Delegacia de Polícia, de 5.ª classe, no Município, de Nova Luzitânia",
+   "kind": "law",
+   "enacted": "1965-12-08",
+   "published": "1965-12-10",
+   "url": "https://www.al.sp.gov.br/norma/45074",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09168": {
+   "label": "Lei nº 9.168, de 13/12/1965",
+   "title": "Declara de utilidade pública a \"Sociedade dos Padres Oblatos de Maria Imaculada para Missões entre os Pobres\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1965-12-13",
+   "published": "1965-12-14",
+   "url": "https://www.al.sp.gov.br/norma/45078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09171": {
+   "label": "Lei nº 9.171, de 13/12/1965",
+   "title": "Declara de utilidade pública a Associação Cultural \"Luiz Gama\" - ASSOLUGA - com sede em Franca",
+   "kind": "law",
+   "enacted": "1965-12-13",
+   "published": "1965-12-14",
+   "url": "https://www.al.sp.gov.br/norma/45083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09172": {
+   "label": "Lei nº 9.172, de 13/12/1965",
+   "title": "Dispõe sobre concessão de pensão",
+   "kind": "law",
+   "enacted": "1965-12-13",
+   "published": "1965-12-14",
+   "url": "https://www.al.sp.gov.br/norma/45084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1965-09179": {
+   "label": "Lei nº 9.179, de 13/12/1965",
+   "title": "Transforma em Instituto de Educação o Colégio Estadual e Escola Normal \"Prof. Henrique Morato\", de Matão",
+   "kind": "law",
+   "enacted": "1965-12-13",
+   "published": "1965-12-14",
+   "url": "https://www.al.sp.gov.br/norma/45091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1965-09076",
+   "short": "Lei 9076/1965",
+   "title": "Lei nº 9.076, de 08/11/1965 (Dispõe sobre denominação de estabelecimento de ensino)",
+   "url": "https://www.al.sp.gov.br/norma/44964",
+   "first_law": "lei-1965-09076",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9076-08.11.1965.html",
+     "sha256": "7b3ebbb7bc2acc649cfa59d1435b10f6684f10470a8ef365ac980b32d899d883",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.076, DE 8 DE NOVEMBRO DE 1965\nDispõe sôbre denominação de estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Francisco Franco, na qualidade\nde seu Presidente, promulgo têrmos do Artigo 25, parágrafo\núnico, da Constituição Estadual a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"José Brandini\" o Grupo Escolar de São João das Duas Pontes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, aos 8 de novembro de 1965.\nFRANCISCO FRANCO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de novembro de 1965.\nPaulo de Castro Vianna, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09081",
+   "short": "Lei 9081/1965",
+   "title": "Lei nº 9.081, de 11/11/1965 (Dispõe sobre a concessão de pensões a beneficiários de servidores e ferroviários, que especifica, afastados ou demitidos em decorrência do Ato Institucional)",
+   "url": "https://www.al.sp.gov.br/norma/44971",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1965-09081"
+   ],
+   "versions": [
+    {
+     "from": "1966-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9081-11.11.1965.html",
+     "sha256": "488abf0abc928e102b3e75324372b2047e1bd62db95781b8d2ffb4ccccd0b455",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 9.081, DE 11 DE NOVEMBRO DE 1965\nDispõe sobre a concessão de pensões a beneficiários de servidores e ferroviários, que especifica, afastados ou demitidos em decorrência do Ato Institucional\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Aos beneficiários dos servidores públicos civis e militares do Estado ou da administração pública descentralizada, bem como dos ferroviários das empresas de propriedade ou administração do Estado, que gozavam de estabilidade ou vitaliciedade em 9 de abril de 1964, e que foram afastados ou demitidos em decorrência do Ato Institucional, fica assegurado o direito de receberem dos cofres públicos ou das emprêsas a que estavam vinculados pensão mensal correspondente a (...vetado...) 50% (cinquenta por cento) dos vencimentos (...vetado) ou ordenados percebidos pelos demitidos ou afastados.\n§ 1° - A pensão será paga pela Secretaria da Fazenda à esposa ou, sendo viúvo o servidor, aos filhos menores, ou, ainda, na falta dêstes, ao pai ou à mãe que viverem sob sua exclusiva dependência econômica.\n§ 2° - Para cálculo da pensão levar-se-ão em conta a referência ou o padrão e mais as vantagens pessoais do servidor punido (adicional por tempo de serviço, abonos e gratificações).\n§ 3° - Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Cessarão automàticamente os benefícios desta lei desde que o servidor venha a exercer qualquer cargo público ou emprêgo em sociedade de economia mista.\nParágrafo único - Anualmente, perante a repartição competente, o demitido pelo Ato Institucional deverá apresentar declaração, subscrita por autoridade pública, de que não exerce nenhuma atividade federal, municipal, estadual ou paraestatal.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - O recebimento de pensão especial, por parte do beneficiário do demitido ou afastado, não prejudicará recurso (...vetado...) administrativo.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5°",
+       "kind": "article",
+       "text": "Artigo 5° - A pensão de que trata o Artigo 1.° será reajustada sempre que houver aumento para os servidores públicos ou empregados das emprêsas estaduais e das ferrovias direta ou indiretamente ligadas ao Estado.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° - Os benefícios desta lei não poderão ser acumulados com vencimentos, proventos ou outra pensão do Poder Público, ressalvado o direito de opção.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7°",
+       "kind": "article",
+       "text": "Artigo 7° - Os beneficiários de servidores públicos ou autárquicos, civis ou militares, que continuam a receber, por qualquer modo, dos cofres estaduais ou do IPESP, não farão jus à pensão especial instituída por esta lei.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8°",
+       "kind": "article",
+       "text": "Artigo 8° - Para ocorrer às despesas com a execução desta lei, no corrente exercício, é aberto na Secretaria da Fazenda um crédito especial de Cr$ 200.000.000 (duzentos milhões de cruzeiros).\nParágrafo único - O valor do presente crédito será coberto com os recursos provenientes do produto de operações de crédito que a mesma Secretaria é autorizada a realizar, nos têrmos da legislação vigente.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9°",
+       "kind": "article",
+       "text": "Artigo 9° - A lei orçamentária dos exercícios subsequentes consignará dotações adequadas ao custeio das respectivas despesas.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10. - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11. - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nJosé Adolpho da Silva Gordo\nArnaldo dos Santos Cerdeira\nPelerson Soares Penido\nDagoberto Salles\nJosé Carlos de Ataliba Nogueira\nCantídio Nogueira Sampaio\nJuvenal Rodrigues de Moraes\nBenedicto Matarazzo\nJairo Cavalheiro Dias\nJosé Blota Júnior\nHumberto Reis Costa\nLuiz Antonio da Gama e Silva, Reitor\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 9.081, de 11/11/1965) was altered 1 time(s) by the dates the portal cites, the latest on 1966-05-17."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09083",
+   "short": "Lei 9083/1965",
+   "title": "Lei nº 9.083, de 11/11/1965 (Institui o \"Dia das Santas Casas de Misericórdias\", a ser comemorado no dia 2 de julho)",
+   "url": "https://www.al.sp.gov.br/norma/44973",
+   "first_law": "lei-1965-09083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9083-11.11.1965.html",
+     "sha256": "45dfb98efd716e041a6e5bbe9db68acea5733347b31398a1f5c0801f6ffcb65c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.083, DE 11 DE NOVEMBRO DE 1965\nInstitui o \"Dia das Santas Casas de Misericórdia\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É instituido o \"Dia das Santas Casas de Misericórdia\", a ser comemorado em 2 de julho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJúlio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09085",
+   "short": "Lei 9085/1965",
+   "title": "Lei nº 9.085, de 11/11/1965 (Declara de utilidade pública a \"Associação Espírita Apóstolo Matheus e Lar da Criança Irmã Maria Teresa\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/44975",
+   "first_law": "lei-1965-09085",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9085-11.11.1965.html",
+     "sha256": "2ed92d2db78d3e2ff5186fc04621566179d253b71475abc72b281c2074b8db95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.085, DE 11 DE NOVEMBRO DE 1965\nDeclara de utilidade\npública a \"Associação Espírita Apóstolo\nMatheus e Lar da Criança Irmã Maria Teresa\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a \"Associação\nEspírita Apóstolo Matheus e Lar da Criança Irmã Maria Teresa\",\ncom sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimaraes\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09086",
+   "short": "Lei 9086/1965",
+   "title": "Lei nº 9.086, de 11/11/1965 (Declara de utilidade pública o \"Lions Clube de Mogi das Cruzes\")",
+   "url": "https://www.al.sp.gov.br/norma/44976",
+   "first_law": "lei-1965-09086",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9086-11.11.1965.html",
+     "sha256": "cafbab5baf10e46c0c7263c6133a27510a0373f2858e8fa4a0d3f7e4fcd050d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.086, DE 11 NOVEMBRO DE 1965\nDeclara de utilidade pública o \"Lions Clube de Mogi das Cruzes\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Lions Clube de Mogi das Cruzes\", com sede em Mogi das Cruzes\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09088",
+   "short": "Lei 9088/1965",
+   "title": "Lei nº 9.088, de 11/11/1965",
+   "url": "https://www.al.sp.gov.br/norma/44978",
+   "first_law": "lei-1965-09088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9088-11.11.1965.html",
+     "sha256": "9e4f0dacdea27fafa174c2b8e856d6869c730cb11536877143153430db1a53ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.088, DE 11 DE NOVEMBRO DE 1965\nDispõe sôbre a\ncriação de coletorias do Estado nas localidades que, nos\ntêrmos da Lei n. 8.092, de 28 de fevereiro de 1964,\nforam\nelevadas a município e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - São\ncriadas coletorias do Estado nos seguintes municípios:\nAmérico Brasiliense, Aparecida D'Oeste, Aramina, Arandu,\nBarão de Antonina, Barra do Turvo, Biritiba Mirim, Borá,\nBrás Cubas, Campo Limpo, Capela do Alto, Carapicuíba, Coronel\nMacedo, Cruzália, Dobrada, Dumont, Embu-Guaçu,\nEstrêla do Norte, Francisco Morato, Guzolândia,\nIperó, Ipeúna, Itapura, Itupeva, Jandira, Jeriquara, Juquitiba,\nLindóia, Louveira, Macedônia, Marinópolis, Mira\nEstrêla, Mombuca, Monções, Morungaba,\nNarandiba, Nova Independência, Nova Luzitânia, Onda\nVerde, Orindiúva, Palmares Paulista, Paranapuã,\nPaulínia, Pedra Bela, Pedranópolis, Pinhalzinho, Pontes\nGestal, Praia Grande, Queiroz, Rafard, Restinga, Ribeirão\nCorrente, Ribeirão do Sul, Rio Grande da Serra, Roseira,\nRubinéia, Santa Clara D'Oeste, Santa Ernestina, Santa Rita\nD'Oeste, Santana da Ponte Pensa, São Francisco, São\nJoão das Duas Pontes, Sebastianópolis do Sul,\nTarabaí, Tejupá, Teodoro Sampaio, Turmalina, Vargem,\nVárzea Paulista, Votorantim e União Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A fim de ocorrer às despesas com a\nexecução da presente lei, fica aberto na Secretaria\nda Fazenda, à mesma Secretaria, um crédito especial de Cr$\n450.000.000 (quatrocentos e cinquenta milhões de cruzeiros).\nParágrafo único -\nO valor do crédito referido nêste artigo será coberto com\nrecursos provenientes do produto de operações de\ncrédito que a Secretraria da Fazenda fica autorizada a realizar,\nnos têrmos da legislação vigente.,\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Adolpho da Silva Gordo\nPublicada da Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09089",
+   "short": "Lei 9089/1965",
+   "title": "Lei nº 9.089, de 11/11/1965 (Dispõe sobre concessão de pensão mensal)",
+   "url": "https://www.al.sp.gov.br/norma/44979",
+   "first_law": "lei-1965-09089",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9089-11.11.1965.html",
+     "sha256": "efee0ba7a3af94e0ab31ed9e944b6ca75d85ea6faf9adec956f50781ff0db51e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.089, DE 11 DE NOVEMBRO DE 1965\nDispõe sôbre concessão de pensão mensal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É concedida à Dona Escolástica de\nFreitas Lopes (...vetado...) pensão mensal, vitalícia e\ninstransferível, de valor idêntico aos vencimentos do\ncargo de Professor Primário, à vista dos serviços\nprestados ao Estado, como professôra leiga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas com a execução\ndesta lei correrão, no corrente exercício à conta\nda verba n. 351-3.2.4.0-1.300-4 (vetado...).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Adolpho da Silva Gordo\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09090",
+   "short": "Lei 9090/1965",
+   "title": "Lei nº 9.090, de 11/11/1965 (Declara de utilidade pública o Asilo de São Vicente de Paulo, com sede em Descalvado)",
+   "url": "https://www.al.sp.gov.br/norma/44983",
+   "first_law": "lei-1965-09090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9090-11.11.1965.html",
+     "sha256": "3cebd5b917e827cb5e920ac49044fb4195c90bf878d43a922e51255c397c97e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.090, DE 11 DE NOVEMBRO DE 1965\nDeclara de utilidade pública o Asilo de São Vicente de Paulo, com sede em Descalvado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Asilo de São Vicente de Paulo, com sede em Descalvado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nCantidio Nogueira Sampaio\nPublicada da Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09092",
+   "short": "Lei 9092/1965",
+   "title": "Lei nº 9.092, de 11/11/1965 (Dispõe sobre a criação de Delegacias de Polícia, nos municípios que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/44985",
+   "first_law": "lei-1965-09092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9092-11.11.1965.html",
+     "sha256": "985b45275acd035fd6205fa4f259ce09a4a3064c354d35b3799fd7d9d9346d9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.092, DE 11 DE NOVEMBRO DE 1965\nDispõe sôbre a criação de Delegacias de Polícia, nos municípics que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - São\ncriadas Delegacias de Polícia de 5.ª classe nos\nmunicípios de Campo Limpo, Várzea Paulista, Itupeva e\nLouveira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A lei orçamentária do\nexercício em que se der a instalação das unidades\nora criadas consignará dotações adequadas a\nocorrer às respectivas despesas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 11 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nCantidio Nogueira Sampaio\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 12 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09094",
+   "short": "Lei 9094/1965",
+   "title": "Lei nº 9.094, de 16/11/1965 (Dá a denominação de \"Lucia Silva de Assumpção\" ao Ginásio Estadual de Pirapozinho)",
+   "url": "https://www.al.sp.gov.br/norma/44987",
+   "first_law": "lei-1965-09094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9094-16.11.1965.html",
+     "sha256": "9107fde88b7db26e5504e5a0e83478200e90d2fe537ae216bd271cf1a1e15cfa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.094, DE 16 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Lucia Silva de Assumpção\"\nao Ginásio Estadual de Pirapòzinho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Lucia Silva de Assumpção\" o Ginásio Estadual de Pirapòzinho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09095",
+   "short": "Lei 9095/1965",
+   "title": "Lei nº 9.095, de 16/11/1965 (Dá a denominação de \"Maria Luiza de Guimarães Medeiros\" a Ginásio Estadual de São José dos Campos)",
+   "url": "https://www.al.sp.gov.br/norma/51485",
+   "first_law": "lei-1965-09095",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9095-16.11.1965.html",
+     "sha256": "fd705a1cbd5a65059755690cdf25803bfa08882e08be258925945318f26dde52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.095, DE 16 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Maria Luiza de Guimarães Medeiros\"\na Ginásio Estadual de São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Maria Luiza de Guimarães Medeiros\" o\nGinásio Estadual do distrito de Santana do Paraíba, em\nSão José Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Seeretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09096",
+   "short": "Lei 9096/1965",
+   "title": "Lei nº 9.096, de 16/11/1965 (Dá a denominação de \"Prof. Homero Calvoso\" ao Ginásio Estadual de São Pedro do Turvo)",
+   "url": "https://www.al.sp.gov.br/norma/44988",
+   "first_law": "lei-1965-09096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9096-16.11.1965.html",
+     "sha256": "f60130a15be96bd1bdbd7da8ae41194a147ce4d74cea4cc1d802475c19943b25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.096, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Prof. Homero Calvoso\" ao Ginásio Estadual de São Pedro do Turvo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Homero Calvoso\" o Ginásio Estadual de São Pedro do Turvo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09097",
+   "short": "Lei 9097/1965",
+   "title": "Lei nº 9.097, de 16/11/1965 (Dá denominação de \"Prof. Colombo de Almeida\", ao Ginásio Estadual da Casa Verde Alta, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/44989",
+   "first_law": "lei-1965-09097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9097-16.11.1965.html",
+     "sha256": "51b743201bae20a593c9d4e6ac79b54286980466e80bee4d80c712038d2efa10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.097, DE 16 DE NOVEMBRO DE 1965\nDá denominação de \"Prof. Colombo de Almeida\", ao Ginásio Estadual da Casa Verde Alta, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Colombo de Almeida\" o Ginásio Estadual da Casa Verde Alta, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09098",
+   "short": "Lei 9098/1965",
+   "title": "Lei nº 9.098, de 16/11/1965 (Denomina \"Professor José Pedro Moreira\" o Grupo Escolar do Alto do Ipiranga, em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/44990",
+   "first_law": "lei-1965-09098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9098-16.11.1965.html",
+     "sha256": "0567bc97c58d1577fc36c14d7af6c4f058131b1a2ac5f335ce4ab7beace96544",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.098, DE 16 DE NOVEMBRO DE 1965\nDenomina \"Professor José Pedro Moreira\" o Grupo Escolar do Alto do Ipiranga, em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor José\nPedro Moreira\" o Grupo Escolar do Alto do Ipiranga, em Ribeirão\nPrêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansísolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09099",
+   "short": "Lei 9099/1965",
+   "title": "Lei nº 9.099, de 16/11/1965 (Dá a denominação de \"Professor André Xavier Gallicho\" a Grupo Escolar da Capital)",
+   "url": "https://www.al.sp.gov.br/norma/44991",
+   "first_law": "lei-1965-09099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9099-16.11.1965.html",
+     "sha256": "42886779162bd9b17d6a2507b447e5359b71de1feecf156f90284d3ba432ac26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.099, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Professor André Xavier Gallicho\" a Grupo Escolar da Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor André Xavier Gallicho \" o 1.° Grupo Escolar da Vila Bertioga, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09100",
+   "short": "Lei 9100/1965",
+   "title": "Lei nº 9.100, de 16/11/1965 (Dá denominação de \"Professor Marciano Toledo Piza\" ao Grupo Escolar do Bairro da Cidade Nova, em Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/44998",
+   "first_law": "lei-1965-09100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9100-16.11.1965.html",
+     "sha256": "3822ed144d947bab2759171b9193366f4e94621743a29e31f3831f9d65537e1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.100, DE 16 DE NOVEMBRO DE 1965\nDá denominação de \"Professor Marciano Toledo Piza\" ao Grupo Escolar do Bairro da Cidade Nova, em Rio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Marciano Toledo Piza\" o Grupo Escolar do Bairro da Cidade Nova, em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09101",
+   "short": "Lei 9101/1965",
+   "title": "Lei nº 9.101, de 16/11/1965 (Dá a denominação de \"Professora Luiza Lopes de Oliveira\" ao Grupo Escolar de Vila Leopoldina, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/44999",
+   "first_law": "lei-1965-09101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9101-16.11.1965.html",
+     "sha256": "b261221d18ea6ef7c75fdd74485c10dc379107c1648a056a99a1dabb9d1218e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.101, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Professora Luiza Lopes de Oliveira\" ao Grupo Escolar de Vila Leopoldina, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Luiza Lopes de Oliveira\" o Grupo Escolar de Vila Leopoldina, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09102",
+   "short": "Lei 9102/1965",
+   "title": "Lei nº 9.102, de 16/11/1965 (Dá a denominação de \"Professora Adelaide Escobar Bueno\" ao Grupo Escolar do Jardim Santa Lídia, em Mauá)",
+   "url": "https://www.al.sp.gov.br/norma/45000",
+   "first_law": "lei-1965-09102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9102-16.11.1965.html",
+     "sha256": "2337c92d12a82c88920808ef8d78efeac93523c83d106e5124d8d946f6775a19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.102, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de\n\"Professora Adelaide Escobar Bueno\" ao Grupo Escolar do Jardim Santa\nLídia, em Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislitiva decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professôra Adelaide Escobar Bueno\" o Grupo Escolar do Jardim Lídia, em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretária de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09103",
+   "short": "Lei 9103/1965",
+   "title": "Lei nº 9.103, de 16/11/1965 (Dá a denominação de \"Professora Lucinda Araújo Pereira Giampietro\" ao Grupo Escolar do Bairro de Santo Antônio, em Birigui)",
+   "url": "https://www.al.sp.gov.br/norma/45001",
+   "first_law": "lei-1965-09103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9103-16.11.1965.html",
+     "sha256": "bb124cf85d800b1321dfc84faa9c9473f26aad85b72c4413f7ccc4a75e3b1935",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.103, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de\n\"Professora Lucinda Araújo Pereira Giampietro\" ao Grupo Escolar do\nBairro de Santo Antônio, em Birigui\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Professôra Lucinda Araújo Pereira Giampietro\" o\nGrupo Escolar do Bairro de Santo Antônio, em Birigui.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09104",
+   "short": "Lei 9104/1965",
+   "title": "Lei nº 9.104, de 16/11/1965 (Dá a denominação de \"Prof. Roque de Castro Reis\", a Grupo Escolar de Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/45002",
+   "first_law": "lei-1965-09104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9104-16.11.1965.html",
+     "sha256": "f74f7a5b479e73966b228a80781c33c65f67e5c87b78cf021f5daac3694605be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.104, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Prof. Roque de Castro Reis\", a Grupo Escolar de Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Roque de Castro Reis\" o Grupo Escolar do Bairro do Belém, em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansigolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09105",
+   "short": "Lei 9105/1965",
+   "title": "Lei nº 9.105, de 16/11/1965 (Dá a denominação de '\"Professora Maria Julia Bueno\" a Grupo Escolar de Mogi Guaçu)",
+   "url": "https://www.al.sp.gov.br/norma/45003",
+   "first_law": "lei-1965-09105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9105-16.11.1965.html",
+     "sha256": "9cb6001e0a7e65d15e96e292fe919a816622b057d1f9d784ee0a1caf0289542e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.105, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de '\"Professora Maria Julia Bueno\" a Grupo Fscolar de Moji-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denomimar-se \"Professora Maria Julia Bueno\" o Grupo Escolar do Bairro da Capela em Moji Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueirra\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09106",
+   "short": "Lei 9106/1965",
+   "title": "Lei nº 9.106, de 16/11/1965 (Dá a denominação de \"Professora Dioguina de Moraes Bertone\" a Grupo Escolar de São Manuel)",
+   "url": "https://www.al.sp.gov.br/norma/45004",
+   "first_law": "lei-1965-09106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9106-16.11.1965.html",
+     "sha256": "04dd488fdadb9fa71cfd90720945c88c01f152ac96d82bc609799ce06dba81f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.106, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Professoria Dioguina de Moraes Bertone\" a Grupo Escolar de São Manuel\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Professora Dioguina de Moraes Bertone\" o Grupo Escolar do\ndistrito de Aparecida de São Manuel, em São Manuel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09107",
+   "short": "Lei 9107/1965",
+   "title": "Lei nº 9.107, de 16/11/1965 (Dá a denominação de \"Professora Zulmira da Silva Salles\" a Grupo Escolar de São José do Rio Preto)",
+   "url": "https://www.al.sp.gov.br/norma/45005",
+   "first_law": "lei-1965-09107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9107-16.11.1965.html",
+     "sha256": "448991b40939fc68d58385bf400d3131b2e1fffb036e210b6d9cb39605d40e6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.107, DE 16 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Professora Zulmira da Silva Salles\" a\nGrupo Escolar de São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Professora Zulmira da Silva Salles\", o Grupo Escolar do\nParque Estoril, em São José do Rio Prêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09108",
+   "short": "Lei 9108/1965",
+   "title": "Lei nº 9.108, de 16/11/1965 (Dá a denominação de \"Prof. Lauro Rocha\" ao 3.° Grupo Escolar de Mirassol)",
+   "url": "https://www.al.sp.gov.br/norma/45006",
+   "first_law": "lei-1965-09108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9108-16.11.1965.html",
+     "sha256": "e98ab08bc063f1c2c85e9a711fffb64c040b48870a7c4dace6fc82ebe09d8b07",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.108, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Prof. Lauro Rocha\" ao 3.° Grupo Escolar de Mirassol\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Lauro Rocha\" o 3.º Grupo Escolar de Mirassol.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09109",
+   "short": "Lei 9109/1965",
+   "title": "Lei nº 9.109, de 16/11/1965 (Dá a denominação de \"Professor Akio Satoru\" ao Grupo Escolar de Urânia)",
+   "url": "https://www.al.sp.gov.br/norma/45007",
+   "first_law": "lei-1965-09109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9109-16.11.1965.html",
+     "sha256": "96b436d95439e3dece9016d3b23460c4f874d505bf4e4d6114801473481758bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.109, DE 16 DE NOVEMBRO DE 1965\nDá a denominação de \"Professor Akio Satoru\" ao Grupo Escolar de Urânia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Akio Satoru\" o Grupo Escolar de Urânia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 17 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09112",
+   "short": "Lei 9112/1965",
+   "title": "Lei nº 9.112, de 17/11/1965 (Dispõe sobre transformação de Ginásio Estadual em Colégio Estadual e Escola Normal, e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/45012",
+   "first_law": "lei-1965-09112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9112-17.11.1965.html",
+     "sha256": "8105eed60a7f4a6f3f21765372c2b8b1ddba2bf635dc42953694f5b8481a715e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.112, DE 17 DE NOVEMBRO DE 1965\nDispõe sôbre\ntransformação de ginásio estadual em\ncolégio estadual e escola normal, e dá outras\nprovidências\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Francisco Franco, na qualidade\nde seu Presidente, promulgo nos têrmos do Artigo 25,\nparágrafo único, da Constituição Estadual,\na seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ntransformado em Colégio Estadual e Escola Normal do\nGinásio Estadual \"Professor Porcino Rodrigues\" de Itapecerica da\nSerra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Passa a denominar-se Colégio Estadual e\nEscola Normas \"Professor Porcino Rodrigues\" o estabelecimento de ensino\nresultante da transformação referida no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A lei orçamentária do exercício\nem que se der a instalação do estabelecimento de ensino\nora criado consignará dotações adequadas ao\ncusteio das respectivas despesas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do\nEstado de São Paulo, aos 17 de novembro de 1965.\nFRANCISCO FRANCO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de novembro de 1965.\nPaulo de Castro Vianna, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09116",
+   "short": "Lei 9116/1965",
+   "title": "Lei nº 9.116, de 18/11/1965 (Dá a denominação de \"Professor Wolny Carvalho Ramos\" ao Colégio Estadual da Água Rasa, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45016",
+   "first_law": "lei-1965-09116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9116-18.11.1965.html",
+     "sha256": "04f82abfa1cf4415e46151521ebbb615d097bf59527ca5c16c102a537cf2d4c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.116, DE 18 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Professor Wolny Carvalho Ramos\" ao\nColégio Estadual da Água Rasa, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Wolny Carvalho Ramos\" o Colégio Estadual da Agua Rasa, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09117",
+   "short": "Lei 9117/1965",
+   "title": "Lei nº 9.117, de 18/11/1965 (Dá a denominação de \"Professor Sílvio Silveira Mello Filho\" a Grupo Escolar Rural, de Jacareí )",
+   "url": "https://www.al.sp.gov.br/norma/45017",
+   "first_law": "lei-1965-09117",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9117-18.11.1965.html",
+     "sha256": "0c126b163496f0455e527c9d98b05cbcb12ec771b641f868873f475bed993b96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.117, DE 18 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Professor Sílvio Silveira Mello\nFilho\" a Grupo Escolar Rural, de Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Professor Sílvio Silveira Mello Filho\" o\nGrupo Escolar Rural anexo ao Ginásio Agrícola Estadual\n\"Cônego José Bento\", de Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09118",
+   "short": "Lei 9118/1965",
+   "title": "Lei nº 9.118, de 18/11/1965 (Dá a denominação de \"Professor Luiz Amaral Wagner\", ao Grupo Escolar de Vila Constança, na Capital )",
+   "url": "https://www.al.sp.gov.br/norma/45018",
+   "first_law": "lei-1965-09118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9118-18.11.1965.html",
+     "sha256": "b0a0aad3ba9b64d187a359090ebb5bbff078e04d1104998166eb44bb2c6afce7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.118, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Professor Luiz Amaral Wagner\", ao Grupo Escolar de Vila Constança, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Luiz Amaral Wagner\" o Grupo Escolar de Vila Constança, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09119",
+   "short": "Lei 9119/1965",
+   "title": "Lei nº 9.119, de 18/11/1965 (Dá a denominação de \"Professora Delmira de Oliveira Lopes\" a Grupo Escolar de Americana)",
+   "url": "https://www.al.sp.gov.br/norma/45019",
+   "first_law": "lei-1965-09119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9119-18.11.1965.html",
+     "sha256": "8d5060ab70e359871d44ff8e9c5c6c7f4a8819d7bf361bc99ad2388cc008f038",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.119, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Professora Delmira de Oliveira Lopes\" a Grupo Escolar de Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Professora Delmira de Oliveira Lopes\" o Grupo\nEscolar do Bairro Jardim São Paulo, em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09120",
+   "short": "Lei 9120/1965",
+   "title": "Lei nº 9.120, de 18/11/1965 (Dá a denominação de \"Professora Amenaide Braga de Queiroz\" a Grupo Escolar da Capital )",
+   "url": "https://www.al.sp.gov.br/norma/45022",
+   "first_law": "lei-1965-09120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9120-18.11.1965.html",
+     "sha256": "e6f79a9b872d71c668468bf95b1b915baf7331084e68464eb6e5ef4150c61036",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.120, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Professora Amenaide Braga de Queiroz\" a Grupo Escolar da Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Amenaide Braga de Queiroz\" o Grupo Escolar do Tucuruvi, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09121",
+   "short": "Lei 9121/1965",
+   "title": "Lei nº 9.121, de 18/11/1965 (Dá a denominação de \"Professor José Clozel\" a Grupo Escolar de Araraquara)",
+   "url": "https://www.al.sp.gov.br/norma/45023",
+   "first_law": "lei-1965-09121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9121-18.11.1965.html",
+     "sha256": "134fac14d637b9c23b27ba3bb388cd90f659a694f562b2d658647abd532634c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.121, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Professor José Clozel\" a Grupo Escolar de Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor José Clozel\" o Grupo Escolar da Fazenda Santa Cruz, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09122",
+   "short": "Lei 9122/1965",
+   "title": "Lei nº 9.122, de 18/11/1965 (Dá a denominação de \"Prof. Francisco Roswell Freire\" a Ginásio Estadual da Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45024",
+   "first_law": "lei-1965-09122",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9122-18.11.1965.html",
+     "sha256": "cf391ed242db98e1925e9b99b4cb5e641a6a7c62899353554c5fe67fc5e270ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.122, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Prof. Francisco Roswell Freire\" a Ginásio Estadual da Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a sequinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Francisco Roswell Freire\" o Ginásio Estadual do Bairro da Luz, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09123",
+   "short": "Lei 9123/1965",
+   "title": "Lei nº 9.123, de 18/11/1965 (Dá a denominação de \"Professor Benedito Pereira Cardoso\" a Grupo Escolar de Barretos )",
+   "url": "https://www.al.sp.gov.br/norma/45025",
+   "first_law": "lei-1965-09123",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9123-18.11.1965.html",
+     "sha256": "07741ade241df8ad7cf651c6c09e790a772d680e6916f6142fa0019cc7edf202",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.123, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Professor Benedito Pereira Cardoso\" a Grupo Escolar de Barretos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Benedito Pereira Cardoso\" o Grupo Escolar de Vila Rios, em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09124",
+   "short": "Lei 9124/1965",
+   "title": "Lei nº 9.124, de 18/11/1965 (Dá a denominação de \"Prof. Nestor Gomes de Araújo\" a Grupo Escolar de Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/45026",
+   "first_law": "lei-1965-09124",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9124-18.11.1965.html",
+     "sha256": "24f6bcc06bad494f2dd5de4395191f3d73bd01c6af27622a1d644469cfbf4ff7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.124, DE 18 DE NOVEMBRO DE 1965\nDá a denominação de \"Prof. Nestor Gomes de Araújo\" a Grupo Escolar de Ribeirão Prêto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof. Nestor Gomes de Araújo\" o Grupo Escolar do\nDistrito de Dumont, em Ribeirão Prêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 18 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09126",
+   "short": "Lei 9126/1965",
+   "title": "Lei nº 9.126, de 19/11/1965 (Dispõe sobre denominação de estabelecimento de ensino)",
+   "url": "https://www.al.sp.gov.br/norma/45028",
+   "first_law": "lei-1965-09126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9126-19.11.1965.html",
+     "sha256": "0e59669d2b716a28003563ceab6a3c2c8e1974226a5be7b4879186522840751e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.126, DE 19 DE NOVEMBRO DE 1965\nDispõe sôbre denominação de estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Francisco Franco, na qualidade de seu Presidente, promulgo nos\ntermos do Artigo 25, parágrafo único, da\nConstituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominai-se \"Padre Orestes Ladeira\" o Ginásio Estadual de Conchal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, aos 19 de novembro de 1965.\nFRANCISCO FRANCO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de\nSão Paulo, aos 19 de novembro de 1965.\nPaulo de Casteo Vianna, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09131",
+   "short": "Lei 9131/1965",
+   "title": "Lei nº 9.131, de 23/11/1965 (Declara de utilidade pública a \"Ação Social Gonçalves Lêdo\", desta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45035",
+   "first_law": "lei-1965-09131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9131-23.11.1965.html",
+     "sha256": "009b89f6165f035346c15c232abe2b5441021b8e801d5d8f9f39c62715835a93",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.131, DE 23 DE NOVEMBRO DE 1965\nDeclara de utilidade pública a \"Ação Social Gonçalves Lêdo\", desta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Ação Social Gonçalves Lêdo\", com sede na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 25 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09133",
+   "short": "Lei 9133/1965",
+   "title": "Lei nº 9.133, de 23/11/1965 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Santo André)",
+   "url": "https://www.al.sp.gov.br/norma/45037",
+   "first_law": "lei-1965-09133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9133-23.11.1965.html",
+     "sha256": "8d9b35699fa95e094edc3a2267d9eb78574e7887761eb6551fac2eb9eb4cb439",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.133, DE 23 DE NOVEMBRO DE 1965\nDeclara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada\nde utilidade pública a Associação de Pais e Amigos\ndos Excepcionais de Santo André, com sede em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 23 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 25 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09134",
+   "short": "Lei 9134/1965",
+   "title": "Lei nº 9.134, de 23/11/1965 (Dá a denominação de \"Prof.ª Stella Couvert Ribeiro\" a Grupo Escolar de São José do Rio Pardo)",
+   "url": "https://www.al.sp.gov.br/norma/45038",
+   "first_law": "lei-1965-09134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-11-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9134-23.11.1965.html",
+     "sha256": "b3c4f37bdbc45dd1899008c1af95c96a62df0e0206c8a921b103097143e7d4e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.134, DE 23 DE NOVEMBRO DE 1965\nDá a\ndenominação de \"Prof.ª Stella Couvert Ribeiro\" a Grupo\nEscolar de São José do Rio Pardo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof.ª Stella Couvert Ribeiro\" o Grupo Escolar do Bairro\nSanto Antônio, em São José do Rio Pardo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 25 de novembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09139",
+   "short": "Lei 9139/1965",
+   "title": "Lei nº 9.139, de 01/12/1965 (Declara de utilidade pública a Liga de Amadores Brasileiros de Rádio Emissão - \"LABRE\")",
+   "url": "https://www.al.sp.gov.br/norma/45043",
+   "first_law": "lei-1965-09139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9139-01.12.1965.html",
+     "sha256": "fb6747630ef741cfebadfc1fb074b63d2679e729178f21bbb0c9ae6753c037d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.139, DE 1.º DE DEZEMBRO DE 1965\nDeclara de utilidade pública a Liga de Amadores Brasileiros de Rádio Emissão \"LABRE\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Asserbléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Liga de Amadores Brasileiros de\nRádio Emissão - LABRE - Seção de São\nPaulo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 1.° de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 1.° de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09140",
+   "short": "Lei 9140/1965",
+   "title": "Lei nº 9.140, de 01/12/1965 (Declara de utilidade pública a Sociedade Maçônica Loja Capitular \"Piratininga\", com sede na Capital )",
+   "url": "https://www.al.sp.gov.br/norma/45046",
+   "first_law": "lei-1965-09140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9140-01.12.1965.html",
+     "sha256": "33abea81d1c75801387cacf8ce5ec26d9d3198b7e77049181ec5c885cf9e9a3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.140, DE 1.º DE DEZEMBRO DE 1965\nDeclara de utilidade pública a Sociedade Maçônica Loja Capitular \"Piratininga\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Sociedade Maçônica\nLoja Capitular \"Piratininga\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 1.° de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09148",
+   "short": "Lei 9148/1965",
+   "title": "Lei nº 9.148, de 01/12/1965 (Dispõe sobre concessão de pensão mensal)",
+   "url": "https://www.al.sp.gov.br/norma/45054",
+   "first_law": "lei-1965-09148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9148-01.12.1965.html",
+     "sha256": "09c67df42672eb8362cad7f57978a1b01223fbf04c9e715ac73f66eed646b26c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.148, DE 1.º DE DEZEMBRO DE 1965\nDispõe sôbre concessão de pensão mensal\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO, decreta e eu, Francisco Franco, na\nqualidade de seu Presidente, promulgo nos têrmos do Artigo 25,\nparágrafo único, da Constituição Estadual,\na seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\nconcedida pensão mensal na importância equivalente a 70%\n(setenta por cento) do valor do salário minímo que viger\nna Capital de São Paulo à D. Sebastiana Maria de França Pedroso,\nviúva do Sr. João Antonio Pedroso, ex-oficial de\nJustiça da Comarca de São Pedro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas com a execução da\npresente lei correrão por conta de verbas próprias do\norçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, em 1.° de dezembro de 1965.\nFRANCISCO FRANCO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, em 1.° de dezembro de 1965.\nPaulo de Castro Vianna, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09159",
+   "short": "Lei 9159/1965",
+   "title": "Lei nº 9.159, de 08/12/1965 (Declara de utilidade pública o \"Educandário Nossa Senhora das Graças e Escola Industrial Nossa Senhora de Salette\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45067",
+   "first_law": "lei-1965-09159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9159-08.12.1965.html",
+     "sha256": "92589c52009befaf7478813b0ccbed8071fbde9aa70964988c4b5ecc73d055ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.159, DE 8 DE DEZEMBRO DE 1965\nDeclara de utilidade\npública o \"Educandário Nossa Senhora das Graças e\nEscola Industrial Nossa Senhora da Salette\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarado de utilidade pública o \"Educandário Nossa\nSenhora das Graças e Escola Industrial Nossa Senhora da\nSalette\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJúlio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 9 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09160",
+   "short": "Lei 9160/1965",
+   "title": "Lei nº 9.160, de 08/12/1965 (Declara de utilidade pública a Venerável Ordem Terceira de Nossa Senhora do Monte do Carmo, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45070",
+   "first_law": "lei-1965-09160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9160-08.12.1965.html",
+     "sha256": "c3bfa1c6995491ff405921e4b85ec653db93a3b9351bea0cbfdd7ae7a33b60c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.160, DE 8 DE DEZEMBRO DE 1965\nDeclara de utilidade pública a Venerável Ordem Terceira de Nossa Senhora do Monte do Carmo, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclara de utilidade pública a Venerável Ordem Terceira\nde Nossa Senhora do Monte do Carmo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 8 de dexembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJúlio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 9 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09163",
+   "short": "Lei 9163/1965",
+   "title": "Lei nº 9.163, de 08/12/1965 (Dispõe sobre o funcionamento, como Colégio, do Ginásio Estadual \"Infante D. Henrique\", da Capital, e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/45073",
+   "first_law": "lei-1965-09163",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9163-08.12.1965.html",
+     "sha256": "55d3ccce22120d068d7baa3909875c7e9b0cb6eacb821092f67094bc6d8dee50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.163, DE 8 DE DEZEMBRO DE 1965\nDispõe sôbre o\nfuncionamento, como Colégio, do Ginásio Estadual \"Infante\nD. Henrique\", da Capital, e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a funcional', como Colégio, o Ginásio Estadual \"Infante D. Henrique\", da Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O estabelecimento de ensino a que se refere o\nartigo anterior passa a denominar-se Colégio Estadual \"Infante\nD. Henrique\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A lei orçamentária do exercício\nem que se der a instalação do Colégio ora criado\nconsignará dotações necessárias a ocorrer às respectivas despesas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 9 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09164",
+   "short": "Lei 9164/1965",
+   "title": "Lei nº 9.164, de 08/12/1965 (Dispõe sobre a criação de uma Delegacia de Polícia, de 5.ª classe, no Município, de Nova Luzitânia)",
+   "url": "https://www.al.sp.gov.br/norma/45074",
+   "first_law": "lei-1965-09164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9164-08.12.1965.html",
+     "sha256": "7ca012d3b8bfb0c77cc4cb1bf96c7cf6bffc4ca9ff486a6ca2892b173d9bd24c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.164, DE 8 DE DEZEMBRO DE 1965\nDispõe sôbre a\ncriação de uma Delegacia de Polícia, de 5.ª\nclasse, no Município, de Nova Luzitânia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É criada uma Delegacia de Polícia, de 5.ª classe, em Nova Luzitânia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A lei orçamentária do\nexercício em que se der a instalação da Delegacia\nora criada consignará dotações adequadas ao\ncusteio das respectivas despesas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nCantídio Nogueira Sampaio\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 9 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09168",
+   "short": "Lei 9168/1965",
+   "title": "Lei nº 9.168, de 13/12/1965 (Declara de utilidade pública a \"Sociedade dos Padres Oblatos de Maria Imaculada para Missões entre os Pobres\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/45078",
+   "first_law": "lei-1965-09168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9168-13.12.1965.html",
+     "sha256": "973d9e6ede58a722c79997c8e6ab7d987c68598412762a03c25d436cfa1f6dc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.168, DE 13 DE DEZEMBRO DE 1965\nDeclara de utilidade\npública a \"Sociedade dos Padres Oblatos de Maria Imaculada para\nMissões entre os Pobres\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a \"Sociedade dos Padres Oblatos\nde Maria Imaculada para Missões entre os Pobres\", com sede na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 13 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09171",
+   "short": "Lei 9171/1965",
+   "title": "Lei nº 9.171, de 13/12/1965 (Declara de utilidade pública a Associação Cultural \"Luiz Gama\" - ASSOLUGA - com sede em Franca)",
+   "url": "https://www.al.sp.gov.br/norma/45083",
+   "first_law": "lei-1965-09171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9171-13.12.1965.html",
+     "sha256": "1cd8c2bc5cde5465836c5e95972a05cdf75f234d80cdc97f93875b3502a72d07",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.171, DE 13 DE DEZEMBRO DE 1965\nDeclara de utilidade pública a Associação Cultural \"Luiz Gama\" - ASSOLUGA - com sede em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarada de utilidade pública a Associação\nCultural \"Luiz Gama\" - ASSOLUGA - com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de dezembio de 1965.\nADHEMAR PEREIRA DE BARROS\nJulio D'Elboux Guimarães\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócio: de Govêrno, aos 13 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09172",
+   "short": "Lei 9172/1965",
+   "title": "Lei nº 9.172, de 13/12/1965 (Dispõe sobre concessão de pensão)",
+   "url": "https://www.al.sp.gov.br/norma/45084",
+   "first_law": "lei-1965-09172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9172-13.12.1965.html",
+     "sha256": "2e47732dc9531eb20c6f33476b5a2e709bb910cfbc2ae6c7ee0eb9fd18fe1c6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.172, DE 13 DE DEZEMBRO DE 1965\nDispõe sôbre concessão de pensão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É concedida a D. Maria de Lourdes\nSouza, viúva de Lino de Souza, ex-combantente do Movimento\nConstitucionalista de 1932, uma pensão mensal, intransferível e vitalícia, de CrS 50.000 (cinquenta mil\ncruzeiros).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A pensão de que trata esta lei será devida enquanto perdurar a viuvez da beneficiária.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A despesa com a execução desta\nlei correrá à conta da verba n. 351-3.2.4.0-1300/4, do\norçamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de suas publicações.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 13 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Adolpho da Silva Gordo\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 13 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1965-09179",
+   "short": "Lei 9179/1965",
+   "title": "Lei nº 9.179, de 13/12/1965 (Transforma em Instituto de Educação o Colégio Estadual e Escola Normal \"Prof. Henrique Morato\", de Matão)",
+   "url": "https://www.al.sp.gov.br/norma/45091",
+   "first_law": "lei-1965-09179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1965-12-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1965/lei-9179-13.12.1965.html",
+     "sha256": "ff67e6d6db6a10ed79b5a7d8ce612b35a4ac372c64a9d68af5be0118630d0c4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 9.179, DE 13 DE DEZEMBRO DE 1965\nTransforma em Instituto de\nEducação o Colégio Estadual e Escola Normal \"Prof.\nHenrique Morato\", de Matão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ntransformado em Instituto de Educação o Colégio\nEstadual e Escola Normal \"Prof. Henrique Morato\", de Matão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O estabelecimento de ensino de que trata o\nartigo anterior denominar-se-á Instituto de\nEducação \"Prof. Henrique Morato\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - A lei orçamentária do\nexercício em que se der a instalação do Instituto\nde Educação ora criado consignará\ndotações necessárias a ocorrer às\nrespectivas despesas.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Revogam-se as disposições em contrário.\nPalácio dos Bandeirantes, 13 de dezembro de 1965.\nADHEMAR PEREIRA DE BARROS\nJosé Carlos de Ataliba Nogueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 13 de dezembro de 1965.\nMiguel Sansígolo\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

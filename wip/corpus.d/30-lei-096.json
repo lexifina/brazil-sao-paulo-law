@@ -1,0 +1,2202 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1979-01935": {
+   "label": "Lei nº 1.935, de 11/01/1979",
+   "title": "Declara de interesse turístico a \"Festa do Clima\" realizada anualmente em São Carlos.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01936": {
+   "label": "Lei nº 1.936, de 11/01/1979",
+   "title": "Declara de utilidade pública a \"Instituição Espírita Nosso Lar\", com sede em Franca.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01937": {
+   "label": "Lei nº 1.937, de 11/01/1979",
+   "title": "Declara de utilidade pública a \"Casa de Emmanuel - Benção de Paz\", com sede em Ribeirão Preto.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31107",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01938": {
+   "label": "Lei nº 1.938, de 11/01/1979",
+   "title": "Dá nova redação ao art. 1º da <a target='_blank' class='anotacao-link' href='/norma/30228'>Lei nº 1.590/78</a>, que dispõe sobre a denominação da 2ª EEPG de Araçatuba.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01939": {
+   "label": "Lei nº 1.939, de 11/01/1979",
+   "title": "Dá denominação de \"Prof. José do Prado Silveira\" à EEPG de Vila Palmares, em Santo André.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01940": {
+   "label": "Lei nº 1.940, de 11/01/1979",
+   "title": "Dá denominação de \"Prof. Benedicto Caldeira\" à EEPG de Vila Jaguaribe, em Osasco.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01941": {
+   "label": "Lei nº 1.941, de 11/01/1979",
+   "title": "Dá denominação de \"Gertrudes Eder\" à EEPG do Jardim Hitoshi, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01942": {
+   "label": "Lei nº 1.942, de 11/01/1979",
+   "title": "Declara de utilidade pública a Sociedade de Assistência Social \"Luz do Mundo\", com sede em Araraquara.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01943": {
+   "label": "Lei nº 1.943, de 11/01/1979",
+   "title": "Dá denominação de \"Profª Roberta Maria Lopes Chaves\" à EEPG do Jardim Bethel, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01944": {
+   "label": "Lei nº 1.944, de 11/01/1979",
+   "title": "Dá denominação de \"Delço Mazetto\" ao Ginásio de Esportes de Palmital.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01945": {
+   "label": "Lei nº 1.945, de 11/01/1979",
+   "title": "Declara de utilidade pública a sociedade \"Clube de Turismo, Organização e Previdência\", com sede na Cidade de Deus, Município de Osasco.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01946": {
+   "label": "Lei nº 1.946, de 11/01/1979",
+   "title": "Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais - APAE\", com sede em Olímpia.",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01947": {
+   "label": "Lei nº 1.947, de 11/01/1979",
+   "title": "Autoriza a Fazenda do Estado a constituir servidão de passagem em favor da Companhia Energética de São Paulo - CESP",
+   "kind": "law",
+   "enacted": "1979-01-11",
+   "published": "1979-01-12",
+   "url": "https://www.al.sp.gov.br/norma/31132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01948": {
+   "label": "Lei nº 1.948, de 04/04/1979",
+   "title": "Dá denominação de \"Prof. Aurelino Leal\" à EEPG(A) de Vila Ercília, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1979-04-04",
+   "published": "1979-04-05",
+   "url": "https://www.al.sp.gov.br/norma/31134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01949": {
+   "label": "Lei nº 1.949, de 04/04/1979",
+   "title": "Dispõe sobre a criação da Reserva Florestal do Morro Grande e dá outras providências",
+   "kind": "law",
+   "enacted": "1979-04-04",
+   "published": "1979-04-05",
+   "url": "https://www.al.sp.gov.br/norma/31136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01950": {
+   "label": "Lei nº 1.950, de 06/04/1979",
+   "title": "Dá denominação de \"Dr. Osmar Maciel\" ao Centro de Saúde V de Guareí.",
+   "kind": "law",
+   "enacted": "1979-04-06",
+   "published": "1979-04-07",
+   "url": "https://www.al.sp.gov.br/norma/31142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01952": {
+   "label": "Lei nº 1.952, de 10/04/1979",
+   "title": "Dá denominação de \"Victório Fornasaro\" à EEPG Sul Americana, em Carapicuíba, Delegacia de Ensino de Carapicuíba.",
+   "kind": "law",
+   "enacted": "1979-04-10",
+   "published": "1979-04-11",
+   "url": "https://www.al.sp.gov.br/norma/31146",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01953": {
+   "label": "Lei nº 1.953, de 10/04/1979",
+   "title": "Dispõe sobre as finalidades do Fundo de Construção da Universidade de São Paulo",
+   "kind": "law",
+   "enacted": "1979-04-10",
+   "published": "1979-04-11",
+   "url": "https://www.al.sp.gov.br/norma/31148",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01954": {
+   "label": "Lei nº 1.954, de 10/04/1979",
+   "title": "Dá denominação de \"Prof. Joaquim do Marco\" à EEPG(A) de Vila Prudente, na Capital.",
+   "kind": "law",
+   "enacted": "1979-04-10",
+   "published": "1979-04-11",
+   "url": "https://www.al.sp.gov.br/norma/31150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01955": {
+   "label": "Lei nº 1.955, de 16/04/1979",
+   "title": "Dá denominação de \"José Siqueira Bueno\" à EEPG de Batatuba, em Piracaia.",
+   "kind": "law",
+   "enacted": "1979-04-16",
+   "published": "1979-04-17",
+   "url": "https://www.al.sp.gov.br/norma/31152",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01956": {
+   "label": "Lei nº 1.956, de 23/04/1979",
+   "title": "Dá denominação de \"Vereador Leolino dos Santos\" à EEPG do Jardim Odete, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1979-04-23",
+   "published": "1979-04-24",
+   "url": "https://www.al.sp.gov.br/norma/31154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01957": {
+   "label": "Lei nº 1.957, de 23/04/1979",
+   "title": "Dá denominação de \"Floriano de Camargo Barros\" ao trecho da Rodovia SP-143, compreendido entre o Município de Cesário Lange e a Rodovia SP-300.",
+   "kind": "law",
+   "enacted": "1979-04-23",
+   "published": "1979-04-24",
+   "url": "https://www.al.sp.gov.br/norma/31156",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01958": {
+   "label": "Lei nº 1.958, de 27/04/1979",
+   "title": "Dá denominação de \"Prof. Benedito Modesto de Paula\" à EEPG(A) do Jardim Dr. Cássio Paschoal Padovani, em São Pedro.",
+   "kind": "law",
+   "enacted": "1979-04-27",
+   "published": "1979-04-28",
+   "url": "https://www.al.sp.gov.br/norma/31158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01959": {
+   "label": "Lei nº 1.959, de 27/04/1979",
+   "title": "Dá denominação de \"Prof. Antonio Manoel Pedroso de Castro\" à EEPG de Vila Marilu, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1979-04-27",
+   "published": "1979-04-28",
+   "url": "https://www.al.sp.gov.br/norma/31160",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01960": {
+   "label": "Lei nº 1.960, de 27/04/1979",
+   "title": "Dá denominação de \"Prof. Matheus Leite de Abreu\" à EESG de Mirassol (Agrícola).",
+   "kind": "law",
+   "enacted": "1979-04-27",
+   "published": "1979-04-28",
+   "url": "https://www.al.sp.gov.br/norma/31167",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01961": {
+   "label": "Lei nº 1.961, de 27/04/1979",
+   "title": "Dá denominação de \"Francisco de Almeida\" ao acesso que liga o Município de Porangaba à Rodovia Castello Branco (SP-280).",
+   "kind": "law",
+   "enacted": "1979-04-27",
+   "published": "1979-04-28",
+   "url": "https://www.al.sp.gov.br/norma/31169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01962": {
+   "label": "Lei nº 1.962, de 30/04/1979",
+   "title": "Declara de utilidade pública a \"União Espírita Nosso Lar\", com sede em Jaboticabal.",
+   "kind": "law",
+   "enacted": "1979-04-30",
+   "published": "1979-05-01",
+   "url": "https://www.al.sp.gov.br/norma/31171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01963": {
+   "label": "Lei nº 1.963, de 30/04/1979",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Patrocínio Paulista, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1979-04-30",
+   "published": "1979-05-01",
+   "url": "https://www.al.sp.gov.br/norma/31173",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01964": {
+   "label": "Lei nº 1.964, de 30/04/1979",
+   "title": "Dá denominação de \"Profª Elvira Lefreve Salles Nemer\" à EEPG de Barueri, em Barueri.",
+   "kind": "law",
+   "enacted": "1979-04-30",
+   "published": "1979-05-01",
+   "url": "https://www.al.sp.gov.br/norma/31175",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01965": {
+   "label": "Lei nº 1.965, de 30/04/1979",
+   "title": "Declara de utilidade pública o \"Grupo Espírita Cairbar Schutel\", com sede em Diadema.",
+   "kind": "law",
+   "enacted": "1979-04-30",
+   "published": "1979-05-01",
+   "url": "https://www.al.sp.gov.br/norma/31177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01966": {
+   "label": "Lei nº 1.966, de 30/04/1979",
+   "title": "Declara de utilidade pública a \"Sociedade de Amparo Fraterno Casa do Caminho\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-04-30",
+   "published": "1979-05-01",
+   "url": "https://www.al.sp.gov.br/norma/31179",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01967": {
+   "label": "Lei nº 1.967, de 04/05/1979",
+   "title": "Declara de utilidade pública o \"Albergue Leão Marcondes\", com sede em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1979-05-04",
+   "published": "1979-05-05",
+   "url": "https://www.al.sp.gov.br/norma/31181",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01968": {
+   "label": "Lei nº 1.968, de 04/05/1979",
+   "title": "Declara de utilidade pública o \"Templo Israelita Brasileiro Ohel Yaacov\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1979-05-04",
+   "published": "1979-05-05",
+   "url": "https://www.al.sp.gov.br/norma/31183",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01969": {
+   "label": "Lei nº 1.969, de 08/05/1979",
+   "title": "Dá denominação de \"Dr. João Thienne\" à EEPSG de Nova Odessa.",
+   "kind": "law",
+   "enacted": "1979-05-08",
+   "published": "1979-05-09",
+   "url": "https://www.al.sp.gov.br/norma/31185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01970": {
+   "label": "Lei nº 1.970, de 08/05/1979",
+   "title": "Dá denominação de  \"José Sartorelli\" ao acesso rodoviário (SP-115) que liga o município de Iperó à Rodovia Castello Branco (SP-280).",
+   "kind": "law",
+   "enacted": "1979-05-08",
+   "published": "1979-05-09",
+   "url": "https://www.al.sp.gov.br/norma/31191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01971": {
+   "label": "Lei nº 1.971, de 08/05/1979",
+   "title": "Institui a \"Semana da Educação\", a ser comemorada, anualmente, no período de 09 a 15 de outubro.",
+   "kind": "law",
+   "enacted": "1979-05-08",
+   "published": "1979-05-09",
+   "url": "https://www.al.sp.gov.br/norma/31193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01972": {
+   "label": "Lei nº 1.972, de 14/05/1979",
+   "title": "Dá denominação de \"Julia de Castro Carneiro\" à EEPG do Bairro do Crispim, em Itapecerica da Serra.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01973": {
+   "label": "Lei nº 1.973, de 14/05/1979",
+   "title": "Dá denominação a estabelecimentos de ensino situados em Dois Córregos",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01974": {
+   "label": "Lei nº 1.974, de 14/05/1979",
+   "title": "Dá denominação de \"Leôncio Nascimento\" ao Centro de Saúde V de Serra Azul.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01975": {
+   "label": "Lei nº 1.975, de 14/05/1979",
+   "title": "Dá denominação de \"Santiago França\" à via de acesso que liga a cidade de São Miguel Arcanjo à Rodovia SP -127.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31201",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01976": {
+   "label": "Lei nº 1.976, de 14/05/1979",
+   "title": "Dá denominação de \"Oswaldo Sammartino\" à EEPG do Jardim Lindomar, em Jandira.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31203",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01977": {
+   "label": "Lei nº 1.977, de 14/05/1979",
+   "title": "Dá denominação de \"Leonidio de Souza Barros\" à via de acesso da Rodovia Raposo Tavares (SP-270) à cidade de Sarapuí.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01978": {
+   "label": "Lei nº 1.978, de 14/05/1979",
+   "title": "Dá denominação de \"Dr. Mitsusada Umetani\" à EEPG de Pereira Barreto.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01979": {
+   "label": "Lei nº 1.979, de 14/05/1979",
+   "title": "Dá denominação de \"Vereador José Berto\" à via de acesso que liga o Município de Borá à Rodovia SP-421, Paraguaçu Paulista - Marília.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31209",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01980": {
+   "label": "Lei nº 1.980, de 14/05/1979",
+   "title": "Dá denominação de \"2º Sargento PM Luciano Arvaldo Covolan\" à via de acesso que liga a SP-300 (Marechal Rondon) à SP-425 (Assis Chateaubriand).",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01981": {
+   "label": "Lei nº 1.981, de 14/05/1979",
+   "title": "Dá denominação de \"Deputado Aldo Lupo\" à Rodovia SP-257, que liga o Município de Araraquara ao de Rincão.",
+   "kind": "law",
+   "enacted": "1979-05-14",
+   "published": "1979-05-15",
+   "url": "https://www.al.sp.gov.br/norma/31219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01982": {
+   "label": "Lei nº 1.982, de 16/05/1979",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER, a alienar, por doação, ao Município de Araraquara, imóvel ali situado",
+   "kind": "law",
+   "enacted": "1979-05-16",
+   "published": "1979-05-17",
+   "url": "https://www.al.sp.gov.br/norma/31221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01983": {
+   "label": "Lei nº 1.983, de 16/05/1979",
+   "title": "Dá denominação de \"Profª Fanny Monzoni Santos\" à EEPG de Vila Yolanda, em Osasco.",
+   "kind": "law",
+   "enacted": "1979-05-16",
+   "published": "1979-05-17",
+   "url": "https://www.al.sp.gov.br/norma/31223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01984": {
+   "label": "Lei nº 1.984, de 16/05/1979",
+   "title": "Dá denominação de \"Profª Deolinda Copelli de Souza Lima\" à EEPG de Vila Nambi, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1979-05-16",
+   "published": "1979-05-17",
+   "url": "https://www.al.sp.gov.br/norma/31225",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1979-01985": {
+   "label": "Lei nº 1.985, de 16/05/1979",
+   "title": "Dá denominação de \"Rotary Club\" à EEPG do Bairro de Anhangabaú, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1979-05-16",
+   "published": "1979-05-17",
+   "url": "https://www.al.sp.gov.br/norma/31227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1979-01935",
+   "short": "Lei 1935/1979",
+   "title": "Lei nº 1.935, de 11/01/1979 (Declara de interesse turístico a \"Festa do Clima\" realizada anualmente em São Carlos.)",
+   "url": "https://www.al.sp.gov.br/norma/31103",
+   "first_law": "lei-1979-01935",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1935-11.01.1979.html",
+     "sha256": "d5f64f5bb11277fc8eb10d301f528ca828245ba3ed66f8c0680012c466211c6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.935, DE 11 DE JANEIRO DE 1979\nDeclara de interesse turístico a \"Festa do Clima\" realizada anualmente em São Carlos.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - É declarada de interesse turístico a «Festa do Clima», realizada, anualmente, de 21 de abril a 1° de maio, na cidade de São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nRuy Silva\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01936",
+   "short": "Lei 1936/1979",
+   "title": "Lei nº 1.936, de 11/01/1979 (Declara de utilidade pública a \"Instituição Espírita Nosso Lar\", com sede em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/31105",
+   "first_law": "lei-1979-01936",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1936-11.01.1979.html",
+     "sha256": "f9199e6709be50e941cd90485af837d3a8195fd8e9a373d84b72ec1a29e7c6d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.936, DE 11 DE JANEIRO DE 1979\nDeclara de utilidade pública a Instituição Espírita «Nosso Lar», com sede em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarada de utilidade pública a\nInstituição Espírita «Nosso Lar», com\nsede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 11 de\njaneiro de 1979.\nPAULO EGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da Secretaria da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01937",
+   "short": "Lei 1937/1979",
+   "title": "Lei nº 1.937, de 11/01/1979 (Declara de utilidade pública a \"Casa de Emmanuel - Benção de Paz\", com sede em Ribeirão Preto.)",
+   "url": "https://www.al.sp.gov.br/norma/31107",
+   "first_law": "lei-1979-01937",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1937-11.01.1979.html",
+     "sha256": "7261c4d1012a35eb82ea7f594d3156dd79588ffd7eb7b9a4d77708d4c05a5c46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.937, DE 11 DE JANEIRO DE 1979\nDeclara de utilidade pública a Casa de Emmanuel - Benção de Paz, com sede em Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Casa de Emmanuel - Benção de Paz, com sede em\nRibeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da Secretaria da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01938",
+   "short": "Lei 1938/1979",
+   "title": "Lei nº 1.938, de 11/01/1979",
+   "url": "https://www.al.sp.gov.br/norma/31109",
+   "first_law": "lei-1979-01938",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1938-11.01.1979.html",
+     "sha256": "db89165332734970e3f6feaf0cce3306d56a465184d3691f2843f6c9f2fb6208",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.938, DE 11 DE JANEIRO DE 1979\nDá nova redação ao Artigo 1.° da Lei n. 1.590, de 17 de abril de 1978\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 1° da Lei n. 1.590, de 17 de abril de 1978, passa a vigorar com a seguinte redação:\n«Artigo 1.° - Passa a denominar-se «Dr. Joubert de\nCarvalho» a 2.ª Escola Estadual de 1.° Grau de\nAraçatuba, em Araçatuba».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação, retroagindo os seus efeitos a 18 de abril de 1978.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01939",
+   "short": "Lei 1939/1979",
+   "title": "Lei nº 1.939, de 11/01/1979 (Dá denominação de \"Prof. José do Prado Silveira\" à EEPG de Vila Palmares, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/31111",
+   "first_law": "lei-1979-01939",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1939-11.01.1979.html",
+     "sha256": "4666cd02f77cb040635665c1a5b4a760ebfa6b4419241dd70cf3e2570ec109de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.939, DE 11 DE JANEIRO DE 1979\nDá a\ndenominação de «Prof. José do Prado\nSilveira» à Escola Estadual de 1.° Grau de Vila\nPalmares, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. José\ndo Prado Silveira» a Escola Estadual de 1.° Grau de Vila\nPalmares, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01940",
+   "short": "Lei 1940/1979",
+   "title": "Lei nº 1.940, de 11/01/1979 (Dá denominação de \"Prof. Benedicto Caldeira\" à EEPG de Vila Jaguaribe, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/31118",
+   "first_law": "lei-1979-01940",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1940-11.01.1979.html",
+     "sha256": "036b76557f42621b6e588d82df000c73604eb2696de0c8df6021c32c9216aed3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.940, DE 11 DE JANEIRO DE 1979\nDá\na denominação de \"Prof. Benedicto Caldeira\" à\nEscola Estadual de 1.° Grau de Vila Jaguaribe, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Benedicto Caldeira\" a Escola Estadual de 1.° Grau de Vila Jaguaribe, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa; aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01941",
+   "short": "Lei 1941/1979",
+   "title": "Lei nº 1.941, de 11/01/1979 (Dá denominação de \"Gertrudes Eder\" à EEPG do Jardim Hitoshi, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/31120",
+   "first_law": "lei-1979-01941",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/original-lei-1941-11.01.1979.html",
+     "sha256": "3f27753221ed212534da9e1323351d82b8236a92ab05885cf2f8806467ba72a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.941, DE 11 DE JANEIRO DE 1979\nDá denominação de \"Gertrudes Eder\" à EEPG do Jardim Hitoshi, em Itapecerica da Serra.\nO GOVERNADOR DO ESTADO DE SÃO PAULO.\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Gertrudes Eder\" a Escola Estadual de 1º Grau do Jardim Hitoshi, em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01942",
+   "short": "Lei 1942/1979",
+   "title": "Lei nº 1.942, de 11/01/1979 (Declara de utilidade pública a Sociedade de Assistência Social \"Luz do Mundo\", com sede em Araraquara.)",
+   "url": "https://www.al.sp.gov.br/norma/31122",
+   "first_law": "lei-1979-01942",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1942-11.01.1979.html",
+     "sha256": "16f03da717c5f217fb938be93b29138e22a41b3e22bd06420dc78f462d784832",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.942, DE 11 DE JANEIRO DE 1979\nDeclara de utilidade pública a Sociedade de Assistência Social \"Luz do Mundo\", com sede em Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Sociedade de Assistência\nSocial \"Luz do Mundo\", com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da Secretaria da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01943",
+   "short": "Lei 1943/1979",
+   "title": "Lei nº 1.943, de 11/01/1979 (Dá denominação de \"Profª Roberta Maria Lopes Chaves\" à EEPG do Jardim Bethel, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/31124",
+   "first_law": "lei-1979-01943",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1943-11.01.1979.html",
+     "sha256": "3cef46b2bd0e0cf7cf6727d18a0e3b02a8a26778dd9d90e6c5ff2f77d75c9293",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.943, DE 11 DE JANEIRO DE 1979\nDá a\ndenominação de «Prof.ª Roberta Maria Lopes\nChaves» à Escola Estadual de 1.° Grau do Jardim\nBethel, em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof.ª Roberta Maria Lopes Chaves» a Escola\nEstadual de 1.° Grau do Jardim Bethel, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01944",
+   "short": "Lei 1944/1979",
+   "title": "Lei nº 1.944, de 11/01/1979 (Dá denominação de \"Delço Mazetto\" ao Ginásio de Esportes de Palmital.)",
+   "url": "https://www.al.sp.gov.br/norma/31126",
+   "first_law": "lei-1979-01944",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1944-11.01.1979.html",
+     "sha256": "06337494395a38292f3ebdb05d65746964c0ebd15f12bb813273a8a59c754a43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.944, DE 11 DE JANEIRO DE 1979\nDá a denominação de «Delço Mazetto» ao Ginásio de Esportes de Palmital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Delço Mazetto» o Ginásio de Esportes de Palmital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nRuy Silva\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01945",
+   "short": "Lei 1945/1979",
+   "title": "Lei nº 1.945, de 11/01/1979 (Declara de utilidade pública a sociedade \"Clube de Turismo, Organização e Previdência\", com sede na Cidade de Deus, Município de Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/31128",
+   "first_law": "lei-1979-01945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1945-11.01.1979.html",
+     "sha256": "4a77f96922e5b4d26661e07632656eabe3e91062fcc3fea0c99c7768dca31c1d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.945, DE 11 DE JANEIRO DE 1979\nDeclara de utilidade\npública a sociedade «Clube de Turismo,\nOrganização e Previdência», com sede na\nCidade de Deus, Município de Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a sociedade «CIube de\nTurismo, Organização e Previdência», com sede\nna Cidade de Deus, Município de Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da Secretaria da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nRuy Silva\nSecretário de Esportes e Turismo\nPublicada na\nAssessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01946",
+   "short": "Lei 1946/1979",
+   "title": "Lei nº 1.946, de 11/01/1979 (Declara de utilidade pública a \"Associação de Pais e Amigos dos Excepcionais - APAE\", com sede em Olímpia.)",
+   "url": "https://www.al.sp.gov.br/norma/31130",
+   "first_law": "lei-1979-01946",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1946-11.01.1979.html",
+     "sha256": "76ff1b6cda61eec233f67ba60b17dea0326d219368a879a4c7565834d7d04dc0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.946, DE 11 DE JANEIRO DE 1979\nDeclara de utilidade\npública a «Associação de Pais e Amigos dos\nExcepcionais» (A.P.A.E.), com sede em Olímpia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na «Associação de Pais e Amigos dos Excepcionais\n(A.P.A.E.), com sede em Olímpia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO EGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da Secretaria da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01947",
+   "short": "Lei 1947/1979",
+   "title": "Lei nº 1.947, de 11/01/1979 (Autoriza a Fazenda do Estado a constituir servidão de passagem em favor da Companhia Energética de São Paulo - CESP)",
+   "url": "https://www.al.sp.gov.br/norma/31132",
+   "first_law": "lei-1979-01947",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-01-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1947-11.01.1979.html",
+     "sha256": "6ea6d3e2b9f9a62ffaf62702a9e3bc2e3d03fc5c1ad7fc252c83bb25fd80baaf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.947, DE 11 DE JANEIRO DE 1979\nAutoriza\na Fazenda do Estado a constituir servidão de passagem em favor\nda Companhia Energética de São Paulo - CESP\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a constituir, em fator da\nCompanhia Energética de São Paulo - CESP, servidão\nde passagem de linha de transmissão de energia elétrica,\nem faixa de terras de sua propriedade, subdividida em três\náreas distintas, localizada no Parque Estadual de Campos do\nJordão, caracterizada na Planta n.º 4.435, da\nProcuradoria Geral do Estado. assim descrita e confrontada:\nÁrea \"A\" - inicia no ponto 1, situado a 92m (noventa e\ndois metros) do ponto A, localizado no canto esquerdo da ponte sobre\no Rio Sapucaí-Guaçu. Do ponto 1 segue a montante com\nrumo 68º47'SE, na distância de 46m (quarenta e seis\nmetros), até o ponto 2, segue com rumo de 61º50'SE, na\ndistância de 48m (quarenta e oito metros), até o ponto\n3; segue com rumo de 33º07'SE, na distância de 46m\n(quarenta e seis metros), até o ponto 4; segue com rumo\n48º23'SE, na distância de 21m (vinte e um metros),\naté o\nponto 5; segue com rumo 54º45'SE, na distância de 59m\n(cinquenta e nove metros), até o ponto 6; segue com rumo\n46º38'SE, na distância de 67m (sessenta e sete metros),\naté o ponto 7; segue com rumo 48º35'SE, na distância\nde 55m (cinquenta e cinco metros) transpondo uma lagoa, até o\nponto 8; segue com rumo 46º08'SE, na distância de 53m\n(cinquenta e três metros), transpondo o Rio\nSapucaí-Guaçu,\naté o ponto 9; segue com o rumo 56º42'SE, na\ndistância\nde 57m (cinquenta e sete metros), até o ponto 10; segue com\nrumo 88º18'SE na distância de 59m (cinquenta e nove\nmetros), até o ponto 11; segue com rumo 62º59'SE, na\ndistância de 42m (quarenta e dois metros) até o ponto\n12; segue com rumo de 88º21'NE, na distância de 52m\n(cinquenta e dois metros), até o ponto 13; segue com rumo\n87º13'SE, na distância de 46m (quarenta e seis metros),\naté o ponto 14; segue com rumo 72º13'NE na distância\nde 67m (sessenta e sete metros), transpondo o Rio\nSapucaí-Guaçu,\naté o ponto 15; segue com rumo 34º59'NE, na distância\nde 56m (cinquenta e seis metros), até o ponto 16; segue com\nrumo 69º01'NE, na distância de 69m (sessenta e nove\nmetros), até o ponto 17; segue com rumo 89º03'NE, na\ndistância de 50m (cinquenta metros), até o ponto 18;\nsegue com rumo 76º44'SE, na distância de 47m (quarenta e\nsete metros), até o ponto 19; segue com rumo 78º21'NE, na\ndistância de 65m (sessenta e cinco metros), até o ponto\n20; segue com rumo 87º01'SE na distância de 81m (oitenta\ne um metros), até o ponto 21; segue com rumo 53º20'NE,\nna distância de 67m (sessenta e sete metros), até o\nponto 22; segue com rumo 24º40'NE, na distância de 56m\n(cinquenta e seis metros), até o ponto 23; segue com rumo\n59º55'NE, na distância de 189m (cento e oitenta e nove\nmetros), transpondo a estrada municipal, até o ponto 24; segue\ncom rumo 2º00'NE, na distância de 32m (trinta e dois\nmetros), até o ponto 25; segue com rumo 45º20'NE, na\ndistância de 203m (duzentos e três metros), transpondo a\nestrada municipal, até o ponto 26; segue com rumo 82º36'NE,\nna distância de 113m (cento e treze metros), até o\nponto 27; segue com rumo 89º29'SE, na distância de 30m\n(trinta metros), até o ponto 28; segue com rumo 66º10'SE,\nna distância de 89m (oitenta e nove metros), até o\nponto 29; segue com rumo 74º42'SE, na distância de 209m\n(duzentos e nove metros), até o ponto 30; segue com rumo\n73º39'NE, na distância de 99m (noventa e nove metros),\ntranspondo o Rio Sapucaí-Guaçu, até o ponto 31;\nsegue com rumo 43º41'NE, na distância de 46m (quarenta e\nseis metros), até o ponto 32; segue com rumo 20º06'NE,\nna distância de 84m (oitenta e quatro metros), transpondo um\ncórrego, até o ponto 33; segue com rumo 53º09'NE,\nna distância de 80m (oitenta metros), até o ponto 34,\nsituado à margem esquerda do Ribeirão do Casquilho, que\né a divisa natural com a propriedade pertencente a Francisco\nBarros\nde Campos e até onde o perímetro descrito confina com\npropriedade da Fazenda do Estado, sob administração da\nSecretaria da Agricultura; daí, segue a montante pela referida\nmargem esquerda, na distância de 30m (trinta metros), até\no ponto 27; segue com rumo 89º29'SE, na distância de 36m\n(trinta (noventa e seis metros), até o ponto 36; segue com\nrumo 20º06'SW, na distância de 82m (oitenta e dois\nmetros), transpondo um córrego, até o ponto 37; segue\ncom rumo 43º41'SW, na distância de 56m (cinquenta e seis\nmetros), até o ponto 38; segue com rumo 73º39'SW, na\ndistância de 111m (cento e onze metros), transpondo o Rio\nSapucaí-Guaçu, até o ponto 39; segue com rumo de\n74º42'NW, na distância de 217m (duzentos e dezessete\nmetros), até o ponto 40; segue com rumo 66º10'NW, na\ndistância de 85m (oitenta e cinco metros), até o ponto\n41; segue com rumo 89º29'NW, na distância de 25m (vinte\ne cinco metros), até o ponto 42; segue com rumo 82º36'SW,\nna distância de 106m (cento e seis metros), até o\nponto 43; segue com rumo 45º20'SW, na distância de 187m\n(cento e oitenta e sete metros), transpondo a estrada municipal,\naté o ponto 44; segue com rumo 2º00'SW, na distância\nde 37m (trinta e sete metros), até o ponto 45; segue com o\nrumo 59º55'SW, na distância de 194m (cento e noventa e\nquatro metros), transpondo a estrada municipal, até o ponto\n46; segue com rumo 24º40'SW, na distância de 61m\n(sessenta e um metros), até o ponto 47; segue com rumo\n53º20'SW, na distância de 80m (oitenta metros), até o\nponto\n48; segue com rumo 87º01'NW, na distância de 84m\n(oitenta e quatro metros), até o ponto 49; segue com rumo\n78º21'SW, na distância de 68m (sessenta e oito metros),\naté o ponto 50; segue com rumo 76º44'NW, na distância\nde 41m (quarenta e um metros), até o ponto 51; segue com rumo\n89º03'SW, na distância de 48m (quarenta e oito metros),\naté o ponto 52; segue com rumo 69º01'SW, na distância\nde 58m (cinquenta e oito metros), até o ponto 53; segue com\nrumo 34º59'SW, na distância de 55m (cinquenta e cinco\nmetros), até o ponto 54; segue com rumo 72º13'SW, na\ndistância de 82m (oitenta e dois metros), transpondo o Rio\nSapucaí-Guaçu, até o ponto 55; segue com rumo\n87º13'NW, na distância de 48m (quarenta e oito metros),\naté o ponto 56; segue com rumo 88º21'SW, na distância\nde 54m (cinquenta e quatro metros), até o ponto 57; segue com\nrumo 62º59'NW, na distância de 41m (quarenta e um\nmetros), até o ponto 58; segue com rumo 88º18'NW, na\ndistância de 62m (sessenta e dois metros), até o ponto\n59; segue com rumo 56º42'NW, na distância de 62m\n(sessenta e dois metros), até o ponto 60; segue com rumo\n46º08'NW, na distância de 53m (cinquenta e três\nmetros), transpondo o Rio Sapucaí-Guaçu, até\natingir o ponto 61; segue com rumo 48º35'NW, na distância\nde 55m (cinquenta e cinco metros), transpondo uma lagoa,\naté\no ponto 62; segue com rumo 46º38'NW, na distância de 66m\n(sessenta e seis metros), até o ponto 63; segue com rumo\n54º45'NW na distância de 59m (cinquenta e nove metros),\naté o ponto 64; segue com rumo 48º23'NW, na distância\nde 25m (vinte e cinco metros), até o ponto 65; segue com rumo\n33º07'NW, na distância de 44m (quarenta e quatro\nmetros), até o ponto 66: segue com rumo 61º50'NW, na\ndistância de 42m (quarenta e dois metros), até o ponto\n67; segue com rumo 68º47'NW, na distância de 48m\n(quarenta e oito metros), até o ponto 68, situado na margem\nesquerda do Rio Sapucaí-Guaçu e até onde o\nperímetro\ndescrito confina, a partir do ponto 35, com propriedade da Fazenda do\nEstado, sob a administração da Secretaria da\nAgricultura; daí, segue a montante pela referida margem\nesquerda, na distância de 20m (vinte metros) até\natingir o ponto 1 inicial, encerrando área de 48.150m²\n(quarenta e oito mil, cento e cinquenta metros quadrados).\nÁrea\n\"B\" - inicia no ponto 69, situado a 22m (vinte e dois\nmetros) do ponto B, localizado no canto esquerdo da ponte sobre o\nRibeirão do Casquilho. Do ponto 69, segue acompanhando a\nreferida margem esquerda no sentido montante do curso d'água,\ncom rumo 88º03'NE, na distância de 88m (oitenta e oito\nmetros), transpondo a estrada municipal, até o ponto 70; segue\ncom rumo 15º54'NE, na distância de 41m (quarenta e um\nmetros), até o ponto 71, situado à margem esquerda do Ribeirão\ndo Casquilho; segue acompanhando a margem esquerda no sentido\nmontante, que serve nesse trecho de divisa natural com a propriedade\nde Carlos F. Cecchini, na distância de 22m (vinte e dois\nmetros), até o ponto 72; segue com rumo 15º54'SW, na\ndistância de 67m (sessenta e sete metros), até o ponto\n73; segue com rumo 88º03'SW, na distância de 116m (cento\ne dezesseis metros), transpondo a estrada municipal, até o\nponto 74, situado à margem esquerda do Ribeirão do\nCasquilho, e em cujo trecho, a partir do ponto 72, o perímetro\ndescritivo confina com propriedade da Fazenda do Estado, sob a\nadministração da Secretaria da Agricultura; segue\nacompanhando a referida margem esquerda no sentido montante, na\ndistância de 32m (trinta e dois metros), até o ponto 69,\ninicial, encerrando área de 3.120m² (três mil,\ncento e vinte metros quadrados).\nÁrea \"C\" - inicia no ponto 75, situado a 158m (cento e cinqüenta e oito\nmetros) do ponto D, localizado a 38m (trinta e oito metros) do ponto\n71, da área \"B\". Do ponto 75, segue com rumo\n72º48'NE, na distância de 34m (trinta e quatro metros),\naté o ponto 76; segue com rumo 86º10'NE, na distância\nde 114m (cento e catorze metros), até o ponto 77; segue com\nrumo 84º29'NE, na distância de 170m (cento e setenta\nmetros), até o ponto 78; segue com rumo 84º36'NE, na\ndistância de 42m (quarenta e dois metros), até o ponto\n79; segue com rumo 78º50'NE, na distância de 159m (cento\ne cinquenta e nove metros), transpondo um córrego e um acesso\nà estrada municipal, até o ponto 80; segue com rumo\n65º30'SE, na distância de 95m (noventa e cinco metros),\naté o ponto 81; segue com rumo 73º42'SE, na distância\nde 92m (noventa e dois metros), até o ponto 82; segue com rumo\n88º36'SE, na distância de 122m (cento e vinte e dois\nmetros), desenvolvendo-se lateralmente à estrada municipal,\naté o ponto 83; segue com rumo 51º52'NE, na distância\nde 82m (oitenta e dois metros), até encontrar o ponto 84;\nsegue com rumo 41º58'NE, na distância de 92m (noventa e\ndois metros), transpondo o córrego Pinho Bravo, até o\nponto 85; segue com rumo 05º48'NE, na distância de 146m\n(cento e quarenta e seis metros), acompanhando a estrada municipal em\ncurva, até o ponto 86; segue com rumo 28º22'NE, na\ndistância de 92m (noventa e dois metros), até o ponto\n87; segue com rumo 10º03'NE, na distância de 180m (cento\ne oitenta metros), desenvolvendo-se lateralmente à estrada\nmunicipal, até o ponto 88; segue com rumo 09º52'NE, na\ndistância de 66m (sessenta e seis metros), desenvolvendo-se\nlateralmente à estrada municipal, até o ponto 89; segue\ncom rumo 80º08'SE, na distância de 20m (vinte metros),\naté o ponto 90; segue com rumo 09º52'SW, na distância\nde 66m (sessenta e seis metros), até o ponto 91; segue com\nrumo 10º03'SW, na distância de 184m (cento e oitenta e\nquatro metros), até o ponto 92; segue com rumo 28º22,SW,\nna distância de 90m (noventa metros), até o ponto 93,\nsituado na lateral da estrada municipal; segue com rumo 05º48'SW,\nna distância de 150m (cento e cinqüenta metros), até\no ponto 94, situado no leito da estrada municipal; segue com rumo\n41º58'SW, na distância de 100m (cem metros), transpondo o\ncórrego Pinho Bravo, até o ponto 95; segue com rumo\n51º52'SW, na distância de 90m (noventa metros),\ntranspondo a estrada municipal, até o ponto 86, situado à\nmargem desta; segue com rumo 88º36'NW, na distância de\n132m (cento e trinta e dois metros) até o ponto 97; segue com\nrumo 73º42'NW, na distância de 96m (noventa e seis\nmetros), tangenciando a estrada municipal em curva até o ponto\n98; segue com rumo 65º30'NW, na distância de 89m (oitenta\ne nove metros), até o ponto 99, situado na lateral da estrada\nmunicipal; segue com rumo 78º50'SW, na distância de 155m\n(cento e cinqüenta e cinco metros), desenvolvendo-se\nlateralmente à estrada municipal e transpondo o córrego,\naté o ponto 100; segue com rumo 84º36,SW, na distância\nde 42m (quarenta e dois metros), até o ponto 101; segue com\nrumo 84º29'SW, na distância de 170m (cento e setenta\nmetros), até o ponto 102; segue com rumo de 86º10'SW, na\ndistância de 112m (cento e doze metros), até o ponto\n103; segue com rumo 72º48'SW, na distância de 39m (trinta\ne nove metros), até atingir o ponto 104, situado junto à\nmargem esquerda do Ribeirão do Casquilho, confinando o\nperímetro descrito, desde o início e até esse\nponto, com propriedade da Fazenda do Estado, sob a administração\nda Secretaria da Agricultura; segue no sentido da montante pela\nreferida margem esquerda na distância de 23m (vinte e três\nmetros) até o ponto 75, inicial, encerrando a área de\n30.010m² (trinta mil e dez metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de janeiro de 1979.\nPAULO\nEGYDIO MARTINS\nDirceu de Mello\nRespondendo pelo Expediente da\nSecretaria da Justiça\nPaulo da Rocha Camargo\nSecretário\nda Agricultura\nPublicada na Assessoria Técnico-Legislativa,\naos 11 de janeiro de 1979.\nNelson Petersen da Costa\nDiretor\n(Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01948",
+   "short": "Lei 1948/1979",
+   "title": "Lei nº 1.948, de 04/04/1979 (Dá denominação de \"Prof. Aurelino Leal\" à EEPG(A) de Vila Ercília, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/31134",
+   "first_law": "lei-1979-01948",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1948-04.04.1979.html",
+     "sha256": "3902fafa5d456a0a19f8a3e5739b17d7feb0b659062ed9d4e69e653b01a2b7d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.948, DE 4 DE ABRIL DE 1979\nDá a\ndenominação de \"Prof. Aurelino Leal\" à Escola\nEstadual de 1.° Grau (Agrupada) de Vila Ercília, em\nItaquaquecetuba\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Robson Marinho, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Passa a denominar-se \"Prof. Aurelino Leal\" a\nEscola Estadual de 1.° Grau (Agrupada) de Vila Ercília, em\nItaquaquecetuba.\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de abril de 1979.\na) ROBSON MARINHO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos de abril de 1979.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01949",
+   "short": "Lei 1949/1979",
+   "title": "Lei nº 1.949, de 04/04/1979 (Dispõe sobre a criação da Reserva Florestal do Morro Grande e dá outras providências)",
+   "url": "https://www.al.sp.gov.br/norma/31136",
+   "first_law": "lei-1979-01949",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1949-04.04.1979.html",
+     "sha256": "afe034679e24935177a9a41acd5ada426e8ae28efeb7a051d1ae325974320cdb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 1.949, DE 04 DE ABRIL DE 1979\nDispõe sobre a criação da Reserva Florestal do Morro Grande e dá outras providências\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Robson Marinho, na qualidade de seu Presidente, promulgo, nos termos do § 4.° do Artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica criada a Reserva Florestal do Morro Grande, no local das matas que também são assim conhecidas e envolvem as represas da Cachoeira das Graças e Pedro Beicht, situada nas bacias interior e superior do Rio Cotia, no Município do mesmo nome, com a destinação específica de preservação da flora e fauna e proteção aos mananciais.\n§ 1.° - O local a que se refere este artigo e que fica caracterizado doravante com a denominação acima, é aquele correspondente ao da totalidade do imóvel constituído pela Fazenda Estadual no Município de Cotia, mediante desapropriações ou outras formas de aquisição, por ser necessário ao desenvolvimento do abastecimento de água da Capital.\n§ 2.° - Os limites da Reserva Florestal abrangem toda a extensão das terras que correspondem ao referido imóvel e integram atualmente o patrimônio da Companhia de Saneamento Básico do Estado de São Paulo - SABESP, incluindo as nascentes, cursos d'água e reservatórios naturais ou artificiais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Para os fins do artigo anterior, as florestas e demais formas de vegetação ali existentes e reconhecidas de utilidade às terras que revestem, ficam sujeitas a regime especial do Código Florestal, Lei federal n. 4.771, de 15 de setembro de 1965, e declaradas de preservação permanente, nos termos do seu Artigo 3.°, alíneas \"a\" \"f\" e \"h\", além das que já o forem por força de seu Artigo 2.°.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Para fins da hipótese a que se refere o parágrafo 1.° do Artigo 3.° do Código Florestal, ficam estabelecidas como de utilidade pública ou interesse social maiores as finalidades previstas nesta lei, e, dessa forma, vedadas as iniciativas de obras, planos, atividades ou projetos que alterem a substância ou destinação do imóvel.\n§ 1.° - Serão permitidas apenas a introdução de melhoramentos ou construção de benfeitorias que ocorram para o aprimoramento das funções a que o imóvel se destina, bem como poderá ser tolerada a existência de servidões administrativas que se demonstre tecnicamente não poderem ser mudadas nem desviadas, nem importem na descaracterização ou desfiguração do imóvel.\n§ 2.° - A Administração adotará as medidas necessárias para que as situações decorrentes de servidões, concessões, permissões, autorizações ou convênios se ajustem às disposições e objetos desta lei e não impliquem em danos crescentes à integridade e características da Reserva Florestal.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - O imóvel da Reserva Florestal do Morro Grande fica reconhecido como bem público de uso especial nos termos da lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.° - A preservação das matas naturais protetoras do manancial, seu manejo de enriquecimento, bem como a conservação, guarda e vigilância ou administração geral desse próprio especial, segundo sua natureza florestal, ficarão a cargo do órgão competente da Administração Pública Estadual.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.° - O Poder Executivo fica autorizado a oferecer bens em permuta à Companhia de Saneamento Básico do Estado de São Paulo - SABESP, de qualquer natureza, a fim de que se produza a reversão desse próprio ao patrimônio da Fazenda Estadual.\n§ 1.° - As obras civis, linhas adutoras e equipamentos que não se incorporem definitivamente ao imóvel, poderão ser excluídos da transação mediante disposição especial a ser baixada por Ato regulamentar do Executivo, nos termos do Artigo 59 do Código Civil.\n§ 2.° - O Estado, na qualidade de acionista majoritário da Companhia de Saneamento Básico do Estado de São Paulo - SABESP, adotará as providências para que a permuta e reversão de que trata este artigo se realize dentro de 90 (noventa) dias, a contar da vigência desta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 4 de abril de 1979.\na) ROBSON MARINHO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos de abril de 1979.\na) Andaya Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01950",
+   "short": "Lei 1950/1979",
+   "title": "Lei nº 1.950, de 06/04/1979 (Dá denominação de \"Dr. Osmar Maciel\" ao Centro de Saúde V de Guareí.)",
+   "url": "https://www.al.sp.gov.br/norma/31142",
+   "first_law": "lei-1979-01950",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1950-06.04.1979.html",
+     "sha256": "1bbcb2da849e6216b28a730fb852fb74ac7087fa52f93a9d07eafba85bd05414",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.950, DE 6 DE ABRIL DE 1979\nDá a denominação de \"Dr. Osmar Maciel\" ao Centro de Saúde V de Guareí\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Passa a denominar-se \"Dr. Osmar Maciel\" o Centro de Saúde V de Guareí.\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 6 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 6 de abril de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01952",
+   "short": "Lei 1952/1979",
+   "title": "Lei nº 1.952, de 10/04/1979 (Dá denominação de \"Victório Fornasaro\" à EEPG Sul Americana, em Carapicuíba, Delegacia de Ensino de Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/31146",
+   "first_law": "lei-1979-01952",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1952-10.04.1979.html",
+     "sha256": "84dec78c51782c78cbca30d0996ee7bed61dc77362d92ae401f803be46307054",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.952, DE 10 DE ABRIL DE 1979\nDá\na denominação de \"Victório Fornasaro\" à\nEscola Estadual de 1.° Grau Sul Americana, em Carapicuíba,\nDelegacia de Ensino de Carapicuíba\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos termos do § 4.° do Artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Victório Fornasaro\" a Escola Estadual de 1.° Grau Sul Americana, em Carapicuíba, Delegacia de Ensino de Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) Andyara Klopslock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01953",
+   "short": "Lei 1953/1979",
+   "title": "Lei nº 1.953, de 10/04/1979 (Dispõe sobre as finalidades do Fundo de Construção da Universidade de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/31148",
+   "first_law": "lei-1979-01953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1953-10.04.1979.html",
+     "sha256": "a39d9e42246908b97dcf80aff454717e00229b95b7d7622fb181b31606294599",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.953, DE 10 DE ABRIL DE 1979\nDispõe sobre as finalidades do Fundo de Construção da Universidade de São Paulo\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos termos do § 4.° do Artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Fundo de Construção da Universidade de São Paulo (FUNDUSP) só poderá realizar projetos, estudos ou contratar obras para construção, melhoria ou manutenção de bens imóveis dentro dos vários «campi» das universidades estaduais, mantidas pelo Governo do Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Extraordináriamente, mediante maioria de dois terços, poderá o Conselho Universitário da USP autorizar o FUNDUSP a realizar obras e projetos não vinculados às universidades estaduais, mas reconhecidamente do interesse destas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) Andyara Klopstock, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01954",
+   "short": "Lei 1954/1979",
+   "title": "Lei nº 1.954, de 10/04/1979 (Dá denominação de \"Prof. Joaquim do Marco\" à EEPG(A) de Vila Prudente, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31150",
+   "first_law": "lei-1979-01954",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1954-10.04.1979.html",
+     "sha256": "795d8d9c182d4981ffc050326b525305d41b8836dfd2494f260ac850d0e74797",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.954, DE 10 DE ABRIL DE 1979\nDá a denominação de «Prof. Joaquim do Marco» à Escola Estadual de 1.° Grau (Agrupada) de Vila Prudente, na Capital\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos termos do § 4.° do Artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. Joaquim do Marco» a Escola Estadual de 1.° Grau (Agrupada) de Vila Prudente, Subdistrito de Vila Prudente, na Capital, criada pelo Decreto n. 11.600, de 18, publicado a 19 de maio de 1978.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 10 de abril de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01955",
+   "short": "Lei 1955/1979",
+   "title": "Lei nº 1.955, de 16/04/1979 (Dá denominação de \"José Siqueira Bueno\" à EEPG de Batatuba, em Piracaia.)",
+   "url": "https://www.al.sp.gov.br/norma/31152",
+   "first_law": "lei-1979-01955",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1955-16.04.1979.html",
+     "sha256": "ea376bf320831a102f5487ba97af7c3bf383f5c92e3790d48eb6fcaf53c8e687",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.955, DE 16 DE ABRIL DE 1979\nDá a denominação de \"José Siqueira Bueno\"\nà Escola Estadual de 1.° Grau de Batatuba, em Piracaia\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Robson Marinho, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"José Siqueira Bueno\" a Escola Estadual de 1.° Grau de Batatuba, em Piracaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, 16 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 16 de abril de 1979.\nb) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01956",
+   "short": "Lei 1956/1979",
+   "title": "Lei nº 1.956, de 23/04/1979 (Dá denominação de \"Vereador Leolino dos Santos\" à EEPG do Jardim Odete, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/31154",
+   "first_law": "lei-1979-01956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1956-23.04.1979.html",
+     "sha256": "1981236eb2c890c5114feb35ecdf5367544537aeb2e3b81623baa126fe02d1b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.956, DE 23 DE ABRIL DE 1979\nDá\na denominação de \"Vereador Leolino dos Santos\" à\nEscola Estadual de 1.º Grau do Jardim Odete, em Itaquaquecetuba\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu Robson Marinho, na qualidade de seu\nPresidente, promulgo, nos termos do § 4.º do Artigo 26 da\nConstituição do Estado (Emenda Constitucional\nn. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Vereador Leolino dos Santos\" a Escola Estadual de 1.º Grau do Jardim Odete, em Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 23 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aso 23 de abril de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01957",
+   "short": "Lei 1957/1979",
+   "title": "Lei nº 1.957, de 23/04/1979 (Dá denominação de \"Floriano de Camargo Barros\" ao trecho da Rodovia SP-143, compreendido entre o Município de Cesário Lange e a Rodovia SP-300.)",
+   "url": "https://www.al.sp.gov.br/norma/31156",
+   "first_law": "lei-1979-01957",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1957-23.04.1979.html",
+     "sha256": "82ae7e5c10f94484152b7f46bed655389825f565f3beb9964bc48f11ad3c81de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.957, DE 23 DE ABRIL DE 1979\nDá a denominação de \"Floriano de\nCamargo Barros \" ao trecho da Rodovia SP-143 compreendido entre o\nMunicípio de Cesário Lange e a Rodovia SP-300\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Robson Marinho, na qualidade\nde seu Presidente, promulgo, nos termos § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Cosntitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se \" Floriano de Camargo Barros \" o trecho da\nRodovia SP-143 compreendido entre o Município de Cesário\nLange e a Rodovia SP-300.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 23 de abril de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 23 de abril de 1979.\na) Andyra Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01958",
+   "short": "Lei 1958/1979",
+   "title": "Lei nº 1.958, de 27/04/1979 (Dá denominação de \"Prof. Benedito Modesto de Paula\" à EEPG(A) do Jardim Dr. Cássio Paschoal Padovani, em São Pedro.)",
+   "url": "https://www.al.sp.gov.br/norma/31158",
+   "first_law": "lei-1979-01958",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1958-27.04.1979.html",
+     "sha256": "889fdf051eed71a7ffcd009965f0f1da492cc2374dec9b51c973605fc87a43a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.958, DE 27 DE ABRIL DE 1979\nDá a\ndenominação de \"Prof. Benedito Modesto de Paula\" à\nEscola Estadual de 1.º Grau (Agrupada) do Jardim Dr. Cassio\nPaschoal Padovani, em São Pedro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Prof. Benedito Modesto de Paula\" a Escola Estadual de\n1.º Grau (Agrupada) do Jardim Dr. Cassio Paschoal Padovani, em São Pedro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de abril de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01959",
+   "short": "Lei 1959/1979",
+   "title": "Lei nº 1.959, de 27/04/1979 (Dá denominação de \"Prof. Antonio Manoel Pedroso de Castro\" à EEPG de Vila Marilu, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/31160",
+   "first_law": "lei-1979-01959",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1959-27.04.1979.html",
+     "sha256": "274f60fdde26cbc12a421a2c53ba7f0f7bb55aa39c6ac44aabdb1f2e3590a3d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.959, DE 27 DE ABRIL DE 1979\nDá a\ndenominação de \"Prof. Antonio Manoel Pedroso de Castro\"\nà Escola Estadual de 1.° Grau de Vila Marilu, em Itapecerica\nda Serra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Antonio Manoel\nPedroso de Castro\" a Escola Estadual de 1.º Grau de Vila Marilu,\nem Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de abril de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01960",
+   "short": "Lei 1960/1979",
+   "title": "Lei nº 1.960, de 27/04/1979 (Dá denominação de \"Prof. Matheus Leite de Abreu\" à EESG de Mirassol (Agrícola).)",
+   "url": "https://www.al.sp.gov.br/norma/31167",
+   "first_law": "lei-1979-01960",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1960-27.04.1979.html",
+     "sha256": "fb4bc54b7ee1b70f357ea5a3c1f6ea5681b3229c7cbf0023269856d3d09bb4e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.960, DE 27 DE ABRIL DE 1979\nDá a\ndenominação de \"Prof. Matheus Leite de Abreu\" à\nEscola Estadual de 2.° Grau de Mirassol (Agrícola)\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Matheus Leite de Abreu\" a Escola Estadual de 2.º Grau de Mirassol (Agrícola).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de abril de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01961",
+   "short": "Lei 1961/1979",
+   "title": "Lei nº 1.961, de 27/04/1979 (Dá denominação de \"Francisco de Almeida\" ao acesso que liga o Município de Porangaba à Rodovia Castello Branco (SP-280).)",
+   "url": "https://www.al.sp.gov.br/norma/31169",
+   "first_law": "lei-1979-01961",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-04-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1961-27.04.1979.html",
+     "sha256": "c7c01ba81d035acdf21b0b65f20df893ab9ba8980168db72579edcc5bd7d8b08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.961, DE 27 DE ABRIL DE 1979\nDá a\ndenominação de «Francisco de Almeida» ao\nacesso que liga o Município de Porangaba à Rodovia\nCastello Branco (SP-280)\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do Artigo 26\nda Constituição do Estado (Emenda Constitucional n.\n2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Francisco de\nAlmeida» o acesso que liga o Município de Porangaba\nà Rodovia Castello Branco (SP-280).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 27 de abril de 1979.\na) ROBSON MARINHO - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 27 de abril de 1979.\na) Andyara Klopstock Sproesser - Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01962",
+   "short": "Lei 1962/1979",
+   "title": "Lei nº 1.962, de 30/04/1979 (Declara de utilidade pública a \"União Espírita Nosso Lar\", com sede em Jaboticabal.)",
+   "url": "https://www.al.sp.gov.br/norma/31171",
+   "first_law": "lei-1979-01962",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1962-30.04.1979.html",
+     "sha256": "37da0fd6b1c18d2f7bbfcadeac9e06ab5938a893f9509106e0da78fe4f1594df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.962, DE 30 DE ABRIL DE 1979\nDeclara de utilidade pública a União Espírita Nosso Lar, com sede em Jaboticabal\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarada de utilidade pública a União Espírita Nosso Lar, com sede em Jaboticabal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de abril de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01963",
+   "short": "Lei 1963/1979",
+   "title": "Lei nº 1.963, de 30/04/1979 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Patrocínio Paulista, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/31173",
+   "first_law": "lei-1979-01963",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1963-30.04.1979.html",
+     "sha256": "0a2075bd5543922c3b19d3e35b795d0f6bb1370f1ad1a43e6f35acb6fb2bce6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.963, DE 30 DE ABRIL DE 1979\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Município\nde Patrocínio Paulista, imóvel situado nessa localidade\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Fica a Fazenda do Estado autorizada a alienar, por doação,\nao Município de Patrocínio, imóvel com a área\nde 2.500m² (dois mil e quinhentos metros quadrados), situado nessa\nlocalidade à Rua Tenente Joaquim Cândido, caracterizado\nna Planta n.° 5.349, da Procuradoria Geral do Estado, assim\ndescrito e confrontando:\nInicia no ponto \"A\",\nlocalidade na interseção dos alinhamentos prediais da\nRua Tenente Joaquim Cândido com o prolongamento da Rua\nExpedicionários Sapucaienses; daí, segue o alinhamento\npredial desta via pública, confrontando com a mesma na\ndistância de 50m (cinquenta metros), até encontrar o\nponto \"B\"; deste, deflete à direita e segue em linha\nreta, confrontando com próprio municipal na distância de\n50m (cinquenta metros), até encontrar o ponto \"C\";\ndeste, deflete à direita e segue em linha reta, confrontando\ncom o próprio municipal, na distância de 50m (cinquenta\nmetros), até encontrar o ponto \"D\"; deste, deflete à\ndireita e segue o alinhamento predial da Rua Tenente Joaquim Cândido,\nconfrontando com a mesma, na distância de 50m (ciquenta\nmetros), até encontrar o ponto \"A\" inicial.\nArtigo\n2.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 30 de\nabril de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira\nde Oliveira\nSecretário da Justiça\nOtávio\nCelso da Silveira\nSecretário de Esportes e Turismo\nPublicada\nna Assessoria Técnico-Legislativa, aos 30 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível\nII) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01964",
+   "short": "Lei 1964/1979",
+   "title": "Lei nº 1.964, de 30/04/1979 (Dá denominação de \"Profª Elvira Lefreve Salles Nemer\" à EEPG de Barueri, em Barueri.)",
+   "url": "https://www.al.sp.gov.br/norma/31175",
+   "first_law": "lei-1979-01964",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1964-30.04.1979.html",
+     "sha256": "8c3677224953c78141bcf2ea8b91071f5fda2080ce9ee12b81bd0a67451576f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.964, DE 30 DE ABRIL DE 1979\nDá\na denominação de «Prof.ª Elvira Lefevre\nSalles Nemer» à Escola Estadual de 1.º Grau de\nBarueri, em Barueri\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Passa a denominar-se «Prof.ª Elvira Lefevre Salles Nemer»\na Escola Estadual de 1.° Grau de Barueri, em Barueri.\nArtigo\n2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 30 de\nabril de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na\nAssessoria Técnico-Legislativa, aos 30 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível\nII) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01965",
+   "short": "Lei 1965/1979",
+   "title": "Lei nº 1.965, de 30/04/1979 (Declara de utilidade pública o \"Grupo Espírita Cairbar Schutel\", com sede em Diadema.)",
+   "url": "https://www.al.sp.gov.br/norma/31177",
+   "first_law": "lei-1979-01965",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1965-30.04.1979.html",
+     "sha256": "75fa08b73e9fe04546ee455876dd03aae1ab050ae9b346f817aeb62a5c1fd6f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.965, DE 30 DE ABRIL DE 1979\nDeclara de utilidade pública o «Grupo Espírita Cairbar Schutel», com sede em Diadema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o «Grupo Espírita Cairbar Schutel», com sede em Diadema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de abril de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Cusiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01966",
+   "short": "Lei 1966/1979",
+   "title": "Lei nº 1.966, de 30/04/1979 (Declara de utilidade pública a \"Sociedade de Amparo Fraterno Casa do Caminho\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31179",
+   "first_law": "lei-1979-01966",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1966-30.04.1979.html",
+     "sha256": "682385c949292f8918916f07de5f4613a51ef0569a1f0b6231f34a470353023e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.966, DE 30 DE ABRIL DE 1979\nDeclara de utilidade pública a Sociedade de Amparo Fraterno «Casa do Caminho», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Sociedade de Amparo Fraterno «Casa do Caminho», com sede\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de abril de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de abril de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01967",
+   "short": "Lei 1967/1979",
+   "title": "Lei nº 1.967, de 04/05/1979 (Declara de utilidade pública o \"Albergue Leão Marcondes\", com sede em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/31181",
+   "first_law": "lei-1979-01967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1967-04.05.1979.html",
+     "sha256": "6ad0bc853fafb9e06d1162104d4a113143f9590b90e1f08005d575981b7a4bd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.967, DE 4 DE MAIO DE 1979\nDeclara de utilidade pública o Albergue «Leão Marcondes», com sede em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Albergue «Leão Marcondes», com sede em São\nJosé dos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de maio de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01968",
+   "short": "Lei 1968/1979",
+   "title": "Lei nº 1.968, de 04/05/1979 (Declara de utilidade pública o \"Templo Israelita Brasileiro Ohel Yaacov\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/31183",
+   "first_law": "lei-1979-01968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1968-04.05.1979.html",
+     "sha256": "7bfa9d220db79378895c2f11af56a24d2325385228129e68e177816fd6b21ef3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.968, DE 4 DE MAIO DE 1979\nDeclara de utilidade pública o Templo Israelita Brasileiro «Ohel Yaacov», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Templo Israelita Brasileiro «Ohel Yaacov», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de maio de 1979.\nPAULO SALIM MALUF\nJosé Carlos Ferreira de Oliveira\nSecretário da Justiça\nAntonio Salim Curiati\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01969",
+   "short": "Lei 1969/1979",
+   "title": "Lei nº 1.969, de 08/05/1979 (Dá denominação de \"Dr. João Thienne\" à EEPSG de Nova Odessa.)",
+   "url": "https://www.al.sp.gov.br/norma/31185",
+   "first_law": "lei-1979-01969",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1969-08.05.1979.html",
+     "sha256": "23c23753e3a6979aa58b4c4efef1c25af11e2e6c641c8faa1798b8138f46b5ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.969, DE 8 DE MAIO DE 1979\nDá a\ndenominação de \"Dr. João Thienne\" à Escola\nEstadual de 1.° e 2.° Graus de Nova Odessa\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Passa a denominar-se \"Dr. João Thienne\" a Escola Estadual de 1.° e 2.° Graus de Nova Odessa.\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 8 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01970",
+   "short": "Lei 1970/1979",
+   "title": "Lei nº 1.970, de 08/05/1979 (Dá denominação de  \"José Sartorelli\" ao acesso rodoviário (SP-115) que liga o município de Iperó à Rodovia Castello Branco (SP-280).)",
+   "url": "https://www.al.sp.gov.br/norma/31191",
+   "first_law": "lei-1979-01970",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1970-08.05.1979.html",
+     "sha256": "366bb6236bbfd11a287326e9b2c337f9c70f5014f01b7e566613a03282a14423",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.970, DE 8 DE MAIO DE 1979\nDá a\ndenominação de \"José Sartorelli\" ao acesso\nrodoviário (SP-115) que liga o Município de Iperó\nà Rodovia Castello Branco (SP-280)\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"José Sartorelli\" o acesso rodoviário\n(SP-115) que liga o Município de Iperó à Rodovia\nCastello Branco (SP-280).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 8 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01971",
+   "short": "Lei 1971/1979",
+   "title": "Lei nº 1.971, de 08/05/1979 (Institui a \"Semana da Educação\", a ser comemorada, anualmente, no período de 09 a 15 de outubro.)",
+   "url": "https://www.al.sp.gov.br/norma/31193",
+   "first_law": "lei-1979-01971",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1971-08.05.1979.html",
+     "sha256": "48ca4862bdbbc212e1513310c48181806bd24694d82a6a63a45b41c1547f2a91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.971, DE 8 DE MAIO DE 1979\nDispõe sobre a instituição da \"Semana da Educação\"\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, ROBSON MARINHO, na qualidade\nde seu Presidente, promulgo, nos termos do § 4.° do\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\nArtigo 1.° - Fica instituída a \"Semana da\nEducação\", a ser comemorada, anualmente, no\nperíodo de 9 a 15 de outubro.\nArtigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 8 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01972",
+   "short": "Lei 1972/1979",
+   "title": "Lei nº 1.972, de 14/05/1979 (Dá denominação de \"Julia de Castro Carneiro\" à EEPG do Bairro do Crispim, em Itapecerica da Serra.)",
+   "url": "https://www.al.sp.gov.br/norma/31195",
+   "first_law": "lei-1979-01972",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1972-14.05.1979.html",
+     "sha256": "25a9cfdea31db5be6263d1e8792e3914f45bfe2b428fe2c5fc84db09d3ced81e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.972, DE 14 DE MAIO DE 1979\nDá a denominação de \"Júlia de Castro\nCarneiro\" à Escola Estadual de 1.º Grau do Bairro do\nCrispim, em Itapecerica da Serra\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo nos termos\ndo § 4.° do Artigo 26 da Constituição do Estado\n(Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Júlia de Castro Carneiro\" a Escola\nEstadual de 1.° Grau do Bairro do Crispim, em Itapecerica da Serra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock , Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01973",
+   "short": "Lei 1973/1979",
+   "title": "Lei nº 1.973, de 14/05/1979 (Dá denominação a estabelecimentos de ensino situados em Dois Córregos)",
+   "url": "https://www.al.sp.gov.br/norma/31197",
+   "first_law": "lei-1979-01973",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1973-14.05.1979.html",
+     "sha256": "2b5db25456f7a29945c0095c6d1becce8c49bff01865cc901953a52fc41948ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.973, DE 14 DE MAIO DE 1979\nDá denominação a estabelecimentos de ensino situados em Dois Córregos\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «José Alves Mira» a\nEscola Estadual de 1.º e 2.° Graus «Francisco\nSimões», de Dois Córregos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Passa a denominar-se «Francisco Simões» a\nEscola Estadual de 1.° Grau «José Alves Mira»,\nde Dois Córregos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01974",
+   "short": "Lei 1974/1979",
+   "title": "Lei nº 1.974, de 14/05/1979 (Dá denominação de \"Leôncio Nascimento\" ao Centro de Saúde V de Serra Azul.)",
+   "url": "https://www.al.sp.gov.br/norma/31199",
+   "first_law": "lei-1979-01974",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1974-14.05.1979.html",
+     "sha256": "84e70779e2a85892f2bc0387a897d81cc4bcf521d39096945f1a9ad46ddd6aae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.974, DE 14 DE MAIO DE 1979\nDá a denominação de «Leôncio Nascimento» ao Centro de Saúde V de Serra Azul\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Leôncio Nascimento» o Centro de Saúde V de Serra Azul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01975",
+   "short": "Lei 1975/1979",
+   "title": "Lei nº 1.975, de 14/05/1979 (Dá denominação de \"Santiago França\" à via de acesso que liga a cidade de São Miguel Arcanjo à Rodovia SP -127.)",
+   "url": "https://www.al.sp.gov.br/norma/31201",
+   "first_law": "lei-1979-01975",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1975-14.05.1979.html",
+     "sha256": "1c1b690d1df4e727a9205595f4c97915c98507f43dd37a87710719856a811f5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.975, DE 14 DE MAIO DE 1979\nDá a denominação de \"Santiago França\"\nà via de acesso que liga a cidade de São Miguel Arcanjo\nà Rodovia SP-127\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.º do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se \"Santiago França\" a via de acesso que liga\na cidade de São Miguel Arcanjo à Rodovia SP-127.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01976",
+   "short": "Lei 1976/1979",
+   "title": "Lei nº 1.976, de 14/05/1979 (Dá denominação de \"Oswaldo Sammartino\" à EEPG do Jardim Lindomar, em Jandira.)",
+   "url": "https://www.al.sp.gov.br/norma/31203",
+   "first_law": "lei-1979-01976",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1976-14.05.1979.html",
+     "sha256": "25c58e747498cb76adf9beba8342d2c812d5eeba091149fe4b7574fd24777e26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.976, DE 14 DE MAIO DE 1979\nDá a denominação de \"Oswaldo Sammartino\" à\nEscola Estadual de 1.º Grau do Jardim Lindomar, em Jandira\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Oswaldo Sammartino\" a Escola Estadual de 1.º Grau do Jardim Lindomar, em Jandira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º- Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01977",
+   "short": "Lei 1977/1979",
+   "title": "Lei nº 1.977, de 14/05/1979 (Dá denominação de \"Leonidio de Souza Barros\" à via de acesso da Rodovia Raposo Tavares (SP-270) à cidade de Sarapuí.)",
+   "url": "https://www.al.sp.gov.br/norma/31205",
+   "first_law": "lei-1979-01977",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1977-14.05.1979.html",
+     "sha256": "498b47d74374e81dd159ff9ce7baf90e866e2bee1ee9f95216b432c6ee23557c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.977, DE 14 DE MAIO DE 1979\nDá a denominação de \"Leonídio de Souza\nBarros\" à via de acesso da Rodovia Raposo Tavares (SP-270)\nà cidade de Sarapuí\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.º do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se \"Leonídio de Souza Barros\" a via de acesso\nda Rodovia Raposo Tavares (SP-270) à cidade de Sarapuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klospstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01978",
+   "short": "Lei 1978/1979",
+   "title": "Lei nº 1.978, de 14/05/1979 (Dá denominação de \"Dr. Mitsusada Umetani\" à EEPG de Pereira Barreto.)",
+   "url": "https://www.al.sp.gov.br/norma/31207",
+   "first_law": "lei-1979-01978",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1978-14.05.1979.html",
+     "sha256": "5b2d934f2adfbf959c2020f6c9dfaa73fab588f457a28ed8cbc0f15970bed676",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.978, DE 14 DE MAIO DE 1979\nDá a denominação de \"Dr. Mitsusada Umetani\"\nà 3.ª Escola Estadual de 1.º Grau de Pereira Barreto\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo nos termos\ndo § 4.º do Artigo 26 da Constituição do Estado\n(Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Mitsusada Umetani\" a 3.º Escola Estadual de 1.° Grau de Pereira Barreto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01979",
+   "short": "Lei 1979/1979",
+   "title": "Lei nº 1.979, de 14/05/1979 (Dá denominação de \"Vereador José Berto\" à via de acesso que liga o Município de Borá à Rodovia SP-421, Paraguaçu Paulista - Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/31209",
+   "first_law": "lei-1979-01979",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1979-14.05.1979.html",
+     "sha256": "45010a895cf54561c3e16eee8f4ca42b47f046a2b7dceef97f87d7cbdcd76803",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.979, DE 14 DE MAIO DE 1979\nDá a denominação de \"Vereador José Berto\"\nà via de acesso que liga o Município de Borá\nà Rodovia SP-421, Paraguaçu Paulista-Marília\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.° do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se \"Vereador José Berto\" a via de acesso que\nliga o Município de Borá à Rodovia SP-421,\nParaguaçu Paulista-Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01980",
+   "short": "Lei 1980/1979",
+   "title": "Lei nº 1.980, de 14/05/1979 (Dá denominação de \"2º Sargento PM Luciano Arvaldo Covolan\" à via de acesso que liga a SP-300 (Marechal Rondon) à SP-425 (Assis Chateaubriand).)",
+   "url": "https://www.al.sp.gov.br/norma/31217",
+   "first_law": "lei-1979-01980",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1980-14.05.1979.html",
+     "sha256": "5916e8beba8e53813a2667c982832491313fab84319ac18707ff157f9b351d29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.980, DE 14 DE MAIO DE 1979\nDá a denominação\nde «2.° Sargento PM Luciano Arvaldo Covolan» à\nvia de acesso que liga a SP-300 (Marechal Rondon) à SP-425\n(Assis Chateaubriand)\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E EU,\nROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos termos do\n§ 4.° do Artigo 26 da Constituição do Estado\n(Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «2.° Sargento PM Luciano Arvaldo\nCovolan» a via de acesso que liga a SP-300 (Marechal Rondon)\nà SP-425 (Assis Chateaubriand).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa, aos 14 de maio de1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01981",
+   "short": "Lei 1981/1979",
+   "title": "Lei nº 1.981, de 14/05/1979 (Dá denominação de \"Deputado Aldo Lupo\" à Rodovia SP-257, que liga o Município de Araraquara ao de Rincão.)",
+   "url": "https://www.al.sp.gov.br/norma/31219",
+   "first_law": "lei-1979-01981",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1981-14.05.1979.html",
+     "sha256": "b5db89099b05124d1c22fc126c9e3b4dc1beb7b6ab2cc501696816106f14feba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.981, DE 14 DE MAIO DE 1979\nDá a denominação de «Deputado Aldo\nLupo» à Rodovia SP-257, que liga o Município de\nAraraquara ao de Rincão\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E\nEU, ROBSON MARINHO, na qualidade de seu Presidente, promulgo, nos\ntermos do § 4.º do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Deputado Aldo Lupo» a Rodovia\nSP-257, que liga o Município de Araraquara ao de Rincão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) ROBSON MARINHO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 14 de maio de 1979.\na) Andyara Klopstock Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01982",
+   "short": "Lei 1982/1979",
+   "title": "Lei nº 1.982, de 16/05/1979 (Autoriza o Departamento de Estradas de Rodagem - DER, a alienar, por doação, ao Município de Araraquara, imóvel ali situado)",
+   "url": "https://www.al.sp.gov.br/norma/31221",
+   "first_law": "lei-1979-01982",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1982-16.05.1979.html",
+     "sha256": "1f5c7d481175977865c949dad27261c0287f73353e227e2582c31ba07e334f15",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.982, DE 16 DE MAIO DE 1979\nAutoriza\no Departamento de Estradas de Rodagem - DER, a alienar, por doação,\nao Município de Araraquara, imóvel ali situado\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Fica o Departamento de Estradas de Rodagem - DER autorizado a\nalienar, por doação, ao Município de Araraquara,\nfaixa de terras ali situada, com a área de 20.000m² (vinte mil\nmetros quadrados), destinada à utilização como\nvia pública, caracterizada na planta do DER constante a fls. 4\ndo Processo n.° 163.613|77 - DER, assim descrita e confrontada:\ndo ponto A, estaca 0+15 e a 11m do eixo do ramal, ao ponto B,\nna distância de 1.195m (hum mil cento e noventa e cinco\nmetros), confronta com a propriedade do Sr. Boaventura Gravina e\nantigo leito da estrada municipal para Ribeirão Preto; do\nponto B ao ponto C, na distância de 16,67m (dezesseis metros e\nsessenta e sete centímetros), divisa com o Ramal de\nAraraquara, em km 268 da SP-310; do ponto C ao ponto D, na distância\nde 1.205m (hum mil e duzentos e cinco metros), confronta com a Cia.\nPaulista de Força e Luz, loteamento da Vila Melhado e\nSucocítrico Cutrale S/A e, finalmente, do ponto D ao ponto A,\nna distância de 16,83m (dezesseis metros e oitenta e três\ncentímetros), com o Rio do Ouro, final da Avenida Padre José\nde Anchieta.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Da escritura deverá\nconstar cláusula que assegure a utilização do\nimóvel para o fim indicado no artigo anterior, estipulando-se\nque, no caso de inadimplemento, será o contrato rescindido,\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 16 de maio de 1979.\nPAULO SALIM MALUF\nJosé\nCarlos Ferreira de Oliveira\nSecretário da Justiça\nLeon Alexandr\nSecretário dos Transportes\nPublicada na\nAssessoria Técnico-Legislativa, aos 16 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível\nII) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01983",
+   "short": "Lei 1983/1979",
+   "title": "Lei nº 1.983, de 16/05/1979 (Dá denominação de \"Profª Fanny Monzoni Santos\" à EEPG de Vila Yolanda, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/31223",
+   "first_law": "lei-1979-01983",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1983-16.05.1979.html",
+     "sha256": "5d4cb82d324b6092bce48b151b227ce636f60c3c63408b31d2f9cd6410b87975",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.983, DE 16 DE MAIO DE 1979\nDá a\ndenominação de \"Prof.ª Fanny Monzoni Santos\"\nà Escola Estadual de 1.º Grau de Vila Yolanda, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Fanny Monzoni Santos\" a Escola Estadual de 1.º Grau de Villa Yolanda, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data se sua publicação.\nPalácio dos Bandeirantes, 16 de maio de 1979.\nPAULO SALIM MALUF\nLuíz Ferreira Martins\nSecretário de Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01984",
+   "short": "Lei 1984/1979",
+   "title": "Lei nº 1.984, de 16/05/1979 (Dá denominação de \"Profª Deolinda Copelli de Souza Lima\" à EEPG de Vila Nambi, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31225",
+   "first_law": "lei-1979-01984",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1984-16.05.1979.html",
+     "sha256": "4258fd540fef61123c83593d8b05b737f703e01f0916be426b97bb650a3feac6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.984, DE 16 DE MAIO DE 1979\nDá a\ndenominação de \"Prof.ª Deolinda Copelli de Souza Lima\"\nà Escola Estadual de 1.º Grau de Vila Nambi, em\nJundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Deolinda\nCopelli de Souza Lima\" a Escola Estadual de 1.° Grau de Vila Nambi,\nem Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de maio de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1979-01985",
+   "short": "Lei 1985/1979",
+   "title": "Lei nº 1.985, de 16/05/1979 (Dá denominação de \"Rotary Club\" à EEPG do Bairro de Anhangabaú, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/31227",
+   "first_law": "lei-1979-01985",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1979-05-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1979/lei-1985-16.05.1979.html",
+     "sha256": "21fc4396d4951c229f09b9421c7db85d09f5e6783803f16bac7da2393420d61d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.985, DE 16 DE MAIO DE 1979\nDá a\ndenominação de \"Rotary Club\" à Escola Estadual de\n1.º Grau do Bairro de Anhangabaú, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Rotary Club\" a Escola Estadual de 1.° Grau do Bairro de Anhangabaú, em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de maio de 1979.\nPAULO SALIM MALUF\nLuiz Ferreira Martins\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de maio de 1979.\nNelson Petersen da Costa\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

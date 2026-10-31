@@ -1,0 +1,2232 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1971-sn-72337": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá denominação de \"Prof. Lauro Bittencourt\" ao Grupo Escolar do Jardim Tv, em Araçatuba",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72337",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72338": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Prof. Geraldo Honorato Azzi Sachs\" ao Grupo Escolar do Bairro do Carmo, em Araraquara",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72338",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72339": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Profª Adalgiza Segurado da Silveira\" ao Grupo Escolar do Bairro Mont Kemel, na Capital",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72339",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72340": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Prof. Alcides Corrêa\" ao 4º Ginásio Estadual de Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72340",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72341": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação \"Joaquim Abarca\" ao Grupo Escolar-Ginásio de Vila Abarca, em Tupã",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72341",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72342": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Profª Ernestina del Buono Trama\" ao 3º Ginásio Estadual da Penha, na Capital",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72343": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Prof. Tocantins\" ao Ginásio Estadual do Bairro Jardim, em Santo André",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72343",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72344": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de \"Profª Ruth Ramos Cappi\" ao Grupo Escolar da Vila São Luiz, em Limeira",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72344",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72345": {
+   "label": "Lei de 04/11/1971",
+   "title": "Declara de utilidade pública o Centro de Valorização da Vida, com sede na Capital",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/72345",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28202": {
+   "label": "Lei de 08/11/1971",
+   "title": "Dá a denominação de \"Antonio Giovani Lanzi\" ao Ginásio Estadual de Mogi Guaçu",
+   "kind": "law",
+   "enacted": "1971-11-08",
+   "published": "1971-11-09",
+   "url": "https://www.al.sp.gov.br/norma/28202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72356": {
+   "label": "Lei de 08/11/1971",
+   "title": "Dá a denominação de \"Paraguaçu\" ao Ginásio Estadual de Paraguaçu Paulista",
+   "kind": "law",
+   "enacted": "1971-11-08",
+   "published": "1971-11-09",
+   "url": "https://www.al.sp.gov.br/norma/72356",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72357": {
+   "label": "Lei de 08/11/1971",
+   "title": "Dá a denominação de \"Dr. Irineu Buller Almeida\" ao 2º Grupo Escolar de Bastos",
+   "kind": "law",
+   "enacted": "1971-11-08",
+   "published": "1971-11-09",
+   "url": "https://www.al.sp.gov.br/norma/72357",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28205": {
+   "label": "Lei de 19/11/1971",
+   "title": "Dá a denominação de \"Antonio de Pádua Cardoso\" ao Ginásio Estadual de Batatais",
+   "kind": "law",
+   "enacted": "1971-11-19",
+   "published": "1971-11-20",
+   "url": "https://www.al.sp.gov.br/norma/28205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72361": {
+   "label": "Lei de 19/11/1971",
+   "title": "Dá a denominação de \"Maria Magdalena de Oliveira - Dona Cota\" ao Grupo Escolar de Vila Tarumã, em Assis",
+   "kind": "law",
+   "enacted": "1971-11-19",
+   "published": "1971-11-20",
+   "url": "https://www.al.sp.gov.br/norma/72361",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72362": {
+   "label": "Lei de 19/11/1971",
+   "title": "Declara de utilidade pública o Centro Social Santa Cruz, com sede em São José do Rio Preto",
+   "kind": "law",
+   "enacted": "1971-11-19",
+   "published": "1971-11-20",
+   "url": "https://www.al.sp.gov.br/norma/72362",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72364": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Prof. José Leite Pinheiro Júnior\" ao Grupo Escolar de Vila Brasil, em Itu",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72364",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72365": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Prof. Adail Malmegrim Gonçalves\" ao Ginásio Estadual de Ana Prado, em São Carlos",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72365",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72366": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Profª Maria Ramos Gonzales\" ao Grupo Escolar de Jatobá, em Alto Alegre",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72366",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72367": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Profª Luzia Godoy\" ao 2.º Ginasio Estadual de Água Fria, subdistrito de Santana, na Capital",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72367",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72368": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Profª Yolanda Araújo Silva Paiva\" ao Colégio Estadual de Cananeia",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72368",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72369": {
+   "label": "Lei de 23/11/1971",
+   "title": "Dá a denominação de \"Dr. Felix Guisard Filho\" ao 2º Ginásio Estadual de Vila São Geraldo, em Taubaté",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72369",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72370": {
+   "label": "Lei de 23/11/1971",
+   "title": "Declara de utilidade pública a Arquiconfraria do Imaculado Coração de Maria, de São José do Rio Prêto",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72370",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72459": {
+   "label": "Lei de 23/11/1971",
+   "title": "Declara de utilidade pública o \"Clube Português\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1971-11-23",
+   "published": "1971-11-24",
+   "url": "https://www.al.sp.gov.br/norma/72459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72371": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Profª Adaly Coelho Passos\" ao Grupo Escolar de Caraguatatuba",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72371",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72372": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Dr. Rafael Mauro\" ao Ginásio Estadual do Bairro da Colônia, em Jundiaí",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72372",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72373": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Profª Maria de Lourdes Rosário Negreiros\" ao Grupo Escolar de Vila Moreira, na Capital",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72374": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Dr. Demétrio Azevedo Júnior\" ao Colégio Técnico Industrial de Itapeva",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72375": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Francisco Camargo Cesar\" ao Ginásio Estadual de Vila Carvalho, em Sorocaba",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72375",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72376": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Prof. Antonio Fernandes Gonçalves\" ao Grupo Escolar do Bairro Castelo Branco, em Campinas",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72377": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Prof. Ruy Prado de Mendonça Filho\" ao Ginásio Estadual de Registro",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72377",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72378": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Prof. Adoniro Ladeira\" ao Ginásio Estadual de Jundiaí",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72378",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72380": {
+   "label": "Lei de 26/11/1971",
+   "title": "Dá a denominação de \"Profª Josephina Galvão França Andreucci\" às Escolas Agrupadas do Bairro do Oratório, em Socorro",
+   "kind": "law",
+   "enacted": "1971-11-26",
+   "published": "1971-11-27",
+   "url": "https://www.al.sp.gov.br/norma/72380",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28208": {
+   "label": "Lei de 01/12/1971",
+   "title": "Declara de utilidade pública o Clube das Bandeiras, de Osvaldo Cruz",
+   "kind": "law",
+   "enacted": "1971-12-01",
+   "published": "1971-12-02",
+   "url": "https://www.al.sp.gov.br/norma/28208",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28200": {
+   "label": "Lei de 03/12/1971",
+   "title": "Autoriza o Poder Executivo por intermédio da Secretaria dos Serviços e Obras Públicas, a constituir sociedade por ações sob a denominação de Companhia Regional de Água e Esgotos do Vale do Ribeira",
+   "kind": "law",
+   "enacted": "1971-12-03",
+   "published": "1971-12-04",
+   "url": "https://www.al.sp.gov.br/norma/28200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72383": {
+   "label": "Lei de 03/12/1971",
+   "title": "Declara de utilidade pública a Cidade Vicentina \"Frederico Ozanam\", com sede em Jundiaí",
+   "kind": "law",
+   "enacted": "1971-12-03",
+   "published": "1971-12-04",
+   "url": "https://www.al.sp.gov.br/norma/72383",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10418": {
+   "label": "Lei nº 10.418, de 03/12/1971",
+   "title": "Altera dispositivos da <a target='_blank' class='anotacao-link' href='/norma/36125'>Lei n. 3.198, de 25 de outubro de 1955</a>",
+   "kind": "law",
+   "enacted": "1971-12-03",
+   "published": "1971-12-04",
+   "url": "https://www.al.sp.gov.br/norma/28789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10422": {
+   "label": "Lei nº 10.422, de 03/12/1971",
+   "title": "Estende o Regime de Dedicação Exclusiva aos cargos e funções que especifica",
+   "kind": "law",
+   "enacted": "1971-12-03",
+   "published": "1971-12-04",
+   "url": "https://www.al.sp.gov.br/norma/28795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28203": {
+   "label": "Lei de 08/12/1971",
+   "title": "Dá aplicação aos inativos das extintas Divisão de Polícia Marítima e Aérea dos Portos do Estado de São Paulo e da Polícia Feminina do disposto nos Decretos-leis n. 168 e 217, de 10 de dezembro de 1969 e 8 de abril de 1970, respectivamente",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/28203",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72397": {
+   "label": "Lei de 08/12/1971",
+   "title": "Dá a denominação de \"Profª Maria Aparecida Colturato Fernandes\" ao Ginásio Estadual do Distrito de Elisiário, em Catanduva",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/72397",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72399": {
+   "label": "Lei de 08/12/1971",
+   "title": "Dá a denominação de \"Prof. Michel Antonio Alem\" ao 2º Ginásio Estadual de Rio Claro",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/72399",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72401": {
+   "label": "Lei de 08/12/1971",
+   "title": "Dá a denominação de \"Martinho di Ciero\" ao Colégio Técnico Agrícola Estadual de Itu",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/72401",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72403": {
+   "label": "Lei de 08/12/1971",
+   "title": "Declara de utilidade pública a Sociedade \"Prêmios Non Scholae sed Vitae\" de Campinas ",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/72403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72405": {
+   "label": "Lei de 08/12/1971",
+   "title": "Declara de utilidade pública a Casa da Criança de Torrinha",
+   "kind": "law",
+   "enacted": "1971-12-08",
+   "published": "1971-12-09",
+   "url": "https://www.al.sp.gov.br/norma/72405",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28204": {
+   "label": "Lei de 09/12/1971",
+   "title": "Dá a denominação de \"Profª Maria de Lourdes Nogueira Albergaria\" ao Grupo Escolar de Vila Aricanduva, na Capital",
+   "kind": "law",
+   "enacted": "1971-12-09",
+   "published": "1971-12-10",
+   "url": "https://www.al.sp.gov.br/norma/28204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72412": {
+   "label": "Lei de 09/12/1971",
+   "title": "Declara de utilidade pública o Centro Social \"Nossa Senhora da Penha\", com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1971-12-09",
+   "published": "1971-12-10",
+   "url": "https://www.al.sp.gov.br/norma/72412",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28209": {
+   "label": "Lei de 14/12/1971",
+   "title": "Dá a denominação de \"D. Clara Mantelli\" ao Colégio Estadual de Vila Gomes Cardim, desta Capital",
+   "kind": "law",
+   "enacted": "1971-12-14",
+   "published": "1971-12-15",
+   "url": "https://www.al.sp.gov.br/norma/28209",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10428": {
+   "label": "Lei nº 10.428, de 14/12/1971",
+   "title": "Acrescenta parágrafo único ao artigo 10 da <a target='_blank' class='anotacao-link' href='/norma/39403'>Lei n. 4.832, de 4 de setembro de 1958</a>, alterado pelo artigo 1.° da <a target='_blank' class='anotacao-link' href='/norma/44451'>Lei n. 8.679, de 3 de fevereiro de 1965</a> ",
+   "kind": "law",
+   "enacted": "1971-12-14",
+   "published": "1971-12-15",
+   "url": "https://www.al.sp.gov.br/norma/28801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10429": {
+   "label": "Lei nº 10.429, de 14/12/1971",
+   "title": "Proíbe o uso de fumo nos trens de subúrbio",
+   "kind": "law",
+   "enacted": "1971-12-14",
+   "published": "1971-12-15",
+   "url": "https://www.al.sp.gov.br/norma/28802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28207": {
+   "label": "Lei de 15/12/1971",
+   "title": "Dá a denominação de \"Prof. Mário Juliano Pozetti\" ao Ginásio Estadual de Vila Guzzo, em Catanduva",
+   "kind": "law",
+   "enacted": "1971-12-15",
+   "published": "1971-12-16",
+   "url": "https://www.al.sp.gov.br/norma/28207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72418": {
+   "label": "Lei de 15/12/1971",
+   "title": "Dá a denominação de \"Profª Ermelinda Clarice Sanches\" ao Colégio Estadual de Ocauçu",
+   "kind": "law",
+   "enacted": "1971-12-15",
+   "published": "1971-12-16",
+   "url": "https://www.al.sp.gov.br/norma/72418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1971-sn-72337",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá denominação de \"Prof. Lauro Bittencourt\" ao Grupo Escolar do Jardim Tv, em Araçatuba)",
+   "url": "https://www.al.sp.gov.br/norma/72337",
+   "first_law": "lei-1971-sn-72337",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-04.11.1971.html",
+     "sha256": "7f5331129cd5b8399592fa4b5ea11354e7c40c226f6b1900ff183c4de73577d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a denominação de \"Prof. Lauro Bittencourt\" ao Grupo Escolar do Jardim TV, em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Lauro Bittencourt\" o Grupo Escolar do Jardim TV, em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72338",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Prof. Geraldo Honorato Azzi Sachs\" ao Grupo Escolar do Bairro do Carmo, em Araraquara)",
+   "url": "https://www.al.sp.gov.br/norma/72338",
+   "first_law": "lei-1971-sn-72338",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-04.11.1971.html",
+     "sha256": "e4e4a7dad195d0a39c12e01ce36925198afd901ad4050e73dfd7bafb3f91586e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a denominação de \"Prof. Geraldo Honorato Azzi Sachs\" ao Grupo Escolar do Bairro do Carmo, em Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Geraldo Honorato Azzi Sachs\" o Grupo Escolar do Bairro do Carmo, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72339",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Profª Adalgiza Segurado da Silveira\" ao Grupo Escolar do Bairro Mont Kemel, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72339",
+   "first_law": "lei-1971-sn-72339",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-04.11.1971.html",
+     "sha256": "640740961844800187c392d19d96ce20a69060feda0c225ff3519230be549e8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Adalgiza Segurado da\nSilveira\", ao Grupo Escolar do Bairro Mont Kemel, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Adalgiza Segurado da Silveira\" o Grupo Escolar do Bairro Mont Kemel, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro do 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72340",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Prof. Alcides Corrêa\" ao 4º Ginásio Estadual de Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/72340",
+   "first_law": "lei-1971-sn-72340",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-04.11.1971.html",
+     "sha256": "66c7c1d41d1c5a1fe3896e97b0e7d11c8bfa86a9c0a2c351cc78ed30245e3c9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Prof. Alcides Corrêa\" ao 4.º\nGinásio Estadual de Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Alcides Corrêa\" o 4.º Ginásio Estadual de Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72341",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação \"Joaquim Abarca\" ao Grupo Escolar-Ginásio de Vila Abarca, em Tupã)",
+   "url": "https://www.al.sp.gov.br/norma/72341",
+   "first_law": "lei-1971-sn-72341",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0I-04.11.1971.html",
+     "sha256": "b6a6db324c4635da8cf06bfadf4f5b0fa1b7f2fb1747d555b89023ac112dffbc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a denominação de \"Joaquim Abarca\" ao Grupo Escolar-Ginásio de Vila Abarca, em Tupã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Abarca\" o Grupo Escolar-Ginásio de Vila Abarca, em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei: entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicação na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72342",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Profª Ernestina del Buono Trama\" ao 3º Ginásio Estadual da Penha, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72342",
+   "first_law": "lei-1971-sn-72342",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0J-04.11.1971.html",
+     "sha256": "76e946589006cb15bb3fefe82ccf5cfca980d2416e7f88f1de1ffaf420ef20d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Ernestina Del Buono Trama\" ao\n3.º Ginásio Estadual da Penha, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ernestina Del Buono Trama\" o 3.º Ginásio Estadual da Penha, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio aos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72343",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Prof. Tocantins\" ao Ginásio Estadual do Bairro Jardim, em Santo André)",
+   "url": "https://www.al.sp.gov.br/norma/72343",
+   "first_law": "lei-1971-sn-72343",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0K-04.11.1971.html",
+     "sha256": "2b41b9632cbe0e675c4ebcd7bc1dc671f9209b0fb1187342717c0c1a831d1b6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a denominação de \"Prof. Tocantins\" ao Ginásio Estadual do Bairro Jardim, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Tocantins\" o Ginásio Estadual do Bairro Jardim, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72344",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de \"Profª Ruth Ramos Cappi\" ao Grupo Escolar da Vila São Luiz, em Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/72344",
+   "first_law": "lei-1971-sn-72344",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0M-04.11.1971.html",
+     "sha256": "667f392cce204a69ee042fd52816b432b8f6231bdac5f723bcd994c72017eaaa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a denominação de \"Prof.ª Ruth Ramos Cappi\" ao Grupo Escolar da Vila São Luiz, em Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ruth Ramos Cappi\" o Grupo Escolar da Vila São Luiz, em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72345",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Declara de utilidade pública o Centro de Valorização da Vida, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72345",
+   "first_law": "lei-1971-sn-72345",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0N-04.11.1971.html",
+     "sha256": "cde95ff0c1b024b4c407f54510523e475f6a18611941c1f7906ed05973bb35f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDeclara de utilidade pública o Centro de Valorização da Vida, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro de Valorização da Vida, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social.\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28202",
+   "short": "Lei s/n de 08/11/1971",
+   "title": "Lei de 08/11/1971 (Dá a denominação de \"Antonio Giovani Lanzi\" ao Ginásio Estadual de Mogi Guaçu)",
+   "url": "https://www.al.sp.gov.br/norma/28202",
+   "first_law": "lei-1971-sn-28202",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-08.11.1971.html",
+     "sha256": "a6e6bc33729716633b53c6d5325ee25fbdecfcc2a67370bf97d7e61797782a00",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Antônio Giovani Lanzi»\nao Ginásio Estadual de Moji-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Antônio Giovani Lanzi» o Ginásio Estadual de Moji-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 8 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72356",
+   "short": "Lei s/n de 08/11/1971",
+   "title": "Lei de 08/11/1971 (Dá a denominação de \"Paraguaçu\" ao Ginásio Estadual de Paraguaçu Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/72356",
+   "first_law": "lei-1971-sn-72356",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-08.11.1971.html",
+     "sha256": "9e2ec4d4fc0a1c41d5b25c25aa3abbe821db92e06b2636fee9b73746c36bad5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Paraguaçú\" ao\nGinásio Estadual de Paraguaçú Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Paraguaçú\" o Ginásio Estadual de Paraguaçú Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 8 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72357",
+   "short": "Lei s/n de 08/11/1971",
+   "title": "Lei de 08/11/1971 (Dá a denominação de \"Dr. Irineu Buller Almeida\" ao 2º Grupo Escolar de Bastos)",
+   "url": "https://www.al.sp.gov.br/norma/72357",
+   "first_law": "lei-1971-sn-72357",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-08.11.1971.html",
+     "sha256": "ca70a58111c1d11b403ba3b9cc4709c81c9acac7b092e9c2cddca62c8c0d3834",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE NOVEMBRO DE 1971\nDá a denominação de «Dr. Irineu Buller Almeida» ao 2.º Grupo Escolar de Bastos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Ant�nio Giovani Lanzi» o Gin�sio Estadual de Moji-Gua�u\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI DE 8 DE NOVEMBRO DE 1971\nDá a denominação de «Dr. Irineu Buller Almeida» ao 2.º Grupo Escolar de Bastos\nRetificação\nArtigo 1.° - Leia-se como se segue e não como foi publicado:\n«Artigo 1.º - Passa a denominar-se «Dr. Irineu Buller\nAlmeida» o 2.º Grupo Escolar de Bastos».\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28205",
+   "short": "Lei s/n de 19/11/1971",
+   "title": "Lei de 19/11/1971 (Dá a denominação de \"Antonio de Pádua Cardoso\" ao Ginásio Estadual de Batatais)",
+   "url": "https://www.al.sp.gov.br/norma/28205",
+   "first_law": "lei-1971-sn-28205",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-19.11.1971.html",
+     "sha256": "770217cad101e76c4f214c6587066d97ceffa7c82e142882ab072485526be1bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Antônio de Pádua\nCardoso» ao Ginásio Industrial Estadual de Batatais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Antônio de Pádua Cardoso» o Ginásio Industrial Estadual de Batatais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de novembro de 1971\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72361",
+   "short": "Lei s/n de 19/11/1971",
+   "title": "Lei de 19/11/1971 (Dá a denominação de \"Maria Magdalena de Oliveira - Dona Cota\" ao Grupo Escolar de Vila Tarumã, em Assis)",
+   "url": "https://www.al.sp.gov.br/norma/72361",
+   "first_law": "lei-1971-sn-72361",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-19.11.1971.html",
+     "sha256": "851be979cb4e44ac17c6b18ad2bd0c3b6e9962896661cc28f066ec5af1f9db5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Maria Magdalena de Oliveira - Dona\nCota» ao Grupo Escolar de Vila Tarumã, em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Maria Magdalena de Oliveira - Dona Cota» o Grupo Escolar de Vila Tarumã, em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72362",
+   "short": "Lei s/n de 19/11/1971",
+   "title": "Lei de 19/11/1971 (Declara de utilidade pública o Centro Social Santa Cruz, com sede em São José do Rio Preto)",
+   "url": "https://www.al.sp.gov.br/norma/72362",
+   "first_law": "lei-1971-sn-72362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-19.11.1971.html",
+     "sha256": "08643abaed6b781f74bda6b45c42b5105294d5fc3b790607ef5c111915388958",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 19 DE NOVEMBRO DE 1971\nDeclara de utilidade pública o Centro Social Santa Cruz, com sede em São José do Rio Prêto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Centro Social Santa Cruz, com sede em São José do Rio\nPrêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de novembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 19 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72364",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Prof. José Leite Pinheiro Júnior\" ao Grupo Escolar de Vila Brasil, em Itu)",
+   "url": "https://www.al.sp.gov.br/norma/72364",
+   "first_law": "lei-1971-sn-72364",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-23.11.1971.html",
+     "sha256": "8d3adc866e14387f6a97bc2460526fc921aee7491501971b7d20c6c01fb8ef8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Prof. José Leite Pinheiro\nJúnior» ao Grupo Escolar de Vila Brasil, em Itu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. José Leite Pinheiro Júnior» o Grupo Escolar de Vila Brasil, em Itu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72365",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Prof. Adail Malmegrim Gonçalves\" ao Ginásio Estadual de Ana Prado, em São Carlos)",
+   "url": "https://www.al.sp.gov.br/norma/72365",
+   "first_law": "lei-1971-sn-72365",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-23.11.1971.html",
+     "sha256": "43abba19dfb59c47e059afdcc6643466b1554b74672ddf44d37a331ad219560e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Prof. Adail Malmegrim\nGonçalves\", ao Ginásio Estadual de Ana Prado, em\nSão Carlos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Adail\nMalmegrim Gonçalves\" ao Ginásio Estadual de Ana Prado, em\nSão Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72366",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Profª Maria Ramos Gonzales\" ao Grupo Escolar de Jatobá, em Alto Alegre)",
+   "url": "https://www.al.sp.gov.br/norma/72366",
+   "first_law": "lei-1971-sn-72366",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-23.11.1971.html",
+     "sha256": "7d6abc4c3b1226c93c56e020b6aa95b1d6a0e6f65d796dd040ce00e516bf349a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Prof.ª Maria Ramos Gonzales»\nao Grupo Escolar de Jatobá, em Alto Alegre\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Maria Ramos Gonzales» o Grupo Escolar de Jatobá, em Alto Alegre.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72367",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Profª Luzia Godoy\" ao 2.º Ginasio Estadual de Água Fria, subdistrito de Santana, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72367",
+   "first_law": "lei-1971-sn-72367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-23.11.1971.html",
+     "sha256": "0deb090e2c9a51a905a83cfc39675c2877e62dcfe3db8c6aa5d26e854fe96cfd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Prof.ª Luzia Godoy» ao\n2.º Ginasio Estadual de Água Fria, subdistrito de Santana,\nna Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Luzia\nGodoy» o 2.º Ginásio Estadual da Água Fria,\nsubdistrito de Santana, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72368",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Profª Yolanda Araújo Silva Paiva\" ao Colégio Estadual de Cananeia)",
+   "url": "https://www.al.sp.gov.br/norma/72368",
+   "first_law": "lei-1971-sn-72368",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-23.11.1971.html",
+     "sha256": "912944e114f601866b95e221fa8bd3796b17a69a5a63cec67d2932f5fa0b6147",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Professora Yolanda Araújo Silva\nPaiva\", ao Colégio Estadual de Cananéia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professora Yolanda Araújo Silva Paiva\" o Colégio Estadual de Cananéia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72369",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Dá a denominação de \"Dr. Felix Guisard Filho\" ao 2º Ginásio Estadual de Vila São Geraldo, em Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/72369",
+   "first_law": "lei-1971-sn-72369",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-23.11.1971.html",
+     "sha256": "944a18d3170a653c2c94549c81b24109064a8b7607c2d1e6ddddb39b2aeda2bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Dr. Felix Guisard Filho\" ao 2.º\nGinásio Estadual da Vila São Geraldo, em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu pvomulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Felix Guisard\nFilho\" o 2.º Ginásio Estadual da Vila São Geraldo,\nem Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72370",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Declara de utilidade pública a Arquiconfraria do Imaculado Coração de Maria, de São José do Rio Prêto)",
+   "url": "https://www.al.sp.gov.br/norma/72370",
+   "first_law": "lei-1971-sn-72370",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0I-23.11.1971.html",
+     "sha256": "df3b010728ad80743e3dfb2ea71035b3aac1fca64ee1df3d518d6f39ab54fe72",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDeclara de utilidade\npública a Arquiconfraria do Imaculado Coração de\nMaria, de São José do Rio Prêto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Arquiconfraria do Imaculado Coração de Maria, com sede,\nem São José do Rio Prêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nAntonio Calandriello\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72459",
+   "short": "Lei s/n de 23/11/1971",
+   "title": "Lei de 23/11/1971 (Declara de utilidade pública o \"Clube Português\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72459",
+   "first_law": "lei-1971-sn-72459",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0J-23.11.1971.html",
+     "sha256": "a7de92e053d9a4df06e99a90eb100890a3dcc89beeadbbf92a420fb5ab4991b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 23 DE NOVEMBRO DE 1971\nDeclara de utilidade pública o \"Clube Português\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Clube Português\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Êsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 23 de novembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72371",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Profª Adaly Coelho Passos\" ao Grupo Escolar de Caraguatatuba)",
+   "url": "https://www.al.sp.gov.br/norma/72371",
+   "first_law": "lei-1971-sn-72371",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-26.11.1971.html",
+     "sha256": "0d2f7cb7f566c560425a946146f889da16c18a433c5a3c6900909c739d415354",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a denominação de \"Prof.ª Adaly Coelho Passos\" ao Grupo Escolar de Caraguatatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Adaly Coelho Passos\" o Grupo Escolar de Caraguatatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará, em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72372",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Dr. Rafael Mauro\" ao Ginásio Estadual do Bairro da Colônia, em Jundiaí)",
+   "url": "https://www.al.sp.gov.br/norma/72372",
+   "first_law": "lei-1971-sn-72372",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-26.11.1971.html",
+     "sha256": "ff88a01c4701680fcd7dfb8c7027814f152482af40870f1fb0e859cfa05bf612",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a\ndenomição de \"Dr. Rafael Mauro\", ao Ginásio\nEstadual do Bairro da Colônia, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Rafael Mauro\" o Ginásio Estadual do Bairro da Colônia, em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Êsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1071.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72373",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Profª Maria de Lourdes Rosário Negreiros\" ao Grupo Escolar de Vila Moreira, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72373",
+   "first_law": "lei-1971-sn-72373",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-26.11.1971.html",
+     "sha256": "65f4a2fe243fae3feb1891cc9b6660b7b1c4310b0bf8486df9556d4d1d9cb366",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a denominação de\n\"Prof.ª Maria de Lourdes Rosário Negreiros\" ao Grupo Escolar de\nVila Moreira, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria de Lourdes Rosário Negreiros\" o Grupo Escolar de Vila Moreira, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72374",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Dr. Demétrio Azevedo Júnior\" ao Colégio Técnico Industrial de Itapeva)",
+   "url": "https://www.al.sp.gov.br/norma/72374",
+   "first_law": "lei-1971-sn-72374",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-26.11.1971.html",
+     "sha256": "c8934c8a8c92219932487a2f7fd3694eb2288e495ed395bf9246b878d30066f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Dr. Demétrio Azevedo\nJúnior\" ao Colégio Técnico Industrial de Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Demétrio Azevedo Júnior\" o Colégio Técnico Industrial de Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72375",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Francisco Camargo Cesar\" ao Ginásio Estadual de Vila Carvalho, em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/72375",
+   "first_law": "lei-1971-sn-72375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-26.11.1971.html",
+     "sha256": "e989ed4bfc3a2d6bc31c84b39c7c2097a015070f5706ca65e21bf20bb6843fa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a denominação de \"Francisco Camargo Cesar\" ao Ginásio Estadual de Vila Carvalho, em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Francisco Camargo Cesar\" o Ginásio Estadual de Vila Carvalho, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72376",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Prof. Antonio Fernandes Gonçalves\" ao Grupo Escolar do Bairro Castelo Branco, em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/72376",
+   "first_law": "lei-1971-sn-72376",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-26.11.1971.html",
+     "sha256": "0c5cbee87a9082d9bf17fdd3acfa48e0fb39db7e2f83c0866fe72c70249fafb8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a\ndenominação de «Prof. Antônio Fernandes\nGonçalves» ao Grupo Escolar do Bairro Castelo Branco, em\nCampinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaco saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Antônio\nFernandes Gonçalves» o Grupo Escolar do Bairro Castelo\nBranco, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72377",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Prof. Ruy Prado de Mendonça Filho\" ao Ginásio Estadual de Registro)",
+   "url": "https://www.al.sp.gov.br/norma/72377",
+   "first_law": "lei-1971-sn-72377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-26.11.1971.html",
+     "sha256": "264319ba8f3b12f10d30164a674f7f5b2bc5a0ba0ffcf54278cc919a9b1eca23",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá\na denominação de «Prof. Ruy Prado de\nMendonça Filho» ao Ginásio Estadual de Registro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Ruy Prado de Mendonça Filho» o Ginásio Estadual de Registro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativo, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72378",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Prof. Adoniro Ladeira\" ao Ginásio Estadual de Jundiaí)",
+   "url": "https://www.al.sp.gov.br/norma/72378",
+   "first_law": "lei-1971-sn-72378",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0I-26.11.1971.html",
+     "sha256": "918f0543e1c069797a0b883ba923e52286bab273bd2f148777ae307ed4a147a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a denominação de «Prof. Adoniro Ladeira» ao Ginásio Estadual de Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Adoniro Ladeira» o Ginásio Estadua de Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicacão.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72380",
+   "short": "Lei s/n de 26/11/1971",
+   "title": "Lei de 26/11/1971 (Dá a denominação de \"Profª Josephina Galvão França Andreucci\" às Escolas Agrupadas do Bairro do Oratório, em Socorro)",
+   "url": "https://www.al.sp.gov.br/norma/72380",
+   "first_law": "lei-1971-sn-72380",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0K-26.11.1971.html",
+     "sha256": "06828c800d131d1f2876eb73e8865217c0df7916c05c515e05314f3496aae8e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 26 DE NOVEMBRO DE 1971\nDá a denominação de\n«Prof.ª Josephina Galvão França\nAndreucci» às Escolas Agrupadas do Bairro do\nOratório, em Socorro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passam a denominar-se «Prof.ª Josephina\nGalvão França Andreucci» as Escolas Agrupadas do\nBairro do Oratório, em Socorro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 26 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 26 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28208",
+   "short": "Lei s/n de 01/12/1971",
+   "title": "Lei de 01/12/1971 (Declara de utilidade pública o Clube das Bandeiras, de Osvaldo Cruz)",
+   "url": "https://www.al.sp.gov.br/norma/28208",
+   "first_law": "lei-1971-sn-28208",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-01.12.1971.html",
+     "sha256": "4637a3bfb25ab1d4031e3698b859c0c42385c80ed9b364f03fb715d0bbed154c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 1.º DE DEZEMBRO DE 1971\nDeclara de utilidade pública o Clube das Bandeiras, de Osvaldo Cruz\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Clube das Bandeiras com sede em Osvaldo Cruz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 1.º de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 1.º de dez. de 1971\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28200",
+   "short": "Lei s/n de 03/12/1971",
+   "title": "Lei de 03/12/1971",
+   "url": "https://www.al.sp.gov.br/norma/28200",
+   "first_law": "lei-1971-sn-28200",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-03.12.1971.html",
+     "sha256": "6b5e110095091b5c661aeb9fe4ca6eb5ea3d0d9050b7032834dc41b389879bda",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nDE 3 DE DEZEMBRO DE 1971\nAutoriza\no Poder Executivo, por intermédio da Secretaria dos Serviços\ne Obras Públicas, a constituir sociedade por ações,\nsob\na denominação de Companhia Regional de Água e\nEsgotos do Vale do Ribeira\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Fica o Poder Executivo, por intermédio da\nSecretaria aos Serviços e Obras Públicas, autorizado a\npromover a constituição, com prazo de duração\nindeterminado, de sociedade por ações, que se\ndenominará Companhia Regional de Água e Esgotos do Vale\ndo Ribeira.\n§ 1.º - A Sociedade a que se\nrefere êste artigo terá por objeto a produção\ne a distribuição de água potável, para\nabastecimento público, e a coleta, afastamento, tratamento e\ndisposição final de esgotos sanitários, na área\nterritorial dos Municípios de Apiaí, Barra do Turvo,\nCananéia, Capão Bonito, Eldorado Paulista, Guapiara,\nIguape, Iporanga, Itariri, Jacupiranga, Juquiá, Juquitiba,\nMiracatu, Pariquera-Açu, Pedro de Toledo, Registro, Ribeira,\nRibeirão Branco e Sete Barras, podendo estender suas\natividades a outras áreas da mesma região.\n2.º - Para o desenvolvimento de suas atividades, poderá\na Sociedade promover convênios com os Municípios da\nregião ou incorporar no todo ou em parte, seu sistemas de água\ne esgotos, inclusive os imóveis que os integram, sob a forma\nde participação acionária na subscrição\ndo capital inicial ou de seus aumentos.\n§ 3.º -\nOs convênios previstos no parágrafo anterior\nestabelecerão, entre outras, as condições de\npagamento de serviços prestados, a vinculação, à\nSociedade, do sistema de arrecadação e a sujeição\nàs normas que por ela forem estabelecidas, quanto a obras e\nserviços que se relacionarem com os seus objetivos.\n4.º - Poderá a Sociedade abrir escritórios em\nqualquer ponto da região em que irá operar.\nArtigo\n2.º - No projeto, construção e operação\nde reservatórios de acumulação ou de\nregularização de água, de sua responsabilidade,\nassim como na disposição de esgotos sanitários,\na Companhia Regional de Água e Esgotos do Vale do Ribeira\ndeverá prever os demais usos da água, observados os\ndispositivos legais e normas técnicas que regem a matéria.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os serviços de abastecimento de\nágua e de coleta e disposição de esgotos,\nprestados pela Companhia Regional de Água e Esgotos do Vale do\nRibeira serão remunerados pelo sistema de tarifas, fixadas por\ndecreto.\nParágrafo único - Os Estatutos da\nSociedade especificarão as quotas de utilização\nde serviços que deverão caber a cada um dos\nmunicípios.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O capital social\ninicial da Sociedade a ser constituída será de Cr$\n4.000.000,00 (quatro milhões de cruzeiros), dividido em ações\nnominativas ordinárias, com direito a voto, e preferenciais,\ninconversíveis em ordinárias, no valor nominal de Cr$\n1,00 (um cruzeiro) cada uma, a serem integralizadas até 31 de\ndezembro de 1972.\n§ 1.º - O Govêrno do\nEstado, através do Fomento Estadual de Saneamento Básico\n- FESB - terá a maioria das ações com direito a\nvoto.\n§ 2.º - O Fomento Estadual de Saneamento\nBásico - FESB - poderá transferir parte de suas ações\naos municípios da área de atuação da\nSociedade, desde que mantenha a posição de acionista\nmajoritário.\n§ 3.º - A subscrição\nde ações, por parte do Estado, será realizada,\nem dinheiro, pelo Fomento Estadual de Saneamento Básico -\nFESB.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Ultimada sua constituição,\na Companhia Regional de Água e Esgotos do Vale do Ribeira se\nsub-rogará nos direitos e obrigações decorrentes\ndos contratos firmados diretamente pelo Fomento Estadual de\nSaneamento Básico - FESB -, ou com sua interveniência,\ndesde que relacionados com objeto da mesma Companhia.\nArtigo\n6.º - Para atender à despesa decorrente da subscrição\nde ações pelo Fomento Estadual de Saneamento Básico\n- FESB -, neste exercício, na forma prescrita no.§ 3.º\ndo Artigo 4.º, fica o Poder Executivo autorizado a abrir, na\nSecretaria da Fazenda, à Secretaria dos Serviços e\nObras Públicas, crédito especial até o limite de\nCr$ 2.500.000,00 (dois milhões e quinhentos mil\ncruzeiros).\nParágrafo único - O valor dos\ncréditos de que trata êste artigo será coberto\ncom recursos provenientes do produto de operações de\ncrédito, que a Secretaria da Fazenda fica autorizada a\nrealizar, na forma da legislação vigente, e da redução\nde dotações orçamentárias referentes à\n\"Ampliação de Serviços Públicos\"\ne a \"Serviços em Regime de Programação\nEspecial\".\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - O regime jurídico\ndo pessoal da Companhia Regional de Água e Esgotos do Vale do\nRibeira será o da legislação trabalhista,\nficando-lhe vedada a aplicação dos preceitos das leis\nestaduais que concedem a complementação, pelo Estado,\ndas aposentadorias, pensões e quaisquer outras vantagens.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Poderão ser postos à\ndisposição da Sociedade, sempre com prejuízo dos\nvencimentos ou salários de seus cargos ou funções,\nservidores da Administração direta e\nindireta.\nParágrafo único - O Estado\nconcederá à Companhia Regional de Água e Esgotos\ndo Vale do Ribeira, pelo prazo de 2 (dois) anos, contado da data da\nconstituição da Sociedade, subvenção\ncorrespondente aos vencimentos ou salários dos servidores\npostos à sua disposição, nos têrmos dêste\nartigo.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - A Sociedade, a ser constituída\nnos têrmos desta lei, fica autorizada a promover, amigável\nou judicialmente, desapropriações dos imóveis\nnecessários aos seus serviços, previamente declarados\nde utilidade pública.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 3 de dezembro de 1971.\nLAUDO NATEL\nCarlos\nAntonio Rocca\nSecretário da Fazenda\nJosé\nMeiches\nSecretário dos Serviços e Obras Públicas\nMiguel Colasuonno\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 3 de\ndezembro do 1971.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nDE 3 DE DEZEMBRO DE 1971\nAutoriza o\nPoder Executivo por intermédio da Secretaria dos Serviços\ne Obras Públicas, a constituir sociedade por ações,\nsob\na denominação de Companhia Regional de Água e\nEsgotos do Vale do Ribeira\nRetificação\nArtigo\n1.º - § 2.º -\nonde se lê:\nem par e, seu sistemas de água........ \"\nleia-se:\nem parte, seus sistemas de água ............. \"\nonde\nse lê:\n\"Miguel Colasuenno - Secretário de\nEconomia e Planejamento\"\nleia-se:\n\"Miguel\nColasuenno - Secretário de Economia e Planejamento\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72383",
+   "short": "Lei s/n de 03/12/1971",
+   "title": "Lei de 03/12/1971 (Declara de utilidade pública a Cidade Vicentina \"Frederico Ozanam\", com sede em Jundiaí)",
+   "url": "https://www.al.sp.gov.br/norma/72383",
+   "first_law": "lei-1971-sn-72383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-03.12.1971.html",
+     "sha256": "fda79f74a33d0dc869b333af0683ab9a3e207b3d4273115058ce9c2ec4ac510d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 3 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a Cidade Vicentina \"Frederico Ozanam\", com sede em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Cidade Vicentina \"Frederico Ozanam\", com sede em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 3 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10418",
+   "short": "Lei 10418/1971",
+   "title": "Lei nº 10.418, de 03/12/1971 (Altera dispositivos da <a target='_blank' class='anotacao-link' href='/norma/36125'>Lei n. 3.198, de 25 de outubro de 1955</a>)",
+   "url": "https://www.al.sp.gov.br/norma/28789",
+   "first_law": "lei-1971-10418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10418-03.12.1971.html",
+     "sha256": "9c458b43eff218260c02b9ae133175b4d1afdbc232664ab489b6e0b4ba846d9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.418, DE 3 DE DEZEMBRO DE 1971\nAltera dispositivos da Lei n. 3.198, de 25 de outubro de 1955\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os incisos II e V do Artigo 1.° da Lei n. 3.198,\nde 25 de outubro de 1955 alterado pelo Artigo 1.° da Lei n. 9.324, de\n12 de maio de 1966, passam a vigorar com a seguinte redação:\n\"Artigo 1.°- ................\nII - efetivo e contínuo funcionamento nos 3 (três) anos imediatamente anteriores, dentro de suas finalidades;\nV - exercício de atividades científicas, artísticas, culturais\nou assistenclais, não circunscritas ao âmbito de determinada sociedade\ncivil ou comercial, comprovadas, mediante apresentação de relatório\ncircunstanciado, referentes aos 3 (três) anos imediatamente anteriores à formulação do pedido;\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 3 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa aos 3 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10422",
+   "short": "Lei 10422/1971",
+   "title": "Lei nº 10.422, de 03/12/1971 (Estende o Regime de Dedicação Exclusiva aos cargos e funções que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/28795",
+   "first_law": "lei-1971-10422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10422-03.12.1971.html",
+     "sha256": "3a7a3acc88ba0c34ef226b91a1b5540bf05ea608dd638e58b60b4dbc181d5374",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 10.422, DE 3 DE DEZEMBRO DE 1971\nEstende\no Regime de Dedicação Exclusiva aos cargos e funções\nque especifica\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Regime\nde Dedicação Exclusiva, de que trata a Lei n. 10.059,\nde 8 de fevereiro de 1968, observadas as alterações\nsubsequentes, é aplicável, nas mesmas bases e\ncondições, aos cargos e funções de\nAfinador e Conservador, Apontador, Assistente da Junta Comercial,\nAssistente do Cerimonial, Atendente de Necrotério, Auxiliar\nAduaneiro, Auxiliar Agropecuário, Auxiliar de Almoxarifado,\nAuxiliar de Assistente Social, Auxiliar do Cerimonial, Auxiliar de\nEstatístico, Auxiliar de Farmacêutico, Auxiliar de\nLaboratório, Auxiliar de Médico Veterinário,\nAuxiliar de Mordomo, Auxiliar de Oficina Gráfica, Auxiliar de\nPlanejamento, Auxiliar de Psicólogo, Auxiliar de Relações\nPúblicas, Auxiliar de Remessas, Auxiliar de Sociólogo,\nBilheteiro, Calandrista, Calculista Gráfico, Carpinteiro\nNaval, Cinematografista, Classificador de Produtos Agropecuários,\nConservador, Correspondente Tradutor, Decorador de Charrão,\nDelegado Regional de Turismo, Desinsetizador, Distribuidor de Provas,\nDuchista, Economista Doméstico-Rural, Emendador, Encanador,\nEncadernador, Fiscal do Ensino Artístico, Fiscal de\nInstalações de Água e Esgotos, Fiscal da Junta\nComercial, Fiscal de Obras, Fiscal de Produtos Agropecuários,\nFiscal Sanitário, Fiscal (Serviço de Navegação),\nFiscal de Tráfego, Fotógrafo, Fotomicrógrafo,\nFundidor, Fundidor de Estereotipia, Fundidor de Linotipia, Funileiro,\nGráfico, Impressor, Inspetor, Inspetor de Epidemiologia,\nInspetor de lmigração e Colonização,\nInspetor do Trabalho, Intérprete, Laminador de Rochas,\nLinotipista, Massagista, Mecânico de Linotipo, Mecânico\nNaval, Mentor de Menores, Monitor, Músico, Observador\nMetereológico, Operador de Eletroencefaógrafo, Operador\nde Máquinas (Copiadoras), Operador de Raios X, Operador de\nTelecomunicações, Orientador, Paginador, Perito\nExaminador, Prensista, Preparador de Charrão, Protético,\nQuímico Industrial, Restaurador, Revisor, Soldador,\nTaquialato, Técnico em Aerofotogrametria, Técnicos em\nAgrimensura, Técnico em Charrão, Técnico\nIndustrial, Técnico de Laticínios, Técnico em\nMecânica de Solos, Técnico de Museu, Técnico de\nOrtótica, Técnico em Ótica, Técnico de\nSericicultura, Técnico de Telecomunicações,\nTécnico de Trânsito, Tipógrafo Ludlowista,\nTirador de Provas, Topógrafo, Visitador Sanitário.\nArtigo\n2.º - Ficam incluídos no Artigo 2.º da Lei n.\n9.717, de 30 de janeiro de 1967, aplicando-se-lhes, no que couber as\ndemais disposições da mesma lei, com as alterações,\nsubsequentes, os seguintes cargos e funções:\nAssistente, Assistente Técnico, Assistente Técnico de\nDireção, I, II e III, Atuário, Botânico,\nCapelão, Engenheiro Arquiteto, Estatístico, Estatístico\nChefe, Geofísico, Geógrafo, Geólogo,\nHistoriógrafo, Museólogo, Orientador Educacional,\nTécnico Desportivo, Técnico Desportivo Encarregado,\nZootecnista.\nParágrafo único - O disposto\nneste artigo não aplica aos cargos de Orientador Educacional\nde Quadro de Ensino.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Serão nulas\nas convocações de servidores para o Regime de Dedicação\nExclusiva sem que haja recursos hábeis para o atendimento da\nrespectiva despesa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O disposto nesta lei\naplica-se às autarquias.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As\ndespesas decorrentes da execução desta lei correrão\nà conta das dotações próprias do\norçamento.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 3 de dezembro de 1971.\nLAUDO NATEL\nCarlos\nAntonio Rocca\nSecretário da Fazenda\nCiro\nAlbuquerque\nSecretário do Trabalho e\nAdministração\nPublicada na Assessoria\nTécnico-Legislativa, aos 3 de dezembro de 1971\nNelson\nPetersen da Costa\nDiretor Administração - Subst.\nLEI N.\n10.422, DE 3 DE DEZEMBRO DE 1971\nEstende o Regime de\nDedicação Exclusiva aos cargos e funções\nque especifica\nRetificação\nArtigo\n1.° -\nonde\nse lê:\n......... fiscal de Instalação de Água e Esgôtos\n\" ....... Técnicos\nem Aerolotogrametria, Técncos em Agrimensura.......\"\nleia-se:\nFiscal de Instalações de Àgua e Esgôtos........\"\n\" .......Técnico em\nAerofotogrametria, Tecnico em Agrimensura........ \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28203",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971",
+   "url": "https://www.al.sp.gov.br/norma/28203",
+   "first_law": "lei-1971-sn-28203",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-08.12.1971.html",
+     "sha256": "8d179e0e37f609ef79641d57dc706f3950790f1d8af77c2854f71db31e2a20c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nDE 8 DE DEZEMBRO DE 1971\nDá\naplicação aos inativos das extintas Divisão de\nPolícia Marítima e Aérea dos Portos do Estado de\nSão Paulo e da Polícia Feminina\ndo disposto nos\nDecretos-leis n. 168 e 217, de 10 de dezembro de 1969 e 8 de abril de\n1970, respectivamente\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Aplica-se o disposto no Decreto-lei n. 168, de 10 de\ndezembro de 1969 e no Decreto-lei n. 217, de 8 de abril de 1970, aos\ninativos das extintas Divisão de Polícia Marítima\ne Aérea dos Portos do Estado de São Paulo e da Polícia\nFeminina, aos quais serão atribuídos proventos\ncorrespondentes às denominações e referências\ndos cargos ou funções em que se aposentaram, com os\nenquadramentos operados por êsses mesmos decretos-leis.\n1.º - Os que passaram à inatividade como titulares de\ncargos ou funções de Marinheiro, referências \"15\"\ne \"26\", perceberão proventos correspondentes aos dos\ncargos de igual denominação a que se refere o inciso V\ndo Artigo 3.º do Decreto-lei n. 168, de 10 de dezembro de\n1969.\n§ 2.º - Os que se aposentaram nos cargos de\nPatrão Mor e de Patrão de Alto Mar, perceberão\nproventos correspondentes aos dos cargos a que se refere o\ninciso III, do Artigo 3.º do mesmo decreto-lei.\nArtigo\n2.º - As despesas decorrentes da aplicação\ndesta lei correrão à conta dos recursos consignados no\nCódigo 21-02-3.0.0.0 - 3.1.0.0 - 3.1.5.0 3.2.0.0 e 3.2.3.0 -\n\"Administração Geral do Estado - Encargos Gerais\ndo Estado - Despesas Correntes - Despesas de Custeio - Despesas de\nExercícios Anteriores e Transferências Correntes -\nTransferências de Assistência e Previdência\nSocial\", do orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º -\nEsta lei entrará em vigor na data de sua publicação,\nretroagindo seus efeitos à data da vigência do\nDecreto-lei n. 168, de 10 de dezembro de 1969.\nPalácio dos\nBandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nCarlos\nAntonio Rocca\nSecretário da Fazenda\nSérvulo Mota\nLima\nSecretário da Segurança Pública\nPublicado na Assessoria Técnico-Legislativa, aos 8 de\ndezembro de 1971.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI\nDE 8 DE DEZEMBRO DE 1971\nDá\naplicação aos inativos das extintas Divisão de\nPolícia Marítima e Aérea dos Portos do Estado de\nSão Paulo e da Polícia Feminina\ndo disposto\nnos Decretos-Leis n. 168 e 217, de 10 de dezembro de 1969 e 8 de\nabril de 1970, respectivamente\nRetificação\nArtigo\n1.º\nOnde se lê: ''....\nPortos do Est. de São Paulo ....''\nLeia-se:\n''.... Portos do Estado de São Paulo....''\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72397",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971 (Dá a denominação de \"Profª Maria Aparecida Colturato Fernandes\" ao Ginásio Estadual do Distrito de Elisiário, em Catanduva)",
+   "url": "https://www.al.sp.gov.br/norma/72397",
+   "first_law": "lei-1971-sn-72397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-08.12.1971.html",
+     "sha256": "b6e5e5adbbfc952c740e233e90c0658a1e574a59de82f410bd3e7eec9e5651e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE DEZEMBRO DE 1971\nDá a denominação de\n\"Prof.ª Maria Aparecida Colturato Fernandes\" ao Ginásio Estadual\ndo ditrito de Elisiário, em Catanduva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Aparecida\nColturato Fernandes\" o Ginásio Estadual do distrito de\nElisiário, em Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrara em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Tecnico-Legislativa. aos 8 de dezembro de 1971\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72399",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971 (Dá a denominação de \"Prof. Michel Antonio Alem\" ao 2º Ginásio Estadual de Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/72399",
+   "first_law": "lei-1971-sn-72399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-08.12.1971.html",
+     "sha256": "88747f495ae5d9696b7c819a5dbae45b4a8fe34498131fbd86f6e672a1c54ea3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE DEZEMBRO DE 1971\nDá a denominação de \"Prof. Michel Antônio Alem\" ao 2.º Ginásio Estadual de Rio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Michel Antônio Alem\" o 2.º Ginásio Estadual de Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1971.\nNelson Pttersea da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72401",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971 (Dá a denominação de \"Martinho di Ciero\" ao Colégio Técnico Agrícola Estadual de Itu)",
+   "url": "https://www.al.sp.gov.br/norma/72401",
+   "first_law": "lei-1971-sn-72401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-08.12.1971.html",
+     "sha256": "10fbe08a53f9a00fe1ae6f145caea4a5064861e8f3a9f48dae5d29828a2e4428",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE DEZEMBRO DE 1971\nDá a denominação de \"Martinho Di Ciero\" ao Colégio Técnico Agrícola Estadual de Itu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Martinho Di Ciero\" o Colégio Técnico Agrícola Estadual de Itu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa aos 8 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72403",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971 (Declara de utilidade pública a Sociedade \"Prêmios Non Scholae sed Vitae\" de Campinas )",
+   "url": "https://www.al.sp.gov.br/norma/72403",
+   "first_law": "lei-1971-sn-72403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-08.12.1971.html",
+     "sha256": "c60e86af40fcd4268810ba4404cd38dac030b8a279da42c6c626cb47525cabd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a Sociedade \"Prêmios Non Scholae sed Vitae\" de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade \"Prêmios Non Scholae sed Vitae\", com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72405",
+   "short": "Lei s/n de 08/12/1971",
+   "title": "Lei de 08/12/1971 (Declara de utilidade pública a Casa da Criança de Torrinha)",
+   "url": "https://www.al.sp.gov.br/norma/72405",
+   "first_law": "lei-1971-sn-72405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-08.12.1971.html",
+     "sha256": "bbf3c6eb76c8021234d15feeaa53768aed40e92a8b704c6fa98c6f380a84dae9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 8 DE DEZEMBRO DE 1971\nDeclara de utilidade pública a Casa da Criança de Torrinha\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa da Criança de Torrinha, com sede em Torrinha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor a data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28204",
+   "short": "Lei s/n de 09/12/1971",
+   "title": "Lei de 09/12/1971 (Dá a denominação de \"Profª Maria de Lourdes Nogueira Albergaria\" ao Grupo Escolar de Vila Aricanduva, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/28204",
+   "first_law": "lei-1971-sn-28204",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-09.12.1971.html",
+     "sha256": "59ccb19f9af6991dc5c85fe2dc4e75bc839225c8111c9c3fb88bfd49c09aa029",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 9 DE DEZEMBRO DE 1971\nDá a denominação de\n«Prof.ª Maria de Lourdes Nogueira Albergaria» ao Grupo\nEscolar de Vila Aricanduva, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denommar-se «Prof.ª Maria de\nLourdes Nogueira Albergaria» o Grupo Escolar de Vila Aricanduva,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa aos 9 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72412",
+   "short": "Lei s/n de 09/12/1971",
+   "title": "Lei de 09/12/1971 (Declara de utilidade pública o Centro Social \"Nossa Senhora da Penha\", com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72412",
+   "first_law": "lei-1971-sn-72412",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-09.12.1971.html",
+     "sha256": "33a76ee784a04f25a8c64fa923c04c61b842406364373c5e36ad78ce049841fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 9 DE DEZEMBRO DE 1971\nDeclara de utilidade pública o Centro Social «Nossa Senhora da Penha», com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro Social \"Nossa Senhora da Penha\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28209",
+   "short": "Lei s/n de 14/12/1971",
+   "title": "Lei de 14/12/1971 (Dá a denominação de \"D. Clara Mantelli\" ao Colégio Estadual de Vila Gomes Cardim, desta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/28209",
+   "first_law": "lei-1971-sn-28209",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-14.12.1971.html",
+     "sha256": "dcd90ac3faab4300c78b8bde6911e8fc9ffb97171bc0a52625a47b825ee4df79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 14 DE DEZEMBRO DE 1971\nDá a denominação \"D. Clara Mantelli\" ao Colégio Estadual de Vila Gomes Cardim, desta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"D. Clara Mantelli\" o Colégio Estadual de Vila Gomes Cardim, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Tecnico-legislativa, aos 14 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10428",
+   "short": "Lei 10428/1971",
+   "title": "Lei nº 10.428, de 14/12/1971",
+   "url": "https://www.al.sp.gov.br/norma/28801",
+   "first_law": "lei-1971-10428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10428-14.12.1971.html",
+     "sha256": "9771d144dcff0d950c60b795f879869bad2279c5bbf6c7cc7d69f897ac480c66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.428, DE 14 DE DEZEMBRO DE 1971\nAcrescenta parágrafo\núnico ao Artigo 10 da Lei n. 4.832, de 4 de setembro de\n1958, alterado pelo Artigo 1.° da Lei n. 8.679, de 3 de\nfevereiro de 1965\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 10 da Lei n. 4.832, de 4 de\nsetembro de 1958, com a redação dada pelo Artigo 1.°\nda Lei n. 8.679, de 3 de fevereiro de 1965, fica acrescido do\nseguinte parágrafo único:\n\"Parágrafo único - O pagamento dos benefícios\nprevistos nesta lei deverá ter início dentro de 60\n(sessenta) dias, no máximo, da data em que o beneficiário\ncompletar a documentação exigida para a sua\nhabilitação\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1971.\nLAUDO NATEL\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10429",
+   "short": "Lei 10429/1971",
+   "title": "Lei nº 10.429, de 14/12/1971 (Proíbe o uso de fumo nos trens de subúrbio)",
+   "url": "https://www.al.sp.gov.br/norma/28802",
+   "first_law": "lei-1971-10429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10429-14.12.1971.html",
+     "sha256": "683b2544a416fda177bcaaa571f2225f882adaa1822f844a129a23409bb8e745",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.429, DE 14 DE DEZEMBRO DE 1971\nProibe o uso do fumo nos trens de subúrbio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É proibido fumar no interior dos\nvagões dos trens de subúrbio, das estradas de ferro de\npropriedade ou administração do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As emprêsas ferroviárias referidas\nno artigo anterior são obrigadas a afixar no interior dos\nvagões dos trens de subúrbio, em lugar visível,\navisos da proibição ora instituída, com a\nindicação do número desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1971.\nLAUDO NATEL\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28207",
+   "short": "Lei s/n de 15/12/1971",
+   "title": "Lei de 15/12/1971 (Dá a denominação de \"Prof. Mário Juliano Pozetti\" ao Ginásio Estadual de Vila Guzzo, em Catanduva)",
+   "url": "https://www.al.sp.gov.br/norma/28207",
+   "first_law": "lei-1971-sn-28207",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-15.12.1971.html",
+     "sha256": "25df46919ff227f5585383a7d521e2f3f28f6c5dfde07ac3f1d0ad9edf45631b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE DEZEMBRO DE 1971\nDá a\ndenominação de \"Prof. Mário Juliano Pozetti\" ao\nGinásio Estadual de Vila Guzzo, em Catanduva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Mário Juliano Pozetti\" o Ginásio Estadual de Vila Guzzo, em Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72418",
+   "short": "Lei s/n de 15/12/1971",
+   "title": "Lei de 15/12/1971 (Dá a denominação de \"Profª Ermelinda Clarice Sanches\" ao Colégio Estadual de Ocauçu)",
+   "url": "https://www.al.sp.gov.br/norma/72418",
+   "first_law": "lei-1971-sn-72418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-15.12.1971.html",
+     "sha256": "31e43ee7581c22dc928500b304923cf44c8c84de1bfa2be712c4510acfec7614",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE DEZEMBRO DE 1971\nDá a denominação de \"Prof.ª Ermelinda Clarice Sanches\" ao Colégio Estadual de Ocauçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Ermelinda Clarice Sanches\" o Colégio Estadual de Ocauçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de dezembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

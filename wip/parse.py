@@ -150,6 +150,14 @@ def slug_of(rec):
     t = rec['tipo']
     n = re.sub(r'\D', '', rec['nuNorma'] or '0')
     y = iso(rec['data'])[:4]
+    if t == 'Lei':
+        # Numberless Leis (nuNorma "0", 1970-1972) are told apart by their ALESP id; a lettered number such as
+        # "8.659-A" keeps its letter (it is a different Lei from 8.659 of the same year).
+        if not n.strip('0'):
+            return f"lei-{y}-sn-{rec['idNorma']}"
+        m = re.search(r'nº\s*[\d.]+\s*-?\s*([A-Za-z])\b', rec.get('nomeNorma') or '')
+        letter = m.group(1).lower() if m else ''
+        return f'lei-{y}-{int(n):05d}' + (f'-{letter}' if letter else '')
     return {'Constituição': 'constituicao', 'Lei Complementar': f'lc-{y}-{int(n):04d}', 'Lei': f'lei-{y}-{int(n):05d}',
             'Emenda Constitucional': f'ec-{y}-{int(n):03d}'}[t]
 
@@ -158,6 +166,10 @@ def short_of(rec):
     t = rec['tipo']
     if t == 'Constituição':
         return 'CE-SP'
+    if t == 'Lei' and not re.sub(r'\D', '', rec['nuNorma'] or '').strip('0'):
+        return f"Lei s/n de {rec['data']}"
+    if t == 'Lei' and slug_of(rec)[-2] == '-':  # lettered number, e.g. Lei 8659-A/1965
+        return f"Lei {rec['nuNorma']}-{slug_of(rec)[-1].upper()}/{iso(rec['data'])[:4]}"
     return {'Lei Complementar': 'LC', 'Lei': 'Lei'}[t] + f" {rec['nuNorma']}/{iso(rec['data'])[:4]}"
 
 

@@ -1,0 +1,2257 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1971-sn-72286": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Profª Maria Helena Camargo Lourenço Barbosa\" ao 1º Ginásio Estadual de Aparecida",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72287": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Deputado Laércio Côrte\" ao Ginásio Estadual de Vila Queiroz, em Limeira",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72287",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72288": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Profª Leonor Fernandes Silva\" ao Ginásio Industrial de Salto",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72288",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72289": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Prof. Ângelo Vaquero\" ao Grupo Escolar do Centro, em São Caetano do Sul",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72289",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72290": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Ruy Ribeiro Couto\" ao 2º Colégio Estadual de Santos",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72290",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72291": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Prof. Dr. Giovanni Battista Raffo\" ao Grupo Escolar do Bairro de Goiabeira, em Suzano",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72291",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72292": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Abel Augusto Fragata\" ao Grupo Escolar de Vila Jardim Marília, em Marília",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72292",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72293": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Prof. Geraldo Justiniano de Rezende Silva\" ao Colégio e Escola Normal Estadual de Suzano",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72293",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72294": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Profª Léa de Freitas Monteiro\" ao 2º Grupo Escolar de Vila Xavier, em Araraquara",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72294",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72295": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Profª Pedrina Pires Zadra\" ao Grupo Escolar de Vila Sibila, em Porto Ferreira",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72295",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72296": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Dr. Lauro Corrêa da Silva\" ao Centro de Saúde de Limeira",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72297": {
+   "label": "Lei de 05/10/1971",
+   "title": "Dá a denominação de \"Profª Laís Amaral Vicente\" ao Grupo Escolar de Vila Campestre, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72298": {
+   "label": "Lei de 05/10/1971",
+   "title": "Declara de utilidade pública a Sociedade Assistencial dos Servidores Públicos no Estado de São Paulo (SASP)",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72299": {
+   "label": "Lei de 05/10/1971",
+   "title": "Declara de utilidade pública a Santa Casa de Misericórdia de Rio Claro",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72300": {
+   "label": "Lei de 05/10/1971",
+   "title": "Declara de utilidade pública o \"Centro de Engenharia Naval\", desta Capital",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72301": {
+   "label": "Lei de 05/10/1971",
+   "title": "Declara de utilidade pública o Instituto Santa Lydia, com sede em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72302": {
+   "label": "Lei de 05/10/1971",
+   "title": "Declara de utilidade pública a Casa da Menina \"São Francisco de Assis\", com sede em Assis",
+   "kind": "law",
+   "enacted": "1971-10-05",
+   "published": "1971-10-06",
+   "url": "https://www.al.sp.gov.br/norma/72302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28192": {
+   "label": "Lei de 07/10/1971",
+   "title": "Dá a denominação de \"Prof. Alcindo Soares do Nascimento\" ao Ginásio Estadual de Americana",
+   "kind": "law",
+   "enacted": "1971-10-07",
+   "published": "1971-10-08",
+   "url": "https://www.al.sp.gov.br/norma/28192",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28193": {
+   "label": "Lei de 15/10/1971",
+   "title": "Declara de utilidade pública a \"Associação Brasileira das Franciscanas de Agudos\", com sede em Agudos",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/28193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72304": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Antonio Carlos Ferreira Nobre\" ao Ginásio Estadual de Vila Palmeiras, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72304",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72305": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Humberto Alfredo Pucca\" ao Ginásio Estadual de Vila Nivi, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72306": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Ernani Graça\" ao Ginásio Estadual de Bananal",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72306",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72307": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Gino Bolognesi\" ao Grupo Escolar de Parnaso, em Tupã",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72307",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72308": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Profª Eunice Laureano da Silva\" ao Grupo Escolar do Parque Boturussu, distrito de Ermelino Matarazzo, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72308",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72309": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Geraldo Domingos Cortez\" ao Grupo Escolar de Vila Jussara, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72309",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72310": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Moacir Simardi\" ao 2º Ginásio Estadual de Dracena.",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72310",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72311": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Joaquim Ramires\" ao Ginásio Estadual de Monções",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72311",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72312": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Profª Jandyra Vieira Cunha Barra\" ao Grupo Escolar do Jardim Sapopemba, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72312",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72461": {
+   "label": "Lei de 15/10/1971",
+   "title": "Dá a denominação de \"Prof. Luiz Gonzaga de Carvalho Melo\" ao 2º Ginásio Estadual de Vila Carrão, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-15",
+   "published": "1971-10-16",
+   "url": "https://www.al.sp.gov.br/norma/72461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28195": {
+   "label": "Lei de 20/10/1971",
+   "title": "Declara de utilidade pública a Aliança Brasileira de Assistência Social e Educacional (ABASE)",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/28195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72317": {
+   "label": "Lei de 20/10/1971",
+   "title": "Declara de utilidade pública o \"Lar Donato Flores\", com sede em Tatuí",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72317",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72318": {
+   "label": "Lei de 20/10/1971",
+   "title": "Dá a denominação de \"Prof. José Arantes Terra\" ao Grupo Escolar do Jardim Alvorada, em Araçatuba",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72318",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72319": {
+   "label": "Lei de 20/10/1971",
+   "title": "Dá a denominação de \"Jamil Abrahão Saad\" ao Colégio Estadual de Cordeirópolis",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72319",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72320": {
+   "label": "Lei de 20/10/1971",
+   "title": "Dá a denominação de \"Prof. Nelson de Oliveira Camponez do Brasil\" ao Ginásio Estadual da Praça Tibiriçá, em Piracicaba",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72320",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72321": {
+   "label": "Lei de 20/10/1971",
+   "title": "Dá a denominação de \"Profª Guiomar Rocha Rinaldi\" ao Ginásio Estadual de Vila Gomes, Subdistrito do Butantã, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72321",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72322": {
+   "label": "Lei de 20/10/1971",
+   "title": "Dá a denominação de \"Domingos Paulino Vieira\" ao Ginásio Estadual do Bairro da Barra Funda, em Paraguaçu Paulista",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/72322",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10409": {
+   "label": "Lei nº 10.409, de 20/10/1971",
+   "title": "Autoriza o afastamento de servidores sujeitos ao Regime de Dedicação Exclusiva, sem prejuízo da gratificação correspondente, nos casos que especifica ",
+   "kind": "law",
+   "enacted": "1971-10-20",
+   "published": "1971-10-21",
+   "url": "https://www.al.sp.gov.br/norma/28778",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28198": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Aristides Rodrigues Simões\" ao Colégio Estadual de Herculândia",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/28198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72323": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Profª Blanca Zwicker Simões\" ao Grupo Escolar de Vila Regente Feijó, na Capital",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72323",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72324": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Joaquim Mendes Pequito\" ao Ginásio Estadual de Mirassolândia",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72324",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72325": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Profª Maria Amélia de Azevedo\" ao Ginásio Estadual de Platina",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72325",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72326": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Lopes Trovão\" ao Grupo Escolar do Jardim Santo Inácio, em São Bernardo do Campo",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72326",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72327": {
+   "label": "Lei de 22/10/1971",
+   "title": "Dá a denominação de \"Prof. Benedito Mario Calazans\" ao Ginásio Estadual de Paraibuna",
+   "kind": "law",
+   "enacted": "1971-10-22",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72327",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72329": {
+   "label": "Lei de 25/10/1971",
+   "title": "Concede pensão mensal a D. Maria do Carmo Spíndola do Nascimento",
+   "kind": "law",
+   "enacted": "1971-10-25",
+   "published": "1971-10-26",
+   "url": "https://www.al.sp.gov.br/norma/72329",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28196": {
+   "label": "Lei de 27/10/1971",
+   "title": "Declara de utilidade pública o Instituto Espírita Paulo de Tarso, com sede em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1971-10-27",
+   "published": "1971-10-28",
+   "url": "https://www.al.sp.gov.br/norma/28196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72330": {
+   "label": "Lei de 27/10/1971",
+   "title": "Declara de utilidade pública a Instituição Universitária \"Moura Lacerda\", com sede em Ribeirão Preto",
+   "kind": "law",
+   "enacted": "1971-10-27",
+   "published": "1971-10-28",
+   "url": "https://www.al.sp.gov.br/norma/72330",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72331": {
+   "label": "Lei de 27/10/1971",
+   "title": "Dá a denominação de \"Rodovia Euclides da Cunha\" à rodovia que liga Mirassol a Presidente Vargas",
+   "kind": "law",
+   "enacted": "1971-10-27",
+   "published": "1971-10-28",
+   "url": "https://www.al.sp.gov.br/norma/72331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-72332": {
+   "label": "Lei de 27/10/1971",
+   "title": "Dá a denominação de \"Augusto Tortorelo Araujo\" ao Colégio Técnico Agrícola Estadual de Paraguaçu Paulista",
+   "kind": "law",
+   "enacted": "1971-10-27",
+   "published": "1971-10-28",
+   "url": "https://www.al.sp.gov.br/norma/72332",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-10410": {
+   "label": "Lei nº 10.410, de 28/10/1971",
+   "title": "Dispõe sobre a situação do pessoal das ferrovias estaduais, em decorrência da constituição da FEPASA - Ferrovia Paulista S.A. e dá providências relacionadas com essa constituição",
+   "kind": "law",
+   "enacted": "1971-10-28",
+   "published": "1971-10-29",
+   "url": "https://www.al.sp.gov.br/norma/28781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1971-sn-28194": {
+   "label": "Lei de 04/11/1971",
+   "title": "Dá a denominação de Profª Elisabete Soares Garcia, ao Ginásio Estadual do Bairro Paraná, em Palmital",
+   "kind": "law",
+   "enacted": "1971-11-04",
+   "published": "1971-11-05",
+   "url": "https://www.al.sp.gov.br/norma/28194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1971-sn-72286",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Profª Maria Helena Camargo Lourenço Barbosa\" ao 1º Ginásio Estadual de Aparecida)",
+   "url": "https://www.al.sp.gov.br/norma/72286",
+   "first_law": "lei-1971-sn-72286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0Q-05.10.1971.html",
+     "sha256": "0d7ab70fb6972c0e58f5b005dfff6f1f3e4221c58e555c1029d34c0fe5c5c75b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof.ª Maria Helena Camargo\nLourenço Barbosa\" ao 1.º Ginásio Estadual de\nAparecida\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Prof.ª Maria Helena Camargo Lourenço Barbosa\"\no 1.º Ginásio Estadual de Aparecida.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72287",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Deputado Laércio Côrte\" ao Ginásio Estadual de Vila Queiroz, em Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/72287",
+   "first_law": "lei-1971-sn-72287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0R-05.10.1971.html",
+     "sha256": "dab91078f9a71c0ab79ffbefef192a64142feae0a803f69c52a2bcb49eae5da9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 OUTUBRO DE 1971\nDá a\ndenominação de \"Deputado Laércio Côrte\" ao\nGinásio Estadual de Vila Queiroz, em Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Deputado Laércio Córte\" o Ginásio Estadual de Vila Queiroz, em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandierantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72288",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Profª Leonor Fernandes Silva\" ao Ginásio Industrial de Salto)",
+   "url": "https://www.al.sp.gov.br/norma/72288",
+   "first_law": "lei-1971-sn-72288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0S-05.10.1971.html",
+     "sha256": "2ee58395c616c860eb8bfa501ea1b70e08fbde8a0bf386aa2b20d8ec43ad4acd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 OUTUBRO DE 1971\nDá a denominação de \"Prof.ª Leonor Fernandes da Silva\" ao Ginásio Industrial Estadual de Salto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Leonor Fernandes da Silva\" o Ginásio Estadual de Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72289",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Prof. Ângelo Vaquero\" ao Grupo Escolar do Centro, em São Caetano do Sul)",
+   "url": "https://www.al.sp.gov.br/norma/72289",
+   "first_law": "lei-1971-sn-72289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0T-05.10.1971.html",
+     "sha256": "b14a98950d75c66035ee1abafcf3ea67bf79dbb8082eeaeff7eadc3129436627",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 OUTUBRO DE 1971\nDá a denominação de \"Prof. Ângelo Vaquero\" ao Grupo Escolar do Centro, em São Caetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber qua a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Ângelo Vaquero\" o Grupo Escolar do Centro, em São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther dr Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72290",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Ruy Ribeiro Couto\" ao 2º Colégio Estadual de Santos)",
+   "url": "https://www.al.sp.gov.br/norma/72290",
+   "first_law": "lei-1971-sn-72290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0U-05.10.1971.html",
+     "sha256": "559af5f7549db338765b4e910c322527277a43e7e0324a2e0b3c584ea7e5ce0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a denominação de \"Dr. Ruy Ribeiro Couto\" ao 2.º Colégio Estadual de Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Ruy Ribeiro Couto\" o 2.º Colégio Estadual de Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72291",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Prof. Dr. Giovanni Battista Raffo\" ao Grupo Escolar do Bairro de Goiabeira, em Suzano)",
+   "url": "https://www.al.sp.gov.br/norma/72291",
+   "first_law": "lei-1971-sn-72291",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0V-05.10.1971.html",
+     "sha256": "be0056060be136e7c874576b4c85cf3565ff21cec42d97f9db29d79bdfa4dd5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Dr. Giovanni Battista Raffo\" ao Grupo Escolar do Bairro de Goiabeira, em Suzano\nO GOVERNADOR ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denoninar-se \"Prof. Dr. Giovanni Battista Raffo\" o Grupo Escolar do Bairro da Goiabeira, em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72292",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Abel Augusto Fragata\" ao Grupo Escolar de Vila Jardim Marília, em Marília)",
+   "url": "https://www.al.sp.gov.br/norma/72292",
+   "first_law": "lei-1971-sn-72292",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0W-05.10.1971.html",
+     "sha256": "ebd23bee6861d2669b144b3513ffcf30795114fc0c1d3b36e4b48270313fc67d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Abel Augusto Fragata\" ao Grupo Escolar de\nVila Jardim Marília, em Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Abel Augusto Fragata\" o Grupo Escolar de Vila Jardim Marília, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72293",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Prof. Geraldo Justiniano de Rezende Silva\" ao Colégio e Escola Normal Estadual de Suzano)",
+   "url": "https://www.al.sp.gov.br/norma/72293",
+   "first_law": "lei-1971-sn-72293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0X-05.10.1971.html",
+     "sha256": "49da26f4d7d00bcabae4f5ee4744631135210a5f3330cb2abee4b394ddd59006",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof. Geraldo Justiniano de Rezende\nSilva\" ao Colégio e Escola Normal Estadual de Suzano.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Geraldo Justiniano de Rezende Silva\" o Colégio e Escola Normal Estadual de Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72294",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Profª Léa de Freitas Monteiro\" ao 2º Grupo Escolar de Vila Xavier, em Araraquara)",
+   "url": "https://www.al.sp.gov.br/norma/72294",
+   "first_law": "lei-1971-sn-72294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0Y-05.10.1971.html",
+     "sha256": "a9b53e82f23e0de46a7a24dab52ce5118b96593265f6abdaab9c8a1b795078c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof.ª Léa de Freitas\nMonteiro\" ao 2.º Grupo Escolar de Vila Xavier, em Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Léa de Freitas Monteiro\" o 2.º Grupo Escolar de Vila Xavier, em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72295",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Profª Pedrina Pires Zadra\" ao Grupo Escolar de Vila Sibila, em Porto Ferreira)",
+   "url": "https://www.al.sp.gov.br/norma/72295",
+   "first_law": "lei-1971-sn-72295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0Z-05.10.1971.html",
+     "sha256": "3d8c44b2c25c8cc97ada6b6359bdf612d20f663983aa016076d4499bdb936dff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a denominação de «Prof.ª Pedrina Pires\nZadra» ao Grupo Escolar de Vila Sibila, em Pôrto Ferreira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª\nPedrina Pires Zadra» o Grupo Escolar de Vila Sibila, em Pôrto Ferreira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72296",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Dr. Lauro Corrêa da Silva\" ao Centro de Saúde de Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/72296",
+   "first_law": "lei-1971-sn-72296",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-01-05.10.1971.html",
+     "sha256": "454f9f200a1b7cf71fd19017b4bdd514507831bda371801192d31f815152cd46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá denominação de «Dr. Lauro Corrêa da Silva» ao Centro de Saúde de Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Lauro Corrêa da Silva» o Centro de Saúde de Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nMário Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72297",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Dá a denominação de \"Profª Laís Amaral Vicente\" ao Grupo Escolar de Vila Campestre, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72297",
+   "first_law": "lei-1971-sn-72297",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-02-05.10.1971.html",
+     "sha256": "66820b0c6fe60b73e47fba8e58d5d0efafd671dc0a1f3e231703ab36c73f9ce8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof.ª Laís Amaral Vicente\"\nao Grupo Escolar de Vila Campestre, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª. Laís Amaral Vicente\" o Grupo Escolar de Vila Campestre na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assembléia Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72298",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Declara de utilidade pública a Sociedade Assistencial dos Servidores Públicos no Estado de São Paulo (SASP))",
+   "url": "https://www.al.sp.gov.br/norma/72298",
+   "first_law": "lei-1971-sn-72298",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-03-05.10.1971.html",
+     "sha256": "91fcefc70a7a9b2d0b22c673b665f9b6da3b3ee1929232390738cb49752fb93d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDeclara de utilidade\npública a Sociedade Assistencial dos Servidores Públicos\nno Estado de São Paulo (SASP)\nO GOVERNADOR DE ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nSociedade Assistencial dos Servidores Públicos no Estado de\nSão Paulo (SASP), com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEI\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72299",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Declara de utilidade pública a Santa Casa de Misericórdia de Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/72299",
+   "first_law": "lei-1971-sn-72299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-04-05.10.1971.html",
+     "sha256": "f95c74a3442fb4e2ea1aa27e5a9eecc37a590ac78b543455233f2033932f7474",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDeclara de utilidade pública a Santa Casa de Misericórdia de Rio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Santa Casa de Misericórdia de Rio Claro, com sede em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst. .\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72300",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Declara de utilidade pública o \"Centro de Engenharia Naval\", desta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72300",
+   "first_law": "lei-1971-sn-72300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-05-05.10.1971.html",
+     "sha256": "479acba9acd11933c0c3fbb61ae16c9612375fcda4e14d5e54a4cc7875b0f6c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDeclara de utilidade pública o «Centro de Engenharia Naval», desta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o «Centro de Engenharia Naval», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPublicada na Assessoria Tecnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72301",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Declara de utilidade pública o Instituto Santa Lydia, com sede em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/72301",
+   "first_law": "lei-1971-sn-72301",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-06-05.10.1971.html",
+     "sha256": "306d83e32516125e9add305c73135f26c4ed3fcc7f6b3c4a9c2b7311b52fb767",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDeclara de utilidade pública o Instituto Santa Lydia, com sede em Ribeirão Prêto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Instituto Santa Lydia, com sede em Ribeirão Prêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Machado de Lemos\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72302",
+   "short": "Lei s/n de 05/10/1971",
+   "title": "Lei de 05/10/1971 (Declara de utilidade pública a Casa da Menina \"São Francisco de Assis\", com sede em Assis)",
+   "url": "https://www.al.sp.gov.br/norma/72302",
+   "first_law": "lei-1971-sn-72302",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-07-05.10.1971.html",
+     "sha256": "4d34727668a26564269efa353713dc42ef570489c2fb5c612a603cda17594f27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 5 DE OUTUBRO DE 1971\nDeclara de utilidade pública a Casa da Menina «São Francisco de Assis», com sede em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Casa da Menina «São Francisco de Assis», com sede\nem Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de outubro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28192",
+   "short": "Lei s/n de 07/10/1971",
+   "title": "Lei de 07/10/1971 (Dá a denominação de \"Prof. Alcindo Soares do Nascimento\" ao Ginásio Estadual de Americana)",
+   "url": "https://www.al.sp.gov.br/norma/28192",
+   "first_law": "lei-1971-sn-28192",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-07.10.1971.html",
+     "sha256": "d39b91644e653cb61f692419354e6886839891d9f98ae8fa1d207b2393f25e7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 7 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof. Alcindo Soares do Nascimento\" ao\nGinásio Industrial Estadual de Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Alcindo Soares do Nascimento\" o Ginásio Industrial Estadual de Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst. .\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28193",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Declara de utilidade pública a \"Associação Brasileira das Franciscanas de Agudos\", com sede em Agudos)",
+   "url": "https://www.al.sp.gov.br/norma/28193",
+   "first_law": "lei-1971-sn-28193",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-15.10.1971.html",
+     "sha256": "798f23d2b961c5dffd9405c7e8207d7f6fbcc18f54b69644845d892894155c11",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDeclara de utilidade pública a \"Associação Brasileira das Franciscanas de Agudos\", com sede em Agudos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação Brasileira das Franciscanas de Agudos, com\nsede em Agudos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72304",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Antonio Carlos Ferreira Nobre\" ao Ginásio Estadual de Vila Palmeiras, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72304",
+   "first_law": "lei-1971-sn-72304",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-15.10.1971.html",
+     "sha256": "1250dedff0a009a00f547e09301624da549eeaad58c68131045a8636f058cc4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof Antônio Carlos Ferreira Nobre\"\nao Ginásio Estadual de Vila Palmeiras, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se \"Prof. Antônio Carlos Ferreira Nobre\" o\nGinásio Estadual de Vila Palmeiras, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO ATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativo, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72305",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Humberto Alfredo Pucca\" ao Ginásio Estadual de Vila Nivi, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72305",
+   "first_law": "lei-1971-sn-72305",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-15.10.1971.html",
+     "sha256": "54db1079ab6e4038d35988131c35af25dc746267fc96217b61733666a37eec9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Humberto Alfredo Pucca\" ao Ginásio Estadual de Vila Nivi, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Humberto Alfredo Pucca\" o Ginásio Estadual de Vila Nivi, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72306",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Ernani Graça\" ao Ginásio Estadual de Bananal)",
+   "url": "https://www.al.sp.gov.br/norma/72306",
+   "first_law": "lei-1971-sn-72306",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-15.10.1971.html",
+     "sha256": "d13d42ad37347207e7d51482cc8a6e041c022756a70a3e0965c26f0f645a0c9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Ernani Graça\" ao Ginásio Estadual de Bananal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Ernani Graça\" o Ginásio Estadual de Bananal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do. Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72307",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Gino Bolognesi\" ao Grupo Escolar de Parnaso, em Tupã)",
+   "url": "https://www.al.sp.gov.br/norma/72307",
+   "first_law": "lei-1971-sn-72307",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-15.10.1971.html",
+     "sha256": "312440e66e634f3c434138977794c1397f0e56f0abfc7d611bdc2cd36b42e791",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Gino Bolognesi\" ao Grupo Escolar de Parnaso, em Tupã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Gino Bolognesi\" o Grupo Escolar de Parnaso, em Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72308",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Profª Eunice Laureano da Silva\" ao Grupo Escolar do Parque Boturussu, distrito de Ermelino Matarazzo, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72308",
+   "first_law": "lei-1971-sn-72308",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-15.10.1971.html",
+     "sha256": "a36d7bc1c0145f6a5186396c5f881e68e7edda875d5b1c82adffe27eec4a38c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof.ª Eunice Laureano da Silva\" ao Grupo\nEscolar do Parque Boturussu, distrito de Ermelino Matarazzo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Eunice Laureano\nda Silva\" o Grupo Escolar do Parque Boturussu, distrito de Ermelino\nMatarazzo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72309",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Geraldo Domingos Cortez\" ao Grupo Escolar de Vila Jussara, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72309",
+   "first_law": "lei-1971-sn-72309",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-15.10.1971.html",
+     "sha256": "575a16972f83ee227b7d8b1c06b3a0949ae891552cccbb9fc479d356316bc094",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Geraldo Domingos Cortez\" ao Grupo Escolar de Vila Jussara, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Geraldo Domingos Cortez\" o Grupo Escolar de Vila Jussara, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72310",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Moacir Simardi\" ao 2º Ginásio Estadual de Dracena.)",
+   "url": "https://www.al.sp.gov.br/norma/72310",
+   "first_law": "lei-1971-sn-72310",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0I-15.10.1971.html",
+     "sha256": "7ef6ca3cde6603f47f6a229fd5003d816223e07b09769b1dba2e52dcd07f3ebd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de «Prof. Moacir Simardi» ao 2.º Ginásio Estadual de Dracena\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Moacir Simardi» o 2.º Ginásio Estadual de Dracena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72311",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Joaquim Ramires\" ao Ginásio Estadual de Monções)",
+   "url": "https://www.al.sp.gov.br/norma/72311",
+   "first_law": "lei-1971-sn-72311",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0J-15.10.1971.html",
+     "sha256": "18d86899d264384e8d93ae3baa98c84b142be01d8709556a4b1d211a9aa8e179",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a denominação de \"Joaquim Ramires\" ao Ginásio Estadual de Monções\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Ramires\" o Ginásio Estadual de Monções.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72312",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Profª Jandyra Vieira Cunha Barra\" ao Grupo Escolar do Jardim Sapopemba, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72312",
+   "first_law": "lei-1971-sn-72312",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0K-15.10.1971.html",
+     "sha256": "26ad05688e947c806a950ca46e9db98b1c3a6e04429a160d93f391388e684029",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá a\ndenominação de «Prof.ª Jandyra Vieira Cunha\nBarra» ao Grupo Escolar do Jardim Sapopemba, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Jandyra Vieira Cunha Barra» o Grupo Escolar do Jardim Sapopemba, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nPublicada na Assessoria Técnico Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72461",
+   "short": "Lei s/n de 15/10/1971",
+   "title": "Lei de 15/10/1971 (Dá a denominação de \"Prof. Luiz Gonzaga de Carvalho Melo\" ao 2º Ginásio Estadual de Vila Carrão, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72461",
+   "first_law": "lei-1971-sn-72461",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-15.10.1971.html",
+     "sha256": "092456caef4346b76f47156f7241f98809c18074ee9c3339a416793d75b96eb9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 15 DE OUTUBRO DE 1971\nDá\na denominação de \"Prof. Luiz Gonzaga de Carvalho Melo\" ao\n2.º Ginásio Estadual de Vila Carrão, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Luiz de Carvalho Melo\" o 2.º Ginásio Estadual de Vila Carrão, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vogor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 15 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28195",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Declara de utilidade pública a Aliança Brasileira de Assistência Social e Educacional (ABASE))",
+   "url": "https://www.al.sp.gov.br/norma/28195",
+   "first_law": "lei-1971-sn-28195",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-20.10.1971.html",
+     "sha256": "af038b1353f237c21bb53a753ff108d022ea9c27d4be6288d06188d056c8e2a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDeclara de utilidade pública a Aliança Brasileira de Assistência Social e Educacional (ABASE)\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nAliança Brasileira de Assistência Social e Educacional\n(ABASE), com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 20 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72317",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Declara de utilidade pública o \"Lar Donato Flores\", com sede em Tatuí)",
+   "url": "https://www.al.sp.gov.br/norma/72317",
+   "first_law": "lei-1971-sn-72317",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-20.10.1971.html",
+     "sha256": "08831a6b4530b8a6e6e4dc146676ffe2138da53bf87af4a3e20ed07e89446d86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDeclara de utilidade pública o Lar Donato Flôres, com sede em Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar Donato Flôres, com sede em Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLANDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Lesgislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72318",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Dá a denominação de \"Prof. José Arantes Terra\" ao Grupo Escolar do Jardim Alvorada, em Araçatuba)",
+   "url": "https://www.al.sp.gov.br/norma/72318",
+   "first_law": "lei-1971-sn-72318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-20.10.1971.html",
+     "sha256": "fda4f62543ea4bbf0db474c6bb230f69bd26b71c241ef63e5d437a8c778ec5fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Prof. José Arantes Terra\" ao Grupo\nEscolar do Jardim Alvorada, em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Asembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. José Arantes Terra\" o Grupo Escolar do Jardim Alvorada, em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2 .º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72319",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Dá a denominação de \"Jamil Abrahão Saad\" ao Colégio Estadual de Cordeirópolis)",
+   "url": "https://www.al.sp.gov.br/norma/72319",
+   "first_law": "lei-1971-sn-72319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-20.10.1971.html",
+     "sha256": "6f790bbaf40baf042355bdfdf4c7ebfac754287d4e5e48513a4e4313348a671c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDá a denominação de \"Jamil Abrahão Saad\" ao Colégio Estadual de Cordeirópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Jamil Abrahão Saad\" o Colégio Estadual de Cordeirópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72320",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Dá a denominação de \"Prof. Nelson de Oliveira Camponez do Brasil\" ao Ginásio Estadual da Praça Tibiriçá, em Piracicaba)",
+   "url": "https://www.al.sp.gov.br/norma/72320",
+   "first_law": "lei-1971-sn-72320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-20.10.1971.html",
+     "sha256": "8df77b81767d55f22c6703f518af201f5fe1f2a44ef61686ca32836ed6ce592d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDá a denominação de\n\"Prof. Nelson de Oliveira Camponez do Brasil\" ao Ginásio\nEstadual da Praça Tibiriçá, em Piracicaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Nelson de Oliveira\nCamponez do Brasil\" o Ginásio Estadual da Praça Tibiriçá,\nem Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Admmistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72321",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Dá a denominação de \"Profª Guiomar Rocha Rinaldi\" ao Ginásio Estadual de Vila Gomes, Subdistrito do Butantã, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72321",
+   "first_law": "lei-1971-sn-72321",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0G-20.10.1971.html",
+     "sha256": "1d24e7f5cd7af32a43b01c4343d15e3e6aa7409743abe869bfb631c3181969cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDá a\ndenominação de «Prof.ª Guiomar Rocha Rinaldi»\nao Ginásio Estadual de Vila Gomes, Subdistrito do\nButantã, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Guiomar Rocha\nRinaldi\" o Ginásio Estadual de Vila Gomes, subdistrito do\nButantã, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72322",
+   "short": "Lei s/n de 20/10/1971",
+   "title": "Lei de 20/10/1971 (Dá a denominação de \"Domingos Paulino Vieira\" ao Ginásio Estadual do Bairro da Barra Funda, em Paraguaçu Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/72322",
+   "first_law": "lei-1971-sn-72322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0H-20.10.1971.html",
+     "sha256": "27a79af8839531aa3118956c22e952dc2634cb44124456404023e9ba552e7b8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 20 DE OUTUBRO DE 1971\nDá a denominação de\n«Domingos Paulino Vieira» ao Ginásio Estadual do\nBairro da Barra Funda, em Paraguaçu Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Domingos Paulino\nVieira» o Ginásio Estadual do Bairro da Barra Funda, em\nParaguaçu Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirartes 20 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10409",
+   "short": "Lei 10409/1971",
+   "title": "Lei nº 10.409, de 20/10/1971 (Autoriza o afastamento de servidores sujeitos ao Regime de Dedicação Exclusiva, sem prejuízo da gratificação correspondente, nos casos que especifica )",
+   "url": "https://www.al.sp.gov.br/norma/28778",
+   "first_law": "lei-1971-10409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10409-20.10.1971.html",
+     "sha256": "56f85969ada3b1da5e5576c5bd361fe541bb1565c151b2652b65c2a7ecc5b8c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.409, DE 20 DE OUTUBRO DE 1971\nAutoriza o afastamento de\nservidores sujeitos ao Regime de Dedicação Exclusiva, sem\nprejuízo da gratificação correspondente, nos casos\nque especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os servidores sujeitos ao Regime de\nDedicação Exclusiva, quando afastados de um para outro\nPoder do Estado, ou para exercerem funções de\nconfiança junto ao Govêrno Federal ou à Prefeitura\nMunicipal de São Paulo continuarão a fazer jus à\ngratificação correspondente a êsse regime.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 20 de outubro de 1971.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nRubens Araújo Dias\nSecretário da Agricultura\nJosé Meiches\nSecretário dos Serviços e Obras Públicas\nPaulo Salim Maluf\nSecretário dos Transportes\nEsther de Figueiredo Ferraz\nSecretária da Educação\nSérvulo Mota Lima\nSecretário da Segurança Pública\nMario Romeu de Lucca\nSecretário da Promoção Social\nCiro Albuquerque\nSecretário do Trabalho e Administração\nMario Machado Lemos\nSecretário da Saúde\nMiguel Colasuonno\nSecretário de Economia e Planejamento\nHugo Lacorte Vitale\nSecretário do Interior\nPedro de Magalhães Padilha\nSecretário de Cultura\nEsportes e Turismo\nHenri Couri Aidar\nSecretário de Estado Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 20 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28198",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Aristides Rodrigues Simões\" ao Colégio Estadual de Herculândia)",
+   "url": "https://www.al.sp.gov.br/norma/28198",
+   "first_law": "lei-1971-sn-28198",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0F-22.10.1971.html",
+     "sha256": "2e79f599cf963ed5f802d04a3f0cdb95ea486aa662eac60fcf98594928002b84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a denominação de \"Aristides Rodrigues Simões\" ao Colégio Estadual de Herculândia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Aristides Rodrigues Simões\" o Colégio Estadual de Herculândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72323",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Profª Blanca Zwicker Simões\" ao Grupo Escolar de Vila Regente Feijó, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/72323",
+   "first_law": "lei-1971-sn-72323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-22.10.1971.html",
+     "sha256": "d5755404341a1a9a01fb497481a22245b74dac29fefbb506a9584660379695cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a denominação de\n\"Prof.ª Blanca Zwicker Simões\" ao Grupo Escolar de Vila Regente\nFeijó, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Blanca Zwicker Simões'' o Grupo Escolar de Vila Regente Feijó, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72324",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Joaquim Mendes Pequito\" ao Ginásio Estadual de Mirassolândia)",
+   "url": "https://www.al.sp.gov.br/norma/72324",
+   "first_law": "lei-1971-sn-72324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-22.10.1971.html",
+     "sha256": "c2c552f327b1e9e0a4e99b3acad26563716394185887b3d0c94b2e3ed7737144",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a denominação de \"Joaquim Mendes Pequito\" ao Ginásio Estadual de Mirassolândia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Joaquim Mendes Pequito\" o Ginásio Estadual de Mirassolândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72325",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Profª Maria Amélia de Azevedo\" ao Ginásio Estadual de Platina)",
+   "url": "https://www.al.sp.gov.br/norma/72325",
+   "first_law": "lei-1971-sn-72325",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-22.10.1971.html",
+     "sha256": "14c84e6451e2244366219aaf5203b5853d1b7b061ad02836328c58a395ca33c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a denominação de \"Prof.ª Maria Amélia de Azevedo\" ao Ginásio Estadual de Platina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Maria Amélia de Azevedo\" o Ginásio Estadual de Platina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72326",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Lopes Trovão\" ao Grupo Escolar do Jardim Santo Inácio, em São Bernardo do Campo)",
+   "url": "https://www.al.sp.gov.br/norma/72326",
+   "first_law": "lei-1971-sn-72326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-22.10.1971.html",
+     "sha256": "fe207c93f79c0949e98b07e01be893a2c8410a2e4fadd732a760ef4f0d71f64c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a\ndenominação de \"Lopes Trovão\" ao Grupo Escolar do\nJardim Santo Inácio, em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Lopes Trovão\" o Grupo Escolar do Jardim Santo Inácio, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72327",
+   "short": "Lei s/n de 22/10/1971",
+   "title": "Lei de 22/10/1971 (Dá a denominação de \"Prof. Benedito Mario Calazans\" ao Ginásio Estadual de Paraibuna)",
+   "url": "https://www.al.sp.gov.br/norma/72327",
+   "first_law": "lei-1971-sn-72327",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0E-22.10.1971.html",
+     "sha256": "9299c301abfa2fbfdf97d112241106e30d0ed52d0a293f641b4c9c92bfbe0128",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 22 DE OUTUBRO DE 1971\nDá a denominação de \"Prof. Benedito Mario Calazans\" ao Ginásio Estadual de Paraibuna\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Benedito Mario Calazans\" o Ginásio Estadual de Paraibuna.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de outubro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 22 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72329",
+   "short": "Lei s/n de 25/10/1971",
+   "title": "Lei de 25/10/1971 (Concede pensão mensal a D. Maria do Carmo Spíndola do Nascimento)",
+   "url": "https://www.al.sp.gov.br/norma/72329",
+   "first_law": "lei-1971-sn-72329",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-25.10.1971.html",
+     "sha256": "eb9becdc946e30f1cb642f9eb525411a36cc9721c2df36487829759756409dbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 25 DE OUTUBRO DE 1971\nConcede pensão mensal a dona Maria do Carmo Spíndola do Nascimento\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica concedida, em caráter excepcional, à dona Maria do Carmo Spíndola do Nascimento, viúva de\nJosé Marques do Nascimento, pensão mensal correspondente\na duas vêzes o valor do padrão \"1-A\", constante do Anexo\nIV do Decreto-lei Complementar n. 11, de 2 de março de\n1970.\nParágrafo único - A pensão de que trata\neste artigo será intransferível e percebida pela\nbeneficiária enquanto perdurar seu estado de viuvez.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da\nexecução desta lei correrão à conta das\ndotações consignadas no Código 21-02-3.0.0.0 -\n3.2.0.0 - 3.2.3.0 do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua\npublicação retroagindo seus efeitos a 1.º de janeiro\nde 1971.\nPalácio dos Bandeirantes, 25 de outubro de 1971.\nLAUDO NATEL\nCarlos Antônio Rocca\nSecretário da Fazenda\nSérvulo Mota Lima\nSecretário da Seguranga Pública\nPublicada na Assessoria Técnico-Legislativa, aos 25 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28196",
+   "short": "Lei s/n de 27/10/1971",
+   "title": "Lei de 27/10/1971 (Declara de utilidade pública o Instituto Espírita Paulo de Tarso, com sede em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/28196",
+   "first_law": "lei-1971-sn-28196",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0C-27.10.1971.html",
+     "sha256": "b7c971351d6e4910cd937c820cc1a4888e35caf614570d6f39556e115b3f3942",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE OUTUBRO DE 1971\nDeclara de utilidade pública o Instituto Espírita Paulo de Tarso, com sede em Ribeirão Prêto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Instituto Espírita Paulo de Tarso, com sede em Ribeirão\nPrêto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller\nSecretário da Justiça.\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 27 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI DE 27 DE OUTUBRO DE 1971\nDeclara de utilidade pública o Instituto Espírita Paulo de Tarso, com sede em Ribeirão Prêto\nRetificação\nOnde se lê:\n\"Oswaldo Muller - Secretário da Justiça\"\nLeia-se: \"Oswaldo Muller da Silva - Secretário da Justiça\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72330",
+   "short": "Lei s/n de 27/10/1971",
+   "title": "Lei de 27/10/1971 (Declara de utilidade pública a Instituição Universitária \"Moura Lacerda\", com sede em Ribeirão Preto)",
+   "url": "https://www.al.sp.gov.br/norma/72330",
+   "first_law": "lei-1971-sn-72330",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0A-27.10.1971.html",
+     "sha256": "25bfd835f363eba1dcdaf183ba55bd78a4c30ba8aaf68e08ab4ad157752efd4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE OUTUBRO DE 1971\nDeclara de utilidade pública a Instituição Universitária \"Moura Lacerda\" de Ribeirão Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nInstituição Universitária «Moura\nLacerda», com sede em Ribeirão Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1971.\nLAUDO NATEL\nOswaldo Muller\nSecretário da Justiça\nJosé Alfredo do Amaral Gurrgel\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 27 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI DE 27 DE OUTUBRO DE 1971\nDeclara de utilidade pública a Instituição Universitária \"Moura Lacerda\" de Ribeirão Preto\nRetificação\nonde se lê:\n\"Oswaldo Muller - Secretário da Justiça\"\nleia-se:\n\"Oswaldo Muller da Silva - Secretário da Justiça\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72331",
+   "short": "Lei s/n de 27/10/1971",
+   "title": "Lei de 27/10/1971 (Dá a denominação de \"Rodovia Euclides da Cunha\" à rodovia que liga Mirassol a Presidente Vargas)",
+   "url": "https://www.al.sp.gov.br/norma/72331",
+   "first_law": "lei-1971-sn-72331",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0B-27.10.1971.html",
+     "sha256": "d7359458ba91af62f7f5fbcd32a5f81850bf349c200c8ba67798748691da2fce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE OUTUBRO DE 1971\nDá denominação de «Rodovia Euclides da Cunha» à rodovia Mirassol-Presidente Vargas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Rodovia Euclides da Cunha» a rodovia que liga Mirassol a Presidente Vargas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1971.\nLAUDO NATEL\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 27 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-72332",
+   "short": "Lei s/n de 27/10/1971",
+   "title": "Lei de 27/10/1971 (Dá a denominação de \"Augusto Tortorelo Araujo\" ao Colégio Técnico Agrícola Estadual de Paraguaçu Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/72332",
+   "first_law": "lei-1971-sn-72332",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0D-27.10.1971.html",
+     "sha256": "fb7dcbc52e2950bd44a10e568c8fd59c2a0d8689d83ce8be7bd264e705306a99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 27 DE OUTUBRO DE 1971\nDá a\ndenominação de «Augusto Tortolero Araujo» ao\nColégio Técnico Agrícola Estadual de\nParaguaçu Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Augusto Tortolero\nAraujo» o Colégio Técnico Agrícola Estadual\nde Paraguaçu Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de outubro de 1971.\nLAUDO NATEL\nJosé Alfredo do Amaral Gurgel\nRespondendo pelo Expediente da Secretaria da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 27 de outubro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-10410",
+   "short": "Lei 10410/1971",
+   "title": "Lei nº 10.410, de 28/10/1971",
+   "url": "https://www.al.sp.gov.br/norma/28781",
+   "first_law": "lei-1971-10410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-10-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-10410-28.10.1971.html",
+     "sha256": "ef7c9b5d2a19de3bd6441a9b30925fdcc016ae0ff02c86ce46eaa5832f8c7678",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 10.410, DE 28 DE OUTUBRO DE 1971\nDispõe\nsôbre a situação do pessoal das ferrovias\nestaduais, em decorrência da constituição da\nFEPASA - Ferrovia Paulista S. A.\ne dá providências\nrelacionadas com essa constituição\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - A exploração, a manutenção\ne a expansão do sistema constituído pelas linhas\nférreas que integram a Companhia Paulista de Estradas de\nFerro, a Companhia Mogiana de Estradas de Ferro, a Estrada de Ferro\nSorocabana S. A., a Estrada de Ferro Araraquara S. A, e a Estrada de\nFerro São Paulo-Minas S. A. serão atribuídas,\nmediante a unificação, nos têrmos do Decreto-lei\nfederal n. 2.627, de 26 de setembro de 1940, à FEPASA -\nFerrovia Paulista S. A., como sociedade de economia mista a ser\nconstituída.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os Quadros Especiais\nda Estrada de Ferro Sorocabana S. A., da Estrada de Ferro Araraquara\nS. A. e da Estrada de Ferro São Paulo-Minas S. A.,\nconstituídos de acôrdo com o disposto no Artigo 13 do\nDecreto-lei de 18 de setembro de 1969, alterado pela Lei de 10 de\ndezembro de 1970, ficam integrados na Secretaria dos Transportes,\npermanecendo distintos entre si até sua total extinção,\ne terão seus cargos e funções extintos na\nvacância.\n§ 1.º - Ao pessoal integrante\ndesses quadros ficam mantidos todos os direitos, vantagens, deveres e\nobrigações que lhe tenham sido atribuídos pela\nlegislação própria, à qual continuará\nsujeito.\n§ 2.º - Extinguir-se-ão,\ninicialmente, dentre os cargos de carreira, à medida que\nvagarem, os cargos de classe inicial, e assim sucessivamente, classe\npor classe, até a supressão da carreira, assegurados os\nacessos respectivos, de acôrdo com a legislação\npertinente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Serão postos à\ndisposição da FEPASA os servidores integrantes dos\nquadros especiais de que trata o artigo anterior e que forem\nconsiderados necessários às suas atividades.\n1.º - Os vencimentos, salários, gratificações,\nvantagens pecuniárias e demais encargos relativos ao pessoal\npôsto à disposição da FEPASA serão\npor ela custeados.\n§ 2.º - Respeitados os\npreceitos da legislação própria, exercerá\na FEPASA poder disciplinar sôbre o pessoal pôsto à\nsua disposição, cabendo-lhe, outrossim, a prática\ndos atos pertinentes à sua situação\nfuncional.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Os servidores de que trata o\nArtigo 2.º, não requisitados pela FEPASA, poderão\nser postos à disposição de quaisquer órgãos\nou serviços da administração centralizada ou\ndescentralizada, para o exercício de atividades compatíveis\ncom seus cargos e funções.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º -\nO pessoal admitido na Companhia Paulista de Estradas de Ferro e na\nCompanhia Mogiana de Estradas de Ferro antes da aplicação\ndo Decreto n. 49.837, de 12 de junho de 1968, constituirá na\nFEPASA, de acôrdo com sua procedência, dois quadros\nespeciais, cujos cargos e funções serão extintos\nna vacância, observado o disposto nos §§ 1.º e\n2.º do Artigo 2.º desta lei.\nParágrafo único\n- Não há equivalência entre os dois quadros a\nque se refere êste artigo, nem entre as diferentes carreiras e\ncargos que os compõem, inexistindo qualquer direito à\nequiparação entre os integrantes de um e de\noutro.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Os contratos de trabalho do\npessoal da FEPASA, com as exceções previstas nos\nArtigos 2.º e 5.º, serão regidos exclusivamente\npelas normas da legislação trabalhista.\nArtigo\n7.º - O quadro de pessoal da FEPASA será aprovado por\nsua diretoria e homologado pelo Secretário dos Transportes.\n1.º - Os cargos e funções previstos nesse\nquadro serão exercidos, a critério da Diretoria da\nFepasa, pelo pessoal contratado no Regime da Consolidação\ndas Leis do Trabalho, por servidores postos à disposição,\nnos têrmos do Artigo 3.º, desta lei, por componentes dos\nquadros especiais mencionados no Artigo 5.º, pelos empregados\nprovenientes da Companhia Paulista de Estradas de Ferro e da\nCompanhia Mogiana de Estradas de Ferro que nelas ingressaram\nposteriormente à aplicação do Decreto n. 49.837,\nde 12 de junho de 1968, e bem assim pelos empregados contratados\npelas Estrada de Ferro Sorocabana S.A., Estrada de Ferro Araraquara\nS.A. e Estrada de Ferro São Paulo-Minas S.A., contratados\nposteriormente a 25 de agôsto de 1967.\n§ 2.º -\nQualquer dos componentes do quadro de pessoal da Fepasa poderá\nser por ela movimentado e transferido de uma para outra unidade,\nainda que situada em localidade diferente, na medida das\nconveniências ou necessidades do serviço.\n§ 3.º\n- Aos empregados contratados sob o regime exclusivo da legislação\ntrabalhista fica expressamente vedada a aplicação:\n1.\ndos preceitos de lei ou dos Estatutos dos Ferroviários\n(Decreto n. 35.530, de 19 de setembro de 1959 e alterações\nposteriores) no que respeita a quaisquer direitos, vantagens ou\nregalias peculiares aos servidores públicos que foram\nestendidas aos ferroviários admitidos antes de 18 de agôsto\nde 1967;\n2. dos preceitos das leis estaduais que concedem\na complementação, pelo Estado das aposentadorias,\npensões ou quaisquer outras vantagens.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º\n- A Fepasa poderá contratar qualquer servidor que tenha\nsido pôsto à sua disposição para prestação\nde serviços pelo regime da legislação\ntrabalhista, ficando suspensa, pela duração do\ncontrato, a sua vinculação ao regime jurídico a\nque estiver sujeito, contado o seu tempo de serviço para todos\nos efeitos legais.\nParágrafo único - A\ncontratação, nas condições deste artigo,\nimplicará no afastamento do servidor. com prejuízo dos\nvencimentos e demais vantagens do cargo que exercer no quadro\nespecial a que pertence.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Fica o Poder\nExecutivo autorizado a transferir para a Fazenda do Estado os\nencargos da complementação de aposentadoria de todos os\nservidores ou empregados integrantes dos quadros especiais citados\nnos Artigos 2.º e 5.º, inativos ou ativos, que a ela façam\nou venham a fazer jus, assim como da complementação de\npensões.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Para cobertura de suas\ndespesas de capital a Fepasa submeterá a aprovação\ndo Governador o programa plurianual de investimentos.\nParágrafo\núnico - Os recursos necessários a realização\ndesses investimentos fornecidos pelo Estado serão levados à\nConta de Capital.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - A Fepasa receberá do\nEstado anualmente:\nI - contribuição para as\ndespesas de conservação da via permanente, das obras de\narte e das instalações de segurança, equivalente\na uma porcentagem fixada por decreto da média dos montantes\nconvenientemente corrigidos das despesas dessa natureza realizadas\nnos dois últimos exercícios.\nII -\ncontribuição para as despesas de guarda e manutenção\ndas passagens de nível situadas sôbre as rodovias\nestaduais equivalente a 50% das despesas dessa natureza, calculadas\ncom base na média dos montantes convenientemente corrigidos,\nrealizadas nos dois últimos exercícios.\nArtigo\n12 - Sempre que o Estado entender necessário que a Fepasa\nproceda a uma redução de tarifas aplicável a\ndeterminados transportes, deverá destinar-lhe recursos\nfinanceiros especiais para pagamento de tais serviços se a\nreceita dêstes não cobrir os custos operacionais, e pelo\nmontante suficiente à cobertura dessa diferença.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Qualquer que seja o resultado do exercício\nfinanceiro a FEPASA levará à Conta de Exploração\no valor da depreciação dos imóveis, do material\nrodante, da via permanente do sistema elétrico e dos\nequipamentos calculados em função da vida útil\ndos materiais.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Se no fim do exercício a\nConta de Exploração apresentar uma insuficiência\nde receita em relação às despesas, essa\ninsuficiência será coberta pelo fundo de Reserva e, na\nfalta de recursos nesse Fundo, por subvenção do\nEstado.\nParágrafo único - Para os fins dêste\nartigo, a FEPASA apresentará ao Govêrno do Estado, com a\ndevida antecipação orçamento-programa, para o\nexercício seguinte, elaborado de conformidade com as\nnormas e a legislação vigentes com previsão de\nsua receita e despesa e da subvenção necessária.\nArtigo\n15 - Os critérios e bases para o cálculo das\nsubvenções contribuições ou quaisquer\noutras transferências do Tesouro à FEPASA, previstos\nnesta lei, deverão ser submetidos à aprovação\ndo Secretário da Fazenda.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Serão\ndesapropriados pela FEPASA, nos têrmos da legislação\nem vigor, os bens que forem necessários ao desenvolvimento de\nsuas atividades préviamente declarados de utilidade pública\npelo poder competente.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - Fica o Poder Executivo\nautorizado a abrir crédito especial de até Cr$\n500.000,00 (quinhentos mil cruzeiros) para atender às despesas\nde constituição da FEPASA e de funcionamento de sua\nAdministração neste exercício.\nParágrafo\núnico - O crédito de que trata êste artigo\nserá coberto com recursos provenientes do produto de operações\nde crédito que a Secretaria da Fazenda está autorizada\na realizar nos têrmos da legislação\nvigente.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - Esta lei e suas disposições\ntransitórias entrarão em vigor na data de sua\npublicação.\nDas disposições\ntransitórias\nArtigo\n1.º -\nAs dotações ou subvenções já\natribuídas às ferrovias citadas no Artigo 1.º\ndesta lei , consignadas no orçamento para o corrente\nexercício, ou resultantes de créditos adicionais, serão\ntransferidas para a FEPASA que as redistribuirá.\nArtigo\n2.º -\nAté dezembro de 1971, correrão por conta da FEPASA os\nencargos discriminados no Artigo 9.º desta lei, bem como as\ndespesas relativas à integração à\nSecretaria dos Transportes dos quadros especiais nos têrmos do\nArtigo 2.º.\nArtigo\n3.º -\nA aplicação dos Artigos 2.º, 3.º e 4.º\ndesta lei será feita gradativamente por atos da\nAdministração.\nPalácio dos Bandeirantes, 28\nde outubro de 1971.\nLAUDO NATEL\nCarlos Antonio\nRocca\nSecretário da Fazenda\nPaulo Salim\nMaluf\nSecretário dos Transportes\nPublicada na\nAssessoria Tecnico-Legislativa, ao 28 de outubro de 1971.\nNelson\nPetersen da Costa\nDiretor Administrativo - Substituto\nLEI\nN. 10.410, DE 28 DE OUTUBRO DE 1971\nDispõe\nsôbre a situação do pessoal das ferrovias\nestaduais, em decorrência da constituição da\nFEPASA - Ferrovia Paulista S/A.\ne dá providências\nrelacionadas com essa constituição\nRetificação\n1.° - do Artigo 7.° onde\nse lê:\n.. ... ... previstos nesses quadro ... \"\nleia-se:\n... ... .. previstos nesse quadro ... ... ... '\n§ 3.°\n- do Artigo 7.° -\nonde se lê:\n\"1\nEstatutos Ferroviarios .................\"\nleia-se:\n\"1......... Estatutos dos Ferroviários...........\"\nonde se lê:\n\"........ respeita a qualquer\ndireitos,..........\"\nleia-se:\n\"......... respeita a\nquaisquer direitos, .............\"\nArtigo 12 onde\nse lê:\n\".......... de tarefas aplicável...............\"\nleia-se:\n\".......... de tarifas aplicável\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1971-sn-28194",
+   "short": "Lei s/n de 04/11/1971",
+   "title": "Lei de 04/11/1971 (Dá a denominação de Profª Elisabete Soares Garcia, ao Ginásio Estadual do Bairro Paraná, em Palmital)",
+   "url": "https://www.al.sp.gov.br/norma/28194",
+   "first_law": "lei-1971-sn-28194",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1971-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1971/lei-0L-04.11.1971.html",
+     "sha256": "57e319b8dabf8a5b5c5c49a4f2d6422b0df9dea0d971a491bb2f7ee580c553aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI DE 4 DE NOVEMBRO DE 1971\nDá a\ndenominação de \"Prof.ª Elisabete Soares Garcia\", ao\nGinásio Estadual do Bairro Paraná, em Palmital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denommar-se \"Profª Elisabete Soares Garcia o Ginásio Estadual do Bairro Paraná, em Palmital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de novembro de 1971.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 4 de novembro de 1971.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

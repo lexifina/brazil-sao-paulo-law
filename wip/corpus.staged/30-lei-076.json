@@ -1,0 +1,2395 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1975-00846": {
+   "label": "Lei nº 846, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Fernando de Azevedo\" à Unidade Integrada de 1º Grau  - Grupo Escolar de Areia Branca e Ginásio Estadual do Jardim Castelo, em Santos.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00847": {
+   "label": "Lei nº 847, de 09/12/1975",
+   "title": "Dá denominação de EEPSG \"Toufic Joulian\" ao Colégio Estadual de Carapicuíba.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00848": {
+   "label": "Lei nº 848, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Thomazia Montoro\" ao Grupo Escolar - Ginásio do Bairro Mont'Kemel, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/46927",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00849": {
+   "label": "Lei nº 849, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Dr. Angelo Mendes de Almeida\" ao Grupo Escolar \"Dr. Angelo Mendes de Almeida, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44212",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00850": {
+   "label": "Lei nº 850, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Antonio de Pádua Vieira\" ao Grupo Escolar Jardim das Oliveiras, de São Miguel Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44230",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00851": {
+   "label": "Lei nº 851, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Cel. Antonio Nogueira\" ao Grupo Escolar \"Cel. Antonio Nogueira\", de Paraguaçu Paulista.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00852": {
+   "label": "Lei nº 852, de 09/12/1975",
+   "title": "Dá denominação de EEPG de Vila Santa Cruz ao Grupo Escolar de Vila Santa Cruz, em Matão.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00853": {
+   "label": "Lei nº 853, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Adolfo Arruda Mello\" ao Grupo Escolar de igual denominação, de Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00854": {
+   "label": "Lei nº 854, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Humberto Passarelli\" ao Grupo Escolar \"Humberto Passarelli\", de Andradina.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44278",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00855": {
+   "label": "Lei nº 855, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Dr. Alvaro Guião\", ao Grupo Escolar \"Dr. Alvaro Guião\", de Andradina.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44290",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00856": {
+   "label": "Lei nº 856, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Benedito Vieira da Mota\" ao Grupo Escolar \"Benedito Vieira da Mota\", de Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00857": {
+   "label": "Lei nº 857, de 09/12/1975",
+   "title": "Dá denominação de \"Walter Ribeiro\" ao Centro de Integração Comunitária de Sorocaba.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00859": {
+   "label": "Lei nº 859, de 09/12/1975",
+   "title": "Concede pensão a beneficiários de ex-contribuintes da Caixa Beneficente da Polícia Militar do Estado, nas condições que especifica",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44339",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00860": {
+   "label": "Lei nº 860, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Capitão Joel Miranda\" ao Grupo Escolar \"Capitão Joel Miranda\", de Santa Ernestina.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00862": {
+   "label": "Lei nº 862, de 10/12/1975",
+   "title": "Estabelece exigência de habilitação profissional de nível superior para o provimento dos cargos de Assessor Técnico da Junta Comercial e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1975-12-10",
+   "published": "1975-12-11",
+   "url": "https://www.al.sp.gov.br/norma/44379",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00864": {
+   "label": "Lei nº 864, de 11/12/1975",
+   "title": "Dá denominação de \"Desembargador Candido da Cunha Cintra\" ao edifício do Fórum da Comarca de Penápolis.",
+   "kind": "law",
+   "enacted": "1975-12-11",
+   "published": "1975-12-12",
+   "url": "https://www.al.sp.gov.br/norma/44403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00866": {
+   "label": "Lei nº 866, de 12/12/1975",
+   "title": "Autoriza a inclusão de Subtenentes da Polícia Militar no Quadro Especial de Oficiais, no posto de Segundo Tenente, nas condições que especifica",
+   "kind": "law",
+   "enacted": "1975-12-12",
+   "published": "1975-12-13",
+   "url": "https://www.al.sp.gov.br/norma/44428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00867": {
+   "label": "Lei nº 867, de 15/12/1975",
+   "title": "Dá denominação de \"Prof. Felício Vita Junior\" ao Centro de Saúde III, de Socorro.",
+   "kind": "law",
+   "enacted": "1975-12-15",
+   "published": "1975-12-16",
+   "url": "https://www.al.sp.gov.br/norma/44440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00868": {
+   "label": "Lei nº 868, de 16/12/1975",
+   "title": "Declara de utilidade pública a Associação de Proteção à Maternidade e à Infância, com sede em Orlândia",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00869": {
+   "label": "Lei nº 869, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Dr. Antonio Ablas Filho\" à atual Unidade Integrada de 1º Grau Grupo Escolar da Ponta da Praia e Ginásio Estadual da Ponta da Praia, em Santos.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00870": {
+   "label": "Lei nº 870, de 16/12/1975",
+   "title": "Dá denominação de EEPSG \"Manoel Martins\" à Escola Normal e Ginásio Estadual de Morro Agudo.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00871": {
+   "label": "Lei nº 871, de 16/12/1975",
+   "title": "Declara de utilidade pública o Serviço de Obras Sociais, de Águas da Prata",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44492",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00872": {
+   "label": "Lei nº 872, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Domingues da Silva\" ao Grupo Escolar \"Domingues da Silva\", de Taquaritinga.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44505",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00873": {
+   "label": "Lei nº 873, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Anibal do Prado e Silva\" ao Grupo Escolar \"Prof. Anibal Prado e Silva\", de Taquaritinga.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00874": {
+   "label": "Lei nº 874, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Felícia Adelvais Pagliusio\" ao Grupo Escolar de São Sebastião, em Taquaritinga.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00875": {
+   "label": "Lei nº 875, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Alfredo Marcondes Cabral\" ao Grupo Escolar \"Alfredo Marcondes Cabral\", em Presidente Venceslau.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00876": {
+   "label": "Lei nº 876, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Padre Mateus Nunes de Siqueira\" ao Grupo Escolar de mesmo nome, de Atibaia.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00877": {
+   "label": "Lei nº 877, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Maria do Carmo Barbosa\" ao Grupo Escolar \"Profª Maria do Carmo Barbosa\", em Atibaia.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44565",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00878": {
+   "label": "Lei nº 878, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. João Dias da Silveira\" ao Grupo Escolar do Tatuapé, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44577",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00879": {
+   "label": "Lei nº 879, de 16/12/1975",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Campo Limpo Paulista, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44589",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00880": {
+   "label": "Lei nº 880, de 16/12/1975",
+   "title": "A denominação dada pelo art. 1º da Lei nº 249, de 17/06/74, ao antigo Colégio Estadual de Vila Barra Funda, em Ourinhos, fica retificada, a partir da vigência dessa mesma Lei, para EEPSG \"Domingos Carmelingo Caló\".",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44605",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00881": {
+   "label": "Lei nº 881, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Professora Maria Guilhermina Lopes Fagundes\" ao Ginásio Estadual de Santa Bárbara d'Oeste.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/46926",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00882": {
+   "label": "Lei nº 882, de 16/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof.ª Célia Pinheiro Franco\" à Unidade Integrada de 1.º Grau - 5.º Ginásio Estadual de Moji das Cruzes e Grupo Escolar de Vila Natal, em Moji das Cruzes ",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44628",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00883": {
+   "label": "Lei nº 883, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Ermelinda Carneiro Pinto Attab\" ao Grupo Escolar \"Profª Ermelinda Carneiro Pinto Attab\", de Pindorama.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44639",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00884": {
+   "label": "Lei nº 884, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Antonio José Pedroso\" ao Grupo Escolar \"Prof. Antonio José Pedroso\", de Jaboticabal.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44652",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00885": {
+   "label": "Lei nº 885, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Teófila Pinto de Camargo\", ao Grupo Escolar \"Profª Teófila Pinto de Camargo\", de Itápolis.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44665",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00886": {
+   "label": "Lei nº 886, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Bento Carlos Botelho do Amaral\" ao Grupo Escolar \"Bento Carlos Botelho do Amaral\", de Guariba.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00887": {
+   "label": "Lei nº 887, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Sinharinha Camarinha\" ao Grupo Escolar \"Sinharinha Camarinha\", de Santa Cruz do Rio Pardo.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00888": {
+   "label": "Lei nº 888, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Tomás Gonçalves da Rocha Cunha\" ao Grupo Escolar \"Tomás Gonçalves da Rocha Cunha\", de Piracaia.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00889": {
+   "label": "Lei nº 889, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Cel. Olímpio Gonçalves dos Reis\" ao Grupo Escolar \r\n\"Cel. Olímpio Gonçalves dos Reis\", de Socorro.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44713",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00890": {
+   "label": "Lei nº 890, de 16/12/1975",
+   "title": "Declara de utilidade pública o Serviço Paroquial de Assistência, com sede em Taubaté",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44730",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00891": {
+   "label": "Lei nº 891, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Dr. Décio Ferraz Alvim\" ao Grupo Escolar do Jardim Ester, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00892": {
+   "label": "Lei nº 892, de 16/12/1975",
+   "title": "Dá denominação de EEPG \"Martiniano Antonio Rodrigues\" à Unidade de 1º Grau de União Paulista.",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00893": {
+   "label": "Lei nº 893, de 16/12/1975",
+   "title": "Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social da Região de Lucélia, com sede em Lucélia",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44767",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00894": {
+   "label": "Lei nº 894, de 16/12/1975",
+   "title": "Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social, com sede em Auriflama",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44779",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00895": {
+   "label": "Lei nº 895, de 16/12/1975",
+   "title": "Declara de utilidade pública a Sociedade de Assistência Social \"Recanto da Vovó\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1975-12-16",
+   "published": "1975-12-17",
+   "url": "https://www.al.sp.gov.br/norma/44792",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00896": {
+   "label": "Lei nº 896, de 17/12/1975",
+   "title": "Autoriza o Poder Executivo a constituir empresa sob a denominação de Instituto de Pesquisa Tecnológica do Estado de São Paulo - IPT",
+   "kind": "law",
+   "enacted": "1975-12-17",
+   "published": "1975-12-18",
+   "url": "https://www.al.sp.gov.br/norma/44805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00897": {
+   "label": "Lei nº 897, de 17/12/1975",
+   "title": "Autoriza o Poder Executivo a constituir empresa sob a denominação de Companhia de Promoção da Pesquisa Científica e Tecnológica do Estado de São Paulo",
+   "kind": "law",
+   "enacted": "1975-12-17",
+   "published": "1975-12-18",
+   "url": "https://www.al.sp.gov.br/norma/44817",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00898": {
+   "label": "Lei nº 898, de 18/12/1975",
+   "title": "Disciplina o uso do solo para proteção dos mananciais, cursos e reservatórios de água e demais recursos hídricos de interesse da Região Metropolitana da Grande São Paulo",
+   "kind": "law",
+   "enacted": "1975-12-18",
+   "published": "1975-12-19",
+   "url": "https://www.al.sp.gov.br/norma/44829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00900": {
+   "label": "Lei nº 900, de 18/12/1975",
+   "title": "Altera a redação dos Artigos 3.º e 9.º da <a target='_blank' class='anotacao-link' href='/norma/39651'>Lei n.º 500, de 13 de novembro de 1974</a>, e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1975-12-18",
+   "published": "1975-12-19",
+   "url": "https://www.al.sp.gov.br/norma/44870",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1975-00846",
+   "short": "Lei 846/1975",
+   "title": "Lei nº 846, de 09/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44178",
+   "first_law": "lei-1975-00846",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-846-09.12.1975.html",
+     "sha256": "34981b27ae922c7ad20764368fb1c96424b30bd1c5d0ccb56782700f9cd514c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 846, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nFernando de Azevedo\" à Unidade Integrada de 1.° Grau-Grupo\nEscolar de Areia Branca\ne Ginásio Estadual do Jardim Castelo, em\nSantos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa deereta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Prof. Fernando de Azevedo\" a Unidade Integrada de\n1.º Grau-Grupo Escolar de Areia Branca e Ginásio Estadual\ndo Jardim Castelo, em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00847",
+   "short": "Lei 847/1975",
+   "title": "Lei nº 847, de 09/12/1975 (Dá denominação de EEPSG \"Toufic Joulian\" ao Colégio Estadual de Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/44190",
+   "first_law": "lei-1975-00847",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-847-09.12.1975.html",
+     "sha256": "a9462f528770e196145c46749cb0875c3f03efd838e6498b75cee5e701a41918",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 847, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"Toufic Joulian\" ao Colégio Estadual de Carapicuíba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\ne 2.° Graus \"Toufic Joulian\" o Colégio Estadual de\nCarapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00848",
+   "short": "Lei 848/1975",
+   "title": "Lei nº 848, de 09/12/1975 (Dá denominação de EEPG \"Thomazia Montoro\" ao Grupo Escolar - Ginásio do Bairro Mont'Kemel, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/46927",
+   "first_law": "lei-1975-00848",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-848-09.12.1975.html",
+     "sha256": "a192cd27bb2fb609361768b2e8efd41498ca06860f0f7d0a1db7fdcbc8d9ec9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 848, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Thomazia\nMontoro\" ao Grupo Escolar-Ginásio do Bairro Mont'Kemel, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Thomazia Montoro\" o Grupo Escolar-Ginásio do Bairro\nMont'Kemel, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00849",
+   "short": "Lei 849/1975",
+   "title": "Lei nº 849, de 09/12/1975 (Dá denominação de EEPG \"Dr. Angelo Mendes de Almeida\" ao Grupo Escolar \"Dr. Angelo Mendes de Almeida, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44212",
+   "first_law": "lei-1975-00849",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-849-09.12.1975.html",
+     "sha256": "561b1778816ade69c267ae0beba235b9488fad6c3d02237973e44c11c9286a1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 849, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr.\nAngelo Mendes de Almeida\" ao Grupo Escolar \"Dr. Ângelo Mendes de\nAlmeida\", da Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa deereta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Dr. Ângelo Mendes de Almeida\" o Grupo Escolar \"Dr.\nÂngelo Mendes de Almeida\", da Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00850",
+   "short": "Lei 850/1975",
+   "title": "Lei nº 850, de 09/12/1975 (Dá denominação de EEPG \"Antonio de Pádua Vieira\" ao Grupo Escolar Jardim das Oliveiras, de São Miguel Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44230",
+   "first_law": "lei-1975-00850",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-850-09.12.1975.html",
+     "sha256": "28335ce4d8ed4b2c92b6fc2283f890461efe6e6a0bd613827308712bd75eb6f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 850, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Antonio\nde Pádua Vieira\" ao Grupo Escolar \"Jardim das Oliveiras\", de\nSão Miguel Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Antônio de Pádua Vieira\" o Grupo Escolar \"Jardim das\nOliveiras\", de São Miguel Paulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00851",
+   "short": "Lei 851/1975",
+   "title": "Lei nº 851, de 09/12/1975 (Dá denominação de EEPG \"Cel. Antonio Nogueira\" ao Grupo Escolar \"Cel. Antonio Nogueira\", de Paraguaçu Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/44242",
+   "first_law": "lei-1975-00851",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-851-09.12.1975.html",
+     "sha256": "c1cba0c8059acdfafa77a3aa4a9bd58b2b894b7d103c709df27d25fdf640ccf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 851, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Cel.\nAntônio Nogueira\" ao Grupo Escolar \"Cel. Antônio Nogueira\", de\nParaguaçu Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Cel. Antônio Nogueira\" o Grupo Escolar \"Cel. Antônio\nNogueira\", de Paraguaçu Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00852",
+   "short": "Lei 852/1975",
+   "title": "Lei nº 852, de 09/12/1975 (Dá denominação de EEPG de Vila Santa Cruz ao Grupo Escolar de Vila Santa Cruz, em Matão.)",
+   "url": "https://www.al.sp.gov.br/norma/44254",
+   "first_law": "lei-1975-00852",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-852-09.12.1975.html",
+     "sha256": "1b4e5f97b407a6c6ddc27ec35b84fda5db6693a999490c181edb204fdf76692a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 852, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau de Vila\nSanta Cruz ao Grupo Escolar de Vila Santa Cruz, em Matão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa deereta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau de Vila Santa Cruz o Grupo Escolar de Vila Santa Cruz, em Matão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00853",
+   "short": "Lei 853/1975",
+   "title": "Lei nº 853, de 09/12/1975 (Dá denominação de EEPG \"Prof. Adolfo Arruda Mello\" ao Grupo Escolar de igual denominação, de Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/44266",
+   "first_law": "lei-1975-00853",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-853-09.12.1975.html",
+     "sha256": "7181b8786d59399e859238aa212280e0dabaf51ab45ad791f405dc3a13df210d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 853, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nAdolpho Arruda Mello\" ao Grupo Escolar de igual\ndenominação, de Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Adolpho Arruda Mello\" o Grupo Escolar \"Prof. Adolpho Arruda\nMello\", de Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00854",
+   "short": "Lei 854/1975",
+   "title": "Lei nº 854, de 09/12/1975 (Dá denominação de EEPG \"Humberto Passarelli\" ao Grupo Escolar \"Humberto Passarelli\", de Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/44278",
+   "first_law": "lei-1975-00854",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-854-09.12.1975.html",
+     "sha256": "134e96a12765012dcf696c256a81ecf75dc06d9a07f6d79431d154eabe7c8326",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 854, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Humberto\nPassarelli\" ao Grupo Escolar \"Humberto Passarelli\", de Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a eeguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Humberto Passarelli\" o Grupo Escolar \"Humberto Passarelli\", de\nAndradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00855",
+   "short": "Lei 855/1975",
+   "title": "Lei nº 855, de 09/12/1975 (Dá denominação de EEPG \"Dr. Alvaro Guião\", ao Grupo Escolar \"Dr. Alvaro Guião\", de Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/44290",
+   "first_law": "lei-1975-00855",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-855-09.12.1975.html",
+     "sha256": "f8475b37b0ee5aa009f745c6d41846e9c5bce849612d29f790b678674cc4980b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 855, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Dr.\nÁlvaro Guião\" ao Grupo Escolar \"Dr. Álvaro\nGuião\",\nde Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escolar Estadual de\n1.º Grau \"Dr. Álvaro Guião\" o Grupo Escolar \"Dr.\nÁlvaro Guião\", de Andradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00856",
+   "short": "Lei 856/1975",
+   "title": "Lei nº 856, de 09/12/1975 (Dá denominação de EEPG \"Benedito Vieira da Mota\" ao Grupo Escolar \"Benedito Vieira da Mota\", de Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/44302",
+   "first_law": "lei-1975-00856",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-856-09.12.1975.html",
+     "sha256": "a6b5398fb9bb638cd7aed89bc4c2c378628332a827a8cc2276c0e35adb0926bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 856, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Benedito\nVieira da Mota\" ao Grupo Escolar \"Benedito Vieira da Mota\", de\nItaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Benedito Vieira da Mota\" o Grupo Escolar \"Benedito\nVieira da Mota\", de Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00857",
+   "short": "Lei 857/1975",
+   "title": "Lei nº 857, de 09/12/1975 (Dá denominação de \"Walter Ribeiro\" ao Centro de Integração Comunitária de Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/44314",
+   "first_law": "lei-1975-00857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-857-09.12.1975.html",
+     "sha256": "67ed30b4747f34c278b8487504a1881d5cef9a7608d8639eb241ad78434b8e57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 857, DE 9 DE DEZEMBRO DE 1975\nDá a denominação de \"Walter Ribeiro\" ao Centro de Integração Comunitária de Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Walter Ribeiro\" o Centro de Integração Comunitária de Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nRuy Silva\nSecretário de Esportes e Turismo\nJorge Maluly Neto\nSecretário Extraordinário de Relações de Trabalho\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00859",
+   "short": "Lei 859/1975",
+   "title": "Lei nº 859, de 09/12/1975 (Concede pensão a beneficiários de ex-contribuintes da Caixa Beneficente da Polícia Militar do Estado, nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/44339",
+   "first_law": "lei-1975-00859",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-859-09.12.1975.html",
+     "sha256": "d138962fb8e2664c04097f1c11f27af8eea085ea5c6176362e2c1df36eb0b5a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 859, DE 9 DE DEZEMBRO DE 1975\nConcede\npensão a beneficiários de ex-contribuintes da Caixa\nBeneficente da Polícia Militar do Estado, nas condições\nque especifica\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Aos beneficiários de contribuintes da Caixa\nBeneficente da Polícia Militar do Estado, a que se refere o\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º da Lei n. 452, de 2 de outubro de 1974, demitidos ou\nexpulsos da Corporação, pela prática de delito\nprevisto na legislação referente à Segurança\nNacional, seja em virtude de sentença condenatória\nirrecorrível; seja de deliberação dos Conselhos\nde Justificação e Disciplina, quando homologada; seja,\nainda, da aplicação do Ato Institucional n. 5, de 13 de\ndezembro de 1968, será concedida pensão mensal,\nproporcional ao tempo de serviço, na base de 1/30 (um trinta\navos) por ano ou fração superior a 6 (seis) meses,\ncalculados sobre os respectivos vencimentos do policial militar\npunido.\nParágrafo único - O valor da pensão\nprevista neste artigo não excederá o da concedida, com\nfundamento na Lei n. 452, de 2 de outubro de 1974, a beneficiários\nde contribuinte falecido, do mesmo posto ou graduação.\nArtigo 2.º - O benefício de que trata esta lei\nnão poderá ser percebido cumulativamente com\nvencimentos, proventos, ou outra pensão concedida pelo Poder\nPúblico, ressalvado o direito de opção.\nArtigo\n3.º - Cessará, automaticamente, o benefício\nconcedido por esta lei, desde que o ex-policial militar venha a\nexercer qualquer atividade remunerada, pública ou privada.\nParágrafo único - Deverá o\nbeneficiário apresentar, anualmente, à Caixa\nBeneficente da Polícia Militar do Estado, prova de que o\nex-policial militar não exerce a atividade referida neste\nartigo, na forma por ela estabelecida.\nArtigo 4.º -\nAplica-se o disposto nesta lei aos beneficiários de\nex-contribuintes das extintas Caixas Beneficentes da Força\nPública do Estado e da Guarda Civil de São Paulo, bem\ncomo da Caixa Beneficente da Polícia Militar do Estado, que\nhajam sido demitidos ou expulsos, nos casos previstos no Artigo 1.º,\nsem direito à percepção, a qualquer título,\nde importâncias referente a períodos anteriores à\nvigência desta lei.\nArtigo 5.º - Caberá\nà Caixa Beneficente da Policia Militar do Estado dar execução\na esta lei, com observância, no que couber, do sistema da Lei\nn. 452, de 2 de outubro de 1974.\nArtigo 6.º - Vetado.\nArtigo 7.º - Vetado.\nArtigo 8.º - As\ndespesas correspondentes às pensões concedidas, nos\ntermos desta lei, constituirão encargo do Tesouro do Estado.\nParágrafo único - Para o atendimento das\ndespesas de que trata este artigo, a Administração\nconsignará, anualmente, em seu orçamento, os recursos\nnecessários transferindo-os à Caixa Beneficente da\nPolícia Militar do Estado, para o pagamento das pensões\nconcedidas, nos termos desta lei.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Para\natender às despesas resultantes da execução\ndesta lei, no corrente exercício, fica o Poder Executivo\nautorizado a abrir, na Secretaria da Fazenda, à Administração\nGeral do Estado, crédito especial até o limite de Cr$\n181.000,00 (cento e oitenta e um mil cruzeiros).\nParágrafo\núnico - O crédito a que se refere este artigo serão\ncoberto com o produto de operações de crédito\nque o Poder Executivo está autorizado a realizar, aos termos\nda legislação vigente.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO\nEGYDIO MARTINS\nNelson Gomes Teixeira\nSecretário da\nFazenda\nAntonio Erasmo Dias\nSecretário da Segurança\nPública\nJorge Wilheim\nSecretário de Economia e\nPlanejamento\nPublicada na Assessoria Técnico-Legislativo,\naos 9 de dezembro de 1975\nNelson Petersen da\nCosta\nDiretor-Administrativo - Subst.\nLEI\nN. 859, DE 9 DE DEZEMBRO DE 1975\nConcede\npensão a beneficiários de ex-contribuintes da Caixa\nBeneficente da Polícia Militar do Estado, nas condições\nque especifica\nRetificação\nOnde se lê:\n«Artigo 2.º - O beneficiário de...»\nLeia-se:\n«Artigo 2.º - O benefício de...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00860",
+   "short": "Lei 860/1975",
+   "title": "Lei nº 860, de 09/12/1975 (Dá denominação de EEPG \"Capitão Joel Miranda\" ao Grupo Escolar \"Capitão Joel Miranda\", de Santa Ernestina.)",
+   "url": "https://www.al.sp.gov.br/norma/44355",
+   "first_law": "lei-1975-00860",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-860-09.12.1975.html",
+     "sha256": "f4b6274546c98748b3d41b3c1372ba111ebbc0ccb04ef5ea61a28789b7b09097",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 860, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Capitão Joel Miranda\" ao Grupo Escolar \"Capitão Joel\nMiranda\", de Santa Ernestina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Capitão Joel Miranda\" o Grupo Escolar \"Capitão Joel\nMiranda\", de Santa Ernestina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vipor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00862",
+   "short": "Lei 862/1975",
+   "title": "Lei nº 862, de 10/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44379",
+   "first_law": "lei-1975-00862",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-862-10.12.1975.html",
+     "sha256": "3de31b65ebe9e22bb9a60602dbf6c7be9c8e4d8e993043e85cdbb1cb038f0c99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 862, DE 10 DE DEZEMBRO DE 1975\nEstabelece\nexigências de habitação profissional de\nnível superior para o provimento dos cargos de Assessor\nTécnico da Junta e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Será\nexigida habitação profissional de nível superior\ndentre as previstas no parágrafo único do Artigo 12 da\nLei federal n. 4.726, de 13 de julho de 1965, para o provimento\ndos cargos de Assessor Técnico da Junta Comercial,\nreferência «CD-8», da Tabela I, da Parte Permanente\ndo Quadro da Secretaria da Justiça, ressalvada\nsituação dos atuais ocupantes, bem como a dos ex-vogais\npossuidores de curso universitário.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Passam a\nincluir-se no Artigo 2.º da Lei n. 9.717, de 30 de janeiro de\n1967, os cargos a que alude o artigo anterior, aplicando-se-lhes, no\nque couber, as demais disposições da mesma lei, com as\nalterações posteriores, elevada, em consequência, de\n50% (cinquenta por cento) para 100% (cem por cento), a\ngratificação atribuída aos seus ocupantes pelo\nexercício em Regime de Dedicação Exclusiva.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os atuais\ntitulares dos cargos referidos no Artigo 1.º desta lei, que\nnão possuam habilitação profissional de\nnível superior, ficarão sujeitos, pelo seu\nexercício no Regime de Dedicação Exclusiva,\nà proibição prevista no Artigo 2.º da Lei n.\n10.059, de 8 de fevereiro de 1968.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As despesas\nresultantes da execução desta lei correrão\nà conta das dotações consignadas nos\nCódigos 17 - Secretaria da Justiça - 05 - Junta Comercial\ndo Estado de São Paulo - 3.0.0.0 - Despesas correntes - 3.1.0.0\n- Despesas de Custeio - 3.1.1.0 - Pessoal, do Orçamento Programa.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nNelson Gomes Teixeira\nSecretário da Fazenda\nAdhemar de Barros Filho\nSecretário da Administração\nJorge Wilheim\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 862, DE 10 DE DEZEMBRO DE 1975\nEstabelece exigência de\nhabilitação profissional de nível superior para a\nprovimento dos cargos de Assessor Técnico da Junta Comercial e\ndá providências correlatas\nRetificação\nOnde se lê:\n\"Artigo 1.º - ex-vogais prossuidores de ..................\"\nLeia-se:\n\"Artigo 1.º - .......... ex-vogais possuidores de ....................\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00864",
+   "short": "Lei 864/1975",
+   "title": "Lei nº 864, de 11/12/1975 (Dá denominação de \"Desembargador Candido da Cunha Cintra\" ao edifício do Fórum da Comarca de Penápolis.)",
+   "url": "https://www.al.sp.gov.br/norma/44403",
+   "first_law": "lei-1975-00864",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-864-11.12.1975.html",
+     "sha256": "a59022090dc8ebf3ddfda0b903f34039a8246636838a3e4f78a96cbb75aac1ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 864, DE 11 DE DEZEMBRO DE 1975\nDá\ndenominação ao edifício do Forum da Comarca de\nPenápolis\nA ASSEMBLÉIA\nLEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Leonel Júlio,\nna qualidade de seu Presidente, promulgo nos termos do §\n4.° do Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969) a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Desembargador\nCândido da Cunha Cintra» o edifício do Forum da\nComarca de Penápolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei\nentrará em vigor na data de sua publicação,\nrevogada a Lei n. 9.461, de 5 de julho de 1966.\nAssembléia\nLegislativa do Estado de São Paulo, 11 de dezembro de 1975.\na) LEONEL JÚLIO, Presidente\nPublicada na\nSecretaria da Assembléia Legislativa do Estado de São\nPaulo, aos 11 de dezembro de 1975.\na) Ary de Oliveira\nSantos, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00866",
+   "short": "Lei 866/1975",
+   "title": "Lei nº 866, de 12/12/1975 (Autoriza a inclusão de Subtenentes da Polícia Militar no Quadro Especial de Oficiais, no posto de Segundo Tenente, nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/44428",
+   "first_law": "lei-1975-00866",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-13",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-866-12.12.1975.html",
+     "sha256": "5baa6234b79f994a3048f3341fac9bd700ffb453f0aeb5ae9867bdfbe30ea5ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 866, DE 12 DE DEZEMBRO DE 1975\nAutoriza a inclusão de\nSubtenentes da Polícia Militar no Quadro Especial de Oficiais,\nno posto de 2.º Tenente, nas condições que\nespecifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - As praças da Polícia Militar do Estado\nde São Paulo, oriundas da extinta Força Pública,\nque em 9 de abril de 1970 integravam os diversos Quadros na\ngraduação de Subtenente, poderão ser\nincluídas, a pedido, no Quadro Especial de Oficiais criado pela\nLei n. 561, de 3 de dezembro de 1974, no posto de 2.º\nTenente, desde que possuam curso completo de 1.º grau de ensino ou\nequivalente.\nParágrafo único - O disposto neste artigo\naplica-se exclusivamente aos Subtenentes que se encontrem no\nserviço ativo da Polícia Militar, não atribuindo\ndireito ao percebimento de diferenças pecuniárias\nanteriores, a qualquer título.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os\nSubtenentes nas condições do artigo anterior, que\nnão possuam a escolaridade por ele exigida, poderão ser\nincluídos no Quadro Especial de Oficiais, desde que o requeiram,\napós o término do curso de 1.º grau de ensino ou\nequivalente, dentro do prazo de 5 (cinco) anos a contar da\nvigência desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os Subtenentes beneficiados por esta lei\nserão obrigatoriamente submetidos a Curso de\nAdaptação de duração não inferior a\n3 (três) meses, mediante convocação do Comandante\nGeral da Polícia Militar.\nParágrafo único -\nA classificação obtida no curso determinará a\ncolocação do 2.º Tenente no Quadro Especial de\nOficiais, observada a data de sua conclusão.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Serão criados, mediante decreto no Quadro Especial de Oficiais, postos correspondentes aos pedidos deferidos.\nParágrafo único -\nAplicam-se, no que couber, aos postos a que se refere este artigo, e a\nseus respectivos ocupantes as disposições da Lei n. 561,\nde 3 de dezembro de 1974.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As despesas\nresultantes desta lei, no corrente exercício, serão\natendidas mediante créditos suplementares que o Poder Executivo\nfica autorizado a abrir na Secretaria da Fazenda, à Secretaria\nda Segurança Pública, até o limite de Cr$\n900.000,00 (novecentos mil cruzeiros).\nParágrafo único -\nOs créditos autorizados no artigo serão cobertos com o\nproduto de operações de crédito que a Secretaria\nda Fazenda fica autorizada a realizar, nos termos da\nlegislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Esta lei\nentrará em vigor na data de sua publicação,\nrevogadas as disposições em contrário.\nPalácio dos Bandeirantes, 12 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nNelson Gomes Teixeira\nSecretário da Fazenda\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nJorge Wilheim\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 12 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 866, DE 12 DE DEZEMBRO DE 1975\nRetificações\nAutoriza a inclusão de\nSubtenentes da Polícia Militar no Quadro Especial de Oficiais, no posto\nde 2.º Tenente, nas condições que especifica\nNo artigo 2.º\nOnde se lê:\n\"... possuem a escolaridade ...\"\nLeia-se: .\n\"... possuam a escolaridade ...\"\nNo artigo 4.º -\nParágrafo único -\nOnde se lê:\n\"... este artigo e a seus respectivos ...\"\nLeia-se:\n\"... este artigo, e a seus respectivos ...\"\nNo artigo 5.º\nOnde se lê:\n\"... o imite de ...\"\nLeia-se:\n\"... o limite de ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00867",
+   "short": "Lei 867/1975",
+   "title": "Lei nº 867, de 15/12/1975 (Dá denominação de \"Prof. Felício Vita Junior\" ao Centro de Saúde III, de Socorro.)",
+   "url": "https://www.al.sp.gov.br/norma/44440",
+   "first_law": "lei-1975-00867",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-867-15.12.1975.html",
+     "sha256": "e730bd6e2868c7408bcda25868aa1bcb3a7667b6b5bb8603f6c14bae6fb77fac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 867, DE 15 DE DEZEMBRO DE 1975\nDá a\ndenominação de «Prof. Felício Vita\nJúnior» ao Centro de Saúde III, de Socorro\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO, decreta e eu, Leonel Júlio, da\nqualidade de seu Presidente, promulgo nos termos do § 4.°\ndo Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969) a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. Felício Vita Júnior» o Centro de Saúde III, de Socorro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 15 de dezembro de 1975.\nLEONEL JÚLIO, Presidente.\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de dezembro de 1975.\nAry de Oliveira Santos, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00868",
+   "short": "Lei 868/1975",
+   "title": "Lei nº 868, de 16/12/1975 (Declara de utilidade pública a Associação de Proteção à Maternidade e à Infância, com sede em Orlândia)",
+   "url": "https://www.al.sp.gov.br/norma/44452",
+   "first_law": "lei-1975-00868",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-868-16.12.1975.html",
+     "sha256": "78505b437f90d0cd825b3b89c295781aa11451e6388d8ff6a94ac93defe8bfca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 868, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública a Associação de Proteção à\nMaternidade e à Infância, com sede em Orlândia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação de Proteção à Maternidade e à\nInfância, com sede em Orlândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promocão Social\nPublicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00869",
+   "short": "Lei 869/1975",
+   "title": "Lei nº 869, de 16/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44464",
+   "first_law": "lei-1975-00869",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-869-16.12.1975.html",
+     "sha256": "4370773e36978790d3c9feb6d3ec71f8ef309c59188dbf5e84a6efff8eec7043",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 869, DE 16 DE DEZEMBRO DE 1975\nDá\ndenominação de Escola Estadual de 1.° Grau «Dr.\nAntonio Ablas Filho» à Unidade Integrada de 1.° Grau-Grupo Escolar da Ponta da Praia\ne Ginásio Estadual da Ponta da\nPraia, em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Dr. Antonio Ablas Filho» a atual Unidade Integrada de\n1.° Grau-Grupo Escolar da Ponta da Praia e Ginásio\nEstadual da Ponta da Praia, em Santos,\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00870",
+   "short": "Lei 870/1975",
+   "title": "Lei nº 870, de 16/12/1975 (Dá denominação de EEPSG \"Manoel Martins\" à Escola Normal e Ginásio Estadual de Morro Agudo.)",
+   "url": "https://www.al.sp.gov.br/norma/44480",
+   "first_law": "lei-1975-00870",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-870-16.12.1975.html",
+     "sha256": "413adf421bcdace9f3df893ee52613dab4cebbe6c5d1913ce0a218a221a84f30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 870, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º e 2.º\nGraus «Manoel Martins» à Escola Normal e\nGinásio Estadual de Morro Agudo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a se guinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º e 2.º Graus «Manoel Martins» a Escola Normal\ne Ginásio Estadual de Morro Agudo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJose Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legisiativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00871",
+   "short": "Lei 871/1975",
+   "title": "Lei nº 871, de 16/12/1975 (Declara de utilidade pública o Serviço de Obras Sociais, de Águas da Prata)",
+   "url": "https://www.al.sp.gov.br/norma/44492",
+   "first_law": "lei-1975-00871",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-871-16.12.1975.html",
+     "sha256": "6de12ad17f043a8dbbae6f2762478ec1c1f524e513a051d740ddb2b68a7d0264",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 871, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Serviço de Obras Sociais, de Águas da Prata\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Serviço de Obras Sociais, de Águas da Prata.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça.\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social.\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00872",
+   "short": "Lei 872/1975",
+   "title": "Lei nº 872, de 16/12/1975 (Dá denominação de EEPG \"Domingues da Silva\" ao Grupo Escolar \"Domingues da Silva\", de Taquaritinga.)",
+   "url": "https://www.al.sp.gov.br/norma/44505",
+   "first_law": "lei-1975-00872",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-872-16.12.1975.html",
+     "sha256": "c4426bca17c1f009e9e21ca6169e3111bd06b9f745369f60d77c8f0efd926203",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 872, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Domingues\nda Silva\" ao Grupo Escolar \"Domingues da Silva\", de Taquaritinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Domingues da Silva\" o Grupo Escolar \"Domingues da Silva\", de\nTaquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00873",
+   "short": "Lei 873/1975",
+   "title": "Lei nº 873, de 16/12/1975 (Dá denominação de EEPG \"Prof. Anibal do Prado e Silva\" ao Grupo Escolar \"Prof. Anibal Prado e Silva\", de Taquaritinga.)",
+   "url": "https://www.al.sp.gov.br/norma/44517",
+   "first_law": "lei-1975-00873",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-873-16.12.1975.html",
+     "sha256": "826be36e847d53f189c55a58680f9196b1bb62e6333f4ee0121b1bb7a0f4f4e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 873, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.\nAnibal do Prado e Silva\" ao Grupo Escolar \"Prof. Anibal do Prado e\nSilva\", de Taquaritinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof. Anibal do Prado e Silva\" o Grupo Escolar \"Prof.\nAnibal do Prado e Silva\", de Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00874",
+   "short": "Lei 874/1975",
+   "title": "Lei nº 874, de 16/12/1975 (Dá denominação de EEPG \"Profª Felícia Adelvais Pagliusio\" ao Grupo Escolar de São Sebastião, em Taquaritinga.)",
+   "url": "https://www.al.sp.gov.br/norma/44529",
+   "first_law": "lei-1975-00874",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-874-16.12.1975.html",
+     "sha256": "0e804880516997ea40d92fe026b0ebcf4f25f869f94dd8c1647e6ff14c4c28c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 874, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof.ª Felícia Adelvais Pagliuso» ao Grupo\nEscolar de Vila São Sebastião, em Taquaritinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1 °",
+       "kind": "article",
+       "text": "Artigo 1 ° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof.ª Felícia Adelvais Pagliuso» o Grupo Escolar de\nVila São Sebastião, em Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2 °",
+       "kind": "article",
+       "text": "Artigo 2 ° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00875",
+   "short": "Lei 875/1975",
+   "title": "Lei nº 875, de 16/12/1975 (Dá denominação de EEPG \"Alfredo Marcondes Cabral\" ao Grupo Escolar \"Alfredo Marcondes Cabral\", em Presidente Venceslau.)",
+   "url": "https://www.al.sp.gov.br/norma/44541",
+   "first_law": "lei-1975-00875",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-875-16.12.1975.html",
+     "sha256": "deececaf165661041aeb384b85f0bd3a1d8cf3f7d6bf20ff46e4aa4c0bb9f5d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 875, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Alfredo Marcondes Cabral» ao Grupo Escolar «Alfredo\nMarcondes Cabral», de Presidente Venceslau\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Alfredo Marcondes Cabral» o Grupo Escolar\n«Alfredo Marcondes Cabral», de Presidente Venceslau.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00876",
+   "short": "Lei 876/1975",
+   "title": "Lei nº 876, de 16/12/1975 (Dá denominação de EEPG \"Padre Mateus Nunes de Siqueira\" ao Grupo Escolar de mesmo nome, de Atibaia.)",
+   "url": "https://www.al.sp.gov.br/norma/44553",
+   "first_law": "lei-1975-00876",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-876-16.12.1975.html",
+     "sha256": "63f170d1902a032892a0061c16100d7969dad28978dfc40a3605fdb2cf0ca0c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 876, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Padre Mateus Nunes de Siqueira» ao Grupo Escolar\n«Padre Mateus Nunes de Siqueira», de Atibaia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1 °",
+       "kind": "article",
+       "text": "Artigo 1 ° - Passa a denominar se Escola Estadual de 1.°\nGrau «Padre Mateus Nunes de Siqueira» o Grupo Escolar\n«Padre Mateus Nunes de Siqueira», de Atibaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00877",
+   "short": "Lei 877/1975",
+   "title": "Lei nº 877, de 16/12/1975 (Dá denominação de EEPG \"Profª Maria do Carmo Barbosa\" ao Grupo Escolar \"Profª Maria do Carmo Barbosa\", em Atibaia.)",
+   "url": "https://www.al.sp.gov.br/norma/44565",
+   "first_law": "lei-1975-00877",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-877-16.12.1975.html",
+     "sha256": "236e10c3ece7666e62bc7debab101ec369afc5e5a1983dcf40c10828f8700fc1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 877, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau\n\"Prof.ª Maria do Carmo Barboza» ao Grupo Escolar «Prof.ª Maria do Carmo\nBarboza», de Atibaia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ªMaria do Carmo Barboza\" o Grupo Escolar \"Prof.ª Maria do\nCarmo Barboza\", de Atibaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00878",
+   "short": "Lei 878/1975",
+   "title": "Lei nº 878, de 16/12/1975 (Dá denominação de EEPG \"Prof. João Dias da Silveira\" ao Grupo Escolar do Tatuapé, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44577",
+   "first_law": "lei-1975-00878",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-878-16.12.1975.html",
+     "sha256": "42674d10ba1f436b11456dd8cc76e7bcb4bf7f23c15608ce44966e8e25043097",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 878, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nJoão Dias da Silveira\" ao Grupo Escolar do Tatuapé,\nlocalizado na Rua Souza Breves, n.° 80, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. João Dias da Silveira\" o Grupo Escolar do\nTatuapé, localizado na Rua Souza Breves, n.° 80, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00879",
+   "short": "Lei 879/1975",
+   "title": "Lei nº 879, de 16/12/1975 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de Campo Limpo Paulista, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/44589",
+   "first_law": "lei-1975-00879",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-879-16.12.1975.html",
+     "sha256": "e4482c08b05dbcc8eb821a972cff5ea44c0398d6b883f7e09f8ab7f97eed2e8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 879, DE 16 DE DEZEMBRO DE 1975\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Município\nde Campo Limpo Paulista, imóvel situado nessa localidade\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica a Fazenda do Estado autorizada a alienar, por doação,\nao Município de Campo Limpo Paulista, imóvel com\nbenfeitorias, situado nessa localidade, para fins de urbanização,\ncaracterizado na planta n.º 4.033 da Procuradoria Geral do\nEstado, assim descrito e confrontado:\niniciam as divisas no ponto\n«0», localizado a aproximadamente 60m (sessenta metros)\ndo Depósito da R.F.F.S.A., divisa com a propriedade de Irmãos\nPereira Pinto; daí, segue no rumo de 34º07'NW, na\nextensão de 126,69m (cento e vinte e seis metros e sessenta e\nnove centímetros), atingindo o ponto «1», daí,\nsegue no rumo de 33º53'NW, na extensão de 107,56m (cento\ne sete metros e cinquenta e seis centímetros), até o\nponto «2», localizado no PC de uma curva de raio igual a\n130,50m (cento e trinta metros e cinquenta centímetros); daí,\nsegue em curva à direita, com o desenvolvimento de 51,35m\n(cinquenta e um metros e trinta e cinco centímetros), até\no ponto «3» (PT) desta curva; daí, segue rumo\n11º20'NW, na extensão de 28,46m (vinte e oito metros e\nquarenta e seis centímetros), atingindo o ponto «4»;\ndaí segue no rumo de 10º32'NW, na extensão de\n28,46m (vinte e oito metros e quarenta e seis centímetros),\naté o ponto «5»; daí segue rumo de 9º21'NW\nna extensão de 94,65m (noventa e quatro metros e sessenta e\ncinco centímetros), atingindo o ponto «6»;\nconfrontando, dos pontos «0» a «6», com a\nR.F.F.S.A.; daí, deflete à direita e segue o rumo\n75º25NE, na extensão de 5,75m (cinco metros e setenta e\ncinco centímetros), até o ponto «7»; daí,\ndeflete à direita e segue o rumo 7º44'SE, na extensão\nde 83,56m (oitenta e três metros e cinquenta e seis\ncentímetros), atingindo o ponto «8»; dai, deflete\nà esquerda e segue o rumo 15º12'SE, na extensão\nde 27,99m (vinte e sete metros e noventa e nove centímetros)\naté o ponto «9», daí, deflete à\nesquerda e segue o rumo 26º43'SE, na extensão de 63,24m\n(sessenta e três metros e vinte e quatro centímetros),\natingindo o ponto «10»; daí, deflete à\nesquerda e segue o rumo 33º36'SE, na extensão de 58,97m\n(cinquenta e oito metros e noventa e sete centímetros),\natingindo o ponto «11»; daí deflete à\nesquerda e segue o rumo de 39º59'SE, na extensão de\n59,15m (cinquenta e nove metros e quinze centímetros), até\no ponto «12»; daí deflete à direita e segue\no rumo 37º58'SE, na extensão de 15,62m (quinze metros e\nsessenta e dois centímetros), atingindo o ponto «13»;\ndaí, deflete à esquerda e segue o rumo 43º07'SE,\nna extensão de 40,53m (quarenta metros e cinquenta e três\ncentímetros) até o ponto «14»; daí,\ndeflete à direita e segue o rumo 37º07'SE, na extensão\nde 51,26m (cinquenta e um metros e vinte e seis centímetros),\natingindo o ponto «15»; daí, deflete à\ndireita e segue o rumo 36º51'SE, na extensão de 9,39m\n(nove metros e trinta e nove centímetros), até o\nponto «16»; daí, deflete à direita e\nsegue o rumo 32º28'SW na extensão de 40,67m (quarenta\nmetros e sessenta e sete centímetros), atingindo o ponto «0»\ninicial, confrontando do ponto «7» ao «0» com\npropriedade de Irmãos Pereira Pinto e encerrando a área\nde 8.197,94m² (oito mil, cento e noventa e sete metros quadrados\ne noventa e quatro decímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Da escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos\nBandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 16 de\ndezembro de 1975.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00880",
+   "short": "Lei 880/1975",
+   "title": "Lei nº 880, de 16/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44605",
+   "first_law": "lei-1975-00880",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-880-16.12.1975.html",
+     "sha256": "7999a8c9a57a4e653280c63020524d96f9c25a7ee7a95b7c7adfac4f325a0902",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 880, DE 16 DE DEZEMBRO DE 1975\nRetifica a Lei n. 249, de 17 de junho de 1974\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - A denominação dada pelo Artigo\n1.º da Lei n. 249, de 17 de junho de 1974, ao antigo\nColégio Estadual de Vila Barra Funda em Ourinhos, fica\nretificada, a partir da vigência dessa mesma lei, para Escola\nEstadual de 1.° e 2.° Graus «Domingos Camerlingo\nCaló».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00881",
+   "short": "Lei 881/1975",
+   "title": "Lei nº 881, de 16/12/1975 (Dá denominação de EEPG \"Professora Maria Guilhermina Lopes Fagundes\" ao Ginásio Estadual de Santa Bárbara d'Oeste.)",
+   "url": "https://www.al.sp.gov.br/norma/46926",
+   "first_law": "lei-1975-00881",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-881-16.12.1975.html",
+     "sha256": "183679dac08af61992f93ab977b8ae3ae3c83048d0d4dccf3ad7693768603c33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 881, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de\nEscola Estadual de 1.° Grau «Prof.ª Maria Guilhermina\nLopes Fagundes» ao Ginásio Estadual de Santa\nBárbara D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof.ª Maria Guilhermina Lopes Fagundes» o\nGinásio Estadual de Santa Bárbara D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00882",
+   "short": "Lei 882/1975",
+   "title": "Lei nº 882, de 16/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44628",
+   "first_law": "lei-1975-00882",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-882-16.12.1975.html",
+     "sha256": "d860d985548cb09d65014d226fb2ded5fb7e60a5c6419392e7530c7df5c784c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 882, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de\nEscola Estadual de 1.º Grau «Prof.ª Célia\nPinheiro Franco» à Unidade Integrada de 1.º Grau-5.º\nGinásio Estadual de Mogi das Cruzes\ne Grupo Escolar de Vila\nNatal, em Mogi das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço sabe que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof.ª Célia Pinheiro Franco» a\nUnidade Integrada de 1.º Grau-5.º Ginásio Estadual de\nMogi das Cruzes e Grupo Escolar de Vila Natal, em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 882, DE 16 DE DEZEMBRO DE 1975\nRetificação\nDá a denominação\nde Escola Estadual de 1.º Grau \"Prof.ª Célia Pinheiro\nFranco\" à Unidade Integrada de 1.º Grau-5.º Ginásio\nEstadual de Mogi das Cruzes\ne Grupo Escolar de Vila Natal, em Mogi das Cruzes\nLeia-se como segue e não como foi publicado:\n\"Artigo 1.º - ......................... de Vila Natal, em Mogi .........................\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00883",
+   "short": "Lei 883/1975",
+   "title": "Lei nº 883, de 16/12/1975 (Dá denominação de EEPG \"Profª Ermelinda Carneiro Pinto Attab\" ao Grupo Escolar \"Profª Ermelinda Carneiro Pinto Attab\", de Pindorama.)",
+   "url": "https://www.al.sp.gov.br/norma/44639",
+   "first_law": "lei-1975-00883",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-883-16.12.1975.html",
+     "sha256": "09ec6464589434b43f54327670bc9335492094e08b61506f44cbffa266eab937",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 883, DE 16 DE DEZEMBRO DE 1975\nDá denominação de\nEscola Estadual de 1.º Grau \"Prof.ª Ermelinda Carneiro Pinto Attab\"\nao Grupo Escolar \"Prof.ª Ermelinda Carneiro Pinto Attab\", de Pindorama\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof.ª Ermelinda Carneiro Pinto Attab\" o Grupo\nEscolar \"Prof.ª Ermelinda Carneiro Pinto Atta\", de Pindorama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 883, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.º\nGrau \"Prof.ª Ermelinda Carneiro Pinto Attab\" ao Grupo Escolar \"Prof.ª\nErmelinda Carneiro Pinto Attab\", de Pindorama\nRetificação\nLeia-se como segue e não como foi publicado:\n\"Artigo 1.º -............Carneiro Pinto Attab\", de................\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00884",
+   "short": "Lei 884/1975",
+   "title": "Lei nº 884, de 16/12/1975 (Dá denominação de EEPG \"Prof. Antonio José Pedroso\" ao Grupo Escolar \"Prof. Antonio José Pedroso\", de Jaboticabal.)",
+   "url": "https://www.al.sp.gov.br/norma/44652",
+   "first_law": "lei-1975-00884",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-884-16.12.1975.html",
+     "sha256": "edd16db57291c1b5ff60e72f069f769b31172099b34aadd10e620c80c6f5c9f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 884, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de\nEscola Estadual de 1.º Grau «Prof. Antonio José\nPedroso\" ao Grupo Escolar \"Prof. Antonio José\nPedroso\", de Jaboticabal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof. Antonio José Pedroso» o Grupo\nEscolar «Prof. Antonio José Pedroso», de Jaboticabal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Tecnico-Legislativa. aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 884, DE 16 DE DEZEMBRO DE 1975\nDá a denominação\nde Escola Estadual de 1.º Grau \"Prof. Antonio José Pedroso\"\nao Grupo Escolar \"Prof. Antonio José Pedroso\", de Jabuticabal\nRetificação\nNa ementa,\nOnde se lê:\n\"............................................................de Jaboticabal\".\nLeia-se:\n\"............................................................de Jabuticabal.\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00885",
+   "short": "Lei 885/1975",
+   "title": "Lei nº 885, de 16/12/1975 (Dá denominação de EEPG \"Profª Teófila Pinto de Camargo\", ao Grupo Escolar \"Profª Teófila Pinto de Camargo\", de Itápolis.)",
+   "url": "https://www.al.sp.gov.br/norma/44665",
+   "first_law": "lei-1975-00885",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-885-16.12.1975.html",
+     "sha256": "7d785b1bd6c146921e98e63df962acad2630c97391191d496f9ab1e02f132213",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 885, DE 16 DE DEZEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.° Grau «Prof.ª Teófila Pinto de Camargo» ao Grupo Escolar «Prof.ª Teófila Pinto de Camargo», de Itápolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof.ª Teófila Pinto de Camargo» o Grupo\nEscolar «Prof.ª Teófila Pinto de Camargo», de\nItápolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Tecnico-Legislativa. aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00886",
+   "short": "Lei 886/1975",
+   "title": "Lei nº 886, de 16/12/1975 (Dá denominação de EEPG \"Bento Carlos Botelho do Amaral\" ao Grupo Escolar \"Bento Carlos Botelho do Amaral\", de Guariba.)",
+   "url": "https://www.al.sp.gov.br/norma/44677",
+   "first_law": "lei-1975-00886",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-886-16.12.1975.html",
+     "sha256": "b54a27cf751c6efb2e2124523185a5dfc68022aa36f8a7654e67aee10454de58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 886, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Bento\nCarlos Botelho do Amaral» ao Grupo Escolar «Bento Carlos\nBotelho do Amaral», de Guariba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Bento Carlos Botelho do Amaral\" o Grupo Escolar \"Bento Carlos\nBotelho do Amaral\", de Guariba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00887",
+   "short": "Lei 887/1975",
+   "title": "Lei nº 887, de 16/12/1975 (Dá denominação de EEPG \"Sinharinha Camarinha\" ao Grupo Escolar \"Sinharinha Camarinha\", de Santa Cruz do Rio Pardo.)",
+   "url": "https://www.al.sp.gov.br/norma/44689",
+   "first_law": "lei-1975-00887",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-887-16.12.1975.html",
+     "sha256": "1ee3cf6e9de44c6adb54c412e398d733397336b27ef7f5d82abf9ed99357575c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 887, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Sinharinha Camarinha\" ao Grupo Escolar \"Sinharinha Camarinha\", de\nSanta Cruz do Rio Pardo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Sinharinha Camarinha\" o Grupo Escolar \"Sinharinha Camarinha\", de\nSanta Cruz do Rio Pardo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00888",
+   "short": "Lei 888/1975",
+   "title": "Lei nº 888, de 16/12/1975 (Dá denominação de EEPG \"Tomás Gonçalves da Rocha Cunha\" ao Grupo Escolar \"Tomás Gonçalves da Rocha Cunha\", de Piracaia.)",
+   "url": "https://www.al.sp.gov.br/norma/44701",
+   "first_law": "lei-1975-00888",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-888-16.12.1975.html",
+     "sha256": "993edab573fb721b6d47fcf5e2b2c7b98b960ca3140554df626309ad9a61e2b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 888, DE 16 DE DEZEMBRO DE 1975\nDá denominação de EEPG \"Tomás Gonçalves da Rocha Cunha\" ao Grupo Escolar \"Tomás Gonçalves da Rocha Cunha\", de Piracaia.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se Escola Estadual de 1º Grau \"Tomás Gonçalves da Rocha Cunha» o Grupo Escolar «Tomás Gonçalves da Rocha Cunha\", de Piracaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00889",
+   "short": "Lei 889/1975",
+   "title": "Lei nº 889, de 16/12/1975 (Dá denominação de EEPG \"Cel. Olímpio Gonçalves dos Reis\" ao Grupo Escolar \r\n\"Cel. Olímpio Gonçalves dos Reis\", de Socorro.)",
+   "url": "https://www.al.sp.gov.br/norma/44713",
+   "first_law": "lei-1975-00889",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-889-16.12.1975.html",
+     "sha256": "1f738b16236c85dcda33effa9c022dc64175cc11b5af69da02c8d5a9dd576c7b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 889, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Cel.\nOlímpio Gonçalves dos Reis\" ao Grupo Escolar \"Cel.\nOlímpio Gonçalves dos Reis\", de Socorro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Cel. Olímpio Gonçalves dos Reis\" o Grupo Escolar\n\"Cel. Olímpio Gonçalves dos Reis\", de Socorro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00890",
+   "short": "Lei 890/1975",
+   "title": "Lei nº 890, de 16/12/1975 (Declara de utilidade pública o Serviço Paroquial de Assistência, com sede em Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/44730",
+   "first_law": "lei-1975-00890",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-890-16.12.1975.html",
+     "sha256": "4cd5bdcead95671ee35ad09b6d7ddcbc8ebf4544803c15ee70d45ca2bd23b437",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 890, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Serviço Paroquial de Assistência, com sede em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Serviço Paroquial de Assistência, com sede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00891",
+   "short": "Lei 891/1975",
+   "title": "Lei nº 891, de 16/12/1975 (Dá denominação de EEPG \"Prof. Dr. Décio Ferraz Alvim\" ao Grupo Escolar do Jardim Ester, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44743",
+   "first_law": "lei-1975-00891",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-891-16.12.1975.html",
+     "sha256": "cc58b3370eaf3df4653196081bd2bb9559f162deb32b8fe2829fb4132dfe510e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 891, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof. Dr.\nDécio Ferraz Alvim\" ao Grupo Escolar do Jardim Ester, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguintes lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof. Dr. Décio Ferraz Alvim» o Grupo Escolar\ndo Jardim Ester, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00892",
+   "short": "Lei 892/1975",
+   "title": "Lei nº 892, de 16/12/1975 (Dá denominação de EEPG \"Martiniano Antonio Rodrigues\" à Unidade de 1º Grau de União Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/44755",
+   "first_law": "lei-1975-00892",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-892-16.12.1975.html",
+     "sha256": "0bafafe56d9d7a65b492f2d06d08f3869edf880d867ad93c668f1fbd4bdb22c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 892, DE 16 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Martiniano Antônio Rodrigues\" à Unidade Integrada de\n1.° Grau de União Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Martiniano Antônio Rodrigues\" à Unidade Integrada de 1.º\nGrau de União Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00893",
+   "short": "Lei 893/1975",
+   "title": "Lei nº 893, de 16/12/1975 (Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social da Região de Lucélia, com sede em Lucélia)",
+   "url": "https://www.al.sp.gov.br/norma/44767",
+   "first_law": "lei-1975-00893",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-893-16.12.1975.html",
+     "sha256": "907972c8e010d3bd44b3f929ca7110b38de4a374868609dc2ec75f36cd739d5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 893, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública o Consórcio Intermunicipal de\nPromoção Social da Região de Lucélia, com\nsede em Lucélia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo e seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o\nConsórcio Intermunicipal de Promoção Social da\nRegião de Lucélia, com sede em Lucélia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessona Tecnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00894",
+   "short": "Lei 894/1975",
+   "title": "Lei nº 894, de 16/12/1975 (Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social, com sede em Auriflama)",
+   "url": "https://www.al.sp.gov.br/norma/44779",
+   "first_law": "lei-1975-00894",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-894-16.12.1975.html",
+     "sha256": "c1da4db11f9ba25546700a9ae3bccc44845bb9e004aa5b57778d7a08925147c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 894, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Consórcio Intermunicipal de Promoção Social, com sede em Auriflama\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Consórcio Intermunicipal de Promoção Social, com\nsede em Auriflama.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00895",
+   "short": "Lei 895/1975",
+   "title": "Lei nº 895, de 16/12/1975 (Declara de utilidade pública a Sociedade de Assistência Social \"Recanto da Vovó\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/44792",
+   "first_law": "lei-1975-00895",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-895-16.12.1975.html",
+     "sha256": "c9a127ad5f7d4dee0d2bce627c9e3d3e4080c59322cb074c4416af881c297390",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 895, DE 16 DE DEZEMBRO DE 1975\nDeclara de utilidade pública a Sociedade de Assistência Social \"Recanto da Vovó\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Sociedade de Assistência Social \"Recanto da Vovó\", com\nsede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00896",
+   "short": "Lei 896/1975",
+   "title": "Lei nº 896, de 17/12/1975 (Autoriza o Poder Executivo a constituir empresa sob a denominação de Instituto de Pesquisa Tecnológica do Estado de São Paulo - IPT)",
+   "url": "https://www.al.sp.gov.br/norma/44805",
+   "first_law": "lei-1975-00896",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-896-17.12.1975.html",
+     "sha256": "0e4215398fe4ef176902fd0905c996f6f749b65f4eaab26e0b8e94343eef938c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 896, DE 17 DE DEZEMBRO\nDE 1975\nAutoriza o Poder Executivo a\nconstituir empresa sob a denominação de Instituto de\nPesquisas Tecnológicas do Estado de São Paulo S.A - IPT\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa\ndecreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Fica o Poder Executivo\nautorizado a constituir empresa sob a denominação de\nInstituto de Pesquisas Tecnológicas do Estado de São\nPaulo S.A. - IPT.\nParágrafo\núnico - A empresa de que trata\neste artigo, cujo prazo de duração será\nindeterminado, terá sede e foro no território do\nEstado, podendo abrir filiais, sucursais e escritórios em\nqualquer parte do tempo nacional.\nArtigo\n2.º - A empresa terá por\nobjeto atender à demanda de ciência e tecnologia dos\nsetores público e privado, no seu campo de atuação,\nbem como contribuir para que se desenvolva, de modo geral, o\nconhecimento científico e tecnológico, cabendo-lhe,\nentre outras atividades:\nI -\nexecutar projetos de pesquisa e desenvolvimento científico e\ntecnológico;\nII\n- prover de apoio técnico o desenvolvimento da engenharia e da\nindústria;\nIII\n- formar e desenvolver equipes de pesquisa, capazes de contribuir\npara o equacionamento e a solução de problemas de\ntecnologia industrial do Estado e do País;\nIV\n- colaborar em programas de especialização de técnicos\ndiplomados pela Universidade de São Paulo e por outras\ninstituições de ensino superior, em áreas de\ninteresse da ciência e da tecnologia;\nV\n- celebrar convênios ou contratos com pessoas físicas ou\njurídicas, de direito público ou privado, nacionais e\nestrangeiras;\nVI\n- prestar serviços a Órgãos e entidades dos\nsetores público e privado;\nVII\n- explorar, direta ou indiretamente, os resultados das pesquisas\nrealizadas;\nVII\n- requerer o registro de patentes e de direitos de pesquisa e de\nlavra;\nIX\n- ceder o uso de patentes e de outros direitos.\n1.º - Constituirá campo de\natuação da empresa o relacionado com a área de\nengenharia e de sua aplicação à indústria.\n§ 2.º\n- Os serviços prestados pela empresa serão remunerados\nou não, mas a cessão de bens e de uso de patentes e de\noutros direitos terá sempre caráter oneroso.\n3.º - Encerrados os balanços\nanuais da empresa, os eventuais resultados positivos, logrados em\nfunção de suas atividades, serão levados, uma\nvez feitas as reservas legais, a conta de reservas especiais, cujo\nmontante será reinvestido na promoção do\ndesenvolvimento científico e tecnológico, no campo da\npesquisa básica e da aplicada.\nArtigo\n3.º - O capital da empresa será\ndividido em ações ordinárias nominativas, do\nvalor nominal de Cr$ 1,00 (um cruzeiro).\nParágrafo\núnico - As ações\nserão subscritas pela Fazenda do Estado, que será\nsempre a detentora da maioria do capital social, por empresas\nconstituídas pelo Estado, das quais seja ele acionista\nmajoritário e por autarquias estaduais.\nArtigo\n4.º - A Fazenda do Estado, como\nacionista majoritário, fica autorizada a subscrever ações\nda empresa, na importância de até o valor correspondente\nao patrimônio líquido do Instituto de Pesquisas\nTecnológicas, acrescida dos saldos de dotações\norçamentárias a este atribuídas, relativas à\ndespesa de capital.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º\n- A integralização das ações subscritas\npela Fazenda do Estado se fará em dinheiro com recursos dos\nsaldos orçamentários e pelo valor líquido da\ntransferência de bens, direitos e obrigações\nmencionados no artigo anterior.\nArtigo\n6.º - A conferência de bens\ne direitos e a transferência de obrigações\nfar-se-ão mediante laudo de avaliação, na forma\nda legislação pertinente.\nArtigo\n7.º - Aos estatutos da empresa\nserão incorporados os dispositivos do Decreto-lei Complementar\nn. 7, de 6 de novembro de 1969, e alterações\nsubsequentes.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º\n- Os empregados da empresa serão obrigatoriamente contratados\nmediante processo de seleção, na forma a ser\ndeterminada nos estatutos.\nArtigo\n9.º - Os atuais servidores do\nInstituto de Pesquisas Tecnológicas, inclusive os admitidos em\ncaráter temporário, poderão ser colocados à\ndisposição da empresa de que trata esta lei, obedecidas\nas seguintes condições:\nI\n- sem prejuízo dos vencimentos e\nsalários e dos demais direitos e vantagens dos cargos efetivos\nou das funções de que sejam titulares;\nII\n- com prejuízo dos vencimentos e salários, mas sem\nprejuízo dos demais direitos e vantagens dos cargos efetivos\nou das funções de que sejam titulares, a critério\ndos servidores, desde que aprovados no processo de seleção\nreferido no artigo anterior.\n1.º - Fica facultado aos\nservidores o direito de solicitar a qualquer tempo, a cessação\ndo afastamento junto à empresa.\n2.º - Para os servidores da\nAdministração direta ou indireta não\ncompreendidos no disposto no «caput»\ndeste artigo que vierem a ser colocados à disposição\nda empresa aplica-se o disposto no inciso II deste artigo.\n3.º - Os servidores colocados à\ndisposição da empresa, que forem segurados do Instituto\nde Previdência do Estado de São Paulo, continuarão\na contribuir para essa mesma entidade.\nArtigo\n10 - Os cargos do Instituto de\nPesquisas Tecnológicas, respeitados os preceitos da legislação\naplicáveis aos seus ocupantes, poderão ser relotados ou\nredistribuídos nas Secretarias a que pertençam, em\noutras Secretarias ou em autarquias, observada a legislação\nvigente.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11\n- Para os fins do artigo anterior, os servidores em Regime de Tempo\nIntegral, do lnstituto de Pesquisas Tecnológicas, poderão\nficar sujeitos ao Regime de Dedicação Exclusiva, nos\ntermos da legislação em vigor, observadas as seguintes\ncondições:\nI -\no tempo de serviço prestado em Regime de Tempo Integral será\ncontado para fins de incorporação ao Regime de\nDedicação Exclusiva;\nII\n- a incorporação já obtida no Regime de Tempo\nIntegral prevalecerá no Regime de Dedicação\nExclusiva.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12\n- Os cargos do Instituto de Pesquisas Tecnológicas serão\nextintos:\nI -\nna vacância, aqueles cujos titulares tenham sido colocados à\ndisposição da empresa;\nII\n- na data de extinção dos órgãos em que\nestiverem lotados, os de provimento em comissão;\nIII\n- na vacância, os de provimento em comissão cujos\ntitulares tenham situação pessoal de efetividade,\ngarantida por lei;\nIV\n- na data de extinção dos órgãos em que\nestiverem lotados, os cargos vagos;\nV\n- na vacância, aqueles diretamente relacionados com atividades\nde pesquisa.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13\n- A responsabilidade pelos encargos do Instituto de Pesquisas\nTecnológicas relativos a aposentadorias e pensões\nficará transferida para o Estado.\nArtigo\n14 - A empresa se sub-rogará nos\ndireitos e obrigações decorrentes de contratos e\nconvênios de responsabilidade do Instituto de Pesquisas\nTecnológicas.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15\n- O Instituto de Pesquisas Tecnológicas será extinto\npor decreto, no momento em que suas atividades passarem a ser\ndesenvolvidas pelo Instituto de Pesquisas Tecnológicas do\nEstado de São Paulo S.A. - IPT.\nArtigo\n16 - Fica o Poder Executivo autorizado\na proceder ao remanejamento dos saldos de dotações\norçamentárias consignadas ao Instituto de Pesquisas\nTecnológicas.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17\n- O Poder Executivo consignará nas propostas orçamentárias\nanuais dotações destinadas a atender à despesa\ncom a concessão de subvenções econômicas à\nempresa de que trata esta lei.\nArtigo\n18 - Esta lei entrará em vigor\nna data de sua publicação.\nPalácio dos\nBandeirantes, 17 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nNelson Gomes Teixeira\nSecretário da Fazenda\nJosé\nEphin Mindlin\nSecretário de Cultura, Ciência e\nTecnologia.\nLuis Arrobas Martins\nSecretário de\nEstado-Chefe da Casa Civil\nPublicado na Assessoria\nTécnico-Legislativa, aos 17 de dezembro de 1975.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n896, DE 17 DE DEZEMBRO DE 1975\nAutoriza\no Poder Executivo a constituir empresa sob a denominação\nde Instituto de Pesquisas Tecnológicas do Estado de São\nPaulo S.A. - IPT\nRetificações\nLEI\nN. 896, DE 17 DE DEZEMBRO DE 1975\nAutoriza\no Poder Executivo a constituir empresa sob a denominação\nde Instituto de Pesquisas Tecnológicas do Estado de São\nPaulo S/A. - IPT\nRetificação\nNa publicação\ndo \"D.O.\" do dia 30-12-75 (Retificação),\nOnde se lê:\n\" § 1.º - ... facultados\naos...\"\nLeia-se:\n\" § 1.º - ... facultado\naos...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00897",
+   "short": "Lei 897/1975",
+   "title": "Lei nº 897, de 17/12/1975 (Autoriza o Poder Executivo a constituir empresa sob a denominação de Companhia de Promoção da Pesquisa Científica e Tecnológica do Estado de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/44817",
+   "first_law": "lei-1975-00897",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-897-17.12.1975.html",
+     "sha256": "87031cc30234451899a5cc04184d3bf211ef709a2ccd9ae8ae51fd1d2d6a6f31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 897, DE 17 DE DEZEMBRO DE 1975\nAutoriza\no Poder Executivo a constituir empresa sob a denominação\nde Companhia de Promoção da Pesquisa Científica\ne Tecnológica do Estado de São Paulo\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica o Poder Executivo autorizado a constituir empresa, sob a\ndenominação de Companhia de Promoção da\nPesquisa Científica e Tecnológica do Estado de São\nPaulo.\nParágrafo único - A empresa, cujo\nprazo de duração será indeterminado, terá\nsede e foro no território do Estado podendo abrir filiais,\nsucursais e escritórios em qualquer parte do território\nnacional.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A empresa terá por\nobjeto promover e estimular a pesquisa científica e\ntecnológica dos setores público e privado, bem como\ncontribuir para que se desenvolva o conhecimento científico e\ntecnológico de maneira geral.\nParágrafo único\n- Encerrado o balanço anual da empresa, os eventuais\nresultados positivos, logrados em função de suas\natividades, serão levados, uma vez feitas as reservas legais,\na reservas especiais destinadas a ser reinvestidas na promoção\ndo desenvolvimento científico e tecnológico, no campo\nda pesquisa básica e da aplicada.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º-\nNa estrutura administrativa da empresa haverá um Conselho de\nOrientação, ao qual serão submetidos os projetos\nde pesquisa a serem financiados pela Companhia.\nParágrafo\núnico - O Conselho a que se refere este artigo compor-se-á\nde um mínimo de seis e de um máximo de dez membros,\nrepresentantes da comunidade científica e tecnológica e\nde usuários da pesquisa, nomeados pelo Governador, mediante\nlista tríplice proposta pelo Secretário de Cultura,\nCiência e Tecnologia.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O capital\ninicial da Companhia de Promoção da Pesquisa Científica\ne Tecnológica do Estado de São Paulo será de Cr$\n20.000.000,00 (vinte milhões de cruzeiros), dividido em ações\nordinárias nominativas do valor nominal de Cr$ 1,00 (um\ncruzeiro) cada uma, e será integralizado:\nI - em\ndinheiro, com recursos provenientes de créditos orçamentários;\nII - em bens móveis ou imóveis;\nIII -\nem direitos e ações.\nParágrafo único\n- As ações serão subscritas pela Fazenda do\nEstado, que será sempre a detentora da maioria do capital\nsocial, por empresas constituídas pelo Estado, da qual seja\nele acionista majoritário e por autarquias estaduais.\nArtigo\n5.º - Aos estatutos da empresa serão incorporados os\ndispositivos do Decreto-lei Complementar n. 7, de 6 de novembro de\n1969, e alterações subsequentes.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º\n- Os empregados da empresa de que trata esta lei serão\nobrigatoriamente contratados mediante processo de seleção,\nna forma a ser prevista nos estatutos.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º -\nPoderão ser colocados à disposição da\nempresa servidores da Administração direta e indireta\ndo Estado, com prejuízo dos vencimentos e salários e\nsem prejuízo dos demais direitos e vantagens dos cargos\nefetivos ou das funções de que sejam titulares, a\ncritério dos servidores, desde que aprovados no processo de\nseleção referido no artigo anterior, contando-se-lhes o\ntempo de serviço apenas para efeito de aposentadoria e\ndisponibilidade.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - O Poder Executivo\nconsignará, anualmente no orçamento, dotações\ndestinadas a atender à despesa com a concessão de\nauxílios e subvenções e com a contratação\nde serviços, pela empresa.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Para\natender, neste exercício, às despesas decorrentes da\nexecução desta lei, fica o Poder Executivo autorizado a\nabrir, na Secretaria da Fazenda, à Secretaria de Estado de\nCultura, Ciência e Tecnologia créditos especiais até\na importância de Cr$ 50.000.000,00 (cinquenta milhões de\ncruzeiros).\nParágrafo único - O valor dos\ncréditos de que trata este artigo será coberto com os\nrecursos provenientes de operações de crédito\nque a Secretaria da Fazenda fica autorizada a realizar, nos termos da\nlegislação vigente.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de dezembro de 1975.\nPAULO\nEGYDIO MARTINS\nNelson Gomes Teixeira\nSecretário da\nFazenda\nManoel Pedro Pimentel\nSecretário da Justiça\nJorge Wilhein\nSecretário de Economia e Planejamento\nJosé Ephin Mindlin\nSecretário de Cultura Ciência\ne Tecnologia\nLuís Arrobas Martins\nSecretário de\nEstado-Chefe da Casa Civil\nPublicada na Assessona\nTécnico-Legislativa, aos 17 de dezembro de 1975.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00898",
+   "short": "Lei 898/1975",
+   "title": "Lei nº 898, de 18/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44829",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1975-00898"
+   ],
+   "versions": [
+    {
+     "from": "2013-12-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-898-18.12.1975.html",
+     "sha256": "59633745744800d4865a95626b99e156f1479f348e94f7238cddc13069e888d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 898, DE 18 DE DEZEMBRO DE 1975\nDisciplina o uso do solo para proteção dos mananciais, cursos e reservatórios de água e demais recursos hídricos de interesse da Região Metropolitana da Grande São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Esta lei disciplina o uso do solo para a proteção dos mananciais, cursos e reservatórios de água e demais recursos hídricos de interesse da Região Metropolitana da Grande São Paulo, em cumprimento ao disposto nos incisos II e III do artigo 2º e inciso VIII do artigo 3º da Lei Complementar n. 94, de 29 de maio de 1974.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - São declaradas áreas de proteção e, como tais reservadas, as referentes aos seguintes mananciais, cursos e reservatórios de água e demais recursos hídricos de interesse da Região Metropolitana da Grande São Paulo:\nI - reservatório Billings;\nII - reservatórios do Cabuçu, no Rio Cabuçu de Cima, até a barragem no Município de Guarulhos;\nIII - reservatórios da Cantareira, no Rio Cabuçu de Baixo, até as barragens no Município de São Paulo;\nIV - reservatório do Engordador, até a barragem no Município de São Paulo;\nV - reservatório de Guarapiranga, até a barragem no Município de São Paulo;\nVI - reservatório de Tanque Grande, até a barragem no Município de Guarulhos;\nVII - Rios Capivari e Monos, até a barragem prevista da SABESP, à jusante da confluência do Rio Capivari com o Ribeirão dos Campos, no Município de São Paulo;\nVIII - Rio Cotia, até a barragem das Graças, no Município de Cotia;\nIX - Rio Guaió, até o limite da bacia do Córrego da Olaria Velha, na divisa dos Municípios de Poá e Suzano. (NR)\n- Vide Lei nº 15.913, de 02/10/2015.\nX - Rio Itapanhaú, até a confluência com o Ribeirão das Pedras, no Município de Biritiba Mirim;\nXI - Rio Itatinga, até os limites da Região Metropolitana;\nXII - Rio Jundiaí, até a confluência com o Rio Oropó, exclusive, no Município de Mogi das Cruzes;\nXIII - Rio Juquerí, até a barragem da SABESP, no Município de Franco da Rocha;\nXIV - Rio Taiaçupeba, até a confluência com o Taiaçupeba Mirim, inclusive, na divisa dos Municípios de Suzano e Mogi das Cruzes;\nXV - Rio Tietê, até a confluência com a bacia do córrego Araponga, no Município de Moji das Cruzes. (NR)\n- Vide parágrafo único do artigo 1º e artigo 2º da Lei nº 3.286, de 18/05/1982.\nXVI - Rio Jaguari, afluente da margem esquerda do Rio Paraiba, até os limites da Região Metropolitana;\nXVII - Rio Biritiba, até a sua foz;\nXVIII - Rio Juquiá, até os limites da Região Metropolitana.\nXIX - Suprimido.\n- Vide Lei nº 1.172, de 17/11/1976.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As áreas de proteção de que trata esta lei corresponderão, no máximo, às de drenagem referentes aos mananciais, cursos, reservatórios de água e demais recursos hídricos especificados no artigo 2º.\nParágrafo único - Nas áreas de proteção, os projetos e a execução de arruamentos, loteamentos, edificações e obras, bem assim a prática de atividade agropecuárias, comerciais, industriais e recreativas dependerão de aprovação prévia da Secretaria dos Negócios Metropolitanos e manifestação favorável da Secretaria de Obras e Meio Ambiente, mediante parecer da Companhia Estadual de Tecnologia de Saneamento Básico e de Defesa do Meio Ambiente - CETESB, quanto aos aspectos de proteção ambiental sem prejuízo das demais competências estabelecidas na legislação em vigor para outros fins.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As atividades mencionadas no parágrafo único do artigo anterior, se exercidas sem licenciamento e aprovação da Secretaria dos Negócios Metropolitanos, com inobservância desta lei, ou em desacordo com os projetos aprovados poderão determinar a cassação do licenciamento, se houver, e a cessação compulsória da atividade ou o embargo e demolição das obras realizadas, a juízo da Secretaria dos Negócios Metropolitanos, sem prejuízo da indenização, pelo infrator, dos danos que causar.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - As áreas de proteção referidas no artigo 2º serão delimitadas por lei, que poderá estabelecer, nos seus limites, faixas ou áreas de maior ou menor restrição, conforme o interesse público o exigir.\nParágrafo único - Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal.\n§ 2º - Os projetos de lei propondo a redução ou a modificação das áreas de proteção, fixadas pelo Artigo 2.°, somente poderão ser admitidos, se instruídos com pareceres da Companhia Estadual de Tecnologia de Saneamento Básico e de Defesa do Meio Ambiente - CETESB e da Secretaria dos Negócios Metropolitanos. (NR)\n- § 2º acrescentado pela Lei nº 3.746, de 09/06/1983.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Nas áreas de proteção, o licenciamento das atividades e a realização das obras, referidos no parágrafo único do Artigo 3º desta lei, ficarão sujeitos às seguintes exigências:\nI - destinação e uso da área perfeitamente caracterizados e expressos nos projetos e documentos submetidos à aprovação;\nII - apresentação, nos projetos, de solução adequada para a coleta, tratamento e destino final dos resíduos sólidos, líquidos e gasosos produzidos pelas atividades que se propõem a exercer ou desenvolver nas áreas;\nIII - apresentação nos projetos, de solução adequada, relativamente aos problemas de erosão e de escoamento das águas, inclusive as pluviais;\n§ 1º - O licenciamento das atividades horti-frutícolas independerá de projetos, desde que o documento submetido à aprovação contenha os demais requisitos previstos neste artigo.\n§ 2º - O licenciamento de atividades e a aprovação de projetos por quaisquer outros órgãos públicos dependerá de aprovação prévia da Secretaria dos Negócios Metropolitanos e manifestação da Secretaria de Obras e Meio Ambiente, mediante parecer da Companhia de Tecnologia de Saneamento Básico e de Defesa ao Meio Ambiente - CETESB, relativamente ao cumprimento dos incisos I a III e § 1º deste artigo.\n§ 3º - Dos documentos de aprovação constará, obrigatoriamente, que o uso da área só será admitido em conformidade com esta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Os órgãos e entidades, responsáveis por obras públicas a serem executadas nas áreas de proteção, deverão submeter previamente, os respectivos projetos à Secretaria dos Negócios Metropolitanos que estabelecerá os requisitos mínimos para a implantação dessas obras, podendo acompanhar sua execução.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Nas áreas ou faixas de maior restrição denominadas de primeira categoria, somente serão permitidas atividades recreativas e a execução de obras ou serviços indispensáveis ao uso e aproveitamento do recurso hídrico, desde que não coloquem em risco a qualidade da água.\n§ 1º - As faixas de primeira categoria, observadas as normas desta lei, poderão ser computadas no cálculo das áreas reservadas para sistemas de recreio em loteamentos.\n§ 2º - Vetado.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Na elaboração, implantação e adequação dos planos de urbanização e desenvolvimento, a serem executados na Região Metropolitana da Grande São Paulo, a Secretaria dos Negócios Metropolitanos observará o disposto nesta lei.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Em cada área de proteção, a Secretaria dos Negócios Metropolitanos aplicará as medidas necessárias à adaptação das urbanizações, edificações e atividades existentes às disposições desta lei.\nParágrafo único - As urbanizações, edificações e atividades, existentes ou exercidas anteriormente a esta lei, gozarão de prazo adequado para se adaptarem às suas exigências ou procederem à sua transferência para outro local e, na impossibilidade de o fazerem, poderão ser suprimidas mediante indenização ou desapropriação.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - As restrições a serem estabelecidas em lei e correspondentes as áreas de proteção a que se refere o Artigo 2º, sem prejuízo da legislação em vigor para outros efeitos, constarão de normas relativas a:\nI - formas de uso do solo permitidas e as características de sua ocupação e aproveitamento;\nII - condições mínimas para parcelamento do solo e para a abertura de arruamentos;\nIII - condições admissíveis de pavimentação e impermeabilização do solo;\nIV - Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal.\n- Inciso IV declarado inconstitucional pelo Supremo Tribunal Federal, nos autos da Representação 1.007, julgada em 22/08/1979.\nV - formas toleráveis de desmatamento nas áreas de proteção;\nVI - condições toleráveis para a movimentação de terras nas áreas de proteção;\nVII - ampliação e aumento de produção dos estabelecimentos industriais, localizados nas áreas de proteção que possam oferecer riscos à qualidade dos recursos hídricos;\nVIII - exigências a serem cumpridas pelas indústrias existentes ou em construção nas áreas de proteção, e o plano de remanejamento das que nelas não puderem permanecer;\nIX - emprego de defensivos e fertilizantes e prática de atividades horti-fruti-granjeiras, que deverão ser limitadas às formas que não contribuam para a deterioração dos recursos hídricos;\nX - condições, e limites quantitativos de produtos nocivos que poderão ser armazenados nas áreas de proteção, sem riscos para a qualidade dos recursos hídricos;\nXI - condições de passagem de canalizações que transportem substâncias consideradas nocivas às áreas de proteção;\nXII - condições de coleta, transporte e destino final de esgotos e resíduos sólidos, nas áreas de proteção;\nXIII - condições de transporte de produtos considerados nocivos.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - As restrições a que se refere o artigo anterior serão fixadas em conformidade com as normas desta lei e com base em critérios de proteção ao meio ambiente, fornecidos pela Secretaria de Obras e Meio ambiente, através da Companhia Estadual de Tecnologia de Saneamento Básico e da Defesa do Meio Ambiente - CETESB, e de uso do solo, fornecidos pela Secretaria dos Negócios Metropolitanos.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Os infratores das disposições desta lei e respectivos regulamentos ficam sujeitos à aplicação das seguintes sanções, sem prejuízo de outras estabelecidas em leis especiais:\nI - advertência, com prazo a ser estabelecido em regulamento, para a regularização da situação nos casos de primeira infração, quando não haja perigo iminente à saúde pública;\nII - multa de Cr$ 100,00 (cem cruzeiros) a Cr$ 5.000,00 (cinco mil cruzeiros) por dia, tendo-se em vista o patrimônio do agente infrator, localizado na área de proteção, se não efetuada a regularização dentro do prazo fixado pela Administração:\na) pela execução de arruamento, loteamento, edificação ou obra, sem aprovação prévia da Secretaria dos Negócios Metropolitanos;\nb) pela prática de atividades agropecuárias, comerciais, industriais e recreativas, sem aprovação prévia da Secretaria dos Negócios Metropolitanos;\nc) pela execução de arruamento, loteamento, edificação ou obra e pela prática de atividades agropecuárias, comerciais, industriais e recreativas em desacordo com os termos da aprovação ou com infração das disposições desta lei e respectivos regulamentos;\nIII - interdição, nos casos de iminente perigo à saúde pública e nos de infração continuada;\nIV - embargo e demolição da obra ou construção executada sem autorização ou aprovação, ou em desacordo com os projetos aprovados, quando a sua permanência ou manutenção contrariar as disposições desta lei ou ameaçar a qualidade do meio, ambiente, respondendo o infrator pelas despesas a que der causa.\n§ 1º - As medidas previstas neste artigo serão aplicadas pela Secretaria dos Negócios Metropolitanos.\n§ 2 º - As penalidades de interdição, embargo ou demolição poderão ser aplicadas sem prejuízo daquelas objeto dos incisos I e II deste artigo.\n§ 3º - O valor da multa prevista no inciso II deste artigo será de Cr$ 100,00 (cem cruzeiros), a Cr$ 500,00 (quinhentos cruzeiros) por dia no caso de atividades horti-frutícolas.\n§ 4º - O valor da multa prevista no inciso II deste artigo e em seu parágrafo 3º será automaticamente reajustado mediante a aplicação dos coeficientes de atualização monetária de que trata o Artigo 2º da Lei Federal n. 6.205, de 29 de abril de 1975.\n- Vide artigo 89 da Lei nº 12.233, de 16/01/2006.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - A aplicação de sanções às infrações ao disposto na presente lei, quando ocorrer poluição também do meio ambiente, não impedirá a incidência de outras penalidades por ação da Companhia Estadual de Tecnologia de Saneamento Básico e de Defesa do Meio Ambiente - CETESB, nos termos da legislação estadual sobre proteção do meio ambiente do Estado de São Paulo, contra agentes poluidores.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - O produto da arrecadação das multas decorrentes da infração previstas nesta lei constituirá receita do Fundo Metropolitano de Financiamento e Investimento, quando aplicadas pela Secretaria dos Negócios Metropolitanos, cabendo a responsabilidade pela cobrança à instituição do Sistema de Crédito do Estado, encarregada de administrá-lo.\n- Vide § 8º do artigo 27 da Lei nº 9.866, de 28/11/1997.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Da aplicação das sanções previstas nesta lei caberá recurso ao Secretário dos Negócios Metropolitanos.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - Esta lei será regulamentada dentro de 180 (cento e oitenta) dias, contados de sua publicação.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nFrancisco Henrique Fernando de Barros\nSecretário de Obras e do Meio Ambiente\nRoberto Cerqueira Cesar\nSecretário Extraordinário dos Negócios Metropolitanos\nPublicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 898, de 18/12/1975) was altered 9 time(s) by the dates the portal cites, the latest on 2013-12-17."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00900",
+   "short": "Lei 900/1975",
+   "title": "Lei nº 900, de 18/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/44870",
+   "first_law": "lei-1975-00900",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-900-18.12.1975.html",
+     "sha256": "56fddbddfda6405e9578a54e50beff74c0a8d6ea2f862a174b2d05db51823a4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 900, DE 18 DE DEZEMBRO DE 1975\nAltera\na redação dos Artigos 3.º e 9.º da Lei n.\n500, de 13 de novembro de 1974, e dá providências\ncorrelatas\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - O Artigo 3.º e seu parágrafo único\ne o Artigo 9.º, \"caput\", ambos da Lei n. 500,\nde 13 de novembro de 1974, ficam assim redigidos:\n\"Artigo\n3.º - Os servidores de que tratam os incisos I e II do Artigo\n1.º reger-se-ão pelas normas desta lei, aplicando-se aos\nde que trata o inciso III as normas da legislação\ntrabalhista.\n§ 1.º - Poderá também,\na critério da Administração, ser admitido\npessoal no regime trabalhista, para o desempenho das funções\na que se referem os incisos I e II do Artigo 1.º, na\nforma a ser disciplinada em decreto.\n§ 2.º - As\ndisposições desta lei relativas aos servidores\nadmitidos em caráter temporário não se aplicam\nao pessoal admitido nos termos do parágrafo anterior, exceto\nas dos Artigos 5.º, 6.º, 7.º, 8.º e 9.º.\n3.º - As autoridades que admitirem servidores nos termos da\nlegislação trabalhista, além da observância\ndas normas previstas nessa mesma legislação, deverão\nprovidenciar, sob pena de responsabilidade funcional, sua inscrição\npara fins previdenciários e o recolhimento das respectivas\ncontribuições\".\n\"Artigo 9.º -\nAs provas de seleção, para a admissão dos\nservidores de que trata o inciso l do Artigo 1.º, serão\nrealizadas, em cada caso, por comissão para esse fim\nespecialmente constituída nas Secretarias de Estado\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os\nservidores a que se refere o inciso l do Artigo 1.º da Lei n.\n500, de 13 de novembro de 1974, poderão ter suas funções\nredistribuídas, mediante decreto, de uma para outra unidade da\nAdministração Centralizada, nos termos do Artigo 89 da\nLei n. 9.717, de 30 de janeiro de 1967.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º -\nVetado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - As despesas resultantes da\nexecução desta lei correrão à conta de\ndotações consignadas nos elementos 3.1.1.0 - Pessoal;\n3.1 4.0 Encargos Diversos e 3.2.5.0 - Contribuições de\nPrevidência Social - do Orçamento-Programa.\nArtigo\n6.º - Esta lei entrará em vigor na data de sua\npublicação revogados o Artigo 2.º e seu parágrafo\núnico, o parágrafo único do Artigo 9.º e o\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 e seus parágrafos, da Lei n. 500, de 13 de novembro\nde 1974.\nPalácio dos Bandeirantes, 18 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário\nda Justiça\nNelson Gomes Teixeira\nSecretário da\nFazenda\nPedro Tassinari Filho\nSecretário da Agricultura\nFrancisco Henrique Fernando de Barros\nSecretário de\nObras e do Meio Ambiente\nThomaz Pompeu Borges de\nMagalhaes\nSecretário dos Transportes\nJose Bonifácio\nCoutinho Nogueira\nSecretário da Educação\nAntonio Erasmo Dias\nSecretário da Segurança\nPublica\nMario de Moraes Altenfelder Silva\nSecretário da\nPromoção Social\nJorge Maluly Neto\nSecretário\nExtraordinário de Relações de Trabalho\nAdhemar\nde Barros Filho\nSecretário da Administração\nWalter Sidney Pereira Leser\nSecretário da Saúde\nJorge Wilheim\nSecretário de Economia e Planejamento\nRaphael Baldacci Filho\nSecretário do Interior\nJose\nEphin Mindlin\nSecretário da Cultura, Ciência e\nTecnologia\nRuy Silva\nSecretário de Esportes e Turismo\nRoberto Cerqueira Cesar\nSecretário Extraordinário\ndos Negócios Metropolitanos\nLuis Arrobas\nMartins\nSecretário de Estado-Chefe da Casa Civil\nPublicada\nna Assessoria Tecnico-Legislativa, aos 18 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI\nN. 900, DE 18 DE DEZEMBRO DE 1975\nAltera a\nredação dos artigos 3.º e 9.º da Lei n. 500,\nde 13 de novembro de 1974, e dá providências correlatas\nRetificações\nOnde se lê:\n\"Palácio dos Bandeirantes, ... ... ... ... ... ...\nMário de Moraes\nAltenfelde Silva, Secretário da Promoção Social\"\nLeia-se:\n\"Palácio dos Bandeirantes, ... ... ...\nMário de Moraes\nAltenfelder Silva, Secretário da Promoção\nSocial\"\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

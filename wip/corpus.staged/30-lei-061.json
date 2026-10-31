@@ -1,0 +1,2358 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1972-10435": {
+   "label": "Lei nº 10.435, de 10/07/1972",
+   "title": "Estabelece os casos de segunda chamada nos exames e provas para os alunos de estabelecimentos de ensino de 1.º e 2.º graus",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/28810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-10436": {
+   "label": "Lei nº 10.436, de 10/07/1972",
+   "title": "Institui o Fundo Estadual de Financiamento de Habitação (FUNDHAB)",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/28811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-10437": {
+   "label": "Lei nº 10.437, de 10/07/1972",
+   "title": "Altera a redação do artigo 3.º do <a target='_blank' class='anotacao-link' href='/norma/48908'>Decreto-lei n. 173, de 30 de dezembro de 1969</a>",
+   "kind": "law",
+   "enacted": "1972-07-10",
+   "published": "1972-07-11",
+   "url": "https://www.al.sp.gov.br/norma/28812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00001": {
+   "label": "Lei nº 1, de 11/07/1972",
+   "title": "Cria cargos previstos na Resolução n. 1, do Tribunal de Justiça do Estado e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1972-07-11",
+   "published": "1972-07-12",
+   "url": "https://www.al.sp.gov.br/norma/28254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00002": {
+   "label": "Lei nº 2, de 14/07/1972",
+   "title": "Dá a denominação de \"Abílio Duarte de Souza\" à Casa da Agricultura de Assis",
+   "kind": "law",
+   "enacted": "1972-07-14",
+   "published": "1972-07-15",
+   "url": "https://www.al.sp.gov.br/norma/31269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00004": {
+   "label": "Lei nº 4, de 17/07/1972",
+   "title": "Autoriza as Caixas Beneficentes das extintas Força Pública do Estado e Guarda Civil de São Paulo a concederem pensões",
+   "kind": "law",
+   "enacted": "1972-07-17",
+   "published": "1972-07-18",
+   "url": "https://www.al.sp.gov.br/norma/38124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00005": {
+   "label": "Lei nº 5, de 21/08/1972",
+   "title": "Cria cargos no Quadro da Secretaria da Segurança Pública",
+   "kind": "law",
+   "enacted": "1972-08-21",
+   "published": "1972-08-22",
+   "url": "https://www.al.sp.gov.br/norma/39638",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00006": {
+   "label": "Lei nº 6, de 21/08/1972",
+   "title": "Cria cargos no Quadro do Ensino, destinados à Secretaria da Educação",
+   "kind": "law",
+   "enacted": "1972-08-21",
+   "published": "1972-08-22",
+   "url": "https://www.al.sp.gov.br/norma/41007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00008": {
+   "label": "Lei nº 8, de 31/08/1972",
+   "title": "Altera a denominação do Distrito de Jacirendi, em Santa Rita do Passa Quatro, para Santa Cruz da Estrela",
+   "kind": "law",
+   "enacted": "1972-08-31",
+   "published": "1972-09-01",
+   "url": "https://www.al.sp.gov.br/norma/43586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00009": {
+   "label": "Lei nº 9, de 31/08/1972",
+   "title": "Estabelece requisitos para as inscrições nos concursos para provimento dos cargos de Auditor, Promotor e Escrivão da Justiça Militar e autoriza a convocação de suplentes",
+   "kind": "law",
+   "enacted": "1972-08-31",
+   "published": "1972-09-01",
+   "url": "https://www.al.sp.gov.br/norma/44860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00012": {
+   "label": "Lei nº 12, de 18/09/1972",
+   "title": "Cria cargos no Quadro da Justiça",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/29214",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00013": {
+   "label": "Lei nº 13, de 18/09/1972",
+   "title": "Concede pensão mensal a Sebastião Rodrigues do Nascimento",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/29471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00014": {
+   "label": "Lei nº 14, de 18/09/1972",
+   "title": "Dá denominação de \"Engenheiro Paiva Castro\" à Barragem e Represa do Juqueri",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/29736",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00015": {
+   "label": "Lei nº 15, de 18/09/1972",
+   "title": "Declara de utilidade pública a Associação Brasileira de Assistência e Cultura, com sede em Campinas",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/30000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00016": {
+   "label": "Lei nº 16, de 18/09/1972",
+   "title": "Declara de utilidade pública o Centro Educacional Familiar de Lorena, com sede em Lorena",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/30252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00017": {
+   "label": "Lei nº 17, de 18/09/1972",
+   "title": "Declara de utilidade pública a Creche e Berçário \"Criança Feliz\", com sede em Botucatu",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/30501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00018": {
+   "label": "Lei nº 18, de 18/09/1972",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Botucatu",
+   "kind": "law",
+   "enacted": "1972-09-18",
+   "published": "1972-09-19",
+   "url": "https://www.al.sp.gov.br/norma/30756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00019": {
+   "label": "Lei nº 19, de 25/09/1972",
+   "title": "Concede pensões mensais à Dona Silvéria Barbosa da Silva e Dona Rosa Emília de Jesus",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/31009",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00021": {
+   "label": "Lei nº 21, de 25/09/1972",
+   "title": "Declara de utilidade pública o Serviço Assistencial ao Menor - SALMER - de Ribeirão Bonito",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/31538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00022": {
+   "label": "Lei nº 22, de 25/09/1972",
+   "title": "Declara de utilidade pública o Serviço Social da Indústria da Construção e do Mobiliário do Estado de São Paulo- SECONCI, com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/31786",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00023": {
+   "label": "Lei nº 23, de 25/09/1972",
+   "title": "Declara de utilidade pública o Centro de Ação Social de Moji-Guaçu - CASMOÇU, com sede em Moji-Guaçu",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/32035",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00024": {
+   "label": "Lei nº 24, de 25/09/1972",
+   "title": "Declara de utilidade pública o Colégio São Carlos, em São Carlos",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/32284",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00025": {
+   "label": "Lei nº 25, de 25/09/1972",
+   "title": "Declara de utilidade pública a Guarda Mirim de Porto Feliz, com sede em Porto Feliz",
+   "kind": "law",
+   "enacted": "1972-09-25",
+   "published": "1972-09-26",
+   "url": "https://www.al.sp.gov.br/norma/32533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00028": {
+   "label": "Lei nº 28, de 02/10/1972",
+   "title": "Declara de utilidade pública o Abrigo Noturno \"São Francisco de Assis\", com sede em Vera Cruz",
+   "kind": "law",
+   "enacted": "1972-10-02",
+   "published": "1972-10-03",
+   "url": "https://www.al.sp.gov.br/norma/33287",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00029": {
+   "label": "Lei nº 29, de 02/10/1972",
+   "title": "Declara de utilidade pública o Movimento Rural Cristão, de Rio Claro",
+   "kind": "law",
+   "enacted": "1972-10-02",
+   "published": "1972-10-03",
+   "url": "https://www.al.sp.gov.br/norma/34401",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00031": {
+   "label": "Lei nº 31, de 02/10/1972",
+   "title": "Dá denominação de \"Deputado Laércio Côrte\" ao Centro de Saúde de Conchal.",
+   "kind": "law",
+   "enacted": "1972-10-02",
+   "published": "1972-10-03",
+   "url": "https://www.al.sp.gov.br/norma/35881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00032": {
+   "label": "Lei nº 32, de 02/10/1972",
+   "title": "Dá nova redação à alínea \"d\", acrescida pela <a target='_blank' class='anotacao-link' href='/norma/45939'>Lei n. 9.859, de 9 de outubro de 1967</a>, ao artigo 11, da <a target='_blank' class='anotacao-link' href='/norma/39403'>Lei n. 4.832, de 4 de setembro de 1958</a>, alterado pela <a target='_blank' class='anotacao-link' href='/norma/44451'>Lei n. 8.679, de 3 de fevereiro de 1965</a> ",
+   "kind": "law",
+   "enacted": "1972-10-02",
+   "published": "1972-10-03",
+   "url": "https://www.al.sp.gov.br/norma/36129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00033": {
+   "label": "Lei nº 33, de 06/10/1972",
+   "title": "Dispõe sobre o exercício do direito previsto no § 2.° do artigo 1.° das Disposições Transitórias, do <a target='_blank' class='anotacao-link' href='/norma/49415'>Decreto-lei n. 217, de 8 de abril de 1970</a>, e revoga o § 4.°, do mesmo artigo ",
+   "kind": "law",
+   "enacted": "1972-10-06",
+   "published": "1972-10-07",
+   "url": "https://www.al.sp.gov.br/norma/36376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00036": {
+   "label": "Lei nº 36, de 09/10/1972",
+   "title": "Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Santa Barbara D'Oeste",
+   "kind": "law",
+   "enacted": "1972-10-09",
+   "published": "1972-10-10",
+   "url": "https://www.al.sp.gov.br/norma/46935",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00039": {
+   "label": "Lei nº 39, de 16/10/1972",
+   "title": "Declara de utilidade pública a \"Legião Mirim de Bauru\", com sede em Bauru",
+   "kind": "law",
+   "enacted": "1972-10-16",
+   "published": "1972-10-17",
+   "url": "https://www.al.sp.gov.br/norma/37883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00040": {
+   "label": "Lei nº 40, de 16/10/1972",
+   "title": "Declara de utilidade pública a Creche Berçário \"Santa Terezinha\", com sede em Glicério",
+   "kind": "law",
+   "enacted": "1972-10-16",
+   "published": "1972-10-17",
+   "url": "https://www.al.sp.gov.br/norma/38131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00042": {
+   "label": "Lei nº 42, de 16/10/1972",
+   "title": "Concede pensão mensal à Dona Josefa de Souza Santos",
+   "kind": "law",
+   "enacted": "1972-10-16",
+   "published": "1972-10-17",
+   "url": "https://www.al.sp.gov.br/norma/38529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00048": {
+   "label": "Lei nº 48, de 30/10/1972",
+   "title": "Declara de utilidade pública o \"Conselho Vicentino Particular\" de Presidente Venceslau, da Sociedade de São Vicente de Paulo, com sede em Presidente Venceslau",
+   "kind": "law",
+   "enacted": "1972-10-30",
+   "published": "1972-10-31",
+   "url": "https://www.al.sp.gov.br/norma/39355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00050": {
+   "label": "Lei nº 50, de 06/11/1972",
+   "title": "Dá nova redação e revoga dispositivos de <a target='_blank' class='anotacao-link' href='/norma/49493'>Decreto-lei n. 240, de 12 de maio de 1970</a>",
+   "kind": "law",
+   "enacted": "1972-11-06",
+   "published": "1972-11-07",
+   "url": "https://www.al.sp.gov.br/norma/39645",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00051": {
+   "label": "Lei nº 51, de 06/11/1972",
+   "title": "Declara de utilidade pública a Sociedade Cultural Espírita Irmãos de Caridade, com sede em Sorocaba",
+   "kind": "law",
+   "enacted": "1972-11-06",
+   "published": "1972-11-07",
+   "url": "https://www.al.sp.gov.br/norma/39781",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00053": {
+   "label": "Lei nº 53, de 23/11/1972",
+   "title": "Institui e revaloriza gratificações \"pro labore\" por serviços de policiamento na Assembléia Legislativa do Estado",
+   "kind": "law",
+   "enacted": "1972-11-23",
+   "published": "1972-11-25",
+   "url": "https://www.al.sp.gov.br/norma/40053",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00057": {
+   "label": "Lei nº 57, de 27/11/1972",
+   "title": "Concede pensão mensal à Dona Maria Abigail Bontempo",
+   "kind": "law",
+   "enacted": "1972-11-27",
+   "published": "1972-11-28",
+   "url": "https://www.al.sp.gov.br/norma/40597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00058": {
+   "label": "Lei nº 58, de 27/11/1972",
+   "title": "Dispõe sobre denominação do Horto Florestal de Mogi-Mirim",
+   "kind": "law",
+   "enacted": "1972-11-27",
+   "published": "1972-11-29",
+   "url": "https://www.al.sp.gov.br/norma/40732",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00059": {
+   "label": "Lei nº 59, de 04/12/1972",
+   "title": "Altera a redação do artigo 2.° do <a target='_blank' class='anotacao-link' href='/norma/48950'>Decreto-lei n. 195, de 19 de fevereiro de 1970</a> ",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/40866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00062": {
+   "label": "Lei nº 62, de 04/12/1972",
+   "title": "Declara de utilidade pública o \"Lar Nossa Senhora Aparecida\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/41291",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00064": {
+   "label": "Lei nº 64, de 04/12/1972",
+   "title": "Declara de utilidade pública a A.P.A.E. - Associação de Pais e Amigos dos Excepcionais de Sorocaba",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/41558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00065": {
+   "label": "Lei nº 65, de 04/12/1972",
+   "title": "Dá nova denominação à Superintendência de Comunidade de Trabalho e altera o inciso IV do artigo 7.° do <a target='_blank' class='anotacao-link' href='/norma/49541'>Decreto-lei n. 256, de 29 de maio de 1970</a>",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/41686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00066": {
+   "label": "Lei nº 66, de 04/12/1972",
+   "title": "Declara de utilidade pública a Sociedade Casa da Criança de Tupi Paulista",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/41811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00067": {
+   "label": "Lei nº 67, de 04/12/1972",
+   "title": "Cria cartórios não oficializados na Capital e no Interior",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/41937",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00068": {
+   "label": "Lei nº 68, de 04/12/1972",
+   "title": "Criar cargos no quadro da Secretaria de Segurança Pública",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/42062",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00069": {
+   "label": "Lei nº 69, de 04/12/1972",
+   "title": "Autoriza o cômputo de aulas excedentes na fixação de proventos de docentes do Quadro do Ensino, nas hipóteses que especifica",
+   "kind": "law",
+   "enacted": "1972-12-04",
+   "published": "1972-12-05",
+   "url": "https://www.al.sp.gov.br/norma/42186",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00072": {
+   "label": "Lei nº 72, de 14/12/1972",
+   "title": "Declara de utilidade pública o Serviço Assistencial Médico Alimentar - \"SAMA\", de Bragança Paulista",
+   "kind": "law",
+   "enacted": "1972-12-14",
+   "published": "1972-12-15",
+   "url": "https://www.al.sp.gov.br/norma/42576",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00073": {
+   "label": "Lei nº 73, de 14/12/1972",
+   "title": "Dá denominação de \"Eng. Odon de Figueiredo Ferraz\" à Casa da Agricultura de Cajuru",
+   "kind": "law",
+   "enacted": "1972-12-14",
+   "published": "1972-12-15",
+   "url": "https://www.al.sp.gov.br/norma/42703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00075": {
+   "label": "Lei nº 75, de 14/12/1972",
+   "title": "Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Presidente Venceslau",
+   "kind": "law",
+   "enacted": "1972-12-14",
+   "published": "1972-12-15",
+   "url": "https://www.al.sp.gov.br/norma/42952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1972-00078": {
+   "label": "Lei nº 78, de 14/12/1972",
+   "title": "Cria cargos nos Quadros da Secretaria da Fazenda e da Casa Civil",
+   "kind": "law",
+   "enacted": "1972-12-14",
+   "published": "1972-12-15",
+   "url": "https://www.al.sp.gov.br/norma/43328",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1972-10435",
+   "short": "Lei 10435/1972",
+   "title": "Lei nº 10.435, de 10/07/1972 (Estabelece os casos de segunda chamada nos exames e provas para os alunos de estabelecimentos de ensino de 1.º e 2.º graus)",
+   "url": "https://www.al.sp.gov.br/norma/28810",
+   "first_law": "lei-1972-10435",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-10435-10.07.1972.html",
+     "sha256": "01560d9fa56ddcacdd7d6a88b85a5ef2b8abed8a4f8921da01857a99148e82d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.435, DE 10 DE JULHO DE 1972\nEstabelece os casos de segunda\nchamada nos exames e provas para os alunos de estabelecimentos de\nensino de 1.° e 2.° graus\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Conceder-se-á segunda chamada de exames e provas a\nalunos de estabelecimentos estaduais de ensino secundário e normal,\nque, tendo faltado à primeira, a requeiram no prazo de 8 (oito) dias,\ncontados da data do exame ou prova, mediante a comprovação de um dos\nseguintes motivos:\nI - doença;\nII - gala;\nIII - nojo;\nIV - obrigações militares;\nV - serviço público obrigatório;\nVI - doação de sangue;\nVII - motivos religiosos;\nVIII - interrupção de transporte.\n§ 1.° - Os motivos constantes do inciso VII, se for o\ncaso, poderão ser comprovados, de antemão, por\nocasião da matrícula do aluno.\n§ 2.° - A direção e o corpo\ndocente dos estabelecimentos estaduais de ensino secundário e normal,\nna organização do calendário de exames ou provas, deverão levar em\nconsideração os impedimentos decorrentes do inciso VII.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor no dia 1.° de janeiro de 1972.\nPalácio dos Bandeirantes, 10 de julho de 1972.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-10436",
+   "short": "Lei 10436/1972",
+   "title": "Lei nº 10.436, de 10/07/1972 (Institui o Fundo Estadual de Financiamento de Habitação (FUNDHAB))",
+   "url": "https://www.al.sp.gov.br/norma/28811",
+   "first_law": "lei-1972-10436",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-10436-10.07.1972.html",
+     "sha256": "50f814749e49b7ca7a0327a28806730c5cca6e778168d252254f2967aa9e045a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 10.436, DE 10 DE JULHO DE 1972\nInstitui\no Fundo Estadual de Financiamento de Habitação\n(FUNDHAB)\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Fica instituído o Fundo Estadual de Financiamento de\nHabitação (FUNDHAB), destinado ao financiamento da\nconstrução de edifícios e de conjuntos\nhabitacionais, da compra das respectivas unidades autônomas e,\nquando necessário, da aquisição de terrenos, nas\nfaixas de atuação dos programas habitacionais popular e\neconômico, definidos no Sistema Financeiro da Habitação\ndo Banco Nacional de Habitação - BNH.\nParágrafo\núnico - A Junta de Coordenação Financeira\ndesignará a instituição do sistema de crédito\ndo Estado que administrará o FUNDHAB, nos termos do Artigo 12,\ndo Decreto-lei Complementar n. 18, de 17 de abril de 1970.\nArtigo\n2.º - Constituirão receitas do Fundo:\nI -\ndotação anual do Governo do Estado consignada no\nOrçamento;\nII - créditos adicionais que lhe\nsejam destinados;\nIII - auxílios, subvenções,\ncontribuições, transferências, participação\nem convênios;\nIV - doações de pessoas\nfísicas e jurídicas, públicas e privadas,\nnacionais, estrangeiras e internacionais;\nV - produto de\nsuas operações passivas de crédito, juros de\ndepósitos bancários e outros;\nVI -\nrendimentos, acréscimos, juros e correção\nmonetária, provenientes da aplicação de seus\nrecursos; e\nVII - quaisquer outras rendas ou recursos\neventuais.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Para orientar e aprovar a\ncaptação e a aplicação dos recursos do\nFUNDHAB, de conformidade com a politica do Governo do Estado no setor\nhabitacional, fica constituído, junto à Secretaria do\nTrabalho e Administração, um Conselho de Orientação\ncomposto de 5 (cinco) membros.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - As\natividades técnicas do FUNDHAB serão exercidas pela\nCaixa Estadual de Casas para o Povo - CECAP.\nParágrafo\núnico - O retorno de capital, inclusive o de rendimentos,\nacréscimos e correção monetária das\noperações ativas de crédito, já\nrealizadas pela Caixa Estadual de Casas para o Povo - CECAP,\nconstituirão receita do FUNDHAB.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º -\nSempre que os recursos excederem o montante das operações\natribuídas ao FUNDHAB, poderão ser reduzidos mediante\nreversão do excesso ao Tesouro do Estado, resgate de cotas de\nparticipação ou aplicação de acordo com\nnormas que forem estabelecidas pela Junta de Coordenação\nFinanceira.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - O Poder Executivo\ndisciplinará em regulamento as atividades do FUNDHAB e a\ncomposição do Conselho de Orientação a\nque se refere o Artigo 3.°.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei\nentrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 10 de julho de 1972.\nLAUDO\nNATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nCiro\nAlbuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Tecnico-Legislativa, aos 10 de julho de\n1972.\nNelson Petersen da Costa\nDiretor Administrativo -\nSubstituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-10437",
+   "short": "Lei 10437/1972",
+   "title": "Lei nº 10.437, de 10/07/1972 (Altera a redação do artigo 3.º do <a target='_blank' class='anotacao-link' href='/norma/48908'>Decreto-lei n. 173, de 30 de dezembro de 1969</a>)",
+   "url": "https://www.al.sp.gov.br/norma/28812",
+   "first_law": "lei-1972-10437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-10437-10.07.1972.html",
+     "sha256": "6af3e88500b4ea08558049990932c71185f1ea36bee1408e16578600beabedb6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 10.437, DE 10 DE JULHO DE 1972\nAltera a redação do Artigo 3.° do Decreto-lei n. 173, de 30 de dezembro de 1969\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 3.° do Decreto-lei n. 173, de 30 de dezembro de 1969, passa a ter a seguinte redação:\n\"Artigo 3.° - No caso de painéis com mais de 100 (cem) metros\nquadrados, as taxas de que tratam os artigos anteriores serão\nacrescidas de 5% (cinco por cento) dos respectivos valores, por 10\n(dez) metros quadrados ou fração excedente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00001",
+   "short": "Lei 1/1972",
+   "title": "Lei nº 1, de 11/07/1972 (Cria cargos previstos na Resolução n. 1, do Tribunal de Justiça do Estado e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/28254",
+   "first_law": "lei-1972-00001",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-1-11.07.1972.html",
+     "sha256": "ecf253b7ebe36346610eb0696ed331c125273bb529dd11022ca30600e6c9c423",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1, DE 11 DE JULHO DE 1972\nCria cargos previstos na Resolução n. 1, do Tribunal de Justiça do Estado e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam criados na Parte Permanente do Quadro da Justiça:\nI - 27 (vinte e sete) cargos de Juiz de Tribunal de Alçada, Padrão \"F\", dos quais 9 (nove) destinados ao Tribunal de Alçada Criminal e 18 dezoito) ao Segundo Tribunal de Alçada Civil;\nII - 20 (vinte) cargos de Juiz de Direito Substituto de Segunda Instância, Padrão \"E\", classificados em entrância especial.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Ficam criados, na Parte Permanente do Quadro da Justiça, destinados à Comarca da Capital, os seguintes cargos:\nI - 22 (vinte e dois) de Juiz de Direito, Padrão \"E\", classificados em entrância especial, respectivamente para a 1.ª e 2.ª Varas Distritais do Ibirapuera, de Indianópolis, do Ipiranga, do Jabaquara e da Saúde e para as 2.ª Varas Distritais de Casa Verde, Itaquera, Lapa, Penha de França, Pinheiros, Santana, Santo Amaro, São Miguel Paulista, Tatuapé, Tucuruvi, Vila Maria e Vila Prudente;\nII - 33 (trinta e três) de Juiz de Direito Substituto da Capital, Padrão \"D\", classificados em 3.ª entrância;\nIII - 24 (vinte e quatro) de Juiz Auxiliar de Investidura Temporária, Padrão '\"A\";\nIV - 22 (vinte e dois) de Promotores Público, Padrão \"E\", classificados em entrância especial e destinados às Varas Distritais referidas no inciso I deste artigo;\nV - 48 (quarenta e oito) de Promotores Público, Padrão \"E\", classificados em entrância especial e numerados ordinalmente de 69º a 116º Promotores Públicos;\nVI - 10 (dez) de Promotor Público, Padrão \"D\", classificados em 3.ª entrância.\nParágrafo único - Passarão a ser Juiz de Direito da 1ª vara Distrital e de Promotor Público junto à 1.ª Vara Distrital, respectivamente, os cargos de Juiz de Direito e Promotor Público das Varas Distritais atualmente existentes, devendo ser providenciada a apostila de seus títulos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Caberá aos ocupantes dos cargos de Promotor Público referidos no inciso VI do artigo anterior, preferentemente, auxiliar junto às promotorias das Varas Distritais e substituir os seus titulares, nos impedimentos, faltas, férias, licenças e afastamentos.\nParágrafo único - Quando no exercício de substituição, o Promotor Público, de que trata este artigo, perceberá a diferença entre os seus vencimentos e os do substituído.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Ficam criados, na Parte Permanente do Quadro da Justiça, os seguintes cargos, destinados às novas Circunscrições Judiciárias a que se refere o Artigo 13 da Resolução n. 1, de 29 de dezembro de 1971, do Tribunal de Justiça do Estado:\nI - 40 (quarenta) de Juiz Substituto, Padrão \"A\";\nII - 40 (quarenta) de Promotor Público Substituto, Padrão \"A\";\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Ficam criados na Comarca da Capital 22 (vinte e dois) cartórios, para servirem junto às Varas Distritais a que alude o inciso I do Artigo 2º.\n§ 1º - Para serem lotados nos cartórios de que trata este artigo, ficam criados os seguintes cargos na Parte Permanente do Quadro da Justiça:\n22 (vinte e dois) de Diretor (Serviço - Nível II), Padrão CD-7-A;\n44 (quarenta e quatro) de Primeiro Escrevente, Padrão 16-A;\n88 (oitenta e oito) de Segundo Escrevente, Padrão 15-A;\n264 (duzentos e sessenta e quatro) de Terceiro Escrevente, Padrão 14-A;\n220 (duzentos e vinte) de Oficial de Justiça, Padrão 16-A;\n22 (vinte e dois) de Fiel, Padrão 8-A.\n§ 2º - A lotação de cada um dos Cartórios referidos neste artigo será composta dos seguintes cargos:\n1 (um) de Diretor (Serviço - Nível II);\n2 (dois) de Primeiro Escrevente;\n4 (quatro) de Segundo Escrevente;\n12 (doze) de Terceiro Escrevente;\n1 (um) de Fiel;\n10 (dez) de Oficial de Justiça;\n1 (um) de Contínuo-Porteiro.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - As despesas decorrentes da execução desta lei correrão à conta:\nI - dos Recursos consignados aos Tribunais de Justiça, de Alçada Civil, de Alçada Criminal e Ministério Público nos Código 03, 04, 05 e 17-02 Categoria Econômica 3.0.0.0 - 3.1.0.0 - 3.1.1.0, do Orçamento-Programa;\nII - de créditos suplementares a serem abertos, na Secretaria da Fazenda ao Tribunal de Justiça, ao Tribunal de Alçada Criminal e à Secretaria da Justiça, nos termos do Artigo 8º. inciso I, do Orçamento-Programa.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 11 de julho de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 11 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00002",
+   "short": "Lei 2/1972",
+   "title": "Lei nº 2, de 14/07/1972 (Dá a denominação de \"Abílio Duarte de Souza\" à Casa da Agricultura de Assis)",
+   "url": "https://www.al.sp.gov.br/norma/31269",
+   "first_law": "lei-1972-00002",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-2-14.07.1972.html",
+     "sha256": "db4e2680bd11a3717d3f2a6241f40db5c147108fcc6b2bde8651d27edf20e5c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 2, DE 14 DE JULHO DE 1972\nDá a denominação de «Abílio Duarte de Souza» à Casa da Agricultura de Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Abílio Duarte de Souza» a Casa da Agricultura de Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de julho de 1972.\nLAUDO NATEL\nRubens de Araujo Dias\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 14 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subs.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00004",
+   "short": "Lei 4/1972",
+   "title": "Lei nº 4, de 17/07/1972 (Autoriza as Caixas Beneficentes das extintas Força Pública do Estado e Guarda Civil de São Paulo a concederem pensões)",
+   "url": "https://www.al.sp.gov.br/norma/38124",
+   "first_law": "lei-1972-00004",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-07-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-4-17.07.1972.html",
+     "sha256": "8ec2465f5adbb399889622e4b420ff7da9e00495b83f64010bea761b933f108b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 4, DE 17 DE JULHO DE 1972\nAutoriza as Caixas Beneficentes\ndas extintas Força Pública do Estado e Guarda Civil de\nSão Paulo a concederem pensões\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam as Caixas Beneficentes das extintas Força\nPública do Estado e Guarda Civil de São Paulo autorizadas a conceder\npensão a beneficiários de seus ex-contribuintes, reformados ou\naposentados, que deixaram de contribuir por não haverem usado da\nfaculdade prevista no § 1.° do Artigo 4.° da Lei n. 2.332, de 27 de\ndezembro de 1928, e nos §§ 1.º e 2.º do Artigo 18 da Lei n. 2.917, de\n19 de janeiro de 1937, respectivamente.\n§ 1.° - A pensão de que trata\neste artigo será igual a 75% (setenta e cinco por cento) do valor dos\npadrões ou referências numéricas correspondentes aos postos ou\ngraduações dos ex-contribuintes falecidos, excluídos quaisquer\nacréscimos ou vantagens.\n§ 2.° - O beneficio somente\nserá devido a contar da entrada do requerimento no protocolo de cada\nentidade, observadas, no que couber, na sua concessão, as disposições\nde seus regulamentos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O disposto nesta\nlei é extensivo, nas mesmas condições, aos beneficiários de\nex-contribuintes das entidades a que se refere o artigo anterior que\nfaleceram no período de carência a que estavam sujeitos.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - As despesas com a execução desta\nlei correrão, exclusivamente, por dotações dos\norçamentos das Caixas Beneficentes.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de julho de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nRespondendo pelo Expediente da Secretaria da Segurança Pública\nPublicado na Assessoria Técnico-Legislativa, aos 17 de julho de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00005",
+   "short": "Lei 5/1972",
+   "title": "Lei nº 5, de 21/08/1972 (Cria cargos no Quadro da Secretaria da Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/39638",
+   "first_law": "lei-1972-00005",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-08-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-5-21.08.1972.html",
+     "sha256": "2f4740d1aabf651d8b513138b164470c3c0d24d013e89a3b682983c4144daa2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 5, DE 21 DE AGOSTO DE 19972\nCria\ncargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- Ficam criados no Quadro da Secretaria da Segurança\nPública os seguintes cargos, destinados ao Departamento de\nProcessamento de Dados do Serviço de Finanças, da\nPolícia Militar do Estado:\nI - na Tabela III, da\nParte Permanente, 4 (quatro) de Operador (Serviços\nMecanizados) referência «15»;\nII - na\nTabela II, da Parte Permanente, 4 (quatro) de Controlador (Serviços\nMecanizados), referência «16».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.°\n- As despesas decorrentes da execução desta lei\ncorrerão à conta do Código 18-04 - 3.0.0.0 -\n3.1.0.0 - 3.1.1.0 - Pessoal do Orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de agosto de 1972.\nLAUDO\nNATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nSérvulo\nMota Lima\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 21 de\nagosto de 1972.\nNelson Petersen da Costa\nDiretor Administrativo\n- Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00006",
+   "short": "Lei 6/1972",
+   "title": "Lei nº 6, de 21/08/1972 (Cria cargos no Quadro do Ensino, destinados à Secretaria da Educação)",
+   "url": "https://www.al.sp.gov.br/norma/41007",
+   "first_law": "lei-1972-00006",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-08-22",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-6-21.08.1972.html",
+     "sha256": "61dbdbc25cec37b3a0c54efb5db5bf4bf80a522c9633a23e0124f9dc7e692f29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6, DE 21 DE AGOSTO DE 1972\nCria cargos no Quadro do Ensino, destinados à Secretaria da Educação\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados na Tabela II, da Parte\nPermanente, do Quadro do Ensino, destinados à Secretaria da\nEducação, os seguintes cargos:\nI - 450 (quatrocentos e cinquenta) de Diretor de Estabelecimento de Ensino Médio referência «CD-8»,\nII - 750 (setecentos e cinquenta) de Secretário de\nEstabelecimento de Ensino Médio, referência\n«19».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas resultantes da\nexecução desta lei correrão à conta das\nseguintes dotações consignadas no\nOrçamento-Programa vigente: Secretaria da Educação\n- Código 08, Coordenadoria de Ensino Básico e Normal\nCódigo 04, Categoria de Programação 62.11.52.01 e\n62.11.52.02.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 21 de agosto de 1972.\nLAUDO NATEL\nEsther de Figueiredo Ferraz\nSecretária da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 21 de agosto de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00008",
+   "short": "Lei 8/1972",
+   "title": "Lei nº 8, de 31/08/1972 (Altera a denominação do Distrito de Jacirendi, em Santa Rita do Passa Quatro, para Santa Cruz da Estrela)",
+   "url": "https://www.al.sp.gov.br/norma/43586",
+   "first_law": "lei-1972-00008",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-8-31.08.1972.html",
+     "sha256": "7411953a6df282e627d59ff076af8b849000704e821d4c305f361f526cbeeecb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 8, DE 31 DE AGOSTO DE 1972\nAltera a denominação do distrito de Jacirendi, em Santa Rita do Passa Quatro, para Santa Cruz da Estrela\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O distrito de Jacirendi, do município da\nEstância de Santa Rita do Passa Quatro, passa a denominar-se\nSanta Cruz da Estrela.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de agôsto de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nHugo Lacorte Vitale\nSecretário do Interior\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agôsto de 1972.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00009",
+   "short": "Lei 9/1972",
+   "title": "Lei nº 9, de 31/08/1972",
+   "url": "https://www.al.sp.gov.br/norma/44860",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1972-00009"
+   ],
+   "versions": [
+    {
+     "from": "1973-06-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-9-31.08.1972.html",
+     "sha256": "29e91d59b4e040aa41626400899ea921382642cd10474cb0d9d4316e770dc39e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9, DE 31 DE AGOSTO DE 1972\nEstabelece requisitos para as inscrições nos concursos para provimento dos cargos de Auditor, Promotor e Escrivão da Justiça Militar e autoriza a convocação de suplentes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta, e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Para inscrição nos concursos regulados pela Lei n. 10.391, de 14 de dezembro de 1970, para provimento dos cargos de Auditor e de Promotor da Justiça Militar, deverão os candidatos satisfazer os seguintes requisitos:\nI - ser brasileiro e achar-se no gozo de seus direitos civis e políticos;\nII - estar quite com o serviço militar;\nIII - ser portador de diploma de bacharel em direito, expedido, há mais de cinco anos, por faculdade oficial ou reconhecida e devidamente registrado;\nIV - haver, durante cinco anos, no mínimo exercido a advocacia, cargo de servidor da Justiça e de Delegado de Polícia, ou integrado a Magistratura, o Ministério Público, ou o Oficialato da Polícia Militar do Estado;\nV - contar pelo menos trinta anos de idade e não ser maior de quarenta;\nVI - não registrar antecedentes criminais;\nVII - estar em condições de sanidade física e mental.\n§ 1º - Quando o candidato for funcionário público estadual, o limite máximo de idade será de quarenta e cinco anos.\n§ 2º - Não será considerado, para o cômputo do período a que se refere o inciso IV deste artigo, o serviço prestado como solicitador e estagiário.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A inscrição dos candidatos ao concurso para provimento de cargos de Escrivão da Justiça Militar sujeita-se à exigência dos mesmos requisitos enumerados no artigo anterior, excluídos os dos incisos III e IV e IIV e fixado em vinte e cinco anos o limite mínimo de idade.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Para atender a necessidades excepcionais decorrentes acúmulo de serviço, o presidente do Tribunal de Justiça Militar poderá convocar, mediante portaria, em caráter extraordinário, Conselhos de Justiça, cujos componentes serão escolhidos por sorteio, na forma prevista no artigo 6º da Lei 5.048, de 22 de dezembro de 1958.\n§ 1º - Para funcionarem nos conselhos extraordinários, de que trata este artigo, o Presidente convocará o suplente de Auditor e o adjunto de Promotor, independentemente de impedimento dos titulares.\n§ 2º - Os conselhos se dissolverão logo após os julgamentos relacionados na portaria de convocação.\n§ 3º - O disposto neste artigo vigorará pelo prazo de 1 (um) ano, a contar da data da publicação desta lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação, revogados o artigo 6º e seu parágrafo único do Decreto-lei n. 252, de 29 de maio de 1970, e o § 1º do artigo 27 da Lei n. 5.048, de 22 de dezembro de 1958, com a nova redação dada pelo artigo 1º da Lei n. 10.391, de 14 de dezembro de 1970.\nPalácio dos Bandeirantes, 31 de agosto de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 31 de agôsto de 1972.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 9, de 31/08/1972) was altered 1 time(s) by the dates the portal cites, the latest on 1973-06-11."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00012",
+   "short": "Lei 12/1972",
+   "title": "Lei nº 12, de 18/09/1972 (Cria cargos no Quadro da Justiça)",
+   "url": "https://www.al.sp.gov.br/norma/29214",
+   "first_law": "lei-1972-00012",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-12-18.09.1972.html",
+     "sha256": "d988104f2262619c09fcedd583d634bbe703088052db88ba40f6bb2e84372c44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 12, DE 18 DE SETEMBRO DE 1972\nCria cargos no Quadro da Justiça\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados, na Parte Permanente do Quadro da\nJustiça, 350 (trezentos e cinquenta) cargos de Escrevente, padrao\n\"14-A\", destinados aos Ofícios de Justiça ou Cartórios Oficializados da\nComarca da Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas decorrentes da execução desta lei serão\natendidas mediante crédito suplementar que o Poder Executivo está\nautorizado a abrir, nos termos do inciso I, do Artigo 8.°, da Lei\nOrçamentária.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00013",
+   "short": "Lei 13/1972",
+   "title": "Lei nº 13, de 18/09/1972 (Concede pensão mensal a Sebastião Rodrigues do Nascimento)",
+   "url": "https://www.al.sp.gov.br/norma/29471",
+   "first_law": "lei-1972-00013",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-13-18.09.1972.html",
+     "sha256": "a5cd7da9956cd066fc2e8cd9d50a2a9005cd66fd3531ce43ac4024f37ffa6ef7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 13, DE 18 DE SETEMBRO DE 1972\nConcede pensão mensal a Sebastião Rodrigues do Nascimento\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É concedida, em caráter excepcional, a Sebastião\nRodrigues do Nascimento, trabalhador braçal da Secretaria da Educação,\nlicenciado por incapacidade para o trabalho, pensão mensal,\nintransferível, correspondente ao valor do padrao «1-A», constante da\nescala de vencimentos do funcionalismo público estadual.\nParágrafo único - A pensão de que trata este artigo será mantida\nenquanto perdurar a incapacidade de seu beneficiário, ficando ele\nobrigadoa qualquer tempo, a critério do Departamento Médico do\nServiço Civil do Estado, a submeter-se à inspeção médica para\nverificar-se a constância dessa condição.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da execução desta lei\ncorrerão à conta dos recursos consignados no código 3.0.0.0. - 3.2.0.0\n- 3.2.3.2 «Despesas Correntes - Transferências Correntes -\nPensionistas» do orçamento do lnstituto de Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPaulo Celso Fortes\nRespondendo pelo Expediente da Secretaria do Trabalho e Administração.\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00014",
+   "short": "Lei 14/1972",
+   "title": "Lei nº 14, de 18/09/1972 (Dá denominação de \"Engenheiro Paiva Castro\" à Barragem e Represa do Juqueri)",
+   "url": "https://www.al.sp.gov.br/norma/29736",
+   "first_law": "lei-1972-00014",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-14-18.09.1972.html",
+     "sha256": "caa7c43a5197aa66a50d7f2de5a15d09f0c835f86e28947385818f6087bb6168",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 14 DE 18 DE SETEMBRO DE 1972\nDá a denominação de «Engenheiro Paiva Castro» à Barragem e Represa do Juqueri\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Engenheiro Paiva Castro» a\nBarragem e Represa do Juqueri, do Sistema Cantareira, a cargo da\nCompanhia Metropolitana de Água de São Paulo - COMASP.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nJosé Meiches\nSecretário dos Serviços e Obras Públicas\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00015",
+   "short": "Lei 15/1972",
+   "title": "Lei nº 15, de 18/09/1972 (Declara de utilidade pública a Associação Brasileira de Assistência e Cultura, com sede em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/30000",
+   "first_law": "lei-1972-00015",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-15-18.09.1972.html",
+     "sha256": "3d2ffc171b87ec61ddcc02195698ff4ff0d536e126242ce2614cb33cf2514e73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 15, DE 18 DE SETEMBRO DE 1972\nDeclara de utilidade pública a Associação Brasileira de Assistência e Cultura, com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÂO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação Brasileira de Assistência e Cultura,\ncom sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00016",
+   "short": "Lei 16/1972",
+   "title": "Lei nº 16, de 18/09/1972 (Declara de utilidade pública o Centro Educacional Familiar de Lorena, com sede em Lorena)",
+   "url": "https://www.al.sp.gov.br/norma/30252",
+   "first_law": "lei-1972-00016",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-16-18.09.1972.html",
+     "sha256": "88e4ccb00a2a822ed225495d50f6fdd2cfbb7a8cc5369207b113f8f25f939aeb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 16, DE 18 DE SETEMBRO DE 1972\nDeclara de utilidade pública o Centro Educacional Familiar de Lorena, com sede em Lorena\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro Social Educacional Familiar de Lorena, com sede em Lorena.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNélson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00017",
+   "short": "Lei 17/1972",
+   "title": "Lei nº 17, de 18/09/1972 (Declara de utilidade pública a Creche e Berçário \"Criança Feliz\", com sede em Botucatu)",
+   "url": "https://www.al.sp.gov.br/norma/30501",
+   "first_law": "lei-1972-00017",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-17-18.09.1972.html",
+     "sha256": "f3fcb865cf1c7f17dc66a4da1370b08311bc231c381f52b0030a438f100baa3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 17, DE 18 DE SETEMBRO DE 1972\nDeclara de utilidade pública a Creche e Berçário «Criança Feliz», com sede em Botucatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo à seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Creche e Berçário «Criança Feliz»,\ncom sede em Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00018",
+   "short": "Lei 18/1972",
+   "title": "Lei nº 18, de 18/09/1972 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Botucatu)",
+   "url": "https://www.al.sp.gov.br/norma/30756",
+   "first_law": "lei-1972-00018",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-18-18.09.1972.html",
+     "sha256": "ed2f1788bfcb4cfb8ebcbab4ae9f2899657285b8023ccd55b90396b8cde8aa31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 18, DE 18 DE SETEMBRO DE 1972\nDeclara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Botucatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\n«Associação de Pais e Amigos dos Excepcionais de\nBotucatu», com sede em Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 18 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 18 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00019",
+   "short": "Lei 19/1972",
+   "title": "Lei nº 19, de 25/09/1972 (Concede pensões mensais à Dona Silvéria Barbosa da Silva e Dona Rosa Emília de Jesus)",
+   "url": "https://www.al.sp.gov.br/norma/31009",
+   "first_law": "lei-1972-00019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-19-25.09.1972.html",
+     "sha256": "2d27372248a4ebfc2f2e01dada146087a7cafd334cb5fd20e920ca0f6a0c8bd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 19, DE 25 DE SETEMBRO DE 1972\nConcede pensões mensais à dona Silvéria Barbosa da Silva e a dona Rosa Emilia de Jesus\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a se guinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - São concedidas, em caráter excepcional, a dona\nSilvéria Barbosa da Silva e a dona Rosa Emilia de Jesus, viúvas,\nrespectivamente, de Elias Osório da Silva e de João Inácio dos Santos,\nvitimados por acidentes, pensões mensais, intransferíveis,\ncorrespondentes ao valor do padrão \"1-A\" da escala de vencimentos do\nfuncionalismo público estadual.\nParágrafo único - As pensões de que trata este artigo serão pagas enquanto perdurar o estado de viuvez das beneficiárias.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas\ndecorrentes da execução desta lei correrão pelas dotações consignadas\nno Código 3.0.0.0 - 3.2.0.0 - 3.2.3.2 \"Despesas Correntes -\nTransferências Correntes - Pensionistas\" do Orçamento do Instituto de\nPrevidência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nPaulo Eduardo Fasano\nRespondendo pelo Expediente da Secretaria da Fazenda\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00021",
+   "short": "Lei 21/1972",
+   "title": "Lei nº 21, de 25/09/1972 (Declara de utilidade pública o Serviço Assistencial ao Menor - SALMER - de Ribeirão Bonito)",
+   "url": "https://www.al.sp.gov.br/norma/31538",
+   "first_law": "lei-1972-00021",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-21-25.09.1972.html",
+     "sha256": "fb2113df4a65251896777b3e6a9e523df49a1ebc4173c2ad269948ffab4ee8cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 21, DE 25 DE SETEMBRO DE 1972\nDeclara de utilidade pública o Serviço Assistencial ao Menor - SALMER - de Ribeirão Bonito\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Serviço Assistencial ao Menor - SALMER - de Ribeirão\nBonito, com sede em Ribeirão Bonito.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00022",
+   "short": "Lei 22/1972",
+   "title": "Lei nº 22, de 25/09/1972 (Declara de utilidade pública o Serviço Social da Indústria da Construção e do Mobiliário do Estado de São Paulo- SECONCI, com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/31786",
+   "first_law": "lei-1972-00022",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-22-25.09.1972.html",
+     "sha256": "f7db2e06732715a7f1916b01a5c77a98293fdd11faab8eff596a6d1258227cc0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 22, DE 25 DE SETEMBRO DE 1972\nDeclara de utilidade pública o\nServiço Social da Indústria da Construção e do Mobiliário do Estado de\nSão Paulo- SECONCI, com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Serviço Social\nda Indústria da Construção e do Mobiliário do Estado de São Paulo -\nSECONCI, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00023",
+   "short": "Lei 23/1972",
+   "title": "Lei nº 23, de 25/09/1972 (Declara de utilidade pública o Centro de Ação Social de Moji-Guaçu - CASMOÇU, com sede em Moji-Guaçu)",
+   "url": "https://www.al.sp.gov.br/norma/32035",
+   "first_law": "lei-1972-00023",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-23-25.09.1972.html",
+     "sha256": "ecf389ce13495dd09f87ef15406806efa0c76711bc90a6834e0cfa07ebc07d5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 23, DE 25 DE SETEMBRO DE 1972\nDeclara de utilidade\npública o Centro de Ação Social de\nMoji-Guaçu - CASMOÇU, com sede em Moji-Guaçu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro\nde Ação Social de Moji-Guaçu - CASMOÇU, com\nsede em Moji-Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00024",
+   "short": "Lei 24/1972",
+   "title": "Lei nº 24, de 25/09/1972 (Declara de utilidade pública o Colégio São Carlos, em São Carlos)",
+   "url": "https://www.al.sp.gov.br/norma/32284",
+   "first_law": "lei-1972-00024",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-24-25.09.1972.html",
+     "sha256": "32074ac43630ac7b65c410e7ae4b9ac1514b4c66d1a87c90f5373b96e0c388a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 24, DE 25 DE SETEMBRO DE 1972\nDeclara de utilidade pública o Colégio São Carlos, em São Carlos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Colégio São Carlos, com sede em São Carlos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00025",
+   "short": "Lei 25/1972",
+   "title": "Lei nº 25, de 25/09/1972 (Declara de utilidade pública a Guarda Mirim de Porto Feliz, com sede em Porto Feliz)",
+   "url": "https://www.al.sp.gov.br/norma/32533",
+   "first_law": "lei-1972-00025",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-09-26",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-25-25.09.1972.html",
+     "sha256": "3a9f01a0fecb14fdd5611d3a224dc4e2711b1a42fe63f84333125036b46a937f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 25, DE 25 DE SETEMBRO DE 1972\nDeclara de utilidade pública a Guarda Mirim de Porto Feliz, com sede em Porto Feliz\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Guarda Mirim de Porto Feliz, com sede em Porto Feliz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de setembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nSérvulo Mota Lima\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 25 de setembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo, Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00028",
+   "short": "Lei 28/1972",
+   "title": "Lei nº 28, de 02/10/1972 (Declara de utilidade pública o Abrigo Noturno \"São Francisco de Assis\", com sede em Vera Cruz)",
+   "url": "https://www.al.sp.gov.br/norma/33287",
+   "first_law": "lei-1972-00028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-28-02.10.1972.html",
+     "sha256": "aa1111842fa1ee2007e773aa8a49343d65e7c125a7369015f30322f40947c613",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 28, DE 2 DE OUTUBRO DE 1972\nDeclara de utilidade pública o Abrigo Noturno «São Francisco de Assis», com sede em Vera Cruz\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Abrigo Noturno «São Francisco de Assis», com sede\nem Vera Cruz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de outubro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00029",
+   "short": "Lei 29/1972",
+   "title": "Lei nº 29, de 02/10/1972 (Declara de utilidade pública o Movimento Rural Cristão, de Rio Claro)",
+   "url": "https://www.al.sp.gov.br/norma/34401",
+   "first_law": "lei-1972-00029",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-29-02.10.1972.html",
+     "sha256": "ef560f64621d0e6477e74faf98ac2f24849c95ee5b01e1e2aa4a7d76dac28f1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 29, DE 2 DE OUTUBRO DE 1972\nDeclara de utilidade pública o Movimento Rural Cristão, de Rio Claro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Movimento Rural Cristão, com sede em Rio Claro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 2 de outubro\nde 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00031",
+   "short": "Lei 31/1972",
+   "title": "Lei nº 31, de 02/10/1972 (Dá denominação de \"Deputado Laércio Côrte\" ao Centro de Saúde de Conchal.)",
+   "url": "https://www.al.sp.gov.br/norma/35881",
+   "first_law": "lei-1972-00031",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-31-02.10.1972.html",
+     "sha256": "dd339d2f9e9f46a054cb93f1b668589b260187d58a515abeb2065d5c4e425432",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 31, DE 2 DE OUTUBRO DE 1972\nDá a denominação de «Deputado Laércio Côrte» ao Centro de Saúde de Conchal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Deputado Laércio Côrte» o Centro de Saúde de Conchal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de outubro de 1972.\nLAUDO NATEL\nGetúlio Lima Junior\nRespondendo pelo expediente da Secretaria da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 2 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00032",
+   "short": "Lei 32/1972",
+   "title": "Lei nº 32, de 02/10/1972",
+   "url": "https://www.al.sp.gov.br/norma/36129",
+   "first_law": "lei-1972-00032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-32-02.10.1972.html",
+     "sha256": "45525ca3cee8e182f81fa0a5d70da89ae23542ab621fe4f798dcbe3a6f22ad0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 32, DE 2 DE OUTUBRO DE 1972\nDá nova redação à alínea \"d\",\nacrescida pela Lei n. 9.859, de 9 de outubro de 1967, ao Artigo 11, da\nLei n. 4.832, de 4 de setembro de 1958,\nalterado pela Lei n. 8.679,\nde 3 de fevereiro de 1965\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - A alínea \"d\", acrescida pela Lei n. 9.859, de 9 de\noutubro de 1967, ao Artigo 11 da Lei n. 4.832, de 4 de setembro de\n1958, alterado pelo Artigo 1.º da Lei n. 8.679, de 3 de fevereiro de\n1965, fica assim redigida:\n\"d - Os\npais, ou, na falta destes, o tutor, de contribuinte solteiro, desde que\nvivam sob sua dependência econômica, não existam outros beneficiários\nobrigatórios (alíneas \"b\" e \"c\" do Artigo 11) e não haja ele instituído\nbeneficiários nos termos do Artigo 16 desta lei.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas resultantes da execução desta lei\ncorrerão à conta dos recursos consignados nos Códigos 3.0.0.0 - 3.1.0.0\n- 3.1.1.0 - 3.1.5.0 e 3.2.0.0 - 3.2.3.0 - 3.2.3.2 - \"Despesas Correntes\n- Despesas de Custeio - Despesas de Exercícios Anteriores e\nTransferências Correntes - Transferências de Assistência de Previdência\nSocial - Pensionistas\" do orçamento atribuído ao Instituto de\nPrevidência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º Esta lei\nentrará em vigor na data de sua publicação,\nretroagindo seus efeitos a 1.º de julho de 1971.\nPalácio dos Bandeirantes, 2 de outubro de 1972.\nLAUDO NATEL\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicado na Assessoria Técnico-Legislativa, aos 2 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 32, DE 2 DE OUTUBRO DE 1972\nRetificação\nLeia-se a ementa como se segue e não como foi publicada:\nDá nova\nredação à alínea \"A\", acrescida pela Lei\nn. 9859, de 9 de outubro de 1967, ao Artigo 11, da Lei n.\n4832, de 4 de setembro de 1958,\nalterado\npela Lei n. 8.679, de 3\nde fevereiro de 1965\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00033",
+   "short": "Lei 33/1972",
+   "title": "Lei nº 33, de 06/10/1972",
+   "url": "https://www.al.sp.gov.br/norma/36376",
+   "first_law": "lei-1972-00033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-33-06.10.1972.html",
+     "sha256": "befac44f5840c1b828bebfb6e9ea1c409fb095b10a7f051f42824f3556377fdb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 33, DE 6 DE OUTUBRO DE 1972\nDispõe\nsobre o exercício do direito previsto no §\n2.° do Artigo 1.° das Disposições\nTransitórias, do\nDecreto-lei n. 217, de 8 de abril de 1970,\ne revoga o §\n4.°, do mesmo artigo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O direito\nà promoção previsto no § 2.° do\nArtigo 1.° das Disposições Transitórias do\nDecreto-lei n. 217, de 8 de abril de 1970, refere-se\nexclusivamente aos portadores da 3.ª série do Curso de\nGuardas Civis e Inspetores da Academia de Polícia que houverem\nconcluído, até a data da vigência desta lei, o\ncurso de 2.° grau ou equivalente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Fica revogado\no § 4.° do Artigo 1.° das Disposições\nTransitórias do Decreto-lei n. 217, de 8 de abril de 1970.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de outubro de 1972.\nLAUDO NATEL\nSérvulo Mota Lima\nSecretário da Segurança Pública\nPublicado na Assessoria Técnico-Legislativa, aos 6 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00036",
+   "short": "Lei 36/1972",
+   "title": "Lei nº 36, de 09/10/1972 (Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Santa Barbara D'Oeste)",
+   "url": "https://www.al.sp.gov.br/norma/46935",
+   "first_law": "lei-1972-00036",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-36-09.10.1972.html",
+     "sha256": "e779d77317dfe9eedf168ce82400be8e7fe5059816b9eda18058cf4f6ba8a74e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 36, DE 9 DE OUTUBRO DE 1972\nDeclara de utilidade\npública a APAE - Associação de Pais e Amigos dos\nExcepcionais de Santa Barbara D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na APAE - Associação de Pais e Amigos dos Excepcionais de\nSanta Barbara D'Oeste, com sede em Santa Barbara D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de outubro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 9 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00039",
+   "short": "Lei 39/1972",
+   "title": "Lei nº 39, de 16/10/1972 (Declara de utilidade pública a \"Legião Mirim de Bauru\", com sede em Bauru)",
+   "url": "https://www.al.sp.gov.br/norma/37883",
+   "first_law": "lei-1972-00039",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-39-16.10.1972.html",
+     "sha256": "b6b011a1a628b8c5128509895f281481e483b0f74e9cf9b3838894c6d6efad74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 39, DE 16 DE OUTUBRO DE 1972\nDeclara de utilidade pública a \"Legião Mirim de Bauru\", com sede em Bauru.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Legião Mirim de Bauru, com sede em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de outubro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 39, DE 16 DE OUTUBRO DE 1972\nDeclara de utilidade pública a Legião Mirim de Bauru, com sede em Bauru\nRetificação\nLeia-se como se segue e não como foi publicado:\nLEI N.º 39, DE 16 DE OUTUBRO DE 1972\nDeclara de utilidade pública a Legião Mirim de Bauru, com sede em Bauru\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00040",
+   "short": "Lei 40/1972",
+   "title": "Lei nº 40, de 16/10/1972 (Declara de utilidade pública a Creche Berçário \"Santa Terezinha\", com sede em Glicério)",
+   "url": "https://www.al.sp.gov.br/norma/38131",
+   "first_law": "lei-1972-00040",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-40-16.10.1972.html",
+     "sha256": "7461a64e46318319a6c1e77af545d1a39dea2d7f43365aec3171a0289a8e1c64",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 40, DE 16 DE OUTUBRO DE 1972\nDeclara de utilidade\npública a Creche Berçário \"Santa Terezinha\" de\nGlicério, com sede em Glicério\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Creche Berçário \"Santa Terezinha\" de Glicério,\ncom sede em Glicério.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de outubro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da\nPromoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00042",
+   "short": "Lei 42/1972",
+   "title": "Lei nº 42, de 16/10/1972 (Concede pensão mensal à Dona Josefa de Souza Santos)",
+   "url": "https://www.al.sp.gov.br/norma/38529",
+   "first_law": "lei-1972-00042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-42-16.10.1972.html",
+     "sha256": "2adde62a1295983dff66c5a9cb237a78e9256a83dc176781e04f87e922d67d08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 42, DE 16 DE OUTUBRO DE 1972\nConcede pensão mensal a dona Josefa de Souza Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É concedida, em caráter\nexcepcional, a dona Josefa de Souza Santos, viúva de Teodoro\nBispo dos Santos, ex-trabalhador braçal da Secretaria da Agricultura,\npensão mensal, intransferível, correspondente ao valor do\npadrão \"1-A\", da escala de vencimentos do funcionalismo\npúblico estadual\nParágrafo único - A pensão de que trata este artigo será mantida enquanto perdurar o estado de viuvez da beneficiária.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas decorrentes da\nexecução desta lei correrão à conta das\ndotações consignadas no Código 3.0.0.0 - 3.2.0.0 -\n3.2.3.2 \"Despesas Correntes - Transferências Correntes -\nPensionistas\", do orçamento do Instituto de Previdência do\nEstado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos bandeirantes, 16 de outubro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 16 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00048",
+   "short": "Lei 48/1972",
+   "title": "Lei nº 48, de 30/10/1972 (Declara de utilidade pública o \"Conselho Vicentino Particular\" de Presidente Venceslau, da Sociedade de São Vicente de Paulo, com sede em Presidente Venceslau)",
+   "url": "https://www.al.sp.gov.br/norma/39355",
+   "first_law": "lei-1972-00048",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-48-30.10.1972.html",
+     "sha256": "fc24cd0d80f4cae8bda9197c6d1f52b4652ae28e88811c11090869822d038d84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 48, DE 30 DE OUTUBRO DE 1972\nDeclara de utilidade\npública o \"Conselho Vicentino Particular\" de Presidente\nVenceslau, da Sociedade de São Vicente de Paulo, com sede em\nPresidente Venceslau\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Conselho Vicentino Particular de Presidente Venceslau, da Sociedade\nde São Vicente de Paulo,com sede em Presidente Venceslau.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nAntonio Calandriello\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assesssoria Técnico-Legislativa, aos 30 de outubro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00050",
+   "short": "Lei 50/1972",
+   "title": "Lei nº 50, de 06/11/1972 (Dá nova redação e revoga dispositivos de <a target='_blank' class='anotacao-link' href='/norma/49493'>Decreto-lei n. 240, de 12 de maio de 1970</a>)",
+   "url": "https://www.al.sp.gov.br/norma/39645",
+   "first_law": "lei-1972-00050",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-11-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-50-06.11.1972.html",
+     "sha256": "5ff4e87ba86ea77072faf2a230d6c89ad10696e22f7fc450aea785cb63f830e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "5\nLEI\nN. 50, DE 6 DE NOVEMBRO DE 1972\nDá\nnova redação e revoga dispositivos de Decreto-Lei n.\n240, de 12 de maio de 1970\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- O Artigo 4.º do Decreto-lei n. 240, de 12 maio de 1970, passa\na vigorar com a seguinte redação:\n\"Artigo\n4.º - O Fundo será constituído com recursos\nprovenientes:\nI - de dotações\nou créditos específicos, incluídos no\norçamento-programa do Estado;\nII\n- do produto das operações que, por sua conta, forem\nfeitas com instituições financeiras nacionais,\nestrangeiras e internacionais;\nIII - dos\nrendimentos, acréscimos e correção monetária,\nresultantes da aplicação de seus recursos\".\nArtigo\n2.º - O Artigo 11 do Decreto-lei\nn. 240, de 12 de maio de 1970, alterado pelo Artigo 1.º da Lei\nn. 10.402, de 24 de junho de 1971, passa a vigorar com a seguinte\nredação:\n\"Artigo 11 -\nOs débitos fiscais poderão ser recolhidos\nparceladamente, nas condições a serem estabelecidas em\nregulamento.\n§ 1.º - Para\nefeito deste artigo, considera-se débito fiscal a soma do\nimposto, da multa e dos acréscimos previstos na legislação\nvigente.\n§ 2.º - O débito\nfiscal será exigido com acréscimo, de valor superior ao\ndos custos financeiros correntes no mercado.\n3.º - O pedido de parcelamento implica em confissão\nirretratável do débito fiscal e em expressa renúncia\na qualquer defesa ou recurso administrativo ou judicial, bem como em\ndesistência dos já interpostos\".\nArtigo\n3.º - Esta lei entrará em\nvigor na data de sua publicação, revogados os Artigos\n13 e 14 do Decreto-lei n. 240, de 12 de maio de 1970.\nPalácio\ndo Bandeirantes, 6 de novembro de 1972.\nLAUDO\nNATEL\nCarlos Antonio Rocca\nSecretário\nda Fazenda\npublicada na Assessoria\nTécnico-Legislativa, aos 6 de novembro de 1972.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 50, DE 6 DE\nNOVEMBRO DE 1972\nDá nova redação e\nrevoga dispositivos do Decreto-lei n. 240, de 12 de maio de 1970\nRetificação\nOnde se lê:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º ................\n1.º ........ a soma do impostos, da multa\nLeia-se:\nArtigo\n2.º ................\n.§ 1.º ....... a soma do\nimposto, da multa »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00051",
+   "short": "Lei 51/1972",
+   "title": "Lei nº 51, de 06/11/1972 (Declara de utilidade pública a Sociedade Cultural Espírita Irmãos de Caridade, com sede em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/39781",
+   "first_law": "lei-1972-00051",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-11-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-51-06.11.1972.html",
+     "sha256": "4fcf2ff4aa843b6637261ea5a3adefd21d6269f6ceef03bf27e82107b65545a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 51, DE 6 DE NOVEMBRO DE 1972\nDeclara de utilidade pública a Sociedade Cultural Espírita Irmãos de Caridade, com sede em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Sociedade Cultural Espírita Irmãos de Caridade, com\nsede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de novembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nAntonio Calandriello\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 6 de novembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00053",
+   "short": "Lei 53/1972",
+   "title": "Lei nº 53, de 23/11/1972 (Institui e revaloriza gratificações \"pro labore\" por serviços de policiamento na Assembléia Legislativa do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/40053",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1972-00053"
+   ],
+   "versions": [
+    {
+     "from": "1978-05-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-53-23.11.1972.html",
+     "sha256": "c3a38bad901f921a79cfa7bbc46fa1a247c4749a78e464b3b8982959c019a027",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 53, DE 23 DE NOVEMBRO DE 1972\nInstitui e revaloriza gratificações \"pro labore\" por serviços de policiamento na Assembléia Legislativa do Estado\nA Assembléia Legislativa do Estado de São Paulo decreta e eu, Jacob Pedro Carolo, na qualidade de seu Presidente, promulgo nos termos do parágrafo 3º do artigo 26 da Constituição do Estado (Emenda Constitucional n. 2 de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É instituida, a partir de 1º de junho de 1972, a gratificação \"pro-labore\" mensal de Cr$ 50,00 (cinquenta cruzeiros), a ser paga aos elementos da Policia Militar do Estado, designados para o serviço de Segurança da Presidência da Assembléia Legislativa do Estado, sem prejuízo das gratificações a que se refere o artigo 2º.\n- Vide artigo 2º da Lei nº 1.637, de 10/05/1978, que extinguiu a gratificação \"pro labore\" mensal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - As gratificações \"pro-labore\" instituídas pelo artigo 26 da Resolução n. 210,. de 18 de janeiro de 1957, e pelo artigo 27 da Resolução n. 574, de 13 de agosto de 1968, passam a ter seus valores fixados, a partir de 1º de junho de 1972, na seguinte conformidade:\nI - as do Comandante do Destacamento da Polícia Militar, do Comandante do Destacamento de Bombeiros e do Chefe dos Investigadores de Polícia, em Cr$ 300,00 (trezentos cruzeiros);\nII - as do Subcomandante do Destacamento da Polícia Militar, do Subchefe dos Investigadores de Policia e do Rádio-telegrafista, em Cr$ 250,00 (duzentos e cinquenta cruzeiros);\nIII - as dos Sargentos e Investigadores de Polícia, em Cr$ 140,00 (cento e quarenta cruzeiros); e\nIV - as dos Cabos e Soldados, em Cr$ 110,00 (cento e dez cruzeiros)\n- Vide artigo 1º da Lei nº 4.635, de 15/07/1985, que revalorizou as gratificações \"pro labore\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas decorrentes da execução desta lei corrrão à conta das dotações consignadas no Código 01 - Categoria Econômica 3.1. - Serviços de Terceiros, do orçamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 23 de novembro de 1972.\nJACOB PEDRO CAROLO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de Paulo, aos 23 de novembro de 1972.\nCarlos Macruz\nDiretor Geral, Substituto\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 53, de 23/11/1972) was altered 1 time(s) by the dates the portal cites, the latest on 1978-05-10."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00057",
+   "short": "Lei 57/1972",
+   "title": "Lei nº 57, de 27/11/1972 (Concede pensão mensal à Dona Maria Abigail Bontempo)",
+   "url": "https://www.al.sp.gov.br/norma/40597",
+   "first_law": "lei-1972-00057",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-11-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-57-27.11.1972.html",
+     "sha256": "622f5eee02e658cea48f213c02e328d7027b135aa41fa37ef8597a713d7b7403",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 57, DE 27 DE NOVEMBRO DE 1972\nConcede pensão mensal a dona Maria Abigail Bontempo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É concedida em caráter excepcional, a dona Maria\nAbigail Bontempo, viúva de João Bontempo, pensão\nmensal, intransferivel, correspondente ao valor do padrão \"1-A\",\nda escala de vencimentos do funcionalismo público estadual.\nParágrafo único - A pensão de que trata êste artigo será paga enquanto perdurar o estado de viuvez da beneficiária.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- As despesas decorrentes da execução desta lei\ncorrerão pelas dotações consignadas no\nCódigo 3.0.0.0 - 3.2.0.0 - 3.2.3.2 - \"Despesas Correntes -\nTranferências Correntes - Pensionistas do orçamento do\nInstituto de Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 27 de novembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 27 de novembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00058",
+   "short": "Lei 58/1972",
+   "title": "Lei nº 58, de 27/11/1972 (Dispõe sobre denominação do Horto Florestal de Mogi-Mirim)",
+   "url": "https://www.al.sp.gov.br/norma/40732",
+   "first_law": "lei-1972-00058",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-11-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-58-27.11.1972.html",
+     "sha256": "111856726aa81135f89022c9c9703443d3fdf04c761bd4cf2dc84d4e1d63f5e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 58, DE 27 DE NOVEMBRO DE 1972\nDispõe sôbre denominação do Horto Florestal de Moji-Mirim\nA Assembléia Legislativa do\nEstado de São Paulo decreta e eu Jacob Pedro Carolo, na\nqualidade de seu Presidente, promulgo nos têrmos do\nparágrafo 3.º do Artigo 26 da Constituição do\nEstado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prefeito Luiz Gonzaga Amoêdo Campos\" o Horto Florestal de Moji-Mirim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 27 de novembro de 1972.\nJACOB PEDRO CAROLO, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 27 de novembro de 1972.\nCarlos Macruz, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00059",
+   "short": "Lei 59/1972",
+   "title": "Lei nº 59, de 04/12/1972 (Altera a redação do artigo 2.° do <a target='_blank' class='anotacao-link' href='/norma/48950'>Decreto-lei n. 195, de 19 de fevereiro de 1970</a> )",
+   "url": "https://www.al.sp.gov.br/norma/40866",
+   "first_law": "lei-1972-00059",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-59-04.12.1972.html",
+     "sha256": "e8682f78ccccc45046377e3d1376913d45e67112da5e82e58d2981f70daf5dbd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 59, DE 4 DE DEZEMBRO DE 1972\nAltera a redação do Artigo 2.° do Decreto-lei n. 195, de 19 de fevereiro de 1970\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 2.° do Decreto-lei n. 195, de 19 de fevereiro de 1970, passa a vigorar com a seguinte redação:\n\"Artigo 2.° - Para provimento dos cargos criados no inciso I do artigo anterior serão exigidos:\nI - diploma de nível universitário ou habilitação profissional correspondente;\nII - certificado de aprovação em matérias\nministradas em cursos especiais ou de graduação, que\nversam sobre Técnicas de Orçamento e Planejamento\nGovernamental.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, retroagindo seus efeitos a 30 de fevereiro de\n1970.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00062",
+   "short": "Lei 62/1972",
+   "title": "Lei nº 62, de 04/12/1972 (Declara de utilidade pública o \"Lar Nossa Senhora Aparecida\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/41291",
+   "first_law": "lei-1972-00062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-62-04.12.1972.html",
+     "sha256": "0d0a920a007a106980bc88f63d97d73fdea04fda818b3db863790e2d9e3e4d2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 62, DE 4 DE DEZEMBRO DE 1972\nDeclara de utilidade pública o «Lar Nossa Senhora Aparecida», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Lar Nossa Senhora Aparecida, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00064",
+   "short": "Lei 64/1972",
+   "title": "Lei nº 64, de 04/12/1972 (Declara de utilidade pública a A.P.A.E. - Associação de Pais e Amigos dos Excepcionais de Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/41558",
+   "first_law": "lei-1972-00064",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-64-04.12.1972.html",
+     "sha256": "9708140687952438081ea4406ac5f906d3ed78ee0f8edee77b3b45a2ae353b69",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 64, DE 4 DE DEZEMBRO DE 1972\nDeclara de utilidade pública a A.P.A.E. - Associação de Pais e Amigos dos Excepcionais de Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na A P.A.E. - Associação de Pais e Amigos dos Excepcionais\nde Sorocaba, com sede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00065",
+   "short": "Lei 65/1972",
+   "title": "Lei nº 65, de 04/12/1972",
+   "url": "https://www.al.sp.gov.br/norma/41686",
+   "first_law": "lei-1972-00065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-65-04.12.1972.html",
+     "sha256": "2409aedf8898e72e56b4a8ad697a424c6bcb62c7512b6a8d6fbbb09c2fec84b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 65, DE 4 DE DEZEMBRO DE 1972\nDá nova\ndenominação à Superintendência de Comunidade\nde Trabalho e altera o inciso IV do Artigo 7.° do Decreto-lei\nn. 256, de 29 de maio de 1970\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Superintendência do\nTrabalho Artesanal nas Comunidades (SUTACO) a Superintendência de\nComunidade de Trabalho, criada pelo Decreto-lei n. 256, de 29 de maio\nde 1970.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Passa a ter a seguinte redação o inciso IV do Artigo 7.° do Decreto-lei n. 256, de 29 de maio de 1970:\n\"IV - 3 (três) representantes da Secretaria da\nPromoção Social, sendo um da Coordenadoria dos\nEstabelecimentos Sociais do Estado (CESE), um da Coordenadoria de\nDesenvolvimento Comunitário (CDC) e um do Departamento de\nOrientação Técnica (DOT).\"\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00066",
+   "short": "Lei 66/1972",
+   "title": "Lei nº 66, de 04/12/1972 (Declara de utilidade pública a Sociedade Casa da Criança de Tupi Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/41811",
+   "first_law": "lei-1972-00066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-66-04.12.1972.html",
+     "sha256": "5003157b4af05776f82d07a7c80a58a67d80afbf5f8c58478c7513d1fed42ae1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 66, DE 4 DE DEZEMBRO DE 1972\nDeclara de utilidade pública a Sociedade Casa da Criança de Tupi Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte guinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Sociedade Casa da Criança de Tupi Paulista, com sede em Tupi\nPaulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00067",
+   "short": "Lei 67/1972",
+   "title": "Lei nº 67, de 04/12/1972 (Cria cartórios não oficializados na Capital e no Interior)",
+   "url": "https://www.al.sp.gov.br/norma/41937",
+   "first_law": "lei-1972-00067",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-67-04.12.1972.html",
+     "sha256": "f51faae6b63327206db9358a9080ff1b769bb323fa3608339196d02e95ff7c96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 67, DE 4 DE DEZEMBRO DE 1972\nCria Cartórios não oficializados na Capital e no Interior\n0 GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados, na Comarca da Capital.:\nI - 2 (dois) Cartórios de Registro de Imóveis, que\nserão, respectivamente os da 17.ª e 18.ª\nCircunscrição Imobiliária;\nII - 4 (quatro) Cartórios de Notas, sob o número de ordem 27.°, 28.°, 29.° e 30°;\nIII - 3 (três) Cartórios de Registro de\nTítulos e Documentos e de Pessoas Jurídicas, sob o\nnúmero de ordem 5.°, 6.° e 7.°;\nIV - 3 (três) Cartórios de Protestos de Títulos, sob o número de ordem 5.°, 6.° e 7.°.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Ficam criados 6 (seis) Cartórios de\nRegistro de Imóveis destinados à 2.ª\nCircunscrição respectivamente das Comarcas de Guarulhos,\nJundiaí, Mogi das Cruzes, Santo André, São\nBernardo do Campo e São Caetano do Sul.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará era vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Müller da Silva\nSecretário da Justiça\nPublicado na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00068",
+   "short": "Lei 68/1972",
+   "title": "Lei nº 68, de 04/12/1972 (Criar cargos no quadro da Secretaria de Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/42062",
+   "first_law": "lei-1972-00068",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-68-04.12.1972.html",
+     "sha256": "11094daf212d69d673257529d24821530abfff358bb5e3af93feb9b7f9b0dedc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 68, DE 4 DE DEZEMBRO DE 1972\nCria cargos no Quadro da Secretaria da Segurança Pública\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados, na Tabela III, da Parte\nPermanente, do Quadro da Secretaria da Segurança Pública,\nos seguintes cargos:\nI - 8 (oito) de Delegado de Polícia de Classe Especial, referência \"25\";\nII - 8 (oito) de Delegado de Policia de 1.ª Classe, referência \"24\";\nIII - 8 (oito) de Delegado de Policia de 2.ª Classe, referência \"23\";\nIV - 16 (dezesseis) de Médico Legista, referência \"20\";\nV - 64 (sessenta e quatro) de Perito Criminal, referência \"20\";\nVI - 26 (vinte e seis) de Escrivão de Policia referência \"15\";\nVII - 17 (dezessete) de Investigador de Policia, referência \"15\";\nVIII - 16 (dezesseis) de Técnico de Telecomunicações, referência \"15\";\nIX - 32 (trinta e dois) de Operador de Telecomunicações, referência \"15\";\nX - 16 (dezesseis) de Motorista, referência \"10\"; e\nXI - 24 (vinte e quatro) de Servente, referência \"4\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Os ocupantes dos cargos criados por esta lei\nficam sujeitos aos regimes especiais de trabalho inerentes aos\nrespectivos cargos, nos termos da legislação vigente.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Para atender às despesas decorrentes da\nexecução desta lei, no corrente exercício, fica o\nPoder Executivo autorizado a abrir na Secretaria da Fazenda, à\nSecretaria da Segurança Pública, crédito\nsuplementar até o limite de Cr$ 350.000,00 (trezentos e\ncinquenta mil cruzeiros).\nParágrafo único - O valor do presente\ncrédito será coberto com recursos provenientes do produto\nde operações de crédito, que a Secretaria da\nFazenda fica autorizada a realizar, nos termos da\nlegislação em vigor.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nSérvulo Mota Lima\nSecretário da Segurança Pública\nPublicado na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00069",
+   "short": "Lei 69/1972",
+   "title": "Lei nº 69, de 04/12/1972 (Autoriza o cômputo de aulas excedentes na fixação de proventos de docentes do Quadro do Ensino, nas hipóteses que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/42186",
+   "first_law": "lei-1972-00069",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-69-04.12.1972.html",
+     "sha256": "1554dbc47233a68c2ea3d0f4b8d3120f5d47315effd9bf5a980abb67dc8cb4ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 69, DE 04 DE DEZEMBRO DE 1972\nAutoriza o cômputo de aulas excedentes na fixação de proventos de docentes do Quadro do Ensino, nas hipóteses que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - No cálculo de incorporação do valor das aulas excedentes aos proventos de aposentadoria a que se referem os Artigos 12 da Lei n. 8.024, de 16 de novembro de 1963 e 75 da Lei n. 9717, de 30 de janeiro de 1967, serão computadas aquelas que o professor deixar de perceber em decorrência de:\nI - substituição do titular de cargo de Diretor de Estabelecimento do Ensino Médio ou designação para responder pela direção do estabelecimento;\nII - designação para as funções de Assistente de Diretor de que trata o parágrafo único do Artigo 61 da Lei n. 9717, de 30 de janeiro de 1967.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - As despesas decorrentes da execução desta lei correrão à conta dos recursos consignados na classificação Categoria Econômica 3.0.0.0 3. 2. 0. 0 - 3.2.3.0 - 3.2.3.1 \"Despesas Correntes - Transferências Correntes - Transferências de Assistência e Previdência Social - inativos\", do orçamento atribuído ao Instituto de Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nEsther de Figueiredo Ferraz\nSecretaria da Educação\nCiro Albuquerque\nSecretário do Trabalho e Administração\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Adrninistrativo - Substituto\nLEI Nº 69, DE 04 DE DEZEMBRO DE 1972\nAutoriza o cômputo de aulas excedentes na fixação de proventos de docentes do Quadro do Ensino, nas hipóteses que especifica\nRetificação\nArtigo 1.º\nOnde se lê:\n\"I - .. Estabelecimento do Ensino ...\"\nLeia-se:\n\"I - ... Estabelecimento de Ensino ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00072",
+   "short": "Lei 72/1972",
+   "title": "Lei nº 72, de 14/12/1972 (Declara de utilidade pública o Serviço Assistencial Médico Alimentar - \"SAMA\", de Bragança Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/42576",
+   "first_law": "lei-1972-00072",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-72-14.12.1972.html",
+     "sha256": "62ccb16924f2b9075b6eaf14d62bd062222acbd883778444b07cddd0d79eb249",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 72, DE 14 DE DEZEMBRO DE 1972\nDeclara de utilidade pública o Serviço Assistencial\nMédico Alimentar - \" SAMA\" de Bragança Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\ndeclarado de utilidade pública o Serviço Assistencial\nMédico Alimentar - \"SAMA\" com sede em Bragança\nPaulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00073",
+   "short": "Lei 73/1972",
+   "title": "Lei nº 73, de 14/12/1972 (Dá denominação de \"Eng. Odon de Figueiredo Ferraz\" à Casa da Agricultura de Cajuru)",
+   "url": "https://www.al.sp.gov.br/norma/42703",
+   "first_law": "lei-1972-00073",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-73-14.12.1972.html",
+     "sha256": "4b19a8b92ec2dcb436243de9a0ec339a0e889f02f949f024c4a3754d80e59941",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 73, DE 14 DE DEZEMBRO DE 1972\nDá denominação de \"Eng. Odon de Figueiredo Ferraz\"\nà Casa da Agricultura de Cajuru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Eng. Odon de Figueredo Ferraz\" a Casa da Agricultura de Cajuru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1972.\nLAUDO NATEL\nAfonso Celso Miranda e Silva\nRespondendo pelo Expediente da Secretaría da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro\nde 1972.\nNelson Peterson da Costa\nDiretor Adiministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00075",
+   "short": "Lei 75/1972",
+   "title": "Lei nº 75, de 14/12/1972 (Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Presidente Venceslau)",
+   "url": "https://www.al.sp.gov.br/norma/42952",
+   "first_law": "lei-1972-00075",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-75-14.12.1972.html",
+     "sha256": "348eeefd2eeeb4bfbde5064119e13d7f65520d091f7e307aa136f37581ad8e28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 75, DE 14 DE DEZEMBRO DE 1972\nDeclara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Presidente Venceslau\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a APAE\n- Associação de Pais e Amigos dos Excepcionais de\nPresidente Venceslau, com sede em Presidente Venceslau.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1972.\nLAUDO NATEL\nOswaldo Muller da Silva\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1972-00078",
+   "short": "Lei 78/1972",
+   "title": "Lei nº 78, de 14/12/1972 (Cria cargos nos Quadros da Secretaria da Fazenda e da Casa Civil)",
+   "url": "https://www.al.sp.gov.br/norma/43328",
+   "first_law": "lei-1972-00078",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1972-12-15",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1972/lei-78-14.12.1972.html",
+     "sha256": "ee3549297e701410afa950c5ecb258cc9619d41fc3335a94011861bf75b71e59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 78, DE 14 DE DEZEMBRO DE 1972\nCria cargos nos Quadros da Secretaria da Fazenda e da Casa Civil\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Ficam criados na Tabela 1 da Parte Permanente do Quadro da Secretaria da Fazenda, os seguintes cargos:\nI - 1 (um) de Assistente\nTécnico de Direção III, referência \"CD-11\",\na ser provido por Engenheiro Civil, com a experiência\nprofissional mínima de 4 (quatro) anos; e\nII - 1 (um) de Secretário, referência \"CD-1\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam criados na Tabela III da Parte\nPermanente, do Quadro da Casa Civil, 2 (dois) cargos de\nBibliotecário, referência \"20\", destinados à\nlotação da Assessoria Técnico-Legislativa\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Os cargos criados por esta lei serão\nexercidos sob o Regime de Dedicação Exclusiva, observada a\nlegislação vigente, na seguinte conformidade:\nI - aos cargos de Assistente\nTécnico de Direção III e de Bibliotecário\naplica-se o regime de que trata o Artigo 2.° da Lei n. 9.717,\nde 30 de janeiro de 1967.\nII - ao cargo de\nSecretário aplica-se o regime de que trata o Artigo 1.° da\nLei n. 10.059, de 8 de fevereiro de 1968.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - As despesas decorrentes da\nexecução desta lei serão atendidas mediante\ncrédito suplementar que o Poder Executivo está autorizado\na abrir na Secretaria da Fazenda, à mesma Secretaria e ao Gabinete do\nGovernador, nos termos do Artigo 8.º, inciso I, do\nOrçamento-Programa.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 14 de dezembro de 1972.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nHenri Couri Aidar\nSecretário de Estado-Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1972.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

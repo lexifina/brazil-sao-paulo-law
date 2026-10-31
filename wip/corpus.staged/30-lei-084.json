@@ -1,0 +1,2202 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1977-01281": {
+   "label": "Lei nº 1.281, de 15/04/1977",
+   "title": "Dá denominação de \"Amid Pachá\" à Delegacia Regional Agrícola de Catanduva",
+   "kind": "law",
+   "enacted": "1977-04-15",
+   "published": "1977-04-16",
+   "url": "https://www.al.sp.gov.br/norma/29425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01282": {
+   "label": "Lei nº 1.282, de 15/04/1977",
+   "title": "Dá denominação de \"Dr. Joviano Pacheco Aguirre\" ao Fórum da Comarca de Jales.",
+   "kind": "law",
+   "enacted": "1977-04-15",
+   "published": "1977-04-16",
+   "url": "https://www.al.sp.gov.br/norma/29427",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01283": {
+   "label": "Lei nº 1.283, de 15/04/1977",
+   "title": "Dá denominação de \"Prof. José Viranda\" à EEPG da Vila Giunta, em Bauru.",
+   "kind": "law",
+   "enacted": "1977-04-15",
+   "published": "1977-04-16",
+   "url": "https://www.al.sp.gov.br/norma/29429",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01285": {
+   "label": "Lei nº 1.285, de 29/04/1977",
+   "title": "Declara de utilidade pública a Associação dos Funcionários da Divisão de Transportes da Secretaria de Segurança Pública",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01286": {
+   "label": "Lei nº 1.286, de 29/04/1977",
+   "title": "Declara de utilidade pública o \"CEASCAS\" - Centro das Entidades Assistenciais de São Caetano do Sul, com sede em São Caetano do Sul",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01287": {
+   "label": "Lei nº 1.287, de 29/04/1977",
+   "title": "Dá denominação de \"Estrada dos Romeiros\" à rodovia SP-312.",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01288": {
+   "label": "Lei nº 1.288, de 29/04/1977",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE, com sede em Moji-Mirim",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29441",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01289": {
+   "label": "Lei nº 1.289, de 29/04/1977",
+   "title": "Declara de utilidade pública a \"Associação dos Empresários da Amazônia\", com escritório na Capital de São Paulo",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01290": {
+   "label": "Lei nº 1.290, de 29/04/1977",
+   "title": "Dá denominação de \"Homero Fernando Milano\" à EEPSG de Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01291": {
+   "label": "Lei nº 1.291, de 29/04/1977",
+   "title": "Declara de utilidade pública a entidade \"Amigos de Vila Esperança\", de Tapiratiba",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01292": {
+   "label": "Lei nº 1.292, de 29/04/1977",
+   "title": "Declara de utilidade pública o Centro Espírita \"Caridade e Fé\", com sede em Jaboticabal",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29453",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01293": {
+   "label": "Lei nº 1.293, de 29/04/1977",
+   "title": "Declara de utilidade pública o Grupo dos Cravos Vermelhos de Barretos, com sede em Barretos",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01294": {
+   "label": "Lei nº 1.294, de 29/04/1977",
+   "title": "Declara de utilidade pública o Centro Espírita \"Vianna de Carvalho\", com sede em Macaubal",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01295": {
+   "label": "Lei nº 1.295, de 29/04/1977",
+   "title": "Dá denominação de \"Profª Joana Abrahão\" à EEPG de Vila Missionária, na Capital.",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01296": {
+   "label": "Lei nº 1.296, de 29/04/1977",
+   "title": "Dá denominação de \"Desembargador Theodomiro Dias\" ao Fórum da Comarca de Cotia.",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01297": {
+   "label": "Lei nº 1.297, de 29/04/1977",
+   "title": "Dispõe sobre o recebimento de recursos oriundos de transferências da União",
+   "kind": "law",
+   "enacted": "1977-04-29",
+   "published": "1977-04-30",
+   "url": "https://www.al.sp.gov.br/norma/29463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01298": {
+   "label": "Lei nº 1.298, de 02/05/1977",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE, com sede em Itapetininga",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01299": {
+   "label": "Lei nº 1.299, de 02/05/1977",
+   "title": "Dá denominação de \"Monsenhor José Vita\" à EEPG de Vila Abernéssia, em Campos do Jordão.",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01300": {
+   "label": "Lei nº 1.300, de 02/05/1977",
+   "title": "Dá denominação de \"Prof. Adolfo Casais Monteiro\" à EEPG do Jardim República, na Capital.",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01301": {
+   "label": "Lei nº 1.301, de 02/05/1977",
+   "title": "Declara de utilidade pública o Centro de Estudos de Literatura Infantil e Juvenil - CELIJU, na Capital",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29487",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01302": {
+   "label": "Lei nº 1.302, de 02/05/1977",
+   "title": "Declara de utilidade pública a Ação Promocional Comunitária de Ferraz de Vasconcelos, em Ferraz de Vasconcelos",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29489",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01303": {
+   "label": "Lei nº 1.303, de 02/05/1977",
+   "title": "Declara de utilidade pública a Associação Beneficente e Cultural da Paróquia de Nossa Senhora da Aparecida, em São Caetano do Sul",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29491",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01304": {
+   "label": "Lei nº 1.304, de 02/05/1977",
+   "title": "Declara de utilidade pública o \"Lar Feminino Filadélfia\", de Jundiaí",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29493",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01305": {
+   "label": "Lei nº 1.305, de 02/05/1977",
+   "title": "Dá denominação de \"Profª Maria Izabel Martins de Oliveira\", à EEPG do Jardim Alvorada, em Votuporanga.",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01306": {
+   "label": "Lei nº 1.306, de 02/05/1977",
+   "title": "Dá denominação de \"Profª Leico Akaishi\", à EEPG do Bairro Santana, em Ribeirão Pires.",
+   "kind": "law",
+   "enacted": "1977-05-02",
+   "published": "1977-05-03",
+   "url": "https://www.al.sp.gov.br/norma/29497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01307": {
+   "label": "Lei nº 1.307, de 06/05/1977",
+   "title": "Determina a colocação nos ônibus intermunicipais e nos vagões da FEPASA - Ferrovia Paulista S/A, do aviso a que se refere a <a target='_blank' class='anotacao-link' href='/norma/28958'>Lei n. 110, de 25 de junho de 1973</a>",
+   "kind": "law",
+   "enacted": "1977-05-06",
+   "published": "1977-05-07",
+   "url": "https://www.al.sp.gov.br/norma/29499",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01308": {
+   "label": "Lei nº 1.308, de 17/05/1977",
+   "title": "Dá denominação de \"Prof. Walter Ribas de Andrade\" à EEPG do Distrito de Jordanésia, em Cajamar.",
+   "kind": "law",
+   "enacted": "1977-05-17",
+   "published": "1977-05-18",
+   "url": "https://www.al.sp.gov.br/norma/29501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01309": {
+   "label": "Lei nº 1.309, de 17/05/1977",
+   "title": "Dá denominação de \"Dep. Hugo Lacorte Vitale\" à EEPG do Sítio Itaberaba, Distrito de Perus, na Capital.",
+   "kind": "law",
+   "enacted": "1977-05-17",
+   "published": "1977-05-18",
+   "url": "https://www.al.sp.gov.br/norma/29503",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01310": {
+   "label": "Lei nº 1.310, de 17/05/1977",
+   "title": "Dá denominação de \"Monsenhor João Batista de Carvalho\" à EEPG de Vila Remo, na Capital.",
+   "kind": "law",
+   "enacted": "1977-05-17",
+   "published": "1977-05-18",
+   "url": "https://www.al.sp.gov.br/norma/29511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01311": {
+   "label": "Lei nº 1.311, de 17/05/1977",
+   "title": "Dá denominação de \"Prof. Angelo Gosuen\" à EEPSG do Jardim Brasilândia, em Franca.",
+   "kind": "law",
+   "enacted": "1977-05-17",
+   "published": "1977-05-18",
+   "url": "https://www.al.sp.gov.br/norma/29513",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01312": {
+   "label": "Lei nº 1.312, de 19/05/1977",
+   "title": "Declara de utilidade pública a Conferência São Vicente de Paulo de Nossa Senhora Aparecida de Promissão, com sede em Promissão",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29515",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01313": {
+   "label": "Lei nº 1.313, de 19/05/1977",
+   "title": "Declara de utilidade pública o Lar São Vicente de Paulo, de Tatuí",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01314": {
+   "label": "Lei nº 1.314, de 19/05/1977",
+   "title": "Dá denominação de \"Profª Odila Leite dos Santos\" à EEPG do Jd. Belmonte, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01315": {
+   "label": "Lei nº 1.315, de 19/05/1977",
+   "title": "Dá denominação de \"Dr. Lourenço de Almeida Senne\" à EEPG de Vila Polon, em Marília.",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01316": {
+   "label": "Lei nº 1.316, de 19/05/1977",
+   "title": "Dá denominação de \"Vergínio Melloni\" à EEPG de Santa Rosa do Viterbo",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01317": {
+   "label": "Lei nº 1.317, de 19/05/1977",
+   "title": "Dá denominação de \"João Alfredo da Silva\" à EEPG de Eneida, em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01318": {
+   "label": "Lei nº 1.318, de 19/05/1977",
+   "title": "Declara de utilidade pública o Centro Social Parque Estoril, com sede em São José do Rio Preto",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01319": {
+   "label": "Lei nº 1.319, de 19/05/1977",
+   "title": "Autoriza a Fazenda do Estado, a ceder, em comodato, ao Ferroviário Atlético Clube, em Bragança Paulista, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01320": {
+   "label": "Lei nº 1.320, de 19/05/1977",
+   "title": "Dá denominação de \"Eugênio Victório Deliberato\" à EEPG do Bairro da Pedreira, em Itaquaquecetuba.",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01322": {
+   "label": "Lei nº 1.322, de 19/05/1977",
+   "title": "Declara de utilidade pública o Centro Social Beneficente Pai Jostup, na Capital",
+   "kind": "law",
+   "enacted": "1977-05-19",
+   "published": "1977-05-20",
+   "url": "https://www.al.sp.gov.br/norma/29540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01323": {
+   "label": "Lei nº 1.323, de 24/05/1977",
+   "title": "Declara de utilidade pública o Hospital Santa Therezinha, com sede em Brotas",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01324": {
+   "label": "Lei nº 1.324, de 24/05/1977",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE de Pirassununga, com sede em Pirassununga",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01325": {
+   "label": "Lei nº 1.325, de 24/05/1977",
+   "title": "Dá denominação de \"Emiliano Augusto Cavalcanti de Albuquerque e Melo (Di Cavalcanti)\" à EEPSG do Conjunto Residencial do Alto da Lapa, na Capital.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01326": {
+   "label": "Lei nº 1.326, de 24/05/1977",
+   "title": "Dá denominação de  \"Dr. José Carlos de Azevedo Junior\" à EEPG do Jardim São Manoel, em Santos.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01327": {
+   "label": "Lei nº 1.327, de 24/05/1977",
+   "title": "Dá denominação de \"Profª Josepha Castro\" à EEPG de Pontal.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01328": {
+   "label": "Lei nº 1.328, de 24/05/1977",
+   "title": "Dá denominação de \"Dr. Antonio Nicola Padula\" à EEPG Vila Capivari, em Campos do Jordão.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29552",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01329": {
+   "label": "Lei nº 1.329, de 24/05/1977",
+   "title": "Dá denominação de \"Prof. Amador Arruda Mendes\" à EESG do Pari, na Capital.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01330": {
+   "label": "Lei nº 1.330, de 24/05/1977",
+   "title": "Dá denominação de \"Ministro Cândido Motta Filho\" ao Fórum da cidade de Salto.",
+   "kind": "law",
+   "enacted": "1977-05-24",
+   "published": "1977-05-25",
+   "url": "https://www.al.sp.gov.br/norma/29561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01331": {
+   "label": "Lei nº 1.331, de 27/05/1977",
+   "title": "Dá denominação de EEPG \"21 de Abril\" à EEPG \"Dom Henrique Mourão\", em Lins e EEPG \"Dom Henrique Mourão\" à EEPG da Vila Ribeiro, em Lins",
+   "kind": "law",
+   "enacted": "1977-05-27",
+   "published": "1977-05-28",
+   "url": "https://www.al.sp.gov.br/norma/29563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1977-01332": {
+   "label": "Lei nº 1.332, de 31/05/1977",
+   "title": "Declara de utilidade pública o Lar dos Velhos de Cajuru, com sede em Cajuru",
+   "kind": "law",
+   "enacted": "1977-05-31",
+   "published": "1977-06-01",
+   "url": "https://www.al.sp.gov.br/norma/29565",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1977-01281",
+   "short": "Lei 1281/1977",
+   "title": "Lei nº 1.281, de 15/04/1977 (Dá denominação de \"Amid Pachá\" à Delegacia Regional Agrícola de Catanduva)",
+   "url": "https://www.al.sp.gov.br/norma/29425",
+   "first_law": "lei-1977-01281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/original-lei-1281-15.04.1977.html",
+     "sha256": "e64ba8deb5565de74580d5ff2cdeab256563dd66b4b7c9846ca279e3e8edfcfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.281, DE 15 DE ABRIL DE 1977\nDá denominação de \"Amid Pachá\" à Delegacia Regional Agrícola de Catanduva\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Amid Pachá\" a Delegacia Regional Agrícola de Catanduva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 15 de abril de 1977.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de abril de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01282",
+   "short": "Lei 1282/1977",
+   "title": "Lei nº 1.282, de 15/04/1977 (Dá denominação de \"Dr. Joviano Pacheco Aguirre\" ao Fórum da Comarca de Jales.)",
+   "url": "https://www.al.sp.gov.br/norma/29427",
+   "first_law": "lei-1977-01282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1282-15.04.1977.html",
+     "sha256": "0a6cdfecd8d58f30c7aa7a9715ed6f18abef116add8cb4d141bd9bd559ad53c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.282, DE 15 DE ABRIL DE 1977\nDá denominação ao Forum da Comarca de Jales\nA ASSEMBLÉlA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de\nseu Presidente, promulgo, nos termos do § 4.º do Artigo 26\nda Constituição do Estado (Emenda Constitucional n.\n2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Joviano Pacheco de Aguirre\" o Forum da Comarca de Jales.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 15 de abril de 1977.\na) NATAL GALE - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de abril de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01283",
+   "short": "Lei 1283/1977",
+   "title": "Lei nº 1.283, de 15/04/1977 (Dá denominação de \"Prof. José Viranda\" à EEPG da Vila Giunta, em Bauru.)",
+   "url": "https://www.al.sp.gov.br/norma/29429",
+   "first_law": "lei-1977-01283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1283-15.04.1977.html",
+     "sha256": "f771f4e63a7ffbf800ce25af02b7692b296ee9d3f5bd19bbf4b4c2c13000bb5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.283, DE 15 DE ABRIL DE 1977\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de\nseu Presidente, promulgo nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. José Viranda\" a Escola Estadual de 1.° Grau da Vila Giunta, em Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 15 de abril de 1977.\na) NATAL GALE - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de abril de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01285",
+   "short": "Lei 1285/1977",
+   "title": "Lei nº 1.285, de 29/04/1977 (Declara de utilidade pública a Associação dos Funcionários da Divisão de Transportes da Secretaria de Segurança Pública)",
+   "url": "https://www.al.sp.gov.br/norma/29434",
+   "first_law": "lei-1977-01285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1285-29.04.1977.html",
+     "sha256": "9d57ae9dcb798c4b6591c99c9de3ade1c5d00568ceb3771e774bc510858ad5c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.285, DE 29 DE ABRIL DE 1977\nDeclara de utilidade\npública a Associação dos Funcionários da\nDivisão de Transportes da Secretaria da Segurança\nPública\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação dos\nFuncionários da Divisão de Transportes da Secretaria da\nSegurança Pública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01286",
+   "short": "Lei 1286/1977",
+   "title": "Lei nº 1.286, de 29/04/1977 (Declara de utilidade pública o \"CEASCAS\" - Centro das Entidades Assistenciais de São Caetano do Sul, com sede em São Caetano do Sul)",
+   "url": "https://www.al.sp.gov.br/norma/29436",
+   "first_law": "lei-1977-01286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1286-29.04.1977.html",
+     "sha256": "56d7125c706a0531c72a6bc627cb625e2d32425eb56fc3583842acd45f4e346d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.286, DE 29 DE ABRIL DE 1977\nDeclara de utilidade\npública o «CEASCAS» - Centro das Entidades\nAssistenciais de São Caetano do Sul, com sede em São\nCaetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no «CEASCAS» - Centros das Entidades Assistenciais de\nSão Caetano do Sul, com sede em São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTTNS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social.\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01287",
+   "short": "Lei 1287/1977",
+   "title": "Lei nº 1.287, de 29/04/1977 (Dá denominação de \"Estrada dos Romeiros\" à rodovia SP-312.)",
+   "url": "https://www.al.sp.gov.br/norma/29438",
+   "first_law": "lei-1977-01287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1287-29.04.1977.html",
+     "sha256": "81bedec0a1ab9ae7ee0a149b375f5b8f6a428ddaf723d300eabd7f2bf6c6c263",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.287, DE 29 DE ABRIL DE 1977\nDá a denominação de «Estrada dos Romeiros» à rodovia SP-312\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Estrada dos Romeiros» a rodovia SP-312.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO-MARTINS\nThomaz Pompeu Borges Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01288",
+   "short": "Lei 1288/1977",
+   "title": "Lei nº 1.288, de 29/04/1977 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE, com sede em Moji-Mirim)",
+   "url": "https://www.al.sp.gov.br/norma/29441",
+   "first_law": "lei-1977-01288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1288-29.04.1977.html",
+     "sha256": "4628a2648a85259d29abdf24c6e66e76602d419d58066c4ca836d66c0ae3d95c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.288, DE 29 DE ABRIL DE 1977\nDeclara de utilidade pública a Associação de Pais e Amigos dos Excepcionais, com sede em Moji-Mirim\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação de\nPais e Amigos dos Excepcionais, com sede em Moji-Mirim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01289",
+   "short": "Lei 1289/1977",
+   "title": "Lei nº 1.289, de 29/04/1977 (Declara de utilidade pública a \"Associação dos Empresários da Amazônia\", com escritório na Capital de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/29443",
+   "first_law": "lei-1977-01289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1289-29.04.1977.html",
+     "sha256": "7ccca075b78a309bc39db9fbc626aa53db62fafebc26e49eb3e5ce71d2ed3147",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.289, DE 29 DE ABRIL DE 1977\nDeclara de utilidade\npública a Associação dos Empresários da\nAmazônia, com escritório na Capital de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação dos Empresários da Amazônia, com sede\nem Belém, Estado do Pará, e escritório na Capital de\nSão Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPedro Tassinari Filho\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01290",
+   "short": "Lei 1290/1977",
+   "title": "Lei nº 1.290, de 29/04/1977 (Dá denominação de \"Homero Fernando Milano\" à EEPSG de Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/29449",
+   "first_law": "lei-1977-01290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1290-29.04.1977.html",
+     "sha256": "900b08755598365d08e72fc2659ff97f23e3e00e33a0a32ef7e85164b0af41b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.290, DE 29 DE ABRIL DE 1977\nDá a\ndenominação de \"Homero Fernando Milano\" à Escola Estadual\nde 1.º e 2.º Graus de Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Homero Fernando Milano\" a Escola Estadual de 1.° e 2.° Graus de Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01291",
+   "short": "Lei 1291/1977",
+   "title": "Lei nº 1.291, de 29/04/1977 (Declara de utilidade pública a entidade \"Amigos de Vila Esperança\", de Tapiratiba)",
+   "url": "https://www.al.sp.gov.br/norma/29451",
+   "first_law": "lei-1977-01291",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1291-29.04.1977.html",
+     "sha256": "f8731726287e3bd273b1f9af9c64c907165814b3a7e32d8fec83ba97fc8a7db1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.291, DE 29 DE ABRIL DE 1977\nDeclara de utilidade pública a entidade «Amigos de Vila Esperança», de Tapiratiba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFago saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a entidade «Amigos de Vila Esperança», de Tapiratiba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01292",
+   "short": "Lei 1292/1977",
+   "title": "Lei nº 1.292, de 29/04/1977 (Declara de utilidade pública o Centro Espírita \"Caridade e Fé\", com sede em Jaboticabal)",
+   "url": "https://www.al.sp.gov.br/norma/29453",
+   "first_law": "lei-1977-01292",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1292-29.04.1977.html",
+     "sha256": "1c7064471e00d207d7dec0e2ac5dbd1fda7b28b9ea3ee129bce453cec184dbbb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.292, DE 29 DE ABRIL DE 1977\nDeclara de utilidade pública o Centro Espírita «Caridade e Fé», com sede em Jaboticabal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Centro Espírita «Caridade e Fé», com sede\nem Jaboticabal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01293",
+   "short": "Lei 1293/1977",
+   "title": "Lei nº 1.293, de 29/04/1977 (Declara de utilidade pública o Grupo dos Cravos Vermelhos de Barretos, com sede em Barretos)",
+   "url": "https://www.al.sp.gov.br/norma/29455",
+   "first_law": "lei-1977-01293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1293-29.04.1977.html",
+     "sha256": "0027a391595a3f50eb61b331624ec2e4eaeaef38a954b9bbc977d0f846b86307",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.293, DE 29 DE ABRIL DE 1977\nDeclara de utilidade pública o Grupo dos Cravos Vermelhos de Barretos, com sede em Barretos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Grupo dos Cravos Vermelhos de Barretos, com sede em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01294",
+   "short": "Lei 1294/1977",
+   "title": "Lei nº 1.294, de 29/04/1977 (Declara de utilidade pública o Centro Espírita \"Vianna de Carvalho\", com sede em Macaubal)",
+   "url": "https://www.al.sp.gov.br/norma/29457",
+   "first_law": "lei-1977-01294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1294-29.04.1977.html",
+     "sha256": "27b3eb5f61c1eb6450ed1d6247123ddf7160e634105b4249a1ce4168278e2468",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.294, DE 29 DE ABRIL DE 1977\nDeclara de utilidade pública o Centro Espírita \"Vianna de Carvalho\", com sede em Macaubal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro Espírita «Vianna de Carvalho», com sede em Macaubal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel, Secretário da Justiça\nMário de Moraes Altenfelder Silva, Secretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa aos 29 de abril de 1977.\nNelson Petersen da Costa, Diretor Administrativo - Subst.º\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01295",
+   "short": "Lei 1295/1977",
+   "title": "Lei nº 1.295, de 29/04/1977 (Dá denominação de \"Profª Joana Abrahão\" à EEPG de Vila Missionária, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29459",
+   "first_law": "lei-1977-01295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1295-29.04.1977.html",
+     "sha256": "93f7e578d92e217a3048dd4b8a2dd1cb3b111febd6f6c719c10b2bb956542d19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.295, DE 29 DE ABRIL DE 1977\nDá a\ndenominação de \"Prof.ª Joana Abrahão\"\nà Escola Estadual de 1.° Grau de Vila Missionária, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se \"Prof.ª Joana Abrahão\" a Escola Estadual de\n1.° Grau de Vila Missionária, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01296",
+   "short": "Lei 1296/1977",
+   "title": "Lei nº 1.296, de 29/04/1977 (Dá denominação de \"Desembargador Theodomiro Dias\" ao Fórum da Comarca de Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/29461",
+   "first_law": "lei-1977-01296",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1296-29.04.1977.html",
+     "sha256": "487c4cb1045d82d1f482ccbf1f3927173ab7c12e00801e4b018057b8a58f275d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.296, DE 29 DE ABRIL DE 1977\nDá\na denominação de \"Desembargador Theodomiro Dias\"\nao Forum da Comarca de Cotia\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- É denominado \"Desembargador Theodomiro Dias\" o\nForum da Comarca de Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nPublicada na Assessoria Técnico-Legislativa,\naos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01297",
+   "short": "Lei 1297/1977",
+   "title": "Lei nº 1.297, de 29/04/1977 (Dispõe sobre o recebimento de recursos oriundos de transferências da União)",
+   "url": "https://www.al.sp.gov.br/norma/29463",
+   "first_law": "lei-1977-01297",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-04-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1297-29.04.1977.html",
+     "sha256": "75778521ce2bb07ac0e09979c115e4315a45e8def4d234c1930824822431e9bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.297, DE 29 DE ABRIL DE 1977\nDispõe sobre o recebimento de recursos oriundos de transferências da União\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os recursos\nfinanceiros provenientes da União, a título de\ntransferências correntes ou de capital, para a\naplicação direta ou indireta por órgãos da\nAdministração Estadual Centralizada e Autárquica,\nserão recebidos através do Tesouro do Estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - A Secretaria da Fazenda disciplinará o\nrecebimento desses recursos e o seu repasse aos órgãos e\nentidades responsáveis pela sua aplicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de abril de 1977.\nPAULO EGYDIO MARTINS\nMurillo Macêdo\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 29 de abril de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01298",
+   "short": "Lei 1298/1977",
+   "title": "Lei nº 1.298, de 02/05/1977 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE, com sede em Itapetininga)",
+   "url": "https://www.al.sp.gov.br/norma/29465",
+   "first_law": "lei-1977-01298",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1298-02.05.1977.html",
+     "sha256": "3ba56a3c025304a53ab8828ba6ada0d330cd598d4c697a3efdc4f47924d9c233",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.298, DE 2 DE MAIO DE 1977\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais - APAE - de Itapetininga, com sede em Itapetininga\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO;\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação de\nPais e Amigos dos Excepcionais - APAE - de Itapetininga, com sede em\nItapetininga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Morães Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01299",
+   "short": "Lei 1299/1977",
+   "title": "Lei nº 1.299, de 02/05/1977 (Dá denominação de \"Monsenhor José Vita\" à EEPG de Vila Abernéssia, em Campos do Jordão.)",
+   "url": "https://www.al.sp.gov.br/norma/29467",
+   "first_law": "lei-1977-01299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/original-lei-1299-02.05.1977.html",
+     "sha256": "b0821264ec8251ae5aea2d1123c8eff9f32e4c6fda1897a5684bcd12b193b509",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.299, DE 02 DE MAIO DE 1977\nDá denominação de \"Monsenhor José Vita\" à EEPG de Vila Abernéssia, em Campos do Jordão.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se Escola Estadual de 1º Grau \"Monsenhor José Vita\", a Escola Estadual de 1º Grau de Vila Abernéssia, em Campos do Jordão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01300",
+   "short": "Lei 1300/1977",
+   "title": "Lei nº 1.300, de 02/05/1977 (Dá denominação de \"Prof. Adolfo Casais Monteiro\" à EEPG do Jardim República, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29485",
+   "first_law": "lei-1977-01300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1300-02.05.1977.html",
+     "sha256": "639c5372b4d46dc673085767f272990e14d196deea51a5420dfa60618b928162",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.300, DE 2 DE MAIO DE 1977\nDá a\ndenominação de \"Professor Adolfo Casais Monteiro\"\nà Escola Estadual de 1.° Grau do Jardim República, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenomimar-se \"Professor Adolfo Casais Monteiro\" a Escola Estadual de\n1.° Grau do Jardim República, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01301",
+   "short": "Lei 1301/1977",
+   "title": "Lei nº 1.301, de 02/05/1977 (Declara de utilidade pública o Centro de Estudos de Literatura Infantil e Juvenil - CELIJU, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/29487",
+   "first_law": "lei-1977-01301",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1301-02.05.1977.html",
+     "sha256": "019b42433984e5a4d40dd02b5d16d788e5c903d1bef6b5ba239f7418bbf285db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.301, DE 2 DE MAIO DE 1977\nDeclara de utilidade pública o Centro de Estudos de Literatura Infantil e Juvenil - CELIJU, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarado de utilidade pública o Centro de Estudos de Literatura\nInfantil e Juvenil - CELIJU, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nMax Feffer\nSecretário da Cultura, Ciência e Tecnologia\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01302",
+   "short": "Lei 1302/1977",
+   "title": "Lei nº 1.302, de 02/05/1977 (Declara de utilidade pública a Ação Promocional Comunitária de Ferraz de Vasconcelos, em Ferraz de Vasconcelos)",
+   "url": "https://www.al.sp.gov.br/norma/29489",
+   "first_law": "lei-1977-01302",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1302-02.05.1977.html",
+     "sha256": "763605fb5d6635d60de788c39da6919e3f3ffdf5b58b6402517d59f53dc532f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.302, DE 2 DE MAIO DE 1977\nDeclara de utilidade pública a Ação Promocional Comunitária de Ferraz de Vasconcelos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legíslativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Ação Promocional Comunitária de Ferraz de Vasconcelos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01303",
+   "short": "Lei 1303/1977",
+   "title": "Lei nº 1.303, de 02/05/1977 (Declara de utilidade pública a Associação Beneficente e Cultural da Paróquia de Nossa Senhora da Aparecida, em São Caetano do Sul)",
+   "url": "https://www.al.sp.gov.br/norma/29491",
+   "first_law": "lei-1977-01303",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1303-02.05.1977.html",
+     "sha256": "57be0d94220f783c6c863df13c070fe49f837f1d5b821fab3360df5a3b9e9904",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.303, DE 2 DE MAIO DE 1977\nDeclara de utilidade\npública a Associação Beneficente e Cultural da\nParóquia de Nossa Senhora da Aparecida, com sede em São\nCaetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Associação\nBeneficente e Cultural da Paróquia de Nossa Senhora da\nAparecida, com sede em São Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01304",
+   "short": "Lei 1304/1977",
+   "title": "Lei nº 1.304, de 02/05/1977 (Declara de utilidade pública o \"Lar Feminino Filadélfia\", de Jundiaí)",
+   "url": "https://www.al.sp.gov.br/norma/29493",
+   "first_law": "lei-1977-01304",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1304-02.05.1977.html",
+     "sha256": "dc85b7fd9df4e768e3783274184e030d43e67225d682a49a11ebc63c9cc6c074",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.304, DE 2 DE MAIO DE 1977\nDeclara de utilidade pública o «Lar Feminino Filadélfia de Jundiaí»\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado\nde utilidade pública o «Lar Feminino Filadélfia de\nJundiaí», com sede em Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01305",
+   "short": "Lei 1305/1977",
+   "title": "Lei nº 1.305, de 02/05/1977 (Dá denominação de \"Profª Maria Izabel Martins de Oliveira\", à EEPG do Jardim Alvorada, em Votuporanga.)",
+   "url": "https://www.al.sp.gov.br/norma/29495",
+   "first_law": "lei-1977-01305",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1305-02.05.1977.html",
+     "sha256": "5f4ae942c83029427bc57d17625cb6d332d29dab367df43e716e9a1285903cb4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.305, DE 2 DE MAIO DE 1977\nDá a denominação de\n«Prof.ª Maria Isabel Martins de Oliveira» à Escola\nEstadual de 1.° Grau do Jardim Alvorada, em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se «Prof.ª Maria Izabel Martins de Oliveira» a\nEscola Estadual de 1.° Grau do Jardim Alvorada, em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01306",
+   "short": "Lei 1306/1977",
+   "title": "Lei nº 1.306, de 02/05/1977 (Dá denominação de \"Profª Leico Akaishi\", à EEPG do Bairro Santana, em Ribeirão Pires.)",
+   "url": "https://www.al.sp.gov.br/norma/29497",
+   "first_law": "lei-1977-01306",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1306-02.05.1977.html",
+     "sha256": "9d6bc78af070025d8fb1f50e99cba311728f18eda17fab1997b15b29f64294ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.306, DE 2 DE MAIO DE 1977\nDá a\ndenominação de «Prof.ª Leico Akaishi»\nà Escola Estadual de 1.° Grau do Bairro de Santana, em\nRibeirão Pires\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Leico\nAkaishi» a Escola Estadual de 1.° Grau do Bairro de Santana,\nem Ribeirão Pires.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 2 de maio de 1977.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 2 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01307",
+   "short": "Lei 1307/1977",
+   "title": "Lei nº 1.307, de 06/05/1977",
+   "url": "https://www.al.sp.gov.br/norma/29499",
+   "first_law": "lei-1977-01307",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1307-06.05.1977.html",
+     "sha256": "8b659d1b67dd741b61d2012c5e9064fd3e41b5e0ed65077ddb4656c408717a6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.307, DE 6 DE MAIO DE 1977\nDetermina\na colocação nos ônibus intermunicipais e nos\nvagões da FEPASA - Ferrovia Paulista S/A, do aviso a que se\nrefere a Lei n. 110, de 25 de junho de 1973\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- É obrigatória a colocação do aviso\na que se refere a Lei n. 110, de 25 de junho de 1973, em local bem\nvisível nos ônibus intermunicipais e nos vagões\nda FEPASA - Ferrovia Paulista S/A, que trafegam no território\npaulista, com os seguintes dizeres em letras bem legíveis: \"É\nproibido fumar - Lei n. 110, de 25 de junho de 1973\".\nParágrafo\núnico - Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Vetado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Vetado.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - A\nFEPASA - Ferrovia Paulista S/A poderá destinar em seus vagões\nlocal reservado para fumantes.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.° - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 6 de maio de 1977.\nPAULO\nEGYDIO MARTINS\nThomaz Pompeu Borges Magalhães\nSecretário\ndos Transportes\nPublicada na Assessoria Técnico-\nLegislativa, aos 6 de maio de 1977.\nNelson Petersen da\nCosta\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01308",
+   "short": "Lei 1308/1977",
+   "title": "Lei nº 1.308, de 17/05/1977 (Dá denominação de \"Prof. Walter Ribas de Andrade\" à EEPG do Distrito de Jordanésia, em Cajamar.)",
+   "url": "https://www.al.sp.gov.br/norma/29501",
+   "first_law": "lei-1977-01308",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1308-17.05.1977.html",
+     "sha256": "ffa9572833a927659f3ffd78ee1fe7c54b434dc9689f7430f2cc59cbe21c52ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.308, DE 17 DE MAIO DE 1977\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos do\n§ 4.º do Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° -\nPassa a denominar-se «Prof. Walter Ribas de Andrade» a\nEscola Estadual de 1.º Grau do Distrito de Jordanésia, em\nCajamar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, 17 de maio de 1977.\na) NATAL GALE - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de maio de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01309",
+   "short": "Lei 1309/1977",
+   "title": "Lei nº 1.309, de 17/05/1977 (Dá denominação de \"Dep. Hugo Lacorte Vitale\" à EEPG do Sítio Itaberaba, Distrito de Perus, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29503",
+   "first_law": "lei-1977-01309",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1309-17.05.1977.html",
+     "sha256": "9990e92b2b90e31f742cad44b0461b1ca29abf39b3a489b7fdf7724c99419059",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.309, DE 17 DE MAIO DE 1977\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos\ndo 4.º do Artigo 26 da Constituição do Estado\n(Emenda Constitucional n. 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° -\nPassa a denominar-se «Dep. Hugo Lacorte Vitale» a Escola\nEstadual de 1.º Grau do Sítio Itaberaba, Distrito de Perus, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 17 de maio de 1977.\na) NATAL GALE - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de maio de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01310",
+   "short": "Lei 1310/1977",
+   "title": "Lei nº 1.310, de 17/05/1977 (Dá denominação de \"Monsenhor João Batista de Carvalho\" à EEPG de Vila Remo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29511",
+   "first_law": "lei-1977-01310",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1310-17.05.1977.html",
+     "sha256": "92abdddfce9b5f6079f6c60caf90aa6dac9871be6fd43e0f7b08ab75cd26a526",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.310, DE 17 DE MAIO DE 1977\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e\neu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos do\n4.° do Artigo 26 da Constituição do Estado (Emenda\nConstitucional n. 2, de de de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Monsenhor João Batista de Carvalho\" a Escola Estadual de 1.° Grau de Vila Remo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 17 de maio de 1977.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de maio de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01311",
+   "short": "Lei 1311/1977",
+   "title": "Lei nº 1.311, de 17/05/1977 (Dá denominação de \"Prof. Angelo Gosuen\" à EEPSG do Jardim Brasilândia, em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/29513",
+   "first_law": "lei-1977-01311",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/original-lei-1311-17.05.1977.html",
+     "sha256": "3acc0027b124e4d0bdede316fca50f4a9fea3ff34536f0f270d48dffb626f935",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.311, DE 17 DE MAIO DE 1977\nDá denominação de \"Prof. Angelo Gosuen\" à EEPSG do Jardim Brasilândia, em Franca.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado (Emenda Constitucional n. 2, do 80 de Outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Prof. Angelo Gosuen\" a Escola Estadual de 1º e 2º Graus do Jardim Brasilândia, em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 17 de maio de 1977.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 17 de maio de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01312",
+   "short": "Lei 1312/1977",
+   "title": "Lei nº 1.312, de 19/05/1977 (Declara de utilidade pública a Conferência São Vicente de Paulo de Nossa Senhora Aparecida de Promissão, com sede em Promissão)",
+   "url": "https://www.al.sp.gov.br/norma/29515",
+   "first_law": "lei-1977-01312",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1312-19.05.1977.html",
+     "sha256": "4b677aa18d66ecfb0f2efd10f4a60d30086d12c1efcc4321abe580ad2f81d99e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.312, DE 19 DE MAIO DE 1977\nDeclara de utilidade\npública a Conferência São Vicente de Paulo de Nossa\nSenhora Aparecida de Promissão, com sede em Promissão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarada de utilidade pública a Conferência São\nVicente de Paulo de Nossa Senhora Aparecida de Promissão, com\nsede em Promissão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social.\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01313",
+   "short": "Lei 1313/1977",
+   "title": "Lei nº 1.313, de 19/05/1977 (Declara de utilidade pública o Lar São Vicente de Paulo, de Tatuí)",
+   "url": "https://www.al.sp.gov.br/norma/29517",
+   "first_law": "lei-1977-01313",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1313-19.05.1977.html",
+     "sha256": "11d3c1daca9827164acb3997c6f706f303cc1145b7c942ff1e7768a7178226d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.313, DE 19 DE MAIO DE 1977\nDeclara de utilidade pública o Lar São Vicente de Paulo, de Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarado de utilidade pública o Lar São Vicente de Paulo, de Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01314",
+   "short": "Lei 1314/1977",
+   "title": "Lei nº 1.314, de 19/05/1977 (Dá denominação de \"Profª Odila Leite dos Santos\" à EEPG do Jd. Belmonte, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/29519",
+   "first_law": "lei-1977-01314",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1314-19.05.1977.html",
+     "sha256": "eccbb232feb5e420316a552148f0893eb87adf81d228fa187f5ea64857630180",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.314, DE 19 DE MAIO DE 1977\nDá a\ndenominação de «Prof.ª Odila Leite dos\nSantos» à Escola Estadual de 1.º Grau do Jardim\nBelmonte, em Itaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof.ª Odila\nLeite dos Santos» a Escola Estadual de 1.º Grau do Jardim\nBelmonte, em Itaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01315",
+   "short": "Lei 1315/1977",
+   "title": "Lei nº 1.315, de 19/05/1977 (Dá denominação de \"Dr. Lourenço de Almeida Senne\" à EEPG de Vila Polon, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/29521",
+   "first_law": "lei-1977-01315",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1315-19.05.1977.html",
+     "sha256": "02f6b4d1789dbffd74026081d5347728dac54b41498ba804494f161e86ad37f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.315, DE 19 DE MAIO DE 1977\nDá a\ndenominação «Dr. Lourenço de Almeida\nSenne» à Escola Estadual de 1.° Grau de Vila Polon, em\nMarília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. Lourenço\nde Almeida Senne» a Escola Estadual de 1.° Grau de Vila\nPolon, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedite Marret Vaz Guimarães\nRespondendo pelo expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01316",
+   "short": "Lei 1316/1977",
+   "title": "Lei nº 1.316, de 19/05/1977 (Dá denominação de \"Vergínio Melloni\" à EEPG de Santa Rosa do Viterbo)",
+   "url": "https://www.al.sp.gov.br/norma/29523",
+   "first_law": "lei-1977-01316",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1316-19.05.1977.html",
+     "sha256": "607abd5fb2efff7ffebd1103407baba2621991a3be67f7a9ad3f776d01223648",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.316, DE 19 DE MAIO DE 1977\nDá a\ndenominação de «Verginio Melloni» à\nEscola Estadual de 1.º Grau de Santa Rosa de Viterbo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decrete e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Verginio Melloni» a Escola Estadual de 1.° Grau de Santa Rosa de Viterbo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01317",
+   "short": "Lei 1317/1977",
+   "title": "Lei nº 1.317, de 19/05/1977 (Dá denominação de \"João Alfredo da Silva\" à EEPG de Eneida, em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/29525",
+   "first_law": "lei-1977-01317",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1317-19.05.1977.html",
+     "sha256": "a5d690efb69367603e8b73403b5abc49d6ce8bb2d0400845b7221b1674a61ac9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.317, DE 19 DE MAIO DE 1977\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«João Alfredo da Silva» à Escola Estadual de 1.°\nGrau de Eneida, em Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «João Alfredo\nda Silva» a Escola Estadual de 1.° Grau de Eneida, em\nPresidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01318",
+   "short": "Lei 1318/1977",
+   "title": "Lei nº 1.318, de 19/05/1977 (Declara de utilidade pública o Centro Social Parque Estoril, com sede em São José do Rio Preto)",
+   "url": "https://www.al.sp.gov.br/norma/29527",
+   "first_law": "lei-1977-01318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1318-19.05.1977.html",
+     "sha256": "730b7b4bbf7601f44b9a1959795db988efaee6e75ee54e22578f112a201e8ac0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.318, DE 19 DE MAIO DE 1977\nDeclara de utilidade pública o Centro Social Parque Estoril, com sede em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É\ndeclarado de utilidade pública o Centro Social Parque Estoril,\ncom sede em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01319",
+   "short": "Lei 1319/1977",
+   "title": "Lei nº 1.319, de 19/05/1977 (Autoriza a Fazenda do Estado, a ceder, em comodato, ao Ferroviário Atlético Clube, em Bragança Paulista, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/29529",
+   "first_law": "lei-1977-01319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1319-19.05.1977.html",
+     "sha256": "bc662427f0d9e2e8c848af00a3585031fb265e88dd8b9323161d6ed82b5789e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.319, DE 19 DE MAIO DE 1977\nAutoriza\na Fazenda do Estado a ceder, em comodato, ao «Ferroviário\nAtlético Clube»\ncom\nsede em Bragança Paulista, imóvel situado nessa\nlocalidade\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.° -\nFica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo\nde 20 (vinte) anos, ao «Ferroviário Atlético\nClube», com sede em Bragança Paulista, terreno, com\nbenfeitorias, situado nessa localidade, caracterizado na Planta n.°\n4.806, da Procuradoria Geral do Estado, assim descrito e confrontado:\ninicia no ponto \"0\" (zero) (localizado no alinhamento\nda Avenida dos Imigrantes, leito da extinta Estrada de Ferro,\ndistante 153m (cento e cinquenta e três metros) do cruzamento\ndesta com a Rua Felipe Siqueira, junto à margem, direita de um\ncórrego sem denominação); daí, segue pelo\nalinhamento da Avenida dos Imigrantes por uma extensão de\n112,35m (cento e doze metros e trinta e cinco centímetros),\nonde atinge o ponto \"1\"; daí, deflete à\ndireita, e segue em linha reta pela cerca existente, por uma extensão\nde 67,30m (sessenta e sete metros e trinta centímetros),\nconfrontando com o remanescente da ex-Estrada de Ferro Bragantina\n(Próprio Estadual), onde atinge o ponto \"2\"\n(localizado no alinhamento da Rua 13 de Maio); daí, deflete à\ndireita, e segue em linha reta pela cerca de arame existente, por uma\nextensão de 33m (trinta e três metros) onde atinge o\nponto \"3\"; daí, deflete à direita e segue em\nlinha reta por uma extensão de 25m (vinte e cinco metros) onde\natinge o ponto \"4\"; daí, deflete à direita e\nsegue em linha reta por uma extensão de 17m (dezessete\nmetros), onde atinge o ponto \"5\"; daí, deflete à\ndireita, e segue em linha reta por uma extensão de 7m (sete\nmetros) onde atinge o ponto «6»; daí, deflete à\nesquerda, e segue em linha reta por uma extensão de 38,90m\n(trinta e oito metros e noventa centímetros), onde atinge o\nponto \"7\"; daí, deflete à direita e segue em\nlinha reta, por uma cerca de bambu, por uma extensão de 77m\n(setenta e sete metros) onde atinge o ponto \"8\" (localizado\njunto à margem direita do córrego sem denominação),\nconfrontando do ponto \"2\" ao ponto \"8\" com o\nPróprio Estadual cedido ao Serviço Assistencial de\nMenores de Bragança Paulista; do ponto \"8\", deflete\nà direita e segue pela margem direita do referido córrego\npor uma extensão de 175m (cento e setenta e cinco metros) onde\natinge o ponto «0» (zero), início da presente\ndescrição, encerrando a área de\n18.245m² (dezoito\nmil e duzentos e quarenta e cinco metros quadrados).\nParágrafo\núnico -\nO imóvel a que se refere este artigo, ocupado pela mesma\nagremiação desde 1968, conforme termo de compromisso\nfirmado com a direção da extinta Estrada de Ferro\nSorocabana, destinar-se-á ao desenvolvimento de suas\natividades sociais e esportivas.\nArtigo\n2.° -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para os fins a que se destina e que impeçam\nsua transferência, a qualquer título, estipulando-se\nque, em caso do inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.° -\nO imóvel objeto desta lei será restituído ao\nEstado, independentemente de indenização por quaisquer\nbenfeitorias, ao término do prazo contratual.\nArtigo\n4.° -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nThomaz Pompeu Borges Magalhães\nSecretário\ndos Transportes\nPublicada na Assessoria Técnico-Legislativa,\naos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01320",
+   "short": "Lei 1320/1977",
+   "title": "Lei nº 1.320, de 19/05/1977 (Dá denominação de \"Eugênio Victório Deliberato\" à EEPG do Bairro da Pedreira, em Itaquaquecetuba.)",
+   "url": "https://www.al.sp.gov.br/norma/29536",
+   "first_law": "lei-1977-01320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1320-19.05.1977.html",
+     "sha256": "8c64d53f6dc83d5ba7182ddd44781d72a918fed3139910d119dcd6ab8deb440f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.320, DE 19 DE MAIO DE 1977\nDá a\ndenominação de \"Eugênio Victorio Deliberato\"\nà Escola Estadual de 1.° Grau do Bairro da Pedreira, em\nItaquaquecetuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Eugênio Victorio\nDeliberato\" a Escola Estadual de 1.° Grau do Bairro da Pedreira, em\nItaquaquecetuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01322",
+   "short": "Lei 1322/1977",
+   "title": "Lei nº 1.322, de 19/05/1977 (Declara de utilidade pública o Centro Social Beneficente Pai Jostup, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/29540",
+   "first_law": "lei-1977-01322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1322-19.05.1977.html",
+     "sha256": "a7995976524a3f0e6c583eacdabd0da8b8597f488cf0749267acbbacab1d75d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.322, DE 19 DE MAIO DE 1977\nDeclara de utilidade pública o Centro Social Beneficente Pai Jostup, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro Social Beneficente Pai Jostup, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 19 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01323",
+   "short": "Lei 1323/1977",
+   "title": "Lei nº 1.323, de 24/05/1977 (Declara de utilidade pública o Hospital Santa Therezinha, com sede em Brotas)",
+   "url": "https://www.al.sp.gov.br/norma/29542",
+   "first_law": "lei-1977-01323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1323-24.05.1977.html",
+     "sha256": "2a0daecbdf0bd6417e7335f83771b908a45397db7678526570ad3a89855856e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.323, DE 24 DE MAIO DE 1977\nDeclara de utilidade pública o Hospital Santa Therezinha, com sede em Brotas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Hospital Santa Therezinha, com sede em Brotas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01324",
+   "short": "Lei 1324/1977",
+   "title": "Lei nº 1.324, de 24/05/1977 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais - APAE de Pirassununga, com sede em Pirassununga)",
+   "url": "https://www.al.sp.gov.br/norma/29544",
+   "first_law": "lei-1977-01324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1324-24.05.1977.html",
+     "sha256": "7c3188168893a150e25364755b69d765fd5a93fe0499f8a2e88e8c8d583a65f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.324, DE 24 DE MAIO DE 1977\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Pirassununga, com sede em Pirassununga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação de Pais e Amigos dos Excepcionais de\nPirassununga, com sede em Pirassununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01325",
+   "short": "Lei 1325/1977",
+   "title": "Lei nº 1.325, de 24/05/1977 (Dá denominação de \"Emiliano Augusto Cavalcanti de Albuquerque e Melo (Di Cavalcanti)\" à EEPSG do Conjunto Residencial do Alto da Lapa, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29546",
+   "first_law": "lei-1977-01325",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1325-24.05.1977.html",
+     "sha256": "dea8f7a6da1d9534a15e55c5a5708637aef57b49a67486aac4dc6a590f63f9b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.325, DE 24 DE MAIO DE 1977\nDá a\ndenominação de \"Emiliano Augusto Cavalcanti de\nAlbuquerque e Melo (Di Cavalcanti)\" à Escola Estadual de 1.º\ne 2.º Graus\ndo Conjunto Residential do Alto da Lapa, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar se \"Emiliano Augusto\nCavalcanti de Albuquerque e Melo (Di Cavalcanti)\" a Escola Estadual de\n1.° e 2.º Graus do Conjunto Residencial do Alto da Lapa, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedite Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01326",
+   "short": "Lei 1326/1977",
+   "title": "Lei nº 1.326, de 24/05/1977 (Dá denominação de  \"Dr. José Carlos de Azevedo Junior\" à EEPG do Jardim São Manoel, em Santos.)",
+   "url": "https://www.al.sp.gov.br/norma/29548",
+   "first_law": "lei-1977-01326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1326-24.05.1977.html",
+     "sha256": "64aa2a17d63d1037dbfb3e4c44a603acb8b528a9aa3045eaa30bcca8468c6e53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.326, DE 24 DE MAIO DE 1977\nDá a\ndenominação de \"Dr. José Carlos de Azevedo\nJúnior\" à Escola Estadual de 1.º Grau do Jardim\nSão Manoel, em Santos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se \"Dr. José Carlos de Azevedo Júnior\" a Escola\nEstadual de 1.º Grau do Jardim São Manoel, em Santos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01327",
+   "short": "Lei 1327/1977",
+   "title": "Lei nº 1.327, de 24/05/1977 (Dá denominação de \"Profª Josepha Castro\" à EEPG de Pontal.)",
+   "url": "https://www.al.sp.gov.br/norma/29550",
+   "first_law": "lei-1977-01327",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1327-24.05.1977.html",
+     "sha256": "3cf32fccbe02ecffe79aa654e3ec90ab76721ef093aeb935e055ab7898f8e552",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.327, DE 24 DE MAIO DE 1977\nDá a denominação de \"Prof.ª Josepha Castro\" à Escola Estadual de 1.º Grau de Pontal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Josepha Castro\" a Escola Estadual de 1.° Grau de Pontal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedito Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01328",
+   "short": "Lei 1328/1977",
+   "title": "Lei nº 1.328, de 24/05/1977 (Dá denominação de \"Dr. Antonio Nicola Padula\" à EEPG Vila Capivari, em Campos do Jordão.)",
+   "url": "https://www.al.sp.gov.br/norma/29552",
+   "first_law": "lei-1977-01328",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1328-24.05.1977.html",
+     "sha256": "6b231564445ee4839a7ef2ea6fc2b96283a98988dfa51b17ca83915c954daa54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.328, DE 24 DE MAIO DE 1977\nDá\na denominação de \"Dr. Antonio Nicola Padula\"\nà Escola Estadual de 1.º Grau de Vila Capivari, em Campos\ndo Jordão\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se \"Dr. Antonio Nicola Padula\" a Escola\nEstadual de 1.º Grau de Vila Capivari, em Campos do\nJordão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 24 de maio de 1977.\nPAULO\nEGYDIO MARTINS\nMoacyr Expedito Marret\nVaz Guimarães\nRespondendo pelo Expediente da Secretaria da\nEducação\nPublicada na\nAssessora Técnico-Legislativa, aos 24 de maio de 1977.\nNelson\nPeterson da Costa\nDiretor Administrativo - Subst.\nLEI N.\n1.328, DE 24 DE MAIO DE 1977\nRetificações\nLeia-se a\nementa como segue e não como foi\npublicada:\nDá a\ndenominação de «Dr Antonio Nicola Padula» à\nEscola Estadual de 1.º Grau de Vila Capivari, em Campos do\nJordão.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01329",
+   "short": "Lei 1329/1977",
+   "title": "Lei nº 1.329, de 24/05/1977 (Dá denominação de \"Prof. Amador Arruda Mendes\" à EESG do Pari, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/29554",
+   "first_law": "lei-1977-01329",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1329-24.05.1977.html",
+     "sha256": "ca2a5aa992d39b75e4f31eff15b7a9034602847e98c612fefc7544946e073fdb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.329, DE 24 DE MAIO DE 1977\nDá a\ndenominação de \"Prof. Amador Arruda Mendes\" à\nEscola Estadual de 2.° Grau do Pari, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Amador Arruda\nMendes\" a Escola Estadual de 2.° Grau do Pari, jurisdicionada\nà 5.ª Delegacia de Ensino, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nMoacyr Expedite Marret Vaz Guimarães\nRespondendo pelo Expediente da Secretaria da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01330",
+   "short": "Lei 1330/1977",
+   "title": "Lei nº 1.330, de 24/05/1977 (Dá denominação de \"Ministro Cândido Motta Filho\" ao Fórum da cidade de Salto.)",
+   "url": "https://www.al.sp.gov.br/norma/29561",
+   "first_law": "lei-1977-01330",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1330-24.05.1977.html",
+     "sha256": "2bafd88477e69ef4b4168e945273d6caa368394d8af1b5abb57d3fa7aee465d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.330, DE 24 DE MAIO DE 1977\nDá a denominação de \"Ministro Cândido Motta Filho\" ao Forum da cidade de Salto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ministro Cândido Motta Filho\" o Forum da cidade de Salto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 24 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01331",
+   "short": "Lei 1331/1977",
+   "title": "Lei nº 1.331, de 27/05/1977 (Dá denominação de EEPG \"21 de Abril\" à EEPG \"Dom Henrique Mourão\", em Lins e EEPG \"Dom Henrique Mourão\" à EEPG da Vila Ribeiro, em Lins)",
+   "url": "https://www.al.sp.gov.br/norma/29563",
+   "first_law": "lei-1977-01331",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-05-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/original-lei-1331-27.05.1977.html",
+     "sha256": "2a6c8bd865774913d1be85df17e365163035bd8097ae15a1bfa8a7b7819914c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.331, DE 27 DE MAIO DE 1977\nDá denominação de EEPG \"21 de Abril\" à EEPG \"Dom Henrique Mourão\", em Lins e EEPG \"Dom Henrique Mourão\" à EEPG da Vila Ribeiro, em Lins\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado (Emenda Constitucional nº 2, de 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passam a denominar-se:\nI - Escola Estadual de 1º Grau \"21 de Abril\" a Escola Estadual de 1º Grau \"Dom Henrique Mourão\", em Lins;\nII - Escola Estadual de 1º Grau \"Dom Henrique Mourão\" a Escola Estadual de 1º Grau da Vila Ribeiro, em Lins.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 27 de maio de 1977.\na) NATAL GALE, Presidente\nPublicado na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 27 de maio de 1977.\na) Alfredo Maia Bonato, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1977-01332",
+   "short": "Lei 1332/1977",
+   "title": "Lei nº 1.332, de 31/05/1977 (Declara de utilidade pública o Lar dos Velhos de Cajuru, com sede em Cajuru)",
+   "url": "https://www.al.sp.gov.br/norma/29565",
+   "first_law": "lei-1977-01332",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1977-06-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1977/lei-1332-31.05.1977.html",
+     "sha256": "8654b416920ae5da9ed48655bd30934a9d7877928a748fd3bca487d20bca017c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.332, DE 31 DE MAIO DE 1977\nDeclara de utilidade pública o Lar dos Velhos de Cajuru, com sede em Cajuru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Lar dos Velhos de Cajuru, com sede em Cajuru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de maio de 1977.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 31 de maio de 1977.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

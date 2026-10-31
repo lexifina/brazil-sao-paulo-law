@@ -1,0 +1,2172 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1975-00686": {
+   "label": "Lei nº 686, de 03/10/1975",
+   "title": "Retifica nome da entidade declarada de utilidade pública pela Lei n. 400, de 1.° de agosto de 1949",
+   "kind": "law",
+   "enacted": "1975-10-03",
+   "published": "1975-10-04",
+   "url": "https://www.al.sp.gov.br/norma/42139",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00687": {
+   "label": "Lei nº 687, de 03/10/1975",
+   "title": "Dispensa da exigência da apresentação de programa de trabalho a colocação de servidor no Regime de Dedicação Exclusiva",
+   "kind": "law",
+   "enacted": "1975-10-03",
+   "published": "1975-10-04",
+   "url": "https://www.al.sp.gov.br/norma/42151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00688": {
+   "label": "Lei nº 688, de 03/10/1975",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Serviço Assistencial de Menores de Bragança Paulista, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1975-10-03",
+   "published": "1975-10-04",
+   "url": "https://www.al.sp.gov.br/norma/42162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00689": {
+   "label": "Lei nº 689, de 07/10/1975",
+   "title": "Declara de utilidade pública a \"APAE - Associação de Pais e Amigos dos Excepcionais\", de Descalvado",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42174",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00690": {
+   "label": "Lei nº 690, de 07/10/1975",
+   "title": "Declara de utilidade pública a União Cultural Estudantil Tieteense - UCET, em Tietê",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00691": {
+   "label": "Lei nº 691, de 07/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Annita Atalla\" ao atual Grupo Escolar - Ginásio de Vila Zelina, na Capital.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42202",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00692": {
+   "label": "Lei nº 692, de 07/10/1975",
+   "title": "Dá denominação de \"Dr. Frederico Navarro da Cruz\" ao Centro de Saúde de Jacareí.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42214",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00693": {
+   "label": "Lei nº 693, de 07/10/1975",
+   "title": "Dá denominação de \"Prof. Gabriel da Silva\" à EEPG do Bairro da Ponte, em Atibaia.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42226",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00694": {
+   "label": "Lei nº 694, de 07/10/1975",
+   "title": "Dá denominação de EEPG \"Deputado Oswaldo de Carvalho\" ao 2º Grupo Escolar de Jales.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42238",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00695": {
+   "label": "Lei nº 695, de 07/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Maura Arruda Guidolin\" ao atual Grupo Escolar do Jardim América, em Americana.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00696": {
+   "label": "Lei nº 696, de 07/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Fleurides Cavallini Menechino\" ao Grupo Escolar - Ginásio de Adamantina.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42262",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00697": {
+   "label": "Lei nº 697, de 07/10/1975",
+   "title": "Dá denominação de EEPG \"Alfredo Cesário de Oliveira\" ao Ginásio Industrial Estadual de Igarapava.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42275",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00698": {
+   "label": "Lei nº 698, de 07/10/1975",
+   "title": "Declara de utilidade pública a \"Casa da Criança Julieta Marcondes Machado\", de Guarulhos",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42287",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00699": {
+   "label": "Lei nº 699, de 07/10/1975",
+   "title": "Autoriza a Fazenda do Estado a contratar a revogação das cláusulas de inalienabilidade e impenhorabilidade que gravam imóvel situado à Rua Afonso Celso, 695, em São Paulo",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00700": {
+   "label": "Lei nº 700, de 07/10/1975",
+   "title": "Declara de utilidade pública o Conselho Particular da Sociedade de São Vicente de Paulo, em Votuporanga",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42330",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00701": {
+   "label": "Lei nº 701, de 07/10/1975",
+   "title": "Dá denominação de \"Prof. José Geraldo de Lima\" à EEPG Praia do Sol, na Capital.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00702": {
+   "label": "Lei nº 702, de 07/10/1975",
+   "title": "Dá denominação de \"Dr. Paulo Borges de Oliveira\" à Rodovia que liga os Municípios de Guaíra e Miguelópolis.",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42354",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00703": {
+   "label": "Lei nº 703, de 07/10/1975",
+   "title": "Declara de utilidade pública a Casa da Criança \"Jesus Gonçalves\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42367",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00704": {
+   "label": "Lei nº 704, de 07/10/1975",
+   "title": "Declara de utilidade pública o Grupo da Fraternidade \"Irmão Altino\", de Guaratinguetá",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42379",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00705": {
+   "label": "Lei nº 705, de 07/10/1975",
+   "title": "Estabelece que o uso de veículos oficiais somente será permitido para os fins que indica",
+   "kind": "law",
+   "enacted": "1975-10-07",
+   "published": "1975-10-08",
+   "url": "https://www.al.sp.gov.br/norma/42391",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00706": {
+   "label": "Lei nº 706, de 17/10/1975",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Departamento de Estradas de Rodagem - DER, duas áreas de terras, situadas no Município de Itirapina",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00707": {
+   "label": "Lei nº 707, de 17/10/1975",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Banco do Estado de São Paulo S. A., área construída, situada na Capital",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42416",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00708": {
+   "label": "Lei nº 708, de 17/10/1975",
+   "title": "Declara de utilidade pública o \"Nosso Ninho Therezinha Maria Auxiliadora\" de Araraquara",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00709": {
+   "label": "Lei nº 709, de 17/10/1975",
+   "title": "Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social, com sede em São João da Boa Vista",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00710": {
+   "label": "Lei nº 710, de 17/10/1975",
+   "title": "Dá denominação de EEPG \"Prof. José do Amaral Mello\" ao antigo Grupo Escolar de Nova Galvão, na Capital.",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00711": {
+   "label": "Lei nº 711, de 17/10/1975",
+   "title": "Declara de utilidade pública o Instituto Bom Pastor, de São Paulo",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00712": {
+   "label": "Lei nº 712, de 17/10/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Modesto Bohrer\" ao Grupo Escolar de Vila Buscardi, em Taquaritinga",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42481",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00713": {
+   "label": "Lei nº 713, de 17/10/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"João Guidotti\" ao Grupo Escolar do Jardim Esplanada, em Piracicaba",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42492",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00714": {
+   "label": "Lei nº 714, de 17/10/1975",
+   "title": "Dá a denominação de \"Antonio de Queiroz\" ao Ginásio Esportes de Itapeva",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42504",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00715": {
+   "label": "Lei nº 715, de 17/10/1975",
+   "title": "Declara de utilidade pública o Consórcio Intermunicipal da Promoção Social da Região de Botucatu, com sede em Botucatu",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00716": {
+   "label": "Lei nº 716, de 17/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Nilza Costa Rodrigues\" ao Grupo Escolar de Álvares Florence.",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00717": {
+   "label": "Lei nº 717, de 17/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Maria Rodrigues Gonçalves\" ao Grupo Escolar do Bairro do Rodeio, em Moji das Cruzes.",
+   "kind": "law",
+   "enacted": "1975-10-17",
+   "published": "1975-10-18",
+   "url": "https://www.al.sp.gov.br/norma/42541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00718": {
+   "label": "Lei nº 718, de 24/10/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Disnei Antonio Monsani\" ao Grupo Escolar de Palmeira D'Oeste",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/46930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00719": {
+   "label": "Lei nº 719, de 24/10/1975",
+   "title": "Estabelece exigências para os postos de abastecimento, lavagem e lubrificação de veículos automotores obterem autorização de acesso às rodovias estaduais",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00720": {
+   "label": "Lei nº 720, de 24/10/1975",
+   "title": "Declara de utilidade pública o Centro de Orientação Familiar, com sede em Campinas",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42581",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00721": {
+   "label": "Lei nº 721, de 24/10/1975",
+   "title": "Declara de utilidade pública o Abrigo de Velhos Esperança, de Presidente Venceslau",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42593",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00722": {
+   "label": "Lei nº 722, de 24/10/1975",
+   "title": "Dá denominação de EEPG \"Lopes Trovão\" à Unidade Integrada de 1º Grau Grupo Escolar \"Lopes Trovão\" e 3º Ginásio Estadual de São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42605",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00723": {
+   "label": "Lei nº 723, de 24/10/1975",
+   "title": "Dá denominação de EEPG \"Prof. Geraldo Enéas de Campos\" ao antigo Grupo Escolar do Bairro Pau Preto, em Indaiatuba.",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42617",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00724": {
+   "label": "Lei nº 724, de 24/10/1975",
+   "title": "Declara de utilidade pública a Legião \"Armando Veloso\" de Redentores de Almas, de Campinas",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42629",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00725": {
+   "label": "Lei nº 725, de 24/10/1975",
+   "title": "Dá denominação de EEPG \"Marinha do Brasil\" à Unidade Integrada de 1º Grau Grupo Escolar da Ponte Rasa e Ginásio Estadual de Ponte Rasa, na Capital.",
+   "kind": "law",
+   "enacted": "1975-10-24",
+   "published": "1975-10-25",
+   "url": "https://www.al.sp.gov.br/norma/42641",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00727": {
+   "label": "Lei nº 727, de 28/10/1975",
+   "title": "Dá denominação de \"Dr. Abel Sader\" ao Centro de Saúde de Taiúva.",
+   "kind": "law",
+   "enacted": "1975-10-28",
+   "published": "1975-10-29",
+   "url": "https://www.al.sp.gov.br/norma/42665",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00728": {
+   "label": "Lei nº 728, de 30/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Therezinha Saccomano Passaro\" ao Grupo Escolar de Guapiára.",
+   "kind": "law",
+   "enacted": "1975-10-30",
+   "published": "1975-10-31",
+   "url": "https://www.al.sp.gov.br/norma/42677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00729": {
+   "label": "Lei nº 729, de 30/10/1975",
+   "title": "Dá denominação de EEPG \"Profª Maria Odila Guimarães Bueno\" à atual unidade integrada de 1º Grau Grupo Escolar de Brasílio Machado e Ginásio Estadual do Ipiranga, na Capital.",
+   "kind": "law",
+   "enacted": "1975-10-30",
+   "published": "1975-10-31",
+   "url": "https://www.al.sp.gov.br/norma/42689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00730": {
+   "label": "Lei nº 730, de 30/10/1975",
+   "title": "Cria o 4.° Ofício de Justiça na Comarca de Piracicaba e dá nova redação ao inciso IV do Artigo 2.° da <a target='_blank' class='anotacao-link' href='/norma/40897'>Lei n. 592, de 12 de dezembro de 1974</a>",
+   "kind": "law",
+   "enacted": "1975-10-30",
+   "published": "1975-10-31",
+   "url": "https://www.al.sp.gov.br/norma/42707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00732": {
+   "label": "Lei nº 732, de 31/10/1975",
+   "title": "Declara de utilidade pública a Associação Linense para Cegos, com sede em Lins",
+   "kind": "law",
+   "enacted": "1975-10-31",
+   "published": "1975-11-01",
+   "url": "https://www.al.sp.gov.br/norma/42731",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00733": {
+   "label": "Lei nº 733, de 31/10/1975",
+   "title": "Declara de utilidade pública a Faculdade de Belas Artes de São Paulo, com sede na Capital",
+   "kind": "law",
+   "enacted": "1975-10-31",
+   "published": "1975-11-01",
+   "url": "https://www.al.sp.gov.br/norma/42743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00734": {
+   "label": "Lei nº 734, de 31/10/1975",
+   "title": "Declara de utilidade pública a Sociedade \"Pró Infância e Juventude\", com sede em Sorocaba",
+   "kind": "law",
+   "enacted": "1975-10-31",
+   "published": "1975-11-01",
+   "url": "https://www.al.sp.gov.br/norma/42755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00736": {
+   "label": "Lei nº 736, de 05/11/1975",
+   "title": "Dá denominação de EEPSG \"Constante Ometto\" ao Colégio Estadual de Pradópolis.",
+   "kind": "law",
+   "enacted": "1975-11-05",
+   "published": "1975-11-06",
+   "url": "https://www.al.sp.gov.br/norma/42779",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00737": {
+   "label": "Lei nº 737, de 05/11/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Francisco Graziano\" ao Grupo Escolar do Bairro Nova Araras, em Araras",
+   "kind": "law",
+   "enacted": "1975-11-05",
+   "published": "1975-11-06",
+   "url": "https://www.al.sp.gov.br/norma/42790",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00738": {
+   "label": "Lei nº 738, de 05/11/1975",
+   "title": "Dá denominação de EEPG \"Prof. Antônio Nascimento\" ao antigo Grupo Escolar de Vila São Leopoldo, em São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1975-11-05",
+   "published": "1975-11-06",
+   "url": "https://www.al.sp.gov.br/norma/42802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1975-00686",
+   "short": "Lei 686/1975",
+   "title": "Lei nº 686, de 03/10/1975 (Retifica nome da entidade declarada de utilidade pública pela Lei n. 400, de 1.° de agosto de 1949)",
+   "url": "https://www.al.sp.gov.br/norma/42139",
+   "first_law": "lei-1975-00686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-686-03.10.1975.html",
+     "sha256": "a86216b642aa5c1d184c908be21513a7839d38f1a2689d8af29da1899c902b7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 686, DE 3 DE OUTUBRO DE 1975\nRetifica nome da entidade declarada de utilidade pública pela Lei n. 400, de 1.° de agosto de 1949\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica retificada para «Associação\nBeneficente dos Empregados da Companhia Docas de Santos», a\ndenominação da entidade considerada de utilidade\npública pelo Artigo 1.º da Lei n. 400, de 1.° de\nagosto de 1949.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 3 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicado na Assessoria Técnico-Legislativa, aos 3 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00687",
+   "short": "Lei 687/1975",
+   "title": "Lei nº 687, de 03/10/1975 (Dispensa da exigência da apresentação de programa de trabalho a colocação de servidor no Regime de Dedicação Exclusiva)",
+   "url": "https://www.al.sp.gov.br/norma/42151",
+   "first_law": "lei-1975-00687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-687-03.10.1975.html",
+     "sha256": "3d0ed71cb33a7de36f97de4916d0ab3e8c823fbc58aaa01d8f9704815bfb67dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 687, DE 3 DE OUTUBRO DE 1975\nDispensa da exigência de\napresentação de programa de trabalho a\ncolocação de servidor no Regime de\nDedicação Exclusiva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica dispensada da exigência de\napresentação de programa de trabalho a\ncolocação de servidor no Regime de\nDedicação Exclusiva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 3 de outubro de 1975.\nPAULO EGYDIO MARTINS\nAdhemar de Barros Filho\nSecretário da Administração\nPublicada na Assessoria Técnico-Legislativa, aos 3 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00688",
+   "short": "Lei 688/1975",
+   "title": "Lei nº 688, de 03/10/1975 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Serviço Assistencial de Menores de Bragança Paulista, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/42162",
+   "first_law": "lei-1975-00688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-688-03.10.1975.html",
+     "sha256": "bbb42c284705af1d6188075585e6f2b49633303cf0736e5c7023b6c1f56f6b70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 688, DE 3 DE OUTUBRO DE 1975\nAutoriza\na Fazenda do Estado a ceder, em comodato, ao Serviço\nAssistencial de Menores de Bragança Paulista, imóvel\nsituado nessa localidade\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo\nde 20 (vinte) anos, ao Serviço Assistencial de Menores, de\nBragança Paulista, imóvel com benfeitorias, situado\nnessa localidade, destinado ao desenvolvimento das atividades que lhe\nsão próprias, caracterizado na Planta n.º 4.157,\nda Procuradoria Geral do Estado, sendo o terreno assim descrito e\nconfrontado:\niniciam-se as divisas no ponto \"A\",\nlocalizado no alinhamento da Rua 13 de Maio, junto à divisa de\npropriedade da extinta Estrada de Ferro Bragantina; daí, segue\ncom o rumo 37°18'SW, pelo alinhamento da referida rua, na\nextensão de 111m (cento e onze metros), atingindo o ponto \"B\",\nlocalizado no término da Rua 13 de Maio; daí, segue o\nmesmo rumo pela extensão de 121m cento e vinte e um metros),\natingindo o ponto \"C\"; daí, deflete à direita\ne segue o rumo 45°18'NW, na extensão de 108,50m (cento e\noito metros e cinquenta centímetros) atingindo o ponto \"D\";\ndai, deflete à direita e segue o rumo 40º50'NE, pela\nextensão de 107,50m (cento e sete metros e cinquenta\ncentímetros atingindo o ponto \"E\", confrontando, do\nponto \"B\" ao \"E\", com terrenos pertencentes a\nAlfeu Glimelo. Do ponto \"E\", deflete à direita e\nsegue o rumo 52°35'SE na extensão de 77m (setenta e sete\nmetros) atingindo o ponto \"F\"; daí, deflete à\nesquerda e segue o rumo 41°04'NE na extensão de 38,90m\n(trinta e oito metros e noventa centímetros) atingindo o ponto\n\"G\"; daí, deflete à direita e segue o rumo\n54°24'SE na extensão de 7m (sete metros), atingindo o\nponto \"H\"; daí, deflete à esquerda e segue o\nrumo 64º58'NE na extensão de 17m (dezessete metros)\natingindo o ponto \"I\"; daí, deflete à\nesquerda e segue o rumo 48°55'NE na extensão de 25m (vinte\ne cinco metros) atingindo o ponto \"J\"; daí, deflete\nà esquerda e segue o rumo 41°20'NE na extensão de\n33m (trinta e três metros), atingindo o ponto \"A\",\norigem da presente descrição, encerrando esse perímetro\na área de 11.900m² (onze mil e novecentos metros\nquadrados), confrontando do ponto \"E\" ao ponto \"A\"\ncom terrenos pertencentes à extinta Estrada de Ferro\nBragantina.\nArtigo\n2.° -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nO imóvel objeto desta lei será restituído ao\nEstado, independentemente de indenização por quaisquer\nbenfeitorias, ao término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 3 de outubro de 1975.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nPublicada na Assessoria Técnico-Legislativa,\naos 3 de outubro de 1975.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00689",
+   "short": "Lei 689/1975",
+   "title": "Lei nº 689, de 07/10/1975 (Declara de utilidade pública a \"APAE - Associação de Pais e Amigos dos Excepcionais\", de Descalvado)",
+   "url": "https://www.al.sp.gov.br/norma/42174",
+   "first_law": "lei-1975-00689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-689-07.10.1975.html",
+     "sha256": "b002272af3a49c171415daffd99471f944ecb3a53a961dcf3576cc3296418d24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 689, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública a \"APAE - Associação de Pais e Amigos dos Excepcionais\" de Descalvado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo l.° - Fica declarada de utilidade pública a\n\"APAE - Associação de Pais e Amigos dos Excepcionais\" de\nDescalvado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00690",
+   "short": "Lei 690/1975",
+   "title": "Lei nº 690, de 07/10/1975 (Declara de utilidade pública a União Cultural Estudantil Tieteense - UCET, em Tietê)",
+   "url": "https://www.al.sp.gov.br/norma/42190",
+   "first_law": "lei-1975-00690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-690-07.10.1975.html",
+     "sha256": "eda9fa8c03fc2e598f7b03cde8424e6f6ccf9bdde7390ef9d8f3be522a9f2d20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 690, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública a União Cultural Estudantil Tieteense - UCET, com sede em Tietê\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a União Cultural Estudantil Tieteense - UCET, com sede em Tietê.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Admimstrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00691",
+   "short": "Lei 691/1975",
+   "title": "Lei nº 691, de 07/10/1975 (Dá denominação de EEPG \"Profª Annita Atalla\" ao atual Grupo Escolar - Ginásio de Vila Zelina, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/42202",
+   "first_law": "lei-1975-00691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-691-07.10.1975.html",
+     "sha256": "46b21875aeb8a52ee967d475e2061876af4141d7d3152ecba734f1bfc54475ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 691, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nAnnita Atalla\" ao Grupo Escolar-Ginásio de Vila Zelina, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof.ª Annita Atalla\" o atual Grupo Escolar-Ginásio de Vila Zelina, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00692",
+   "short": "Lei 692/1975",
+   "title": "Lei nº 692, de 07/10/1975 (Dá denominação de \"Dr. Frederico Navarro da Cruz\" ao Centro de Saúde de Jacareí.)",
+   "url": "https://www.al.sp.gov.br/norma/42214",
+   "first_law": "lei-1975-00692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-692-07.10.1975.html",
+     "sha256": "0d870f6f5a7b0266016d6b26064bf496a70a96ba80476d703647dc61951c1acb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 692, DE 7 DE OUTUBRO DE 1975\nDá a denominação de \"Dr. Frederico Navarro da Cruz\" ao Centro de Saúde de Jacareí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Frederico Navarro da Cruz\" o Centro de Saúde de Jacareí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00693",
+   "short": "Lei 693/1975",
+   "title": "Lei nº 693, de 07/10/1975 (Dá denominação de \"Prof. Gabriel da Silva\" à EEPG do Bairro da Ponte, em Atibaia.)",
+   "url": "https://www.al.sp.gov.br/norma/42226",
+   "first_law": "lei-1975-00693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-693-07.10.1975.html",
+     "sha256": "09708779a05b6fce4b65b6b648e4330bd5d659698d66e7a8104e6bc09f9dec3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 693, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de \"Prof .Gabriel da Silva\" à Escola Estadual\nde 1.° Grau do Bairro da Ponte, no Município de Atibaia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Gabriel da Silva\" a\nEscola Estadual de 1.° Grau do Bairro da Ponte, no Município\nde Atibaia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalacio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00694",
+   "short": "Lei 694/1975",
+   "title": "Lei nº 694, de 07/10/1975 (Dá denominação de EEPG \"Deputado Oswaldo de Carvalho\" ao 2º Grupo Escolar de Jales.)",
+   "url": "https://www.al.sp.gov.br/norma/42238",
+   "first_law": "lei-1975-00694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-694-07.10.1975.html",
+     "sha256": "91d1bd618b456afcdb2930f990b92a2b6da6625ae1801de9bd84b85591b10e97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 694, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Deputado\nOswaldo Carvalho\" ao 2.° Grupo Escolar de Jales\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Deputado Oswaldo Carvalho\" o 2.° Grupo Escolar de Jales.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00695",
+   "short": "Lei 695/1975",
+   "title": "Lei nº 695, de 07/10/1975 (Dá denominação de EEPG \"Profª Maura Arruda Guidolin\" ao atual Grupo Escolar do Jardim América, em Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/42250",
+   "first_law": "lei-1975-00695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-695-07.10.1975.html",
+     "sha256": "00b739d735dafbae60e994ee05794f77247d8fc7b3b1b9b55c0d9cf57f3a5583",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 695, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nMaura Arruda Guidolin\" ao atual Grupo Escolar do Jardim América,\nem Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Maura Arruda Guidolin\" o atual Grupo Escolar do Jardim\nAmérica em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00696",
+   "short": "Lei 696/1975",
+   "title": "Lei nº 696, de 07/10/1975 (Dá denominação de EEPG \"Profª Fleurides Cavallini Menechino\" ao Grupo Escolar - Ginásio de Adamantina.)",
+   "url": "https://www.al.sp.gov.br/norma/42262",
+   "first_law": "lei-1975-00696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-696-07.10.1975.html",
+     "sha256": "d2000409401a0ea0df511bc681103075a0ccade84d1d05e01bff4d7fff07c412",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 696, DE 7 DE OUTUBRO DE 1975\nDá a denominação de\nEscola Estadual de 1.° Grau \"Prof.ª Fleurides Cavallini\nMenechino» ao Grupo Escolar-Ginásio de Adamantina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Fleurides Cavallini Menechino\" o Grupo\nEscolar-Ginásio de Adamatina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJose Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00697",
+   "short": "Lei 697/1975",
+   "title": "Lei nº 697, de 07/10/1975 (Dá denominação de EEPG \"Alfredo Cesário de Oliveira\" ao Ginásio Industrial Estadual de Igarapava.)",
+   "url": "https://www.al.sp.gov.br/norma/42275",
+   "first_law": "lei-1975-00697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-697-07.10.1975.html",
+     "sha256": "e54cabea2980c6da4916e5b32e910a7476fcdf81e1cbf0198b812811bd34a72d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 697, DE 7 DE OUTUBRO DE 1975\nDá a denominação de\nEscola Estadual de 1.° Grau \"Alfredo Cesário de Oliveira\" ao\nGinásio Industrial Estadual de Igarapava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denommar-se Escola Estadual de 1.°\nGrau \"Alfredo Cesário de Oliveira\" o Ginásio Industrial\nEstadual de Igarapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretáio da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00698",
+   "short": "Lei 698/1975",
+   "title": "Lei nº 698, de 07/10/1975 (Declara de utilidade pública a \"Casa da Criança Julieta Marcondes Machado\", de Guarulhos)",
+   "url": "https://www.al.sp.gov.br/norma/42287",
+   "first_law": "lei-1975-00698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-698-07.10.1975.html",
+     "sha256": "6b24858d5319123517d6137e73fa9452f25144e2734404bbc7ffb5e6f87170af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 698, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública a \"Casa da Criança Julieta Marcondes Machado\", de Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Casa da Criança Julieta Marcondes Machado\", com sede em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00699",
+   "short": "Lei 699/1975",
+   "title": "Lei nº 699, de 07/10/1975",
+   "url": "https://www.al.sp.gov.br/norma/42299",
+   "first_law": "lei-1975-00699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-699-07.10.1975.html",
+     "sha256": "1ac354cdb6a4ec55f4ffd845ea0c5d5b4b6d95bd1999edb2064596563c68507e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 699, DE 7 DE OUTUBRO DE 1975\nAutoriza a Fazenda do Estado a\ncontratar a revogação das cláusulas de\ninalienabilidade e impenhorabilidade\nque gravam imóvel situado\nà Rua Afonso Celso n.º 695, em São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica a Fazenda do Estado autorizada a\ncontratar, com o proprietário do imóvel situado à Rua\nAfonso Celso n.º 695, em São Paulo, a\nrevogação das cláusulas de inalienabilidade e\nimpenhorabilidade que, conforme escritura de doação\nlavrada em 19 de janeiro de 1937, no 11.º Tabelião da\nCapital, gravam o referido imóvel.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00700",
+   "short": "Lei 700/1975",
+   "title": "Lei nº 700, de 07/10/1975 (Declara de utilidade pública o Conselho Particular da Sociedade de São Vicente de Paulo, em Votuporanga)",
+   "url": "https://www.al.sp.gov.br/norma/42330",
+   "first_law": "lei-1975-00700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-700-07.10.1975.html",
+     "sha256": "d3ecf9fe2c15b6e38c244ca65265a5506a678f0389a0e6f13c6f858b09c35c17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 700, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública o Conselho Particular da Sociedade de São Vicente de Paulo, com sede em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o\nConselho Particular da Sociedade de São Vicente de Paulo, com\nsede em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00701",
+   "short": "Lei 701/1975",
+   "title": "Lei nº 701, de 07/10/1975 (Dá denominação de \"Prof. José Geraldo de Lima\" à EEPG Praia do Sol, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/42342",
+   "first_law": "lei-1975-00701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-701-07.10.1975.html",
+     "sha256": "f061c297aece5237533ba8b8efcfcb5ddca1314fb723cf43ce4f4e55574d124b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 701, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de \"Prof. José Geraldo de Lima\"\nà Escola Estadual de 1.° Grau Praia do Sol, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. José Geraldo de Lima\" a Escola Estadual de 1.º Grau Praia do Sol, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrara em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Admimstrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00702",
+   "short": "Lei 702/1975",
+   "title": "Lei nº 702, de 07/10/1975 (Dá denominação de \"Dr. Paulo Borges de Oliveira\" à Rodovia que liga os Municípios de Guaíra e Miguelópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/42354",
+   "first_law": "lei-1975-00702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-702-07.10.1975.html",
+     "sha256": "45d1c2a4d4188705fe809882eeed489307ae46a857185424a2f34fc95fb190bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 702, DE 7 DE OUTUBRO DE 1975\nDá a\ndenominação de \"Dr. Paulo Borges de Oliveira\" à\nrodovia que liga os Municípios de Guaíra e Miguelópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Paulo Borges de\nOliveira\" a rodovia que liga os municípios de Guaíra e\nMiguelópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00703",
+   "short": "Lei 703/1975",
+   "title": "Lei nº 703, de 07/10/1975 (Declara de utilidade pública a Casa da Criança \"Jesus Gonçalves\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/42367",
+   "first_law": "lei-1975-00703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-703-07.10.1975.html",
+     "sha256": "e8896e3d8d1720be58760888e256036670149bc0413d25c5c2acf0f8bd666a37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 703, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Casa da Criança \"Jesus Gonçalves\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Casa da Criança \"Jesus Gonçalves\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00704",
+   "short": "Lei 704/1975",
+   "title": "Lei nº 704, de 07/10/1975 (Declara de utilidade pública o Grupo da Fraternidade \"Irmão Altino\", de Guaratinguetá)",
+   "url": "https://www.al.sp.gov.br/norma/42379",
+   "first_law": "lei-1975-00704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-704-07.10.1975.html",
+     "sha256": "67cb73ace9978bc53ae43c0e0a32b1b8420c9bdfccf45ce03b37e16d268d4334",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 704, DE 7 DE OUTUBRO DE 1975\nDeclara de utilidade pública o Grupo da Fraternidade \"Irmão Altino\", de Guaratinguetá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Grupo da Fraternidade \"Irmão Altino\", de Guaratinguetá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00705",
+   "short": "Lei 705/1975",
+   "title": "Lei nº 705, de 07/10/1975 (Estabelece que o uso de veículos oficiais somente será permitido para os fins que indica)",
+   "url": "https://www.al.sp.gov.br/norma/42391",
+   "first_law": "lei-1975-00705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-705-07.10.1975.html",
+     "sha256": "9bcd115bbe912353e73ef04787cdfbe9e3530d7bfae93252c2807041d15138b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 705, DE 7 DE OUTUBRO DE 1975\nEstabelece que o uso de veículos oficiais somente será permitido para os fins que indica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Vetado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - O uso dos veículos oficiais, de\nrepresentação e prestação de\nserviços, será permitido somente para os trabalhos\nrelativos aos serviços administrativos e de\nrepresentação dos Poderes Públicos a que\npertencem.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nNelson Gomes Teixeira\nSecretário da Fazenda\nPedro Tassinari Filho\nSecretário da Agricultura\nFrancisco Henrique Fernando de Barros\nSecretário de Obras e do Meio Ambiente\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nCoronel Antônio Erasmo Dias\nSecretário da Segurança Pública\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nJorge Maluly Neto\nSecretário Extraordinário de Relações de Trabalho\nAdhemar de Barros Filho\nSecretário da Administração\nWalter Sidney Pereira Leser\nSecretário da Saúde\nJorge Wilheim\nSecretário de Economia e Planejamento\nRaphael Baldacci Filho\nSecretário do Interior\nJosé Ephin Mindlin\nSecretário de Cultura, Ciência e Tecnologia\nRuy Silva, Secretário de Esportes e Turismo\nRoberto Cerqueira César\nSecretário Extraordinário dos Negócios Metropolitanos\nPéricles Eugênio da Silva Ramos\nRespondendo pelo Expediente da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 7 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00706",
+   "short": "Lei 706/1975",
+   "title": "Lei nº 706, de 17/10/1975 (Autoriza a Fazenda do Estado a alienar, por doação, ao Departamento de Estradas de Rodagem - DER, duas áreas de terras, situadas no Município de Itirapina)",
+   "url": "https://www.al.sp.gov.br/norma/42403",
+   "first_law": "lei-1975-00706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-706-17.10.1975.html",
+     "sha256": "d3bdfbe898752f55bc05f41a2d2417d6009833fc77e455c61c6c55ede1fc1e37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 706, DE 17 DE OUTUBRO DE 1975\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Departamento de Estradas de\nRodagem - DER, duas áreas de terras, situadas no\nMunicípio de Itirapina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar,\npor doação, ao Departamento de Estradas de Rodagem - DER,\nduas áreas de terras, situadas na Fazenda Santa Emília,\nMunicípio de Itirapina, destinadas à\nconstrução da estrada Itirapina-Analândia e acesso\nà Itirapina, caracterizadas nos desenhos n. 3544 e 3547, da\nProcuradoria Geral do Estado, assim descritas e confrontadas:\n1.ª\nfaixa - começa no ponto \"A\" - (PC) situado no alinhamento da\nestaca 78+0,40m, divisa do próprio estadual com terreno\npertencente à Prefeitura Municipal de Itirapina,\ndaí, segue em linha curva com o desenvolvimento de 491m\n(quatrocentos e noventa e um metros), até o ponto \"E\" - (PT),\ndaí, segue em linha reta na extensão de 220m (duzentos e\nvinte metros) - até o ponto \"C\"; daí, deflete à\ndireita e segue em linha reta na extensão de 15m (quinze\nmetros), até o ponto \"D\"; daí, deflete à esquerda\ne segue em linha reta na extensão de 497,63m (quatrocentos e\nnoventa e sete metros e sessenta e três centímetros),\naté o ponto \"E\" (PC), daí, segue em linha curva na\nextensão de 379,37m (trezentos e setenta e nove metros e trinta\ne sete centímetros), até o ponto \"F\" (PT); daí,\nsegue em linha reta na extensão de 240m duzentos e quarenta\nmetros), até o ponto \"G\", daí, deflete à esquerda\ne segue em linha reta na extensão de 15m (quinze metros),\naté o ponto \"H\", daí deflete à direita e segue em\nlinha reta na extensão de 447m (quatrocentos e quarenta e sete\nmetros), até o ponto \"I\", situado na cerca da antiga Companhia\nPaulista de Estradas de Ferro estaca 191+13,20m, sempre confrontando\ncom área pertencente à Secretaria da Agricultura; daí,\ndeflete à esquerda e pela cerca divisória da mesma Companhia,\nsegue na extensão de 68m (sessenta e oito metros), até o\nponto \"J\"; daí, deflete à esquerda e segue em linha reta\nna extensão de 496m (quatrocentos e noventa e seis metros),\naté o ponto \"K\"; daí, deflete à direita e segue em\nlinha reta na extensão de 15m (quinze metros), até o\nponto \"L\"; daí, deflete à esquerda e segue em linha reta\nna extensão de 240m (duzentos, e quarenta metros), até o\nponto \"M\" (PC); daí, segue em linha curva na extensão de\n340m (trezentos e quarenta metros), até o ponto \"N\" (PT) estaca\n137+17,63m; daí, segue em linha reta na extensão de\n497,63m (quatrocentos e noventa e sete metros e sessenta e três\ncentímetros), até o ponto \"O\", daí, deflete\nà esquerda e segue em linha reta na extensão de 15m\n(quinze metros) até o ponto \"P\"; daí, deflete à\ndireita e segue em linha reta na extensão de 220m (duzentos e\nvinte metros), até o ponto \"Q\" (PC); daí, segue em linha\ncurva com o desenvolvimento de 475,37m (quatrocentos e setenta e cinco\nmetros e trinta e sete centímetros), até o ponto \"R\" (PT)\nsituado no alinhamento da estaca 78+0,40m, divisa com a Prefeitura\nMunicipal de Itirapina, sempre confrontando com terras da Secretaria da\nAgricultura (S.F.E); daí, deflete à esquerda e segue pela\nlinha divisória, confrontando com a Prefeitura Municipal de\nItirapina, na extensão de 76m (setenta e seis metros),\naté o porto \"A\" início da presente descrição,\nabrangendo a área de 113.640m² (cento e treze mil seiscentos e\nquarenta metros quadrados).\n2.ª faixa - começa no ponto \"A\", situado na altura do\nquilômetro 163+ 3,81m da Estrada de Rodagem que vai de Brotas\na Analândia, alinhamento da estaca 8+12m (PC); daí,\nsegue em linha curva na extensão de 55m (cinquenta e cinco\nmetros), até o ponto \"B\" (PT); daí, segue em linha reta\nna extensão de 210m (duzentos e dez metros), até o ponto\n\"C\" (PC); daí, segue em linha curva na extensão de 190m\n(cento e noventa metros), até o ponto \"D\" (PT), daí,\nsegue em linha reta na extensão de 55m (cinquenta e cinco\nmetros), até o ponto \"E\", confrontando com terras do Governo do\nEstado (Secretaria da Agricultura), ponto situado no alinhamento da\nestaca n. 42 sobre um córrego existente denominado\nCórrego Tibiriçá ou Água Branca, divisa com\na Prefeitura Municipal de Itirapina; daí, deflete à\nesquerda pelo córrego e segue em linha reta na extensão\nde 30m (trinta metros), até o ponto \"F\", confrontando com a\nPrefeitura Municipal de Itirapina; daí, deflete à\nesquerda e segue em linha reta na extensão de 50m (cinquenta\nmetros), até o ponto \"G\" (PC); daí segue em linha curva\nna extensão de 176m (cento e setenta e seis metros), até\no ponto \"H\" (PT); daí, segue em linha reta na extensão de\n480m (quatrocentos e oitenta metros), até o ponto \"I\" situado no\nalinhamento da Estrada de Rodagem de Brotas a Analândia,\nconfrontando sempre com terras da Secretaria da Agricultura;\ndaí, deflete à esquerda e segue pelo alinhamento desta\nmesma estrada pela estaca 8+12m, na extensão de 270m\n(duzentos e setenta metros), até o ponto \"A\", inicio da presente\ndescrição abrangendo a área de 23.070m²\n(vinte e três mil e setenta metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nRoberto Cano de Arruda\nRespondendo pelo Expediente da Secretaria da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 706, DE 17 DE OUTUBRO DE 1975\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Departamento de Estradas de\nRodagem - DER, duas áreas de terras, situadas no\nMunicípio de Itirapina\nRetificação\nLeia-se como segue e não como foi publicado:\nArtigo 1.º -\nNa 1.ª linha -\n«... Fazenda do Estado autorizada a alienar,...»\nNa 1.ª faixa -\n4.ª linha -\n«..., até o ponto «B» - (PT); daí,...»\n5.ª linha -\n«... de 220 m (duzentos e vinte metros),...»\n11.ª linha -\n«... de 240m (duzentos e quarenta metros),...»\n13.ª linha -\n«..., até o ponto «H»; daí,...»\n20.ª linha -\n«..., até o ponto «k»; daí,...»\n35.ª linha -\n«..., até o ponto «A», início ...»\nNa 2.ª faixa -\n2.ª linha -\n«... + 3,81 m, ...»\n3.ª linha -\n«... 8 + 12 m ...»\n19.ª linha -\n«... estaca 8 + 12 m ...»\n«Palácio dos Bandeirantes, aos...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00707",
+   "short": "Lei 707/1975",
+   "title": "Lei nº 707, de 17/10/1975 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Banco do Estado de São Paulo S. A., área construída, situada na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/42416",
+   "first_law": "lei-1975-00707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-707-17.10.1975.html",
+     "sha256": "8eac062dd5b2bd805104d39fa9fe493f69a8d73ae9cccc42230ecb977fdeb534",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 707, DE 17 DE OUTUBRO DE 1975\nAutoriza\na Fazenda do Estado a ceder, em comodato, ao Banco do Estado de São\nPaulo S. A., área construída, situada na Capital\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo\nde 20 (vinte) anos, ao Banco do Estado de São Paulo S A., área\nconstruída com 515,57m² (quinhentos e quinze metros\nquadrados e cinquenta e sete decímetros quadrados), localizada\nna sobreloja do edifício do Departamento Estadual de Trânsito\n- DETRAN, no Parque do Ibirapuera, nesta Capital destinada à\ninstalação de posto de prestação de\nserviços bancários, caracterizada no Desenho n.º\n3857, da Procuradoria Geral do Estado, assim descrita e\nconfrontada:\ninicia no ponto «A», situado na\nlaje do piso da sobreloja, junto ao gradil e futura porta de entrada\nda agência; deste ponto, com a distância de 10,15m (dez\nmetros e quinze centímetros) em linha reta, acompanhando um\ngradil de proteção até o ponto «B»;\ndaí, deflete à direita e segue em linha reta ainda pelo\ngradil de proteção com uma distância de 8,25m\n(oito metros e vinte e cinco centímetros) até o ponto\n«C», situado junto à parede fronteiriça de\nvedação do prédio; daí, deflete à\nesquerda e segue em linha reta por essa parede com uma distância\nde 29,20m (vinte e nove metros e vinte centímetros) até\no ponto «B» situado na parede lateral direita de vedação\ndo prédio de quem de frente olha para o mesmo; daí\ndeflete à esquerda e segue em linha reta por essa parede\nlateral na distância de 12,28m (doze metros e vinte e oito\ncentímetros) até o ponto «E», situado na\nparede de vedação dos fundos do prédio. Do ponto\n«E» deflete à esquerda e segue em linha reta pela\nparede de vedação com uma distância de 33,04m\n(trinta e três metros e quatro centímetros) até o\nponto «F»; daí, deflete à direita e segue\nem linha reta, ainda pela parede de vedação do prédio\ncom a distância de 5,75m (cinco metros e setenta e cinco\ncentímetros) até o ponto «G»; daí,\ndeflete à direita e segue em linha reta pela mesma parede com\numa distância de 0,58m (cinquenta e oito centímetros)\naté o ponto «H», ponto este, situado no início\nde uma curva; deste ponto ainda pela parede de vedação,\ncom um desenvolvimento (curva) de 8,92m (oito metros e noventa e dois\ncentímetros), até o ponto «I» final da\ncurva; deste ponto, segue em linha reta e ainda pela mesma parede com\numa distância de 1,32m (um metro e trinta e dois centímetros),\naté o ponto «J», deixando neste ponto a parede de\nvedação dos fundos; daí, deflete à\nesquerda e segue em linha reta, por uma parede interna, que confronta\ncom os elevadores, com uma distância de 3,25m (três\nmetros e vinte e cinco centímetros) até o ponto «K»;\ndaí, deflete à direita e segue em linha reta com a\ndistância de 0,65m (sessenta e cinco centímetros), até\no ponto «L»; daí, deflete à esquerda e\nsegue em linha reta com uma distância de 2,18m (dois metros e\ndezoito centímetros) até o ponto «M»; daí,\ndeflete à direita, e segue em linha reta até o ponto\n«N» com uma distância de 6,55m (seis metros e\ncinquenta e cinco centímetros) sendo que neste ponto começa\nnovamente a parede lateral de vedação ao prédio.\nDeste ponto, deflete à esquerda e segue em linha reta pela\nparede de vedação com uma distância de 5,40m\n(cinco metros e quarenta centímetros) até o ponto «O»;\ndaí, deflete à direita e segue em linha reta com uma\ndistância de 1m (um metro), pela mesma parede, até o\nponto «P», terminando neste ponto a parede de vedação\ndo prédio; daí, deflete à esquerda e segue por\numa linha reta imaginária que corta a área de\ncirculação (futura entrada da agência) com uma\ndistância de 4,73m (quatro metros e setenta e três\ncentímetros) até o ponto «A» início\nda presente descrição, encerrando a área\nconstruída de 515,57m²\n(quinhentos\ne quinze metros quadrados e cinquenta e sete decímetros\nquadrados).\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncaso de inadimplemento, será o ajuste rescindido\nindependentemente de indenização por quaisquer\nbenfeitorias realizadas.\nArtigo\n3.º -\nO imóvel a que se refere esta lei será restituído\nao Estado, independentemente de indenização por\nquaisquer benfeitorias, ao término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça.\nAntonio Erasmo Dias\nSecretário da\nSegurança Pública.\nPublicada na Assessoria\nTécnico-Legislativa, aos 17 de outubro de 1975.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI\nN. 707, DE 17 DE OUTUBRO DE 1975\nAutoriza a\nFazenda do Estado a ceder, em comodato, ao Banco do Estado de São\nPaulo S.A., área construída, situada na Capital\nRetificação\nLeia-se como\nsegue e não como foi publicado:\nNo artigo 1.º\nNa\n2.ª linha - «comodato, pelo...»\n3.ª linha -\n«... com 515,57m2 (quinhentos e quinze metros...), ...»\n6.ª linha - «... Capital, destinada ...»\n13.ª\nlinha - «... reta, ainda ...»\n17.ª linha - «...\no ponto «D», situado ...»\n18.ª linha -\n«... o mesmo; daí, deflete ...»\n26.ª\nlinha - «... linha reta, pela ...»\n39.ª linha -\n«... o ponto «N». com ...»\n40.ª\nlinha - «... centímetros), sendo ...»\n«Palácio\ndos Bandeirantes, aos ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00708",
+   "short": "Lei 708/1975",
+   "title": "Lei nº 708, de 17/10/1975 (Declara de utilidade pública o \"Nosso Ninho Therezinha Maria Auxiliadora\" de Araraquara)",
+   "url": "https://www.al.sp.gov.br/norma/42428",
+   "first_law": "lei-1975-00708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-708-17.10.1975.html",
+     "sha256": "203f3a5c99c76a8bf558c0a3e90ad9c143f17112db6f475912cca121b8aab571",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 708, DE 17 DE OUTUBRO DE 1975\nDeclara de utilidade pública o «Nosso Ninho Therezinha Maria Auxiliadora», de Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o «Nosso Ninho Therezinha Maria Auxiliadora», de Araraquara\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00709",
+   "short": "Lei 709/1975",
+   "title": "Lei nº 709, de 17/10/1975 (Declara de utilidade pública o Consórcio Intermunicipal de Promoção Social, com sede em São João da Boa Vista)",
+   "url": "https://www.al.sp.gov.br/norma/42440",
+   "first_law": "lei-1975-00709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-709-17.10.1975.html",
+     "sha256": "432988e6317325de179cc64ee36530310ab5a395ad5064ecf3c841b0b98cdefb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 709, DE 17 DE OUTUBRO DE 1975\nDeclara de utilidade\npública o Consórcio Intermunicipal de\nPromoção Social, com sede em São João da\nBoa Vista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Consórcio Intermunicipal de Promoção Social, com\nsede em São João da Boa Vista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00710",
+   "short": "Lei 710/1975",
+   "title": "Lei nº 710, de 17/10/1975 (Dá denominação de EEPG \"Prof. José do Amaral Mello\" ao antigo Grupo Escolar de Nova Galvão, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/42456",
+   "first_law": "lei-1975-00710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-710-17.10.1975.html",
+     "sha256": "edfb6aa633409605cfa664d951fa78e4677fb6a22ca13f41e1d37db16c7bd8c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 710, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof. José do Amaral Mello» ao antigo Grupo Escolar\nde Nova Galvão, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof. José do Amaral Mello» o antigo Grupo\nEscolar de Nova Galvão, da 9.ª Delegacia de Ensino\nBásico na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00711",
+   "short": "Lei 711/1975",
+   "title": "Lei nº 711, de 17/10/1975 (Declara de utilidade pública o Instituto Bom Pastor, de São Paulo)",
+   "url": "https://www.al.sp.gov.br/norma/42469",
+   "first_law": "lei-1975-00711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-711-17.10.1975.html",
+     "sha256": "5293f6900f22e010b526afcd0060abb4ab10ad9c8629f4a46f59e964b0597d38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 711, DE 17 DE OUTUBRO DE 1975\nDeclara de utilidade pública o Instituto Bom Pastor, de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Instituto Bom Pastor, de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00712",
+   "short": "Lei 712/1975",
+   "title": "Lei nº 712, de 17/10/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Modesto Bohrer\" ao Grupo Escolar de Vila Buscardi, em Taquaritinga)",
+   "url": "https://www.al.sp.gov.br/norma/42481",
+   "first_law": "lei-1975-00712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-712-17.10.1975.html",
+     "sha256": "df3619b68f55bb171664992bdded4720011a9f957c075395c217bce174fbc0a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 712, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. Modesto Bohrer» ao Grupo Escolar de Vila Buscardi,\nem Taquaritinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau «Prof. Modesto Bohrer» o Grupo Escolar de Vila\nBuscardi, em Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Está lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 712, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof. Modesto Bohrer» ao Grupo Escolar de Vila Buscardi,\nem Taquaritinga\nRetificação\nOnde se lê:\n«Publicada na ...\nNelson Peterson da Costa, Diretor...»\nLeia-se:\n«Publicada na ...\nNelson Petersen da Costa, Diretor...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00713",
+   "short": "Lei 713/1975",
+   "title": "Lei nº 713, de 17/10/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"João Guidotti\" ao Grupo Escolar do Jardim Esplanada, em Piracicaba)",
+   "url": "https://www.al.sp.gov.br/norma/42492",
+   "first_law": "lei-1975-00713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-713-17.10.1975.html",
+     "sha256": "1e294df0a04c243d80de59c3fcbc6aab638e49ff2847c081b0ee8833af11232e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 713, DE 17 DE OUTUBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º Grau «João\nGuidotti» ao Grupo Escolar do Jardim Esplanada, em Piracicaba\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Passa a denominar-se Escola Estadual de 1.º Grau\n«João Guidotti» o Grupo Escolar do Jardim\nEsplanada, em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO\nEGYDIO MARTINS\nJosé Bonifácio Coutinho\nNogueira\nSecretário da Educação\nPublicada\nna Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI\nN. 713, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau «João\nGuidotti» ao Grupo Escolar do Jardim Esplanada, em Piracicaba\nRetificação\nOnde se lê:\n«Publicada na ...\nNelson Peterson da Costa, Diretor...»\nLeia-se:\n«Publicada na...\nNelson Petersen da Costa,\nDiretor...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00714",
+   "short": "Lei 714/1975",
+   "title": "Lei nº 714, de 17/10/1975 (Dá a denominação de \"Antonio de Queiroz\" ao Ginásio Esportes de Itapeva)",
+   "url": "https://www.al.sp.gov.br/norma/42504",
+   "first_law": "lei-1975-00714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-714-17.10.1975.html",
+     "sha256": "5b5f2c90c7a83ed07deff95bc5d745c44c3c8f2d12cc23861d66592406ac3d2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 714, DE 17 DE OUTUBRO DE 1975\nDá a denominação de «Antonio de Queiroz» ao Ginásio de Esportes de Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Antonio de Queiroz» o Ginásio de Esportes de Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nRuy Silva\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 714, DE 17 DE OUTUBRO DE 1975\nDá a denominação de «Antonio de Queiroz» ao Ginásio Esportes de Itapeva\nRetificação\nNa Ementa:\nOnde se lê:\n«Dá a denominação de... ao Ginásio Esportes...»\nLeia-se:\n«Dá a denominação de... ao Ginásio de Esportes...»\nOnde se lê:\n«Publicada na...\nNelson Peterson da Costa, Diretor...»\nLeia-se:\n«Publicada na...\nNelson Petersen da Costa, Diretor...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00715",
+   "short": "Lei 715/1975",
+   "title": "Lei nº 715, de 17/10/1975 (Declara de utilidade pública o Consórcio Intermunicipal da Promoção Social da Região de Botucatu, com sede em Botucatu)",
+   "url": "https://www.al.sp.gov.br/norma/42517",
+   "first_law": "lei-1975-00715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-715-17.10.1975.html",
+     "sha256": "78fa975ce530d9a29b676b977e8e196e7c652fed2f6fe3fb7201c1ea58f3cbcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 715, DE 17 DE OUTUBRO DE 1975\nDeclara de utilidade\npública o Consórcio Intermunicipal da\nPromoção Social da Região de Botucatu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarado de utilidade pública o\nConsórcio Intermunicipal da Promoção Social da\nRegião de Botucatu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa Aos 17 de outubro de 1975\nNelson Petersen da Costa\nDiretor Administrativo - Substo.\nLEI N. 715, DE 17 DE OUTUBRO DE 1975\nDeclara de utilidade\npública o Consórcio Intermunicipal da\nPromoção Social da Região de Botucatu\nRetificação\nOnde se lê:\n«Mario de Moraes Altenfelder Silva, Secretátrio da Promoção Social».\nLeia-se:\n«Mário de Moraes Altenfelder Silva, Secretário da Promoção Social».\nOnde se lê:\n«Nelson Peterson da Cosa, Diretor Administrativo - Substo.»\nLeia-se:\n«Nelson Petersen da Costa, Diretor Administrativo - Substo.»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00716",
+   "short": "Lei 716/1975",
+   "title": "Lei nº 716, de 17/10/1975 (Dá denominação de EEPG \"Profª Nilza Costa Rodrigues\" ao Grupo Escolar de Álvares Florence.)",
+   "url": "https://www.al.sp.gov.br/norma/42529",
+   "first_law": "lei-1975-00716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-716-17.10.1975.html",
+     "sha256": "c3999b078e759cce20af993477187d5c2611d823e5bb25706a45f25a583ce652",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 716, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Nilza Costa Rodrigues\" ao Grupo Escolar de Álvares\nFlorence\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof.ª Nilza Costa Rodrigues\" o Grupo Escolar de\nÁlvares Florence.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00717",
+   "short": "Lei 717/1975",
+   "title": "Lei nº 717, de 17/10/1975 (Dá denominação de EEPG \"Profª Maria Rodrigues Gonçalves\" ao Grupo Escolar do Bairro do Rodeio, em Moji das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/42541",
+   "first_law": "lei-1975-00717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-717-17.10.1975.html",
+     "sha256": "80d6ff75f6126e0e241fd97e0fe76a42fd214afeea225f42ccb3dc681fc539da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 717, DE 17 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nMaria Rodrigues Gonçalves\" ao Grupo Escolar do Bairro do Rodeio,\nem Mogi das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Maria Rodrigues Gonçalves\" o Grupo Escolar do\nBairro do Rodeio, em Mogi das Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes. 17 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00718",
+   "short": "Lei 718/1975",
+   "title": "Lei nº 718, de 24/10/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Disnei Antonio Monsani\" ao Grupo Escolar de Palmeira D'Oeste)",
+   "url": "https://www.al.sp.gov.br/norma/46930",
+   "first_law": "lei-1975-00718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-718-24.10.1975.html",
+     "sha256": "a47e4f770abdf0479107d18523d33585d9689521ef792aa0fa625dc6d72d41cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 718, DE 24 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.\nDisnei Antonio Monsani\" ao Grupo Escolar de Palmeira D'Oeste\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau \"Prof. Disnei Antonio Monsani\" o Grupo Escolar de Palmeira D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\nLEI N. 718, DE 24 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. Disnei Antonio Monsani» ao Grupo de Palmeira D'Oeste\nRetificação\nNa Ementa\nOnde se lê:\n«Dá a denominação ... «Prof. Disnei Antonio Monsani» ao ...»\nLeia-se:\n«Dá a denominação ... «Prof. Disnei Antonio Monzani» ao ...»\nOnde se lê:\n«Publicado na ... Nelson Peterson da Costa ...»\nLeia-se:\n«Publicado na ... Nelson Petersen da Costa ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00719",
+   "short": "Lei 719/1975",
+   "title": "Lei nº 719, de 24/10/1975 (Estabelece exigências para os postos de abastecimento, lavagem e lubrificação de veículos automotores obterem autorização de acesso às rodovias estaduais)",
+   "url": "https://www.al.sp.gov.br/norma/42563",
+   "first_law": "lei-1975-00719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-719-24.10.1975.html",
+     "sha256": "a29f37dd006011992a27b0b188d57d93657474b8b3fdbcaf57ff03365b183bab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 719, DE 24 DE OUTUBRO DE 1975\nEstabelece exigências para\nos postos de abastecimento, lavagem e lubrificação de\nveículos automotores obterem autorização de acesso\nàs rodovias estaduais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os postos de abastecimento, lavagem e\nlubrificação de veículos automotores, a serem\nconstruídos em terrenos contíguos às faixas de domínio ou\nposse do Estado, somente poderão obter autorização\nde acesso às rodovias estaduais quando, cumpridas as demais\nexigências legais ou regulamentares, possuam, ainda, áreas\ninteiramente cobertas para suas instalações, notadamente\nas bombas de óleo e gasolina.\nParágrafo único -\nOs postos já em funcionamento deverão adaptar-se, no\nprazo de 24 (vinte e quatro) meses, as exigências deste artigo,\nsob pena de cassação das autorizações\nanteriormente concedidas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 719, DE 24 DE OUTUBRO DE 1975\nEstabelece exigências para\nos postos de abastecimento, lavagem e lubrificação de\nveículos automotores obterem autorização de acesso\nàs rodovias estaduais\nRetificação\nOnde se lê:\n«Publicada na ... Nelson Peterson da Costa ...»\nLeia-se:\n«Publicada na ... Nelson Petersen da Costa ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00720",
+   "short": "Lei 720/1975",
+   "title": "Lei nº 720, de 24/10/1975 (Declara de utilidade pública o Centro de Orientação Familiar, com sede em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/42581",
+   "first_law": "lei-1975-00720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-720-24.10.1975.html",
+     "sha256": "19cb38d685b8355240af8127238901743709d699e1b29dcabcbc925c3d17ef32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 720, DE 24 DE OUTUBRO DE 1975\nDeclara de utilidade pública o Centro de Orientação Familiar, com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro de Orientação Familiar, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00721",
+   "short": "Lei 721/1975",
+   "title": "Lei nº 721, de 24/10/1975 (Declara de utilidade pública o Abrigo de Velhos Esperança, de Presidente Venceslau)",
+   "url": "https://www.al.sp.gov.br/norma/42593",
+   "first_law": "lei-1975-00721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-721-24.10.1975.html",
+     "sha256": "98e137711478ccb60730c04634e22b48f851f94b43176a838f9da7746de4ff29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 721, DE 24 DE OUTUBRO DE 1975\nDeclara de utilidade pública o Abrigo de Velhos Esperança, de Presidente Venceslau\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Abrigo de Velhos Esperança, de Presidente Venceslau.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00722",
+   "short": "Lei 722/1975",
+   "title": "Lei nº 722, de 24/10/1975 (Dá denominação de EEPG \"Lopes Trovão\" à Unidade Integrada de 1º Grau Grupo Escolar \"Lopes Trovão\" e 3º Ginásio Estadual de São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/42605",
+   "first_law": "lei-1975-00722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-722-24.10.1975.html",
+     "sha256": "a2d214de6602b4cec8035defb003b0df5bec5695a96212f6cadb6f864ca336d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 722, DE 24 DE OUTUBRO DE 1975\nDá a denominação de Escola\nEstadual de 1.º Grau \"Lopes Trovão\" à Unidade Integrada de 1.º Grau\nGrupo Escolar \"Lopes Trovão\"\ne 3.º Ginásio Estadual de São Bernardo do\nCampo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.º Grau\n\"Lopes Trovão\" a Unidade Integrada de 1.º Grau Grupo Escolar \"Lopes\nTrovão\" e 3.º Ginásio Estadual de São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00723",
+   "short": "Lei 723/1975",
+   "title": "Lei nº 723, de 24/10/1975 (Dá denominação de EEPG \"Prof. Geraldo Enéas de Campos\" ao antigo Grupo Escolar do Bairro Pau Preto, em Indaiatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/42617",
+   "first_law": "lei-1975-00723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-723-24.10.1975.html",
+     "sha256": "33b9410f1dc15a000f6458d390b9ab59640e190659da02207a4ce1e6e1eb119e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 723, DE 24 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof. Geraldo Enéas de Campos» ao antigo Grupo\nEscolar do Bairro Pau Preto, em Indaiatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Prof. Geraldo Enéas de Campos» o\nantigo Grupo Escolar do Bairro Pau Preto, em Indaiatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPúblicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00724",
+   "short": "Lei 724/1975",
+   "title": "Lei nº 724, de 24/10/1975 (Declara de utilidade pública a Legião \"Armando Veloso\" de Redentores de Almas, de Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/42629",
+   "first_law": "lei-1975-00724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-724-24.10.1975.html",
+     "sha256": "8a72be358bac84c5cefa08f1a9c183c4fb2db4bbbaa55414965d974d994ced1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 724, DE 24 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Legião «Armando Veloso» de Redentores de Almas, de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\nLegião «Armando Veloso» de Redentores de Almas, com\nsede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Adimnistrativo - Subst.\nLEI N. 724, DE 24 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Legião «Armando Veloso» de Redentores de Almas, de Campinas\nRetificação\nOnde se lê:\n«Artigo 1.º - É declara de ...\nLeia-se:\n«Artigo 1.º - É declarado de ...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00725",
+   "short": "Lei 725/1975",
+   "title": "Lei nº 725, de 24/10/1975 (Dá denominação de EEPG \"Marinha do Brasil\" à Unidade Integrada de 1º Grau Grupo Escolar da Ponte Rasa e Ginásio Estadual de Ponte Rasa, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/42641",
+   "first_law": "lei-1975-00725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-25",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-725-24.10.1975.html",
+     "sha256": "fcdc30734548347d411866b4c94da7eb4c9b1362666f9b379cde83abb55282bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 725, DE 24 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Marinha do Brasil» à Unidade Integrada de 1.°\nGrau Grupo Escolar da Ponte Rasa\ne Ginásio Estadual da Ponte\nRasa, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Marinha do Brasil» a Unidade Integrada de 1.°\nGrau Grupo Escolar da Ponte Rasa e Ginásio Estadual da Ponte\nRasa, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 24 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00727",
+   "short": "Lei 727/1975",
+   "title": "Lei nº 727, de 28/10/1975 (Dá denominação de \"Dr. Abel Sader\" ao Centro de Saúde de Taiúva.)",
+   "url": "https://www.al.sp.gov.br/norma/42665",
+   "first_law": "lei-1975-00727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-727-28.10.1975.html",
+     "sha256": "5eb0fc41e5dfb9f8f713ba29c171e6c137d0b672591a8293ae04660854b50133",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 727, DE 28 DE OUTUBRO DE 1975\nDá a denominação de «Dr. Abel Sader», ao Centro de Saúde de Taiúva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Dr. Abel Sader» o Centro de Saúde de Taiúva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de outubro de 1975\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 28 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00728",
+   "short": "Lei 728/1975",
+   "title": "Lei nº 728, de 30/10/1975 (Dá denominação de EEPG \"Profª Therezinha Saccomano Passaro\" ao Grupo Escolar de Guapiára.)",
+   "url": "https://www.al.sp.gov.br/norma/42677",
+   "first_law": "lei-1975-00728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-728-30.10.1975.html",
+     "sha256": "a54806653e2af457d19b02b1ee9b911f6741488267d8eb8e337d4c0a0b0a41d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 728, DE 30 DE OUTUBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Therezinha Saccomano Passaro\" ao Grupo Escolar de Guapiara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Therezinha Saccomano Passaro\" o Grupo Escolar de Guapiara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00729",
+   "short": "Lei 729/1975",
+   "title": "Lei nº 729, de 30/10/1975",
+   "url": "https://www.al.sp.gov.br/norma/42689",
+   "first_law": "lei-1975-00729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-729-30.10.1975.html",
+     "sha256": "8310955a19ddd721558b21cc8e3486a65dc15b426d4b4195874d4e99da2af3f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 729, DE 30 DE OUTUBRO DE 1975\nDá\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nMaria Odila Guimarães Bueno\" à atual Unidade Integrada de\n1.º Grau Grupo Escolar de Vila Brasílio Machado e\nGinásio Estadual do Ipiranga, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof.ª Maria Odila Guimarães Bueno\" a atual\nUnidade Integrada de 1.º Grau Grupo Escolar de Vila\nBrasílio Machado e Ginásio Estadual do Ipiranga, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1975\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00730",
+   "short": "Lei 730/1975",
+   "title": "Lei nº 730, de 30/10/1975",
+   "url": "https://www.al.sp.gov.br/norma/42707",
+   "first_law": "lei-1975-00730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-730-30.10.1975.html",
+     "sha256": "9863390be2c327c62b220b12de1aa22032a8159b3f171ee06b04799c593d2a8c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 730, DE 30 DE OUTUBRO DE 1975\nCria o 4.° Ofício de\nJustiça na Comarca de Piracicaba e dá nova redação\nao inciso IV do Artigo 2.° da Lei n. 592, de 12 de dezembro de\n1974\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica criado, na Comarca de Piracicaba, o\n4.° Ofício de Justiça, como anexo do 4.º\nCartório de Notas, passando a denominar-se \"4.°\nCartório de Notas e Oficio de Justiça da Comarca de\nPiracicaba\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - O inciso IV do Artigo 2.° da Lei n. 592, de 12 de dezembro de 1974, fica assim redigido:\n\"IV - 3.° Oficio de Justiça, como anexo do 3.°\nCartório de Notas, a denominar-se \"3.º Cartório de\nNotas e Oficio de Justiça da Comarca de Marília\".\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00732",
+   "short": "Lei 732/1975",
+   "title": "Lei nº 732, de 31/10/1975 (Declara de utilidade pública a Associação Linense para Cegos, com sede em Lins)",
+   "url": "https://www.al.sp.gov.br/norma/42731",
+   "first_law": "lei-1975-00732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-732-31.10.1975.html",
+     "sha256": "575ee5a017483be61563d65a947c6753fcf6661f8d0bad68e1455c17eae3de92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 732, DE 31 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Associação Linense para Cegos, com sede em Lins\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Associação Linense para Cegos, com sede em Lins.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 31 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00733",
+   "short": "Lei 733/1975",
+   "title": "Lei nº 733, de 31/10/1975 (Declara de utilidade pública a Faculdade de Belas Artes de São Paulo, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/42743",
+   "first_law": "lei-1975-00733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-733-31.10.1975.html",
+     "sha256": "b49b33049cc2de9e4b51618e3b061edd5465adc185139f6b966ef4cd61caa447",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 733, DE 31 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Faculdade de Belas Artes de São Paulo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Faculdade de Belas Artes de São Paulo, com sede em São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria-Técnico-Legislativa, aos 31 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00734",
+   "short": "Lei 734/1975",
+   "title": "Lei nº 734, de 31/10/1975 (Declara de utilidade pública a Sociedade \"Pró Infância e Juventude\", com sede em Sorocaba)",
+   "url": "https://www.al.sp.gov.br/norma/42755",
+   "first_law": "lei-1975-00734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-734-31.10.1975.html",
+     "sha256": "d0fc16d6c162ecf8b52163957d347ca10f05bd164c89a4c0518221e071a0cb3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 734, DE 31 DE OUTUBRO DE 1975\nDeclara de utilidade pública a Sociedade \"Pró Infância e Juventude\", com sede em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Sociedade «Pró Infância e Juventude», com\nsede em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 31 de outubro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislatava, aos 31 de outubro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00736",
+   "short": "Lei 736/1975",
+   "title": "Lei nº 736, de 05/11/1975 (Dá denominação de EEPSG \"Constante Ometto\" ao Colégio Estadual de Pradópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/42779",
+   "first_law": "lei-1975-00736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-736-05.11.1975.html",
+     "sha256": "2f9bf1b5fbc7f774ba23c0223d8fffb6b8de28e03598e370a22ceddc4a837f0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 736, DE 5 DE NOVEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º e 2.°\nGraus \"Constante Ometto\" ao Colégio Estadual de\nPradópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\ne 2.° Graus \"Constante Ometto\" o Colégio Estadual de\nPradópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00737",
+   "short": "Lei 737/1975",
+   "title": "Lei nº 737, de 05/11/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Francisco Graziano\" ao Grupo Escolar do Bairro Nova Araras, em Araras)",
+   "url": "https://www.al.sp.gov.br/norma/42790",
+   "first_law": "lei-1975-00737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-737-05.11.1975.html",
+     "sha256": "c044fcd545f9831d6b2dbf79c89652f61ad915680c0a97bd65ab4a635626b32f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 737, DE 5 DE NOVEMBRO DE 1975\nDa a denominação de\nEscola Estadual de 1.º Grau \"Francisco Graziano\" ao Grupo Escolar\ndo Bairro Nova Araras, em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau \"Francisco Graziano\" o Grupo Escolar do Bairro Nova Araras, em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua\npublicação, revogadas as disposições em\ncontrário.\nPalácio dos Bandeirantes, 5 de novembro de\n1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 737, DE 5 DE NOVEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Francisco Graziano» ao Grupo Escolar do Bairro Nova\nAraras, em Araras\nRetificação\nOnde se lê:\n«Artigo 1.º .... Grupo Escolar Bairro ....»\nLeia-se:\n«Artigo 1.º .... Grupo Escolar do Bairro .... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00738",
+   "short": "Lei 738/1975",
+   "title": "Lei nº 738, de 05/11/1975 (Dá denominação de EEPG \"Prof. Antônio Nascimento\" ao antigo Grupo Escolar de Vila São Leopoldo, em São Bernardo do Campo.)",
+   "url": "https://www.al.sp.gov.br/norma/42802",
+   "first_law": "lei-1975-00738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-11-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-738-05.11.1975.html",
+     "sha256": "430db7506287af0039b21575d9af423657eeeb4106737861590baa61601e28f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 738, DE 5 DE NOVEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nAntonio Nascimento\" ao antigo Grupo Escolar da Vila São\nLeopoldo, em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Antonio Nascimento\" o antigo Grupo Escolar da Vila\nSão Leopoldo, em São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de novembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de novembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

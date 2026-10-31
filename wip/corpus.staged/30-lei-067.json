@@ -1,0 +1,2222 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1974-00366": {
+   "label": "Lei nº 366, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Heloisa Carneiro\" ao 3º Grupo Escolar de Americanópolis, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37311",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00367": {
+   "label": "Lei nº 367, de 22/07/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, à Prefeitura Municipal da Nhandeara, imóvel situado no município",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37334",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00368": {
+   "label": "Lei nº 368, de 22/07/1974",
+   "title": "Declara de utilidade pública o Instituto Histórico e Geográfico de Piracicaba, com sede em Piracicaba",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37356",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00369": {
+   "label": "Lei nº 369, de 25/07/1974",
+   "title": "Aprova o contrato de compra e venda de material médico-hospitalar",
+   "kind": "law",
+   "enacted": "1974-07-25",
+   "published": "1974-07-27",
+   "url": "https://www.al.sp.gov.br/norma/37378",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00370": {
+   "label": "Lei nº 370, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Pedro Mazza\" ao Grupo Escolar do Jardim da Granja, em São José dos Campos.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37410",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00371": {
+   "label": "Lei nº 371, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Manoel Joaquim Santana\" ao Ginásio Estadual de São João das Duas Pontes.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00372": {
+   "label": "Lei nº 372, de 29/07/1974",
+   "title": "Dá denominação de EEPSG \"João Ribeiro da Silveira\" ao Colégio Estadual de Icém.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00373": {
+   "label": "Lei nº 373, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Prefeito Caetano Munhoz\" ao Grupo Escolar do Bairro dos Prados, em Itapira.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00374": {
+   "label": "Lei nº 374, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Antonia Augusta Delphina Moraes\" ao Grupo Escolar do Jardim Santo Eduardo, em Embu.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37502",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00375": {
+   "label": "Lei nº 375, de 29/07/1974",
+   "title": "Declara de utilidade pública a Associação da Casa da Criança de Jardinópolis, com sede em Jardinópolis",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00376": {
+   "label": "Lei nº 376, de 29/07/1974",
+   "title": "Dá denominação de EEPSG \"Prof. Maximo Ribeiro Nunes\" ao Colégio Estadual de Vila Aurora, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00377": {
+   "label": "Lei nº 377, de 29/07/1974",
+   "title": "Dá denominação de EEPSG \"Prof. Henrique Jorge Guedes\" ao Colégio Estadual de Vila Gustavo, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37572",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00378": {
+   "label": "Lei nº 378, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Paulo Ferrari Massaro\" ao Grupo Escolar de Vila Santista, em Moji das Cruzes.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00379": {
+   "label": "Lei nº 379, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Dr. Geraldo Campos Moreira\" ao Ginásio Estadual do Parque São Jorge, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37621",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00380": {
+   "label": "Lei nº 380, de 29/07/1974",
+   "title": "Dá denominação de EESG \"Dr. Dário Pacheco Pedroso\" ao Colégio Técnico Agrícola Estadual de Itapeva.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00381": {
+   "label": "Lei nº 381, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Maria Machado de Vasconcellos\" ao Grupo Escolar de Alfredo Marcondes.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37675",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00382": {
+   "label": "Lei nº 382, de 29/07/1974",
+   "title": "Dá denominação de EEPSG \"Dr. Renê de Oliveira Barbosa\" ao Colégio Estadual de Arujá.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00383": {
+   "label": "Lei nº 383, de 29/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Lydia Yvone Gomes Marques\" ao Ginásio Estadual de Garça.",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37722",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00384": {
+   "label": "Lei nº 384, de 29/07/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, à Prefeitura de Cravinhos, imóvel situado no Município",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37745",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00385": {
+   "label": "Lei nº 385, de 29/07/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Neves Paulista, imóvel nele situado",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37768",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00386": {
+   "label": "Lei nº 386, de 29/07/1974",
+   "title": "Autoriza o Departamento de Estradas de Rodagem - DER, a doar imóvel à Prefeitura Municipal de Altinópolis",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00387": {
+   "label": "Lei nº 387, de 29/07/1974",
+   "title": "Cria cargos no Quadro da Secretaria da Justiça",
+   "kind": "law",
+   "enacted": "1974-07-29",
+   "published": "1974-07-30",
+   "url": "https://www.al.sp.gov.br/norma/37814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00388": {
+   "label": "Lei nº 388, de 13/08/1974",
+   "title": "Dá nova redação ao artigo 7.º e seus parágrafos da Lei n. 119, de 29 de julho de 1973",
+   "kind": "law",
+   "enacted": "1974-08-13",
+   "published": "1974-08-14",
+   "url": "https://www.al.sp.gov.br/norma/37836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00389": {
+   "label": "Lei nº 389, de 22/08/1974",
+   "title": "Dá a denominação de \"Min. Raphael de Barros Monteiro\" ao Forum da Comarca de Santo André.",
+   "kind": "law",
+   "enacted": "1974-08-22",
+   "published": "1974-08-23",
+   "url": "https://www.al.sp.gov.br/norma/37859",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00390": {
+   "label": "Lei nº 390, de 29/08/1974",
+   "title": "Dá denominação de EEPG \"Profª Olga Chakur Farah\" ao Ginásio Estadual de Salesópolis.",
+   "kind": "law",
+   "enacted": "1974-08-29",
+   "published": "1974-08-30",
+   "url": "https://www.al.sp.gov.br/norma/37887",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00391": {
+   "label": "Lei nº 391, de 29/08/1974",
+   "title": "Declara de utilidade pública a Instituição Mansão de Jesus, com sede em Porto Ferreira",
+   "kind": "law",
+   "enacted": "1974-08-29",
+   "published": "1974-08-30",
+   "url": "https://www.al.sp.gov.br/norma/37910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00392": {
+   "label": "Lei nº 392, de 29/08/1974",
+   "title": "Cria cargos no Quadro da Secretaria de Cultura, Esportes e Turismo e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-08-29",
+   "published": "1974-08-30",
+   "url": "https://www.al.sp.gov.br/norma/37933",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00393": {
+   "label": "Lei nº 393, de 05/09/1974",
+   "title": "Declara de utilidade pública a Cidade dos Velhinhos de Porto Feliz, com sede em Porto Feliz",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/37956",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00394": {
+   "label": "Lei nº 394, de 05/09/1974",
+   "title": "Declara de utilidade pública o Instituto dos Cegos Santa Luzia, de Araraquara",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/37979",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00395": {
+   "label": "Lei nº 395, de 05/09/1974",
+   "title": "Dá denominação de EEPG \"Salvador de Moya\" ao Ginásio Estadual de Americanópolis, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00396": {
+   "label": "Lei nº 396, de 05/09/1974",
+   "title": "Dá denominação de EEPG \"Padre Bento\" ao Grupo Escolar de Vila Padre Bento em Itu.",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38025",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00397": {
+   "label": "Lei nº 397, de 05/09/1974",
+   "title": "Dá denominação de EEPG \"Profª Alayde Tortorella Faria Motta\" ao Grupo Escolar de Vila Planalto, em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00398": {
+   "label": "Lei nº 398, de 05/09/1974",
+   "title": "Autoriza a permuta e doação de imóveis situados no Município de Agudos e revoga a <a target='_blank' class='anotacao-link' href='/norma/37396'>Lei n. 3.697 de 3 de janeiro de 1957</a>",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00399": {
+   "label": "Lei nº 399, de 05/09/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, à Prefeitura de Macatuba, imóvel situado no município",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38092",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00400": {
+   "label": "Lei nº 400, de 05/09/1974",
+   "title": "Integra cargos no Quadro da Secretaria dos Transportes",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00401": {
+   "label": "Lei nº 401, de 05/09/1974",
+   "title": "Autoriza a Fazenda do Estado a contratar, com a Prefeitura Municipal de Piracicaba, a concessão de uso de imóvel situado no munícipio",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00402": {
+   "label": "Lei nº 402, de 05/09/1974",
+   "title": "Autoriza a Fazenda do Estado a permutar, com o Município de Reginópolis, imóveis situados nessa localidade",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00403": {
+   "label": "Lei nº 403, de 05/09/1974",
+   "title": "Acrescenta parágrafos ao Artigo 5.° da <a target='_blank' class='anotacao-link' href='/norma/45369'>Lei n. 94, de 29 de dezembro de 1972</a>",
+   "kind": "law",
+   "enacted": "1974-09-05",
+   "published": "1974-09-06",
+   "url": "https://www.al.sp.gov.br/norma/38206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00404": {
+   "label": "Lei nº 404, de 13/09/1974",
+   "title": "Dá denominação de EEPG \"Joiti Hirata\" ao 2º Ginásio Estadual de Vila Sonia, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-13",
+   "published": "1974-09-14",
+   "url": "https://www.al.sp.gov.br/norma/38229",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00405": {
+   "label": "Lei nº 405, de 13/09/1974",
+   "title": "Institui o \"Dia do Salonista\" a ser comemorado, anualmente, no dia 14 de junho.",
+   "kind": "law",
+   "enacted": "1974-09-13",
+   "published": "1974-09-14",
+   "url": "https://www.al.sp.gov.br/norma/38251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00406": {
+   "label": "Lei nº 406, de 13/09/1974",
+   "title": "Dá denominação de EEPG \"Estudante Moacir Rodrigues da Silva\" ao Ginásio Estadual \"Dr. Antônio Ferreira Gandra, de Queiroz\".",
+   "kind": "law",
+   "enacted": "1974-09-13",
+   "published": "1974-09-14",
+   "url": "https://www.al.sp.gov.br/norma/38277",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00407": {
+   "label": "Lei nº 407, de 13/09/1974",
+   "title": "Dá denominação de \"Deputado José Costa\" ao Forum da Comarca de Laranjal Paulista.",
+   "kind": "law",
+   "enacted": "1974-09-13",
+   "published": "1974-09-14",
+   "url": "https://www.al.sp.gov.br/norma/38300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00408": {
+   "label": "Lei nº 408, de 13/09/1974",
+   "title": "Dá denominação de \"Rodovia Feliciano Salles Cunha\" ao trecho da Rodovia SP 310 que, partindo da bifurcação em Mirassol, e servindo, entre outras, as cidades de Monte Aprazível, Nhandeara, General Salgado, Auriflama, Pereira Barreto, segue até Ilha Solteira, às margens do Rio Paraná.",
+   "kind": "law",
+   "enacted": "1974-09-13",
+   "published": "1974-09-14",
+   "url": "https://www.al.sp.gov.br/norma/38322",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00409": {
+   "label": "Lei nº 409, de 16/09/1974",
+   "title": "Dá denominação de EEPSG \"Prof. Giulio Davide Leoni\" ao Ginásio Estadual  do Jardim Paulista, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38346",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00410": {
+   "label": "Lei nº 410, de 16/09/1974",
+   "title": "Dá denominação de EEPG \"Prof. Paul Hugon\" ao Ginásio Estadual do Alto do Mandaqui, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00411": {
+   "label": "Lei nº 411, de 16/09/1974",
+   "title": "Dá denominação de EEPSG \"Deputado Raul Pilla\" ao Colégio Estadual  de Tucuruvi, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38397",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00412": {
+   "label": "Lei nº 412, de 16/09/1974",
+   "title": "Dá denominação de EEPG \"Deputado Augusto do Amaral\" ao 2º Ginásio Estadual do Jaguaré, na Capital.",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00413": {
+   "label": "Lei nº 413, de 16/09/1974",
+   "title": "Declara de utilidade pública o \"Serviço de Orientação de Menores de Americana - SOMA\", com sede em Americana",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00414": {
+   "label": "Lei nº 414, de 16/09/1974",
+   "title": "Declara de utilidade pública a Sociedade Feminina de Assistência Social, de Itaporanga",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00415": {
+   "label": "Lei nº 415, de 16/09/1974",
+   "title": "Declara de utilidade pública a Obra do Berço, com sede em Campinas",
+   "kind": "law",
+   "enacted": "1974-09-16",
+   "published": "1974-09-17",
+   "url": "https://www.al.sp.gov.br/norma/38463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1974-00366",
+   "short": "Lei 366/1974",
+   "title": "Lei nº 366, de 22/07/1974 (Dá denominação de EEPG \"Profª Heloisa Carneiro\" ao 3º Grupo Escolar de Americanópolis, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37311",
+   "first_law": "lei-1974-00366",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-366-22.07.1974.html",
+     "sha256": "2382c0359dc13929289d0f1db214401f7cc156d5f39a22f8a6acef5006afa637",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 366, DE 22 DE JULHO DE\n1974\nDá a denominação\nde Escola Estadual de 1.º Grau \"Prof.ª Heloisa\nCarneiro\" ao 3.º Grupo Escolar de Americanópolis, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa\ndecreta eu promulgo a seguinte lei:\nArtigo\n1.º - Passa a denominar-se Escola\nEstadual de 1.º Grau \"Prof.ª Heloisa Carneiro\" o\n3.º Grupo Escolar de Americanópolis, na Capital.\nArtigo\n2.º - Esta lei entrará em\nvigor na data de sua publicação.\nLAUDO NATEL\nPalácio\ndos Bandeirantes, 22 de julho de 1974.\nPaulo\nGomes Romeo\nSecretário da Educação\nPublicada\nna Assessoria Técnico-Legislativa, aos 22 de julho de\n1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n366, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.º Grau\n\"Profa. Heloisa Carneiro\" ao 3.º Grupo Escolar de\nAmericanópolis, na Capital\nOnde se lê:\n\"Publicado na...\"\nLeia-se:\n\"Publicada na...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00367",
+   "short": "Lei 367/1974",
+   "title": "Lei nº 367, de 22/07/1974 (Autoriza a Fazenda do Estado a alienar, por doação, à Prefeitura Municipal da Nhandeara, imóvel situado no município)",
+   "url": "https://www.al.sp.gov.br/norma/37334",
+   "first_law": "lei-1974-00367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-367-22.07.1974.html",
+     "sha256": "a8b09852acf051b8cfdc3afb40f4f4ffccd13379cc2468a50dac1cd37ae7118b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 367, DE 22 DE JULHO DE 1974\nAutoriza a Fazenda do Estado a\nalienar, por doação, à Prefeitura Municipal da\nNhandeara, imóvel situado no município\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por\ndoação, à Prefeitura Municipal de Nhandeara, imóvel com benfeitorias,\nsituado no município, caracterizado no desenho n.° 3777 da Procuradoria\nGeral do Estado, sendo o terreno assim descrito e confrontado:\ncomeça\nno ponto \"A\", situado na interseção dos alinhamentos das Ruas Maria\nTeodora da Silveira e Dr. Edmilson P. Cavalcante (ex-Rua Paraíso). Do\nponto \"A\", segue pelo alinhamento da Rua Maria Teodora da Silveira, na\ndistância de 80m (oitenta metros), até o ponto \"B\", na interseção dos\nalinhamentos desta rua com a Rua do Rosário. Do ponto \"B\", segue, após\ndeflexão à direita, pelo alinhamento dessa rua, na distância de 20m\n(vinte metros), até o ponto \"C\". Deste ponto, defletindo à direita, em\nângulo de 90°00', segue na distância de 80m (oitenta metros), divisando\ncom Eugênio Gimenez e Casa Paroquial, até o ponto \"D\". Deste ponto,\ndeflete à direita, em ângulo de 90°00', seguindo pelo alinhamento da\nRua Dr. Edmilson P. Cavalcante (ex-Rua Paraíso), na distancia de 20m\n(vinte metros), até o ponto \"A\" inicial, encerrando a área de 1.600m²\n(mil e seiscentos metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00368",
+   "short": "Lei 368/1974",
+   "title": "Lei nº 368, de 22/07/1974 (Declara de utilidade pública o Instituto Histórico e Geográfico de Piracicaba, com sede em Piracicaba)",
+   "url": "https://www.al.sp.gov.br/norma/37356",
+   "first_law": "lei-1974-00368",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-368-22.07.1974.html",
+     "sha256": "8d918eb2d88a5d52c55ab7504c903cfca5f362c05a4e64dcdaa027f256b39678",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 368, DE 22 DE JULHO DE 1974\nDeclara de utilidade pública o Instituto Histórico e Geográfico de Piracicaba, com sede em Piracicaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO SABER que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade publica o\nInstituto Histórico e Geográfico de Piracicaba, com sede\nem Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00369",
+   "short": "Lei 369/1974",
+   "title": "Lei nº 369, de 25/07/1974 (Aprova o contrato de compra e venda de material médico-hospitalar)",
+   "url": "https://www.al.sp.gov.br/norma/37378",
+   "first_law": "lei-1974-00369",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-27",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-369-25.07.1974.html",
+     "sha256": "cc41890305ff70dae5ac0ea896d3b5f0d52bc0db43feaf7b14e8b91c70451b5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 369, DE 25 DE JULHO DE 1974\nAprova o contrato de compra e venda de material médico-hospitalar\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica aprovado o contrato, que faz parte integrante desta lei, de compra e venda, com financiamento, de material médico-hospitalar, celebrado em 15 de fevereiro de 1974, entre o Governo do Estado por intermédio da Secretaria da Segurança Pública e a Siemens Aktiengesellschaft Bereich Medizinische Technik com sede em Erlangen Alemanha Ocidental, no montante de DM 6.690.125,00 (seis milhões, quinhentos e noventa mil, cento e vinte e cinco marcos alemães).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas decorrentes da execução desta lei, neste exercício, serão atendidas mediante crédito suplementar até o limite de Cr$ 2.000.000,00 (dois milhões de cruzeiros), que o Poder Executivo fica autorizado a abrir e que será coberto com provenientes de operações de crédito realizados nos termos da Legislação vigente.\nParágrafo único - A partir do próximo exercício, os orçamentos consignarão as dotações necessárias ao atendimento dos encargos decorrentes da lei.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 25 de julho de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nSérgio Baptista Zaccarelli\nSecretário de Economia e Planejamento\nPublicado na Assessoria Técnico-Legislativa, aos 25 de julho de 1974\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nCONTRATO DE COMPRA E VENDA, entre SECRETARIA DA SEGURANÇA PÚBLICA - POLÍCIA MILITAR DO ESTADO DE SÃO PAULO - SÃO PAULO - SP - BRASIL, doravante neste instrumento designada \"Comprador\", representada por Secretário Sérvulo Mota Lima, de um lado e SIEMENS AKTIENGESELLSCHAFT BEREICH MEDIZINISQUE TECHNIK - ERLANGEN - ALEMANHA - Henkestrasse, 127 (Sucessora da Siemens Aktiengesselschaft Werner - Werk Fuer Medizinische Technik), doravante designada \"Vendedor\", representada por Dr. Walter Johann Dreyer, de outro lado, é firmado o contrato:\n1. O \"Comprador\" encomenda, irrevogavelmente, o material oferecido com a Oferta n.º 67-74, que faz parte integrante deste contrato.\n2. O preço do equipamento, conforme cláusula 1, é de:\nEste preço compreende o fornecimento C, &, F. Porto Brasileiro Atlântico, inclusive embalagem para o transporte marítimo e montagem, bem como garantia, assistência técnica, manutenção e fornecimento de peças de reposição por um período de 1 (um) ano. As despesas de seguro correm por conta do \"Comprador\".\nTodos os impostos, taxas ou direitos e outras despesas que forem devidas no Brasil e que se referirem à execução deste contrato, conforme existirem hoje ou venham a ser criados no futuro, correrão por conta do \"Comprador\", com exceção do Imposto de Renda sobre os juros, cuja retenção na fonte ficará por conta do credor.\n3. Prazo de Fornecimento:\nO \"Vendedor\" obriga-se, ressalvados casos de força maior, greves, catástrofes da natureza, incêndio ou outros eventos imprevisíveis, a fornecer o material encomendado, conforme a cláusula 1, da fábrica do \"Vendedor\", dentro de 6 meses, contados da data da entrega das Licenças de Importação pela Carteira de Comércio Exterior.\nHavendo emissão de mais de uma Licença de Importação e sendo estas concedidas em datas diversas, conta-se para inicio do prazo de entrega, a data de cada Licença de Importação. O fornecimento parcelado somente será aceito tratando-se de conjunto que possa funcionar independentemente dos faltantes.\n4. A) Montagem:\na) A montagem do material a ser fornecido, será realizada pela representante do \"Vendedor\", no Brasil, a\nSIEMENS SOCIEDADE ANÔNIMA\nDIVISÃO ELETROMÉDICA - CASA LOHNER\nRUA LEOPOLDO, 351\nRIO DE JANEIRO - GB\nem seguida denominada \"Representante\", A montagem será realizada dentro de 3 meses após a chegada do material no prédio em que deve ser instalado. As salas em que tiverem que ser montados os aparelhos a serem fornecidos, deverão ser preparadas pelo \"Comprador\", de forma a permitir o imediato início da montagem após a chegada do material.\nb) O \"Vendedor\" compromete-se a fornecer em tempo hábil as plantas o indicações necessárias à montagem, de maneira a permitir a realização dos trabalhos a cargo do \"Comprador\".\nB) Garantia e Assistência Técnica:\nGarantia:\na) Ressalvadas as alíneas seguintes, o \"Vendedor\" presta, para todos os materiais por ele fabricados e fornecidos, uma garantia de 1 (um) ano, de tal forma que repararão ou substituirão, a seu critério, as peças que dentro de 1 (um) ano, a contar da data de sua instalação ou 18 (dezoito) meses após o embarque, monstrarem falhas comprovadamente decorrentes de defeitos do material ou de fabricação, sem ônus para o \"Comprador\" além do estipulado na Cláusula 2, alínea c.\nb) Dessa garantia, se excluem os objetos sujeitos à deterioração, desgaste ou consumo, como por exemplo: acumuladores, pilhas secas, objetas de borracha, inclusive de proteção, filmes e papéis foto-sensíveis, produtos químicos, bulbos incandescentes e cabeça de turbina,\nc) Para elementos de alto vácuo, como tubos e válvulas de raios-x, tubos de intensificador de imagem, válvulas osciladoras, válculas retificadoras, válvulas amplificadoras, etc., os vendedores prestam a garantia, conforme os certificados específicos entregues à compradora em cada caso\nd) Para material fornecido que não tiver sido fabricado pelo próprio \"Vendedor\", este se responsabiliza somente da forma e pelo prazo de responsabilidade do respectivo fabricante.\ne) O \"Comprador\" se obriga a dar ao \"Vendedor\" a possibilidade de efetuar nas suas oficinas ou de seus representantes, os trabalhos de reparo necessários em cumprimento da garantia prestada. A recusa, isenta o \"Vendedor\" desta e de qualquer futura garantia.\nf) A garantia do \"Vendedor\" se extingue se, sem o consentimento expresso deste, forem efetuadas por terceiros, modificações, acréscimos ou reparos no material fornecido.\ng) O prazo de garantia não se interrompe nem se prorroga, pelos reparos ou substituição feitos pelo \"Vendedor\": se o fato coberto pela garantia ocorrer no prazo desta, entende-se que o reparo ou substituição, está abrangido pela garantia mesmo se executado após decorrido o prazo.\nh) Os materiais reparados ou de substituição serão fornecidos e instalados pelo \"Vendedor\", independente de quafquer ônus além do estipulado na cláusula 2, alínea \"c\". Esta garantia substitui a garantia legal.\nExcluem-se quaisquer outras reclamações do \"Comprador\" concernente ao fornecimento, além do estipulado nesta cláusula.\nAssistência Técnica:\nA assistência técnica assim corno reparos eventualmente necessários do material a ser fornecido, conforme este Contrato, serão efetuados pelo \"Representante\". Para isso, o \"Representante\" disporá de pessoal adequado e de um estoque de peças de reposição. O custo da assistência técnica de reparos, após a garantia de 1 (um) ano, não se acha incluído no preço estipulado na cláusula 2 alínea \"c\" e será cobrado em separado.\n5. Pagamento:\nO pagamento do material mencionado sob cláusula 1. com valor discriminado na cláusula 2. será feito da seguinte forma: 10% (dez por cento) de sinal sobre o valor global. DM 659.012,50, pagável 8 dias após a emissão da Guia de Importação. O pagamento do saldo remanescente será efetuado em 10 (dez) prestações semestrais, iguais e sucessivas, vencendo-se a primeira 12 (doze) meses após o embarque da mercadoria.\nHavendo emissão de mais de uma Guia de Importação e sendo estas concedidas em datas diversas, o prazo correrá a partir da data de cada embarque.\n6. A eventual diferença entre as despesas com frete registradas no conhecimento do embarque e o valor estimado, conforme a cláusula 2.a, alínea \"b\", será considerada por ocasião da emissão das notas promissórias pelo \"Comprador\".\n7. Juros:\nO \"Comprador\" obriga-se a pagar juros à taxa de 8,5% (oito e meio por cento) ao ano (Imposto de Renda sobre os juros por conta do credor, conforme o disposto na cláusula 2.a \"in fine\") calculados sobre os saldos devedores do principal, contados a partir de cada embarque, pagáveis nas mesmas datas estabelecidas para o pagamento das prestações do principal, não se admitindo o pagamento antecipado.\n8. Notas promissórias:\nPara as prestações, conforme cláusula 5. e para os juros, segundo cláusula 7. o \"Comprador\" emite e assina validamente notas promissórias em D-Mark, avalizadas pelo Tesouro Nacional do Brasil, no Rio de Janeiro, negociáveis sem restrições. As notas promissórias serão pagáveis na Alemanha Ocidental, no Deutsch-Suedamerikanische Bank - Hamburg.\n9. Entrega das notas promissórias ao \"Vendedor\":\nO \"Comprador\" se obriga a entregar ao \"Vendedor\" as notas promissórias validamente assinadas e avalizadas, conforme cláusula 8., contra a apresentação dos documentos de embarque, quer para o Principal quer para os juros, em séries separadas por natureza de Operações.\n10. Se as notas promissórias não forem pagas, por quaisquer motivos até as respectivas datas do vencimento, o \"Comprador\" é obrigado a prorrogá-las se o \"Vendedor\" concordar com a prorrogação.\n11. Qualquer pagamento ou o cumprimento de obrIgações que de acordo com este contrato, venha a vencer-se ou ser devido em sábado ou em dia considerado feriado, segundo as leis em que deverá ser realizado entender-se-á como validamente efetuado, desde que levados efeito no dia útil imediato, sem que esse procedimento venha a importar para o \"Comprador\" em qualquer sanção ou juros moratórios.\n12. O \"Comprador\" reconhece expressamente que obtém desde o momento da entrega, o direito de uso e fruição do equipamento importado, mas somente adquirirá o domínio após a efetivação do último pagamento.\n13. O atraso ou omissão por parte do \"Vendedor\", no exercício dos direitos estabelecidos neste contrato, não poderá ser interpretado como renúncia a tais direitos, nem como aceitação das circunstâncias que lhe teriam facultado exercer aqueles direitos.\n14. O presente Contrato obedece os princípios básicos do plano de financiamento do Ministério da Saúde, iniciado com a carta-contrato assinada em 18.02.1965.\n15. Todas as modificações deste Contrato, notadamente acordos verbais precisam para as tornarem válidas, do consentimento escrito das partes contratantes.\n16. O \"Vendedor\" se obriga a fazer retornar à \"Representante\", em até 30 (trinta) dias após a data de cada desembarque, a parcela correspondente à montagem, de que trata a cláusula 2., alínea c.\n17. As questões suscitadas entre o \"Comprador\" e o \"Vendedor\", relacionadas com o presente Contrato, serão submetidas a um arbitramento, escolhendo cada parte um árbitro dentro de um prazo de 60 (sessenta) dias a contar da data de controvérsia. Os dois árbitros escolherão por sua vez, um terceiro árbitro, também dentro do prazo de 60 (sessenta) dias, a contar da data da sua indicação.\nSe urna das partes não nomear tempestivamente seu árbitro, ou se não houver acordo entre os árbitros, na escolha do terceiro, a nomeação sere feita pela Câmara de Comércio Internacional, em Zuerich-Suiça. A Junta de arbitramento assim constituída, julgará de acordo com o senso comum e eqüidade. Se porém, a solução de qualquer questão da execução do presente contrato não puder ser resolvida pela Junta de arbitramento, ou se urna das partes não aceitar o pronunciamento da junta de arbitramento), fica eleito e foro do Estado da Guanabara, Brasil, para eventuais litígios.\n18. Este contrato será realizado, pressupondo-se a autorização das autoridades brasileiras e o registro da Hermes-Kreditversicherungs Aktiengesellschaft.\nRio de Janeiro, 15 de fevereiro de 1974.\nVendedor\nSIEMENS AKTIENGELLSCHAFT BEREICH MEDIZINISCHE TECHNIK, Representada por Dr. Walter Johann Dreyer\nComprador\nSECRETARIA DA SEGURANÇA PÚBLICA - Sérculo Mota Lima, Secretário\nMINISTÉRIO DA SAÚDE - BANCO CENTRAL DO BRASIL\nGOVERNO DO ESTADO DE SAO PAULO\nOFERTA Nº 67-71 A QUE SE REFERE O CONTRATO QUE FAZ PARTE INTEGRANTE DA LEI Nº 369, DE 25 DE JULHO DE 1974\nSIEMENS SOCIEDADE ANÔNIMA\nSão Paulo, 21. de junho do 1974\nÀ Assessoria Técnico Legislativa\nRua São Luis, 99 - São Paulo - Capital\nNossa carta CS/edb\nPrezados Senhores\nFace a divergência encontrada na somatória dos valores unitários da oferta detalhada que integra o contrato firmado entre a Secretaria da Segurança Pública e nossa representada Siemens AG-Alemanha, temos a satisfação de, através da presente, prestar os esclarecimentos, e bem assim, as necessárias correções.\nA descrição sucinta dos equipamentos - cópia xerox anexa - que fêz parte integrante do processo encaminhado ao Ministério da Saúde para apro-ação, e que no seu final deu o montante de DM 5.514.749,20, indica claramente que na feitura da acima referida proposta houve erros de datilografia, e bem assim, erros no transporte de valores unitários para valores totais em diversos sub-itens.\nRelacionamos:\na) Fl. 15 - item 20\nNão incluso 1 Cabo BV 19 65 763 G 5042 - DM 2.805,00\nb) Fl. 23 - item 27\nCorreção das preços das posiçõe; 2 e 29,\nc) Fls. 24-25 - item 29\nAcertados os valores totais de várias posições pela correta multiplicação dos valores unitários pelas respectivas quantidades.\nd) FI. 25 - item 30\nPreço corrigido de DM 17.878,00 p/ DM 31.366,00.\ne) Fl. 26 - item 32\nÚltima posição - preço corrigido de DM 101,00 para DM 102,00.\nf) Fl. 31 - item 38\nForam colocados os preços totais em cada posição.\nEssas correções que efetivamente recolocam a oferta de acordo com o documento original, e resultantes de erros de datilografia, implicaram na substituição das fls. 23, 24, 25 e 26, o que solicitamos seja feito, e para tanto anexamos cópias das mesmas.\nServimo-nos da oportunidade para apresentar as nossas saudações e firmamo-nos atenciosamente,\nSIEMENS S/A. Divisão Eletromédica - Casa Lohner.\na) Ilegível\nLEI Nº 369, DE 25 DE JULHO DE 1974\nAprova o contrato de compra e venda de material médico-hospitalar\nRetificação\nNo contrato da compra e venda, que faz parte integrante da Lei n.º 369/74.\nLeia-se como segue e não como foi publicado:\n4 ...................................................................\na) ......................... embarque, mostrarem\nc) ......................... osciladoras, válvulas\nNa oferta n.º 67-74, a que se refere o contrato que faz parte integrante da Lei 369/74\nLeia-se como segue e não como foi publicado\nNa Relação constante do ofício da Siemens - Sociedade Anônima à Assessoria Técnico Legislativa.\nLeia-se como segue e não como foi publicado:\nLEI Nº 369, DE 25 DE JULHO DE 1974\nAprova o contrato de compra e venda de material médico-hospitalar\nRetificação\nNa oferta n. 67/74 a que se refere o contrato que faz parte integrante da Lei n. 369/74.\nLeia-se como segue e não como foi publicado:\nNa Relação constante do ofício da Siemens - Sociedade Anônima, à Assessoria Técnico-Legislativa\nOnde se lê:\n\"31 01 Theracard OS ... ... ... ... \"\nLeia-se:\n\"31 01 Theracard DS ... ... ... ... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00370",
+   "short": "Lei 370/1974",
+   "title": "Lei nº 370, de 29/07/1974 (Dá denominação de EEPG \"Prof. Pedro Mazza\" ao Grupo Escolar do Jardim da Granja, em São José dos Campos.)",
+   "url": "https://www.al.sp.gov.br/norma/37410",
+   "first_law": "lei-1974-00370",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-370-29.07.1974.html",
+     "sha256": "baf97c2d043e0c6856879c4f172f38c6cf169a8c961ad1368c37a1e2f7d694bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 370, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau «Prof. Pedro Mazza» ao Grupo Escolar do Jardim da\nGranja, em São José dos Campos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n«Prof. Pedro Mazza» o Grupo Escolar do Jardim da Granja, em São José\ndos Campos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00371",
+   "short": "Lei 371/1974",
+   "title": "Lei nº 371, de 29/07/1974 (Dá denominação de EEPG \"Manoel Joaquim Santana\" ao Ginásio Estadual de São João das Duas Pontes.)",
+   "url": "https://www.al.sp.gov.br/norma/37433",
+   "first_law": "lei-1974-00371",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-371-29.07.1974.html",
+     "sha256": "b69ca9c0b97aee9379a0600858665b649dd7c6760928bb073b1d0e45fcf24f53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 371, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Manoel Joaquim Santana» ao Ginásio Estadual de\nSão João das Duas Pontes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Manoel Joaquim Santana» o Ginásio\nEstadual de São João das Duas Pontes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00372",
+   "short": "Lei 372/1974",
+   "title": "Lei nº 372, de 29/07/1974 (Dá denominação de EEPSG \"João Ribeiro da Silveira\" ao Colégio Estadual de Icém.)",
+   "url": "https://www.al.sp.gov.br/norma/37457",
+   "first_law": "lei-1974-00372",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-372-29.07.1974.html",
+     "sha256": "69b25fcc53ee6ace31f2c5e177d3b3c2b7ce79c1a0ec6e468a297b79f43973a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 372, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n«João Ribeiro da Silveira» ao Colégio\nEstadual de Icém\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus «João Ribeiro da Silveira» o\nColégio Estadual de Icém.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00373",
+   "short": "Lei 373/1974",
+   "title": "Lei nº 373, de 29/07/1974 (Dá denominação de EEPG \"Prefeito Caetano Munhoz\" ao Grupo Escolar do Bairro dos Prados, em Itapira.)",
+   "url": "https://www.al.sp.gov.br/norma/37480",
+   "first_law": "lei-1974-00373",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-373-29.07.1974.html",
+     "sha256": "2e7cdfb05543197daad3b74b29e5821beece8ddf25eb87341bd76ca7f9491632",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 373, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prefeito Caetano Munhoz» ao Grupo Escolar do Bairro dos\nPrados, em Itapira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Prefeito Caetano Munhoz» o Grupo Escolar do Bairro dos Prados, em Itapira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácido dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00374",
+   "short": "Lei 374/1974",
+   "title": "Lei nº 374, de 29/07/1974 (Dá denominação de EEPG \"Profª Antonia Augusta Delphina Moraes\" ao Grupo Escolar do Jardim Santo Eduardo, em Embu.)",
+   "url": "https://www.al.sp.gov.br/norma/37502",
+   "first_law": "lei-1974-00374",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-374-29.07.1974.html",
+     "sha256": "d5efbfdf29ddab343df2420abf1e9b874e453c039e125cc71a2f0dc84f0b2382",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 374, DE 29 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.º Grau\n«Prof.ª Antonia Augusta Delphina Moraes» ao Grupo Escolar do\nJardim Santo Eduardo, em Embu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se Escola de 1.º Grau «Prof.ª Antonia\nAugusta Delphina Moraes» o Grupo Escolar do Jardim Santo Eduardo,\nem Embu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 374, DE 29 DE JULHO DE 1974\nNa ementa:\nOnde se lê: \"Dá denominação ... ... ... ...\"\nLeia-se: \"Dá a denominação de Escola Estadual de 1.º Grau \"Prof.ª.\nAntonia Augusta Delphina Moraes\" ao Grupo Escolar do Jardim Santo\nEduardo, em Embu.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00375",
+   "short": "Lei 375/1974",
+   "title": "Lei nº 375, de 29/07/1974 (Declara de utilidade pública a Associação da Casa da Criança de Jardinópolis, com sede em Jardinópolis)",
+   "url": "https://www.al.sp.gov.br/norma/37525",
+   "first_law": "lei-1974-00375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-375-29.07.1974.html",
+     "sha256": "25aec414358067901de8383c1380198c4c5a4a91937acf22794cebd921cdfdc8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 375, DE 29 DE JULHO DE 1974\nDeclara de utilidade\npública a Associação da Casa da Criança de\nJardinópolis, com sede em Jardinópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação da Casa da Criança de\nJardinópolis, com sede em Jardinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nLary Ramos Coutinho\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00376",
+   "short": "Lei 376/1974",
+   "title": "Lei nº 376, de 29/07/1974 (Dá denominação de EEPSG \"Prof. Maximo Ribeiro Nunes\" ao Colégio Estadual de Vila Aurora, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37548",
+   "first_law": "lei-1974-00376",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-376-29.07.1974.html",
+     "sha256": "9e78ec39144ca06927e433ed6cb38dc68d60821efc73fce80a8e118a1af0b112",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 376, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° e 2.° Graus «Prof. Máximo Ribeiro Nunes» ao Colégio\nEstadual de Vila Aurora, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° e 2.°\nGraus «Prof. Máximo Ribeiro Nunes» o Colégio Estadual de Vila Aurora,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00377",
+   "short": "Lei 377/1974",
+   "title": "Lei nº 377, de 29/07/1974 (Dá denominação de EEPSG \"Prof. Henrique Jorge Guedes\" ao Colégio Estadual de Vila Gustavo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37572",
+   "first_law": "lei-1974-00377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-377-29.07.1974.html",
+     "sha256": "7f1ace33306f7061789ce441c64883c1b2dfcc82db7474089d4adb87314619d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 377, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° e 2.º Graus «Prof. Henrique Jorge Guedes» ao Colégio\nEstadual de Vila Gustavo, na Capital\nO GOVERNADOR DC ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denommar-se Escola Estadual de 1.° e 2.°\nGraus «Prof. Henrique Jorge Guedes» o Colégio Estadual de Vila Gustavo,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00378",
+   "short": "Lei 378/1974",
+   "title": "Lei nº 378, de 29/07/1974 (Dá denominação de EEPG \"Prof. Paulo Ferrari Massaro\" ao Grupo Escolar de Vila Santista, em Moji das Cruzes.)",
+   "url": "https://www.al.sp.gov.br/norma/37596",
+   "first_law": "lei-1974-00378",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-378-29.07.1974.html",
+     "sha256": "df8c64ebb982e24764694526f62b54e2b01a2c9c6f8917541f74096f1a208d94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 378, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau \"Prof. Paulo Ferrari Massaro\" ao Grupo Escolar de\nVila Santista, em Mogi das Cruzes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau\n\"Prof. Paulo Ferrari Massaro'' o Grupo Escolar de Vila Santista, em Mogi\ndas Cruzes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 378, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau \"Prof. Paulo Ferrari Massaro\" ao Grupo Escolar de\nVila Santista, em Mogi das Cruzes\nRetificação\nOnde se lê: Publicado na...\nLeia-se: Publicada na...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00379",
+   "short": "Lei 379/1974",
+   "title": "Lei nº 379, de 29/07/1974 (Dá denominação de EEPG \"Prof. Dr. Geraldo Campos Moreira\" ao Ginásio Estadual do Parque São Jorge, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37621",
+   "first_law": "lei-1974-00379",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-379-29.07.1974.html",
+     "sha256": "05d496e72cf8f168d1b96ca9b7294e10e786d507c747f771982e72f37108dd6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 379, DE 29 DE JULHO DE 1974\nDá denominação de Escola Estadual\nde 1.° Grau \"Prof. Dr. Geraldo Campos Moreira\" ao Ginásio Estadual do\nParque São Jorge, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof. Dr. Geraldo Campos Moreira\" o Ginásio Estadual do Parque São\nJorge, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 379, DE 29 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau \"Prof. Dr. Geraldo Campos Moreira\" ao Ginásio\nEstadual do Parque São Jorge, na Capital\nRetificação\nOnde se lê: Publicado na..\nLeia-se: Publicada na...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00380",
+   "short": "Lei 380/1974",
+   "title": "Lei nº 380, de 29/07/1974 (Dá denominação de EESG \"Dr. Dário Pacheco Pedroso\" ao Colégio Técnico Agrícola Estadual de Itapeva.)",
+   "url": "https://www.al.sp.gov.br/norma/37651",
+   "first_law": "lei-1974-00380",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-380-29.07.1974.html",
+     "sha256": "099d721b6f518239fef78cc7ef802e31985df4e58017ba133760874c3ef597e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 380, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 2.º Grau \"Dr. Dario\nPacheco Pedroso\" ao Colégio Técnico Agrícola\nEstadual de Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n2.º Grau \"Dr. Dario Pacheco Pedroso\" o Colégio\nTécnico Agrícola Estadual de Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 380, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 2.º Grau \"Dr.\nDario Pacheco Pedroso\" ao Colégio Técnico Agrícola\nEstadual de Itapeva\nRetificação\nOnde se lê: Publicado na... .\nLeia-se: Publicada na...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00381",
+   "short": "Lei 381/1974",
+   "title": "Lei nº 381, de 29/07/1974 (Dá denominação de EEPG \"Profª Maria Machado de Vasconcellos\" ao Grupo Escolar de Alfredo Marcondes.)",
+   "url": "https://www.al.sp.gov.br/norma/37675",
+   "first_law": "lei-1974-00381",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-381-29.07.1974.html",
+     "sha256": "659e32895a4d8da5b00d8dde3b74bdfe3cdd2925ae55664ae01b837a7e0eda7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 381, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Prof.ª Maria Machado de Vasconcellos\" ao Grupo Escolar de Alfredo\nMarcondes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof.ª Maria Machado de Vasconcellos\" o Grupo\nEscolar de Alfredo Marcondes.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 381, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Prof.ª Maria Machado de Vasconcellos\" ao Grupo Escolar de Alfredo\nMarcondes\nRetificação\nOnde se lê: Publicado na...\nLeia-se: Publicada na...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00382",
+   "short": "Lei 382/1974",
+   "title": "Lei nº 382, de 29/07/1974 (Dá denominação de EEPSG \"Dr. Renê de Oliveira Barbosa\" ao Colégio Estadual de Arujá.)",
+   "url": "https://www.al.sp.gov.br/norma/37699",
+   "first_law": "lei-1974-00382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-382-29.07.1974.html",
+     "sha256": "488c76366423fae4f864fc5d515a81e9e849022f73640d4aedbc293e1539a17b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 382, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n«Dr. Renê de Oliveira Barbosa» ao Colégio\nEstadual de Arujá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus «Dr. Renê de Oliveira\nBarbosa» o Colégio Estadual de Arujá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00383",
+   "short": "Lei 383/1974",
+   "title": "Lei nº 383, de 29/07/1974 (Dá denominação de EEPG \"Profª Lydia Yvone Gomes Marques\" ao Ginásio Estadual de Garça.)",
+   "url": "https://www.al.sp.gov.br/norma/37722",
+   "first_law": "lei-1974-00383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-383-29.07.1974.html",
+     "sha256": "ccafceea20135331f57ad058a17edcafcde61298bd3a1fb9dced69e5a5fa978e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 383, DE 29 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof.ª Lydia Yvone Gomes Marques» ao Ginásio\nEstadual de Garça\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Prof.ª Lydia Yvone Gomes Marques» o\nGinásio Estadual de Garça.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00384",
+   "short": "Lei 384/1974",
+   "title": "Lei nº 384, de 29/07/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, à Prefeitura de Cravinhos, imóvel situado no Município)",
+   "url": "https://www.al.sp.gov.br/norma/37745",
+   "first_law": "lei-1974-00384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-384-29.07.1974.html",
+     "sha256": "f88c92ea014253b57c4c1b956a760f7f181065a8d44544e8f2507324faf2f4f0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 384, DE 29 DE JULHO DE 1974\nAutoriza\na Fazenda do Estado a ceder, em comodato, à Prefeitura\nMunicipal de Cravinhos, imóvel situado no município\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a ceder, em comodato à\nPrefeitura Municipal de Cravinhos, pelo prazo de 20 (vinte) anos,\nimóvel com benfeitorias, situado no município,\ndestinado à instalação de biblioteca pública\nmunicipal, caracterizado no desenho n. 3742, da Procuradoria Geral do\nEstado, assim descrito e confrontado:\ntem início no ponto\n«A», que dista 40,80m (quarenta metros e oitenta\ncentímetros) da confluência da Avenida Rita Cândida\nde Nogueira com a Rua Cerqueira Cesar; deste ponto segue confrontando\ncom sucessores de Hermelinda Rodrigues, na distância de 20m\n(vinte metros) até o ponto «B»; deste ponto\ndefletindo à direita segue confrontando com José da\nCunha, na distância de 15m (quinze metros), até o ponto\n«C»; deste ponto, defletindo à direita, segue\nconfrontando com a Prefeitura Municipal de Cravinhos, na distância\nde 20m (vinte metros), até o ponto «D»; deste\nponto defletindo à direita segue pelo alinhamento predial da\nRua Cerqueira Cesar, na distância de 15m (quinze metros), até\no ponto »A», origem da presente descrição,\nperfazendo esses alinhamentos e distâncias a superfície\nde 300m²\n(trezentos\nmetros quadrados).\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que. no\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nO imóvel a que se refere esta lei será restituído\nao Estado independentemente de indenização por\nquaisquer benfeitorias, no término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da\nJustiça\nGetúlio Lima Júnior\nRespondendo\npelo Expediente da Secretaria da Saúde\nPublicada na\nAssessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00385",
+   "short": "Lei 385/1974",
+   "title": "Lei nº 385, de 29/07/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Neves Paulista, imóvel nele situado)",
+   "url": "https://www.al.sp.gov.br/norma/37768",
+   "first_law": "lei-1974-00385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-385-29.07.1974.html",
+     "sha256": "2ea1e4cbc57f880f2d4b968d32b09ab108a0ef35d55d06b91b45a2099d3be948",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 385, DE 29 DE JULHO DE 1974\nAutoriza a Fazenda do Estado a ceder, em comodato, ao Município de Neves Paulista, imóvel nele situado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo de 5 (cinco) anos, a ser contado a partir de 17 de janeiro de 1973, ao Município de Neves Paulista imóvel de sua propriedade, situado no mesmo município, a Av. Voluntários de São Paulo, n. 180, caracterizado no desenho n. 3.769, da Procuradoria Geral do Estado, o qual assim se confronta e descreve:\ninicia no ponto \"A\", situado no alinhamento da avenida Voluntários de São Paulo, distante 30m (trinta metros) da intersecção dos alinhamentos das avenidas Rio Branco e Voluntários de São Paulo. Do ponto \"A\", segue, por uma linha perpendicular ao alinhamento dessa última avenida, na distância de 30m (trinta metros), confrontando com próprio municipal, até o ponto \"B\". Deste ponto, defletindo 90°00', à direita segue, confrontando com quem de direito, na distância de 15m (quinze metros), onde se encontra o ponto \"C\". Deste ponto, defletindo à direita 90°00', segue, confrontando com Cândido Maia ou seus sucessores, na distância de 30m (trinta metros), até o ponto \"D\", no alinhamento da avenida Voluntários de São Paulo. Do ponto \"D\", defletindo à direita, segue, pelo alinhamento dessa avenida, na distância de 15m (quinze metros), até o ponto \"A\" inicial.\nParágrafo único - A Prefeitura do Município cessionário se obriga a instalar, no prédio edificado no imóvel, com a área de 102m² (cento e dois metros quadrados), sem qualquer ônus para o Estado, nos termos do convênio firmado, em 17 de janeiro de 1973, com a Secretaria da Saúde, consultório dentário que se destinará à assistência gratuita à população do município.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Da escritura a ser lavrada deverão constar cláusulas termos e condições que assegurem a efetiva utilização do imóvel, para o fim previsto no parágrafo único do artigo anterior, e que vedem sua transferência a terceiros a qualquer título, estipulando-se, outrossim, que, em caso de inadimplemento do convencionado, será o contrato rescindido, independentemente de interpelação judicial e de indenização por benfeitorias acrescidas ao imóvel.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Vencido o prazo contratual o imóvel a que se refere esta lei será restituído à Fazenda do Estado, sem qualquer direito, do município cessionário, à indenização por benfeitorias que venha nele a acrescer.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça.\nGetúlio Lima Júnior\nRespondendo pelo Expediente da Secretaria da Saúde.\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00386",
+   "short": "Lei 386/1974",
+   "title": "Lei nº 386, de 29/07/1974 (Autoriza o Departamento de Estradas de Rodagem - DER, a doar imóvel à Prefeitura Municipal de Altinópolis)",
+   "url": "https://www.al.sp.gov.br/norma/37791",
+   "first_law": "lei-1974-00386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-386-29.07.1974.html",
+     "sha256": "8fc35a1e55e404ef4a3c32ccba621364e059ef7717eac718dbab2ade827be6cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 386, DE 29 DE JULHO DE 1974\nAutoriza\no Departamento de Estradas de Rodagem a doar imóvel à\nPrefeitura Municipal de Altinópolis\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º -\nFica o Departamento de Estradas de Rodagem do Estado de São\nPaulo - DER - autorizado a alienar, por doação, à\nPrefeitura Municipal de Altinópolis, imóvel situado no\nmunicípio, com 22.250m²\n(vinte\ne dois mil, duzentos e cinquenta metros quadrados), destinado a\nlogradouro público e caracterizado na planta constante a fls.\n23 do processo n. 11.472 - DER - 1942 - 3.º Prov., assim\ndescrito e confrontado:\ncomeça no, ponto \"A\"\n(estaca 16+3,00 do antigo trecho Batatais-Divisas) defletindo à\ndireita 111°45' ao ponto B na distância de 426m\n(quatrocentos e vinte e seis metros) confrontando com Arlindo\nVicentino; daí deflete à direita 29°30' até\no ponto C na distância de 100m (cem metros) confrontando com o\nDER; neste ponto C (estaca 42) defletindo à direita 150°30'\naté o ponto E na distância de 493m (quatrocentos e\nnoventa e três metros) confrontando com C.A. de Automóvel\nLtda., Alice Zucoloto e o Clube Chavantes; deste ponto até o\nponto A (de origem), defletindo a direita 68°15' na distância\nde 54m (cinquenta e quatro metros), confrontando com o acesso a\ncidade de Altinópolis.\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título estipulando-se que em\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO\nNATEL\nFlávio Prestes\nRespondendo pelo Expediente da\nSecretaria dos Transportes\nPublicada na Assessoria\nTécnico-Legislativa, aos 29 de julho de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00387",
+   "short": "Lei 387/1974",
+   "title": "Lei nº 387, de 29/07/1974 (Cria cargos no Quadro da Secretaria da Justiça)",
+   "url": "https://www.al.sp.gov.br/norma/37814",
+   "first_law": "lei-1974-00387",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-387-29.07.1974.html",
+     "sha256": "a7ed0df03415daa029db9500516852775ae3254dc562d2a1124bdc6d0879b714",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 387, DE 29 DE JULHO DE 1974\nCria cargos no Quadro da Secretaria da Justiça\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam criados, na Tabela I da Parte Permanente do Quadro da Secretaria da Justiça, lotados na Procuradoria Geral do Estado, os seguintes cargos:\nI - 1 (um) de Assistente Jurídico, referência «CD-11»,\nII - 3 (três) de Secretário referência «CD-1».\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Os ocupantes aos cargos criados nesta lei ficam sujeitos à legislação relativo ao Regime de Dedicação Exclusiva.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - As despesas resultantes da execução desta lei correrão à conta da dotação consignada no Código 17 - Secretaria da Justiça - Código 03 - Procuradoria Geral do Estado - Elemento 3.1.1.0 - Pessoal - do Orçamento-Programa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 29 de julho de 1974.\nNelson Petersen da Costa\nDiretor-Administrativo, Subst.\nLEI N. 387, DE 29 DE JULHO DE 1974\nCria cargos no Quadro da Secretaria da Justiça\nRetificação\nOnde se lê: Publicado na...\nLeia-se: Publicada na...\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00388",
+   "short": "Lei 388/1974",
+   "title": "Lei nº 388, de 13/08/1974 (Dá nova redação ao artigo 7.º e seus parágrafos da Lei n. 119, de 29 de julho de 1973)",
+   "url": "https://www.al.sp.gov.br/norma/37836",
+   "first_law": "lei-1974-00388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-08-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-388-13.08.1974.html",
+     "sha256": "7ac3dbe550a78980061961360220f3e03e34ec0792403cb2edf2fb04a9c7535c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 388, DE 13 DE AGOSTO DE 1974\nDá nova redação ao artigo 7.º e seus parágrafos da Lei n. 119, de 29 de julho de 1973\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFAÇO saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - O Artigo 7.° e seus parágrafos, da Lei n. 119, de 29 de junho de 1973, passam a vigorar com a seguinte redação:\n\"Artigo 7.° - Os cargos e funções pertencentes à Superintendência de Água e Esgotos da Capital - SAEC e ao Fomento Estadual de Saneamento Básico - FESP ficam integrados em Quadro Especial na Secretaria dos Serviços e Obras Públicas, a ser constituído e fixado mediante decreto.\n§ 1.º - Os cargos e funções referidos neste artigo serão extintos na vacância, sendo que sua extinção se processará, no tocante aos cargos de carreira, à medida que vagarem os cargos de classe inicial, e assim, sucessivamente, classe por classe até a supressão da carreira, assegurados os acessos respectivos, de acordo com a legislação em vigor.\n§ 2.º - Os cargos e funções do Quadro Especial a que se refere este artigo, poderão ser objeto de reclassificação, nos termos do § 2.° do Artigo 26 do Decreto-lei Complementar n. 7, de 6 de novembro de 1969, observados os requisitos a serem fixados em regulamento.\n§ 3.º - Não será considerado, para efeito da reclassificação a que se refere o parágrafo anterior, o desempenho de atribuições que correspondam a cargos que, pela sua natureza, devam ser providos em comissão.\n§ 4.º - O pessoal integrado no Quadro Especial permanecerá no regime jurídico a que se subordinava na respectiva autarquia, mantidos os direitos, vantagens, deveres e obrigações que lhe tenham sido atribuídos, nos termos da legislação em vigor.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 13 de agosto de 1974.\nLAUDO NATEL\nSamuel Carlik, Respondendo pelo Expediente da Secretaria dos Serviços e Obras Públicas\nPublicada na Assessoria Técnico-Legislativa, aos 13 de agosto de 1974.\nNelson Petersen da Costa, Diretor Administrativo - Subst.\nLEI Nº 388, DE 13 DE AGOSTO DE 1974\nDá nova redação ao artigo 7.º e seus parágrafos da Lei n. 119, de 29 de julho de 1973\nRetificação\nArtigo 1.º -\nOnde se lê:\n\"... Básico - FESP ficam ...\"\nLeia-se:\n\"... Básico - FESB ficam ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00389",
+   "short": "Lei 389/1974",
+   "title": "Lei nº 389, de 22/08/1974 (Dá a denominação de \"Min. Raphael de Barros Monteiro\" ao Forum da Comarca de Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/37859",
+   "first_law": "lei-1974-00389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-08-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-389-22.08.1974.html",
+     "sha256": "1b889a046201377a53551dab1dc37997b7b85456d9f0f619ae2396189995d8cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 389, DE 22 DE AGOSTO DE 1974\nDá a denominação de \"Min. Raphael de Barros Monteiro\" ao Forum da Comarca de Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Min. Raphael de Barros Monteiro\" o Forum da Comarca de Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de agosto de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nPublicada na acessoria Técnico-Legislativa, aos 22 de agosto de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00390",
+   "short": "Lei 390/1974",
+   "title": "Lei nº 390, de 29/08/1974 (Dá denominação de EEPG \"Profª Olga Chakur Farah\" ao Ginásio Estadual de Salesópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/37887",
+   "first_law": "lei-1974-00390",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-08-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-390-29.08.1974.html",
+     "sha256": "af3ac2f4c35978f2b667d2e65829f4671151872e4c4b10700daba65c00f558c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 390, DE 29 DE AGOSTO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Olga Chakur Farah\" ao Ginásio Estadual de\nSalesópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Prof.ª Olga Chakur Farah\" o Ginásio Estadual\nde Salesópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de agosto de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 29 de agosto de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00391",
+   "short": "Lei 391/1974",
+   "title": "Lei nº 391, de 29/08/1974 (Declara de utilidade pública a Instituição Mansão de Jesus, com sede em Porto Ferreira)",
+   "url": "https://www.al.sp.gov.br/norma/37910",
+   "first_law": "lei-1974-00391",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-08-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-391-29.08.1974.html",
+     "sha256": "18ecdf1b5d5eb15eef8af912a3ba929dabac55922ca6bf5536b585c472f5438d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 391, DE 29 DE AGOSTO DE 1974\nDeclara de utilidade pública a Instituição Mansão de Jesus, com sede em Porto Ferreira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Instituição Mansão de Jesus, com sede em Porto\nFerreira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de agosto de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de agosto de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00392",
+   "short": "Lei 392/1974",
+   "title": "Lei nº 392, de 29/08/1974 (Cria cargos no Quadro da Secretaria de Cultura, Esportes e Turismo e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/37933",
+   "first_law": "lei-1974-00392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-08-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-392-29.08.1974.html",
+     "sha256": "0e968985a31ecd1099009ebd6d3640b3bf488320149cd9b3346c35b63816b609",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 392, DE 29 DE AGOSTO DE 1974\nCria cargos no Quadro da Secretaria de Cultura, Esportes e Turismo e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados na Parte Permanente do Quadro da Secretaria de Cultura, Esportes e Turismo os seguintes cargos:\nI - na Tabela I:\na) 3 (três) de Coordenador, referência CD-14;\nb) 1 (um) de Diretor (Departamento - Nível II), referência CD-12;\nc) 3 (três) de Diretor Técnico (Divisão - Nível III), referência CD-12;\nd) 7 (sete) de Diretor Técnico (Serviço - Nível II), referência CD-10;\ne) 5 (cinco) de Diretor Técnico (Serviço - Nível I), referência CD-9;\nf) 11 (onze) de Delegado Regional de Cultura, referência CD-8;\ng) 11 (onze) de Delegado Regional de Esporte, referência CD-8;\nh) 11 (onze) de Delegado Regional de Turismo, referência CD-8;\nII - na Tabela II:\na) 25 (vinte e cinco) de Chefe de Seção Técnica, referência 23;\nb) 17 (dezessete) de Encarregado de Setor Técnico, referência 22;\nc) 30 (trinta) de Chefe de Seção, referência 19;\nd) 20 (vinte) de Encarregado de Setor, referência 16.\nParágrafo único - Para o provimento dos cargos de Coordenador e\nde Delegado Regional, bem como dos cargos de direção, chefia e\nencarregatura técnicas criados por este artigo será exigida habilitação\nprofissional de nível superior.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os cargos de Delegado Regional, criados pelo inciso\nI do Artigo 1.º desta lei, ficam abrangidos pelo Regime de Dedicação\nExclusiva, de que trata o Artigo 2.º da Lei n. 9.717, de 30 de Janeiro\nde 1967, com as alterações subsequentes.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O cargo a que alude o inciso III do Artigo 6.º do\nDecreto-lei n. 184, de 31 de dezembro de 1969, cuja denominação foi\nalterada para Diretor Técnico (Departamento Nível II), referência\nCD-13, destina-se à Secretaria Geral do Conselho Estadual de Cultura.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Fica integrado no Quadro da Secretaria de Cultura,\nEsportes e Turismo, destinado à Secretaria Executiva do Conselho de\nDefesa do Patrimônio Histórico, Arqueológico, Artístico e Turístico do\nEstado de São Paulo - CONDEPHAAT, um cargo de Diretor, do Quadro da\nSecretaria da Justiça, lotado no Departamento de Institutos Penais do\nEstado, a que se refere o Artigo 34 e seu parágrafo único da Lei n.\n5.380, de 26 de junho de 1959.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Os títulos dos servidores cujos cargos\nsão abrangidos por esta lei serão apostilados pela\nautoridade competente.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - As despesas resultantes da execução desta lei\ncorrerão à conta das dotações consignadas no Código 10 - Secretaria de\nCultura, Esportes e Turismo, Categoria Econômica - 3.1.1.0 - Pessoal,\ndo Orçamento-Programa.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de agosto de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de agosto de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00393",
+   "short": "Lei 393/1974",
+   "title": "Lei nº 393, de 05/09/1974 (Declara de utilidade pública a Cidade dos Velhinhos de Porto Feliz, com sede em Porto Feliz)",
+   "url": "https://www.al.sp.gov.br/norma/37956",
+   "first_law": "lei-1974-00393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-393-05.09.1974.html",
+     "sha256": "43ebf05cd12f6f6501d515d9c0ad1a2c41702b98a32ea387d5a6547554fe9bd7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 393, DE 5 DE SETEMBRO DE 1974\nDeclara de utilidade pública a Cidade dos Velhinhos de Porto Feliz, com sede em Porto Feliz\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Cidade dos Velhinhos de Porto Feliz, com sede em Porto Feliz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00394",
+   "short": "Lei 394/1974",
+   "title": "Lei nº 394, de 05/09/1974 (Declara de utilidade pública o Instituto dos Cegos Santa Luzia, de Araraquara)",
+   "url": "https://www.al.sp.gov.br/norma/37979",
+   "first_law": "lei-1974-00394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-394-05.09.1974.html",
+     "sha256": "7c52732766b547653b8f683a96bb735ff6b9a4010647ffd80ed6b965a8e83e12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 394, DE 5 DE SETEMBRO DE 1974\nDeclara de utilidade pública o Instituto dos Cegos Santa Luzia, de Araraquara\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legisativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Instituto dos Cegos Santa Luzia, com sede em Araraquara.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00395",
+   "short": "Lei 395/1974",
+   "title": "Lei nº 395, de 05/09/1974 (Dá denominação de EEPG \"Salvador de Moya\" ao Ginásio Estadual de Americanópolis, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38002",
+   "first_law": "lei-1974-00395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-395-05.09.1974.html",
+     "sha256": "7655168bb7ce82c83d65a44292f98d1431b96bd4a615562524be67ced1bb5c8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 395, DE 5 DE SETEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Salvador\nde Moya\" ao Ginásio Estadual de Americanópolis, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Salvador de Moya\" o Ginásio Estadual de\nAmericanópolis, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen aa Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00396",
+   "short": "Lei 396/1974",
+   "title": "Lei nº 396, de 05/09/1974 (Dá denominação de EEPG \"Padre Bento\" ao Grupo Escolar de Vila Padre Bento em Itu.)",
+   "url": "https://www.al.sp.gov.br/norma/38025",
+   "first_law": "lei-1974-00396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-396-05.09.1974.html",
+     "sha256": "d1f0354cf73591a130ca67b66cfe9ed44f34ea3be75fb8064806988717864155",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 396, DE 5 DE SETEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Padre\nBento\" ao Grupo Escolar de Vila Padre Bento, em Itu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Padre Bento\" o Grupo Escolar de Vila Padre Bento, em Itu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00397",
+   "short": "Lei 397/1974",
+   "title": "Lei nº 397, de 05/09/1974 (Dá denominação de EEPG \"Profª Alayde Tortorella Faria Motta\" ao Grupo Escolar de Vila Planalto, em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/38046",
+   "first_law": "lei-1974-00397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-397-05.09.1974.html",
+     "sha256": "b46fa33a4efe923d36e1e976625e14b298c58b4b34c80d5753528889ea4eb51f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 397, DE 5 DE SETEMBRO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau \"Prof.ª Alayde Tortorella Faria Motta\" ao Grupo\nEscolar de Vila Planalto, em Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof.ª Alayde Tortorella Faria Motta\" o Grupo Escolar de Vila\nPlanalto, em Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00398",
+   "short": "Lei 398/1974",
+   "title": "Lei nº 398, de 05/09/1974",
+   "url": "https://www.al.sp.gov.br/norma/38069",
+   "first_law": "lei-1974-00398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-398-05.09.1974.html",
+     "sha256": "50b2a882e3915fa6536e3b3ea229e9dbf2087e71eac6108c79f0fffa59eb7f9c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 398, DE 05 DE SETEMBRO DE 1974\nAutoriza a permuta e doação de imóveis situados no Município de Agudos e revoga a Lei n. 3.697 de 3 de janeiro de 1957\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a permutar, pura e simplesmente, imóvel de sua propriedade, com 11.070m² (onze mil e setenta metros quadrados), na posse e administração da FEPASA - Ferrovia Paulista S.A., por outro, pertencente a herdeiros de José Francisco Simões dos Santos, com 8.000m² (oito mil metros quadrados), situados no Município de Agudos, caracterizados no Desenho n° 2.585 da Procuradoria Geral do Estado, a saber:\nI - Imóvel de propriedade da Fazenda do Estado: faixa de forma irregular entre as estacas 26+3,50m a 50+8,50m Km 399+250,50m do leito antigo da extinta Estrada de Ferro Sorocabana. Começam as divisas no ponto H que dista 9m (nove metros) à esquerda da estaca 26+50m do eixo do leito antigo. Daí segue numa extensão de 30m (trinta metros) em linha reta pela cerca divisa até o ponto I que dista 13m (treze metros) à esquerda da estaca 27+14m do eixo, confrontando com terras de Jeanne Mary Leite ou sucessores. Daí segue numa extensão de 28m (vinte e oito metros) em reta pela cerca divisa até o ponto J, que dista 12,50m (doze metros e cinquenta centímetros) à esquerda da estaca 29+02m do eixo. Daí segue numa extensão de 100m (cem metros) em curva sem raio definido até o ponto K que dista 11m (onze metros) à esquerda da estaca 34+07m do eixo. Daí segue em curva, sem raio definido, numa extensão de 114m (cento e quatorze metros) até o ponto K1 que dista 14,50m (quatorze metros e cinquenta centímetros) à esquerda da estaca 39+16m do eixo. Daí segue em reta pela cerca divisa numa extensão de 105m (cento e cinco metros) até o ponto L que dista 12,05m (doze metros e cinco centímetros) à esquerda da estaca 45+11,50m do eixo. Daí segue em curva sem raio definido numa extensão de 21m (vinte e um metros) até o ponto M que dista 10m (dez metros) à esquerda da estaca 46+16,60m do eixo. Daí segue em linha reta pela cerca divisa numa extensão de 70m (setenta metros) até o ponto D que dista 11m (onze metros) à esquerda da estaca 50+05,50m do eixo. Daí segue em linha reta pela divisa da faixa do traçado novo, cortando a estaca 50+07m Km 399+249 do leito antigo, numa extensão de 22,50m (vinte e dois metros e cinquenta centímetros) até o ponto N que dista 11,50m (onze metros e cinquenta centímetros) à direita da estaca 50+08,50m do eixo do leito antigo, confrontando com a faixa do traçado novo, e tendo confrontado desde o ponto I, até o ponto D com Jeanne Mary Leite ou sucessores. Daí segue numa extensão de 46m (quarenta e seis metros) em linha reta pela cerca do leito antigo até o ponto O que dista 12,50m (doze metros e cinquenta centímetros) à direita da estaca 48+02,50m (do eixo, confrontando com propriedade de Jeanne Mary Leite. Daí segue numa extensão de 27m (vinte e sete metros) em linha reta pela cerca do leito antigo até o ponto P que dista 11m (onze metros) à direita da estaca 46+16,50m do eixo. Daí segue em curva sem raio definido acompanhando a cerca do leito antigo numa extensão de 410,50m (quatrocentos e dez metros e cinquenta centímetros) até o ponto Q, que dista 5m (cinco metros) à direita da estaca 26+03,50m do eixo. Daí segue numa distância de 14m (quatorze metros) em linha reta acompanhando a cerca divisa, cortando a estaca 26+04m do eixo confrontando com terras de sucessores de Marieta Marabezi Andreotti até o ponto H, de partida, tendo divisado com Jeanne Mary Leite desde o ponto O até Q. O perímetro assim descrito limita uma área de 11.070m² (onze mil e setenta metros quadrados).\nII - Imóvel pertencente a particulares: faixa irregular, entre as estacas 1038+11,50m e 1049+01,50m. Começam as divisas no ponto A, distante 25m (vinte e cinco metros) da estaca 1049+1,50m, do lado direito do eixo da linha. Daí segue no sentido norte, em curva sem raio definido, numa extensão de 41,80m (quarenta e um metros e oitenta centímetros) até o ponto B, distante 25m (vinte e cinco metros) da estaca 1046+19,70m. Daí segue pelo rumo NW9°40' numa extensão de 168,49m (cento e sessenta e oito metros e quarenta e nove centímetros) até o marco C distante 14m (quatorze metros) da estaca 1038+11,50m, tendo dividido até este ponto com D. Jeanne Mary Leite ou sucessores. Neste ponto segue à direita pelo rumo NE80°30' numa extensão de 28m (vinte e oito metros) até a estaca D, distante 14m (quatorze metros) da estaca 1038+13,50m do lado esquerdo, dividindo com o próprio leito da estrada de ferro. Daí segue pelo rumo SE16°08' numa extensão de 166,45m (cento e sessenta e seis metros e quarenta e cinco centímetros) até o ponto E, distante 25m (vinte e cinco metros) da estaca 1046+19,70m. Daí segue em curva sem raio definido, direção suleste numa extensão de 14,30m (quatorze metros e trinta centímetros) até o ponto F distante 25m (vinte e cinco metros) da estaca 1047+14m tendo dividido desde a estaca D com propriedade de D. Jeanne Mary Leite ou sucessores. Daí segue rumo NW60° numa extensão de 13,20m (treze metros e vinte centímetros) até o ponto G distante 15m (quinze metros) da estaca 1047+05m. Daí segue rumo SW38°15' numa extensão de 54,02m (cinquenta e quatro metros e dois centímetros) até o ponto A, onde começaram as divisas, tendo divisado desde a estaca F com sucessores de Marieta Marabezi Andreotti. O perímetro assim descrito limita uma área de 8.000m² (oito mil metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - É a Fazenda do Estado autorizada a alienar, por doação, à FEPASA - Ferrovia Paulista S.A., o imóvel adquirido nos têrmos desta lei e descrito no inciso II do Artigo 1.°.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação, revogada a a Lei n. 3.697, de 3 de janeiro de 1957.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI Nº 398, DE 05 DE SETEMBRO DE 1974\nAutoriza a permuta e doação de imóveis situados no Município de Agudos e revoga a Lei n. 3.697 de 3 de janeiro de 1957\nRetificação\nArtigo 2.º -\nOnde se lê:\n\"Artigo 2.§ - ......\"\nLeia-se:\n\"Artigo 2.º - ......\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00399",
+   "short": "Lei 399/1974",
+   "title": "Lei nº 399, de 05/09/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, à Prefeitura de Macatuba, imóvel situado no município)",
+   "url": "https://www.al.sp.gov.br/norma/38092",
+   "first_law": "lei-1974-00399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-399-05.09.1974.html",
+     "sha256": "0045db79f2224d160297f5fadccbf6c06ef29b2322d34a5d6424021365211575",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 399, DE 5 DE SETEMBRO DE 1974\nAutoriza a Fazenda do Estado a\nceder, em comodato, à Prefeitura Municipal de Macatuba,\nimóvel situado no município\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a ceder, em\ncomodato, pelo prazo de 20 (vinte) anos, à Prefeitura Municipal de\nMacatuba, para instalação de suas dependências, imóvel situado no\nmunicípio, caracterizado no Desenho n.° 3.569, da Procuradoria Geral do\nEstado, sendo o terreno assim descrito e confrontado:\ninicia-se no ponto \"A\", situado no alinhamento da Rua Nove de Julho e\ndistante 21,85m (vinte e um metros e oitenta e cinco centímetros), da\nesquina dessa rua, com a Rua Duque de Caxias. Do ponto \"A\", deflete à\ndireita, prosseguindo em alinhamento divisório com as propriedades de\nAgostinho Vicente e Carlos Damasceno Souza, na distância de 31,90m\n(trinta e um metros e noventa centímetros), até atingir o ponto \"B\";\ndeste ponto, deflete à direita prosseguindo em alinhamento divisório\ncom as propriedades de Carlos Damasceno Souza e Fortunato Ravanelli, na\ndistância de 16,57m (dezesseis metros e cinquenta e sete centímetros),\naté atingir o ponto \"C\"; deste ponto, torna a defletir à direita,\nprosseguindo em alinhamento divisório com a propriedade de Sebastião\nDaré numa distância de 31,90m (trinta e um metros e noventa\ncentímetros), até atingir o ponto \"D\"; deste ponto, deflete à direita,\nprosseguindo pelo alinhamento da Rua Nove de Julho, até atingir o ponto\n\"A\", inicial desta descrição, encerrando área, de 528,58m² (quinhentos\ne vinte e oito metros quadrados e cinquenta e oito decímetros\nquadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Da escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização do imóvel para o fim a que\nse destina e que impeçam sua transferência, a qualquer título,\nestipulando-se, que, em caso de inadimplemento, será o contrato\nrescindido independentemente de indenização por benfeitorias\nrealizadas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - O imóvel a que se refere esta lei será restituído\nao Estado, independentemente de indenização por quaisquer benfeitorias,\nao término do prazo contratual.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nGetúlio Lima Junior\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00400",
+   "short": "Lei 400/1974",
+   "title": "Lei nº 400, de 05/09/1974 (Integra cargos no Quadro da Secretaria dos Transportes)",
+   "url": "https://www.al.sp.gov.br/norma/38135",
+   "first_law": "lei-1974-00400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-400-05.09.1974.html",
+     "sha256": "e69db177299e06494b2a788350b27710f01827723e1d99b0cc99614963778555",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 400, DE 5 DE SETEMBRO DE 1974\nIntegra cargos no Quadro da Secretaria dos Transportes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam integrados, na Tabela III, da Parte\nPermanente, do Quadro da Secretaria dos Transportes, 2 (dois) cargos\nvagos de Escriturário, referência \"11\", das mesmas Tabela e Parte, do\nQuadro da Secretaria dos Serviços e Obras Públicas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - No presente exercício as despesas decorrentes da\nexecução desta lei continuarão a onerar as verbas orçamentárias\npróprias do órgão a que pertencem os cargos ora integrados.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nJosé Meiches\nSecretário dos Serviços e Obras Públicas\nPaulo Salim Maluf\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00401",
+   "short": "Lei 401/1974",
+   "title": "Lei nº 401, de 05/09/1974 (Autoriza a Fazenda do Estado a contratar, com a Prefeitura Municipal de Piracicaba, a concessão de uso de imóvel situado no munícipio)",
+   "url": "https://www.al.sp.gov.br/norma/38159",
+   "first_law": "lei-1974-00401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-401-05.09.1974.html",
+     "sha256": "f921a6c3d2ec05c78ff2a82ce58f548616402bb9126513c337dcae82f280efd2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 401, DE 5 DE SETEMBRO DE 1974\nAutoriza\na Fazenda do Estado a contratar, com a Prefeitura Municipal de\nPiracicaba, a concessão de uso de imóvel situado no\nmunícipio\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a contratar, nos termos do Artigo\n7.° do Decreto-lei federal n. 271, de 28 de fevereiro de 1967,\ncom a Prefeitura Municipal de Piracicaba, gratuitamente e pelo prazo\nde 20 (vinte) anos, a concessão de uso de imóvel\nsituado no município, com 46.723.13m²\n(quarenta\ne seis mil, setecentos e vinte e três metros quadrados e treze\ndecímetros quadrados), destinado à instalação\nde Jardim Zoológico, caracterizado no Desenho n.° 3.915 da\nProcuradoria Geral do Estado, assim descrito e confrontado:\ntem\ninício no ponto \"0\" (zero) situado na intersecção\ndos alinhamentos das cercas divisórias entre os terrenos da\nCompanhia Paulista de Força e Luz e DER (rodovia atual para a\ncidade de Rio Claro); daí segue em linha reta pela cerca\ndivisória com o rumo de 25°36\"NW, confrontando com\nterrenos da Companhia Paulista de Força e Luz na extensão\nde 110,90m (cento e dez metros e noventa centímetros), até\no ponto \"1\" (um); daí, deflete à esquerda com\no rumo de 65°36'SW e segue em linha reta pela cerca divisória\nna extensão de 112,70m (cento e doze metros e setenta\ncentímetros), até o ponto 2 (dois); daí, deflete\nà esquerda com o rumo de 61°10'SW, e segue em linha reta\npela cerca divisória, na extensão de 110,68m (cento e\ndez metros e sessenta e oito centímetros), até o ponto\n\"3\" (três); daí, deflete à esquerda com\no rumo de 61°19'SW e segue em linha reta pela cerca divisória,\nna extensão de 61,24m (sessenta e um metros e vinte e quatro\ncentímetros) até o ponto \"4\" (quatro); daí,\ndeflete à esquerda, em curva, com o desenvolvimento de 46,48m\n(quarenta e seis metros e quarenta e oito centímetros), até\no ponto \"5\" (cinco); daí, segue com o rumo de\n34°57'SW, em linha reta, pela cerca divisória, na extensão\nde 233,52m (duzentos e trinta e três metros e cinquenta e dois\ncentímetros), até o ponto \"6\" (seis), situado\nna intersecção dos alinhamentos das cercas da antiga\nestrada de Rio Claro e a atual rodovia para Rio Claro (DER),\nconfrontando, do ponto \"1\" (um) ao ponto \"6\"\n(seis), com a antiga estrada de rodagem de Rio Claro. Do ponto \"6\"\n(seis), deflete à esquerda com o rumo de 57°48'NE, e segue\nem linha reta pela cerca divisória, na extensão de\n194,09m (cento e noventa e quatro metros e nove centímetros),\naté o ponto \"7\" (sete); daí, deflete à\ndireita, em curva, com o desenvolvimento de 89,74m (oitenta e nove\nmetros e setenta e quatro centímetros) até o ponto \"8\"\n(oito); daí, segue com o rumo de 64°10'NE, em linha reta\npela cerca divisória na extensão de 263,99m (duzentos e\nsessenta e três metros e noventa e nove centímetros),\naté o ponto \"0\" (zero) origem da presente descrição,\nconfrontando, do ponto \"6\" (seis) ao ponto \"0\"\n(zero), com terrenos do DER (atual rodovia para Rio Claro).\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam a\nsua transferência a qualquer título estipulando-se que,\nem caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nO imóvel a que se refere esta lei será restituído\nao Estado, independentemente de indenização por\nquaisquer benfeitorias, ao término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da\nJustiça\nPublicado na Assessoria Técnico-Legislativa,\naos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00402",
+   "short": "Lei 402/1974",
+   "title": "Lei nº 402, de 05/09/1974 (Autoriza a Fazenda do Estado a permutar, com o Município de Reginópolis, imóveis situados nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/38182",
+   "first_law": "lei-1974-00402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-402-05.09.1974.html",
+     "sha256": "baef7bd991b1507bca431c8aae9cd93fa6154dc6009cd8df46949fa55877903c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 402, DE 5 DE SETEMBRO DE 1974\nAutoriza a Fazenda do Estado a permutar, com o Município de Reginópolis, imóveis situados nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a permutar,\npura e simplesmente, imóvel de sua propriedade, por outro, pertencente\nao Município de Reginópolis, situados nessa localidade, caracterizados\nno Desenho n. 2.882, da Procuradoria Geral do Estado, assim descritos e\nconfrontados:\nI - Imóvel de propriedade do Estado: mede 88m (oitenta e oito\nmetros) de frente para a rua Padre Moysés de Miranda, por 88m (oitenta\ne oito metros) da frente aos fundos, confrontando por um dos lados com\na rua Miguel Raduan e pelo outro com a rua Major Álvaro Fernandes de\nFreitas, e, pelos fundos, onde mede também 88m (oitenta e oito\nmetros), com a propriedade de Hilário Spuri Jorge e outros, encerrando\na área de 7.744m² (sete mil e setecentos e quarenta e quatro metros\nquadrados).\nII - Imóvel de propriedade do Município de Reginópolis: tem\ninício no ponto «A» situado no cruzamento dos alinhamentos da rua\nAbrahão Ramos (projetada) com a rua Padre Moysés de Miranda; segue pelo\nalinhamento desta última rua, numa extensão de 89,80m (oitenta e nove\nmetros e oitenta centímetros) até o ponto «B»; daí deflete à direita e\nsegue confrontando com a rua José Garcia, na extensão de 43,60m\n(quarenta e três metros e sessenta centímetros) atá o ponto «C»; deste\nponto, ainda com a mesma confrontação, deflete à esquerda e segue\nmedindo 21,50m (vinte e um metros e cinquenta centímetros) até o ponto\n«D»; daí, deflete à direita e segue pela divisa de Antonio Spuri; numa\nextensão de 55,50m (cinquenta e cinco metros e cinquenta centímetros)\naté o ponto «E», colocado junto à cerca da faixa do DER, da estrada que\nliga Iacanga à Reginópolis; deste ponto, deflete à direita e segue por\nesta cerca, numa distância de 119,60m (cento e dezenove metros e\nsessenta centímetros) até o ponto «F», situado no cruzamento da cerca\ncom o alinhamento da rua projetada Abrahão Ramos; daí, deflete à\ndireita e segue por este último alinhamento numa distância de 57,30m\n(cinquenta e sete metros e trinta centímetros) até o ponto «A», onde\ntiveram início e fecham-se estas divisas, encerrando a área de 7.790,87m² (sete mil, setecentos e noventa metros quadrados e oitenta e sete\ndecímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00403",
+   "short": "Lei 403/1974",
+   "title": "Lei nº 403, de 05/09/1974 (Acrescenta parágrafos ao Artigo 5.° da <a target='_blank' class='anotacao-link' href='/norma/45369'>Lei n. 94, de 29 de dezembro de 1972</a>)",
+   "url": "https://www.al.sp.gov.br/norma/38206",
+   "first_law": "lei-1974-00403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-403-05.09.1974.html",
+     "sha256": "c258d719bdef766ca387cad80f250e9286d9df6800f231b324eb252def3f9a39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 403, DE 5 DE SETEMBRO DE 1974\nAcrescenta parágrafos ao Artigo 5 ° da Lei n. 94, de 29 de dezembro de 1972\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam acrescentados os seguintes parágrafos ao Artigo 5.° da Lei n. 94, de 29 de dezembro de 1972:\n\"§ 1.º - Não\nse aplica o disposto neste artigo aos ex-combatentes da Segunda Guerra\nMundial, que tenham participado efetivamente em operações\nbélicas da Força Expedicionária Brasileira, da\nMarinha, da Força Aérea Brasileira, da Marinha Mercante\nou da Força do Exército.\n§ 2.º - Aos\nservidores que se beneficiarem do parágrafo anterior, aplica-se\no disposto no Artigo 6.° desta lei\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2. - Esta lei entrará em vigor na data\nde sua publicação, retroagindo seus efeitos a 1.° de\njaneiro de 1973.\nPalácio dos Bandeirantes, 5 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nCarlos Antonio Rocca\nSecretário da Fazenda\nRubens Araújo Dias\nSecretário da Agricultura\nJosé Meiches\nSecretário dos Serviços e Obras Públicas\nPaulo Salim Maluf\nSecretário dos Transportes\nPaulo Gomes Romeo\nSecretário da Educação\nAntonio Erasmo Dias\nSecretário da Segurança Pública\nMário Romeu de Lucca\nSecretário da Promoção Social\nCiro Albuquerque\nSecretário do Trabalho e Administração\nGetulio Lima Júnior\nSecretário da Saúde\nSérgio Baptista Zaccarelli\nSecretário de Economia e Planejamento\nHugo Lacorte Vitale\nSecretário do Interior\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nHenri Couri Aidar\nSecretário de Estado Chefe da Casa Civil\nPublicada na Assessoria Técnico-Legislativa, aos 5 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00404",
+   "short": "Lei 404/1974",
+   "title": "Lei nº 404, de 13/09/1974 (Dá denominação de EEPG \"Joiti Hirata\" ao 2º Ginásio Estadual de Vila Sonia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38229",
+   "first_law": "lei-1974-00404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-404-13.09.1974.html",
+     "sha256": "789974cdf2679361cde6f96294e858a0dce4f12c181b24c4995f41beaed99d3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 404, DE 13 DE SETEMBRO DE 1974\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu, Salvador Julianelll, na qualidade de seu\nPresidente, promulgo nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2, de 30 de outubro\nde 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se Escola Estadual de 1.° Grau \"Joiti Hirata\" o\n2.° Ginásio Estadual de Vila Sônia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de setembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de setembro de 1974.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00405",
+   "short": "Lei 405/1974",
+   "title": "Lei nº 405, de 13/09/1974 (Institui o \"Dia do Salonista\" a ser comemorado, anualmente, no dia 14 de junho.)",
+   "url": "https://www.al.sp.gov.br/norma/38251",
+   "first_law": "lei-1974-00405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-405-13.09.1974.html",
+     "sha256": "6d7b6650e532e221b35e221108057d219f36248a30d1f3c4b35666135dfd69d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 405, DE 13 DE SETEMBRO DE 1974\nInstitui o \"Dia do Salonista\" a ser comemorado, anualmente, no dia 14 de junho\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu, Salvador Julianelli, na qualidade de seu\nPresidente, promulgo nos termos do § 4.° do Artigo 26 da Constituição\ndo Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969), a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica instituído o «Dia do Salonista», a ser\ncomemorado, anualmente, no dia 14 de junho, data em que foi fundada a\nFederação Paulista de Futebol de Salão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de setembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de setembro de 1974.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00406",
+   "short": "Lei 406/1974",
+   "title": "Lei nº 406, de 13/09/1974 (Dá denominação de EEPG \"Estudante Moacir Rodrigues da Silva\" ao Ginásio Estadual \"Dr. Antônio Ferreira Gandra, de Queiroz\".)",
+   "url": "https://www.al.sp.gov.br/norma/38277",
+   "first_law": "lei-1974-00406",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-406-13.09.1974.html",
+     "sha256": "688f88b29398dcba5b819823ee10aa4256c8333234aec2152f58dd40f6164e67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 406, DE 13 DE SETEMBRO DE 1974\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATTVA DO ESTADO DE\nSÃO PAULO decreta e eu, Salvador Julianelli, na qualidade de seu\nPresidente, promulgo nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2, de 30 de outubro\nde 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Estudante Moacir Rodrigues da Silva\" o Ginásio Estadual \"Dr. Antonio\nFerreira Gandra\", de Queiroz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de setembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de setembro de 1974.\nAndyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00407",
+   "short": "Lei 407/1974",
+   "title": "Lei nº 407, de 13/09/1974 (Dá denominação de \"Deputado José Costa\" ao Forum da Comarca de Laranjal Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/38300",
+   "first_law": "lei-1974-00407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-407-13.09.1974.html",
+     "sha256": "b5b11290f74c909989e3ce37d24099a69761c8f9d1257c7999224787d1b7bc86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 407, DE 13 DE SETEMBRO DE 1974\n\"Dá denominação ao Forum da Comarca de Laranjal Paulista\"\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu, Salvador Julianelli, na qualidade de seu\nPresidente, promulgo nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2, de 30 de outubro de\n1969), a seguinte lei.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Deputado José Costa» o Forum da Comarca de Laranjal Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de setembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 18 de setembro de 1974\na) Andyara Klopstock Sproesser, Diretor Geral - Substituto\nLEI N. 407, DE 13 DE SETEMBRO DE 1974\nRetificação\nNa ementa,\nonde se lê:\n\"Dá denominação a estabelecimento de ensino\";\nleia-se:\n\"Dá denominação ao Forum da Comarca de Laranjal Paulista\".\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00408",
+   "short": "Lei 408/1974",
+   "title": "Lei nº 408, de 13/09/1974",
+   "url": "https://www.al.sp.gov.br/norma/38322",
+   "first_law": "lei-1974-00408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-408-13.09.1974.html",
+     "sha256": "08a39642c451ee68a51836f82f39346fd30df1ee933c37480d807db960712c87",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 408, DE 13 DE SETEMBRO DE 1974\nDá denominação a trecho de rodovia\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO decreta e eu, Salvador Julianelli, na qualidade de seu\nPresidente, promulgo nos termos do § 4.° do Artigo 26 da Constituição\ndo Estado (Emenda Constitucional n. 2, de 30 de outubro de 1969) a\nseguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Rodovia Feliciano Salles\nCunha» o trecho da Rodovia SP-310 que, partindo da bifurcação em\nMirassol, e servindo, entre outras, as cidades de Monte Aprazível,\nNhandeara, General Salgado, Auriflama, Pereira Barreto, segue até Ilha\nSolteira, às margens do Rio Paraná.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 13 de setembro de 1974.\na) SALVADOR JULIANELLI, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de setembro de 1974.\na) Andyara Klopstock Sproesser, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00409",
+   "short": "Lei 409/1974",
+   "title": "Lei nº 409, de 16/09/1974 (Dá denominação de EEPSG \"Prof. Giulio Davide Leoni\" ao Ginásio Estadual  do Jardim Paulista, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38346",
+   "first_law": "lei-1974-00409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-409-16.09.1974.html",
+     "sha256": "afc1eda51eb1e296a3c7053c1f8f84d171b7a19ce9e2b04a46b2819f7c951c81",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 409, DE 16 DE SETEMBRO DE 1974\nDá a denominação de Escola\nEstadual de 1.° e 2.° Graus \"Prof. Giulio Davide Leoni\" ao Colégio\nEstadual do Jardim Paulista, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° e 2.°\nGraus \"Prof. Giulio Davide Leoni\" o Colégio Estadual do Jardim\nPaulista, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00410",
+   "short": "Lei 410/1974",
+   "title": "Lei nº 410, de 16/09/1974 (Dá denominação de EEPG \"Prof. Paul Hugon\" ao Ginásio Estadual do Alto do Mandaqui, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38374",
+   "first_law": "lei-1974-00410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-410-16.09.1974.html",
+     "sha256": "306ea6d6be3bd85c15e83b1d7be9064c7627481610966552865bb6a3ad01dc7e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 410, DE 16 DE SETEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nPaul Hugon\" ao Ginásio Estadual do Alto do Mandaqui, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Prof. Paul Hugon\" o Ginásio Estadual do Alto do\nMandaqui, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00411",
+   "short": "Lei 411/1974",
+   "title": "Lei nº 411, de 16/09/1974 (Dá denominação de EEPSG \"Deputado Raul Pilla\" ao Colégio Estadual  de Tucuruvi, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38397",
+   "first_law": "lei-1974-00411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-411-16.09.1974.html",
+     "sha256": "b5ab867e2c83fab2937623a6467861ab6fb2c8950ed2d93e62f7082292bdf34e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 411, DE 16 DE SETEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"Deputado Raul Pilla\" ao Colégio Estadual do Tucuruvi, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus \"Deputado Raul Pilla\" o Colégio Estadual\ndo Tucuruvi, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00412",
+   "short": "Lei 412/1974",
+   "title": "Lei nº 412, de 16/09/1974 (Dá denominação de EEPG \"Deputado Augusto do Amaral\" ao 2º Ginásio Estadual do Jaguaré, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/38419",
+   "first_law": "lei-1974-00412",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-412-16.09.1974.html",
+     "sha256": "28ac23af4b5daa384f212ae5c824f680eed2edb5790b6cd2410a022c346be8f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 412, DE 16 DE SETEMBRO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Deputado\nAugusto do Amaral\" ao 2.º Ginásio Estadual do\nJaguaré, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Deputado Augusto do Amaral\" o 2.º Ginásio\nEstadual do Jaguaré, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 412, DE 16 DE SETEMBRO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau Grau «Deputado Augusto do Amaral» ao 2.º Ginásio\nEstadual de Jaguaré, na Capital.\nRetificação\nNa Ementa\nOnde se lê:\n«... Estadual de Jaguaré....»\nLeia-se:\n« Estadual do Jaguaré »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00413",
+   "short": "Lei 413/1974",
+   "title": "Lei nº 413, de 16/09/1974 (Declara de utilidade pública o \"Serviço de Orientação de Menores de Americana - SOMA\", com sede em Americana)",
+   "url": "https://www.al.sp.gov.br/norma/38437",
+   "first_law": "lei-1974-00413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-413-16.09.1974.html",
+     "sha256": "e3ee8ab09e682f31b86ebd48419d30c7ac991254f94f2e147c10046d66d3ed34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 413, DE 16 DE SETEMBRO DE 1974\nDeclara de utilidade\npública o Serviço de Orientação de Menores\nde Americana - SOMA, com sede em Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Serviço de Orientação de Menores de Americana -\nSOMA, com sede em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMario Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00414",
+   "short": "Lei 414/1974",
+   "title": "Lei nº 414, de 16/09/1974 (Declara de utilidade pública a Sociedade Feminina de Assistência Social, de Itaporanga)",
+   "url": "https://www.al.sp.gov.br/norma/38450",
+   "first_law": "lei-1974-00414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-414-16.09.1974.html",
+     "sha256": "6b6986bdfde8a40c7b5780e98adb6f6137c5245a4c6c64dcaf7b956e33ada9ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 414, DE 16 DE SETEMBRO DE 1974\nDeclara de utilidade pública a Sociedade Feminina de Assistência Social de Itaporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade Feminina de Assistência Social, com sede em Itaporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Junior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00415",
+   "short": "Lei 415/1974",
+   "title": "Lei nº 415, de 16/09/1974 (Declara de utilidade pública a Obra do Berço, com sede em Campinas)",
+   "url": "https://www.al.sp.gov.br/norma/38463",
+   "first_law": "lei-1974-00415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-09-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-415-16.09.1974.html",
+     "sha256": "a6bd6c5f4ccb7b81f394fb57f338d2b56c6fa070989ccac87241c9ce0cc445b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 415, DE 16 DE SETEMBRO DE 1974\nDeclara de utilidade pública a Obra do Berço, com sede em Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Obra do Berço, com sede em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 16 de setembro de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nMário Romeu de Lucca\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 16 de setembro de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

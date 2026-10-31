@@ -1,0 +1,2177 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1975-00795": {
+   "label": "Lei nº 795, de 04/12/1975",
+   "title": "Declara de utilidade pública o Lions Clube de São Bernardo do Campo, com sede em São Bernardo do Campo",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00796": {
+   "label": "Lei nº 796, de 04/12/1975",
+   "title": "Declara de utilidade pública o \"Instituto Noroestino de Trabalho, Educação e Cultura\", com sede em Araçatuba.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00797": {
+   "label": "Lei nº 797, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Lauro Alves de Lima\", ao Grupo Escolar do Jardim Serrano, em Votorantim.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00798": {
+   "label": "Lei nº 798, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Gabriel José Martins\", ao Ginásio Estadual de Barbosa.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00799": {
+   "label": "Lei nº 799, de 04/12/1975",
+   "title": "Dá denominação de \"Prof. Roberto Alves dos Santos\" à EEPG de Vila Barros, em Guarulhos.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43568",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00800": {
+   "label": "Lei nº 800, de 04/12/1975",
+   "title": "Declara de utilidade pública a Congregação das Irmãs Missionárias de Cristo Operário, com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00801": {
+   "label": "Lei nº 801, de 04/12/1975",
+   "title": "Dá denominação de \"Dr. Flávio Pinheiro\" ao Centro de Saúde de Ibitinga.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43609",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00802": {
+   "label": "Lei nº 802, de 04/12/1975",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Araras\", com sede em Araras",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43621",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00803": {
+   "label": "Lei nº 803, de 04/12/1975",
+   "title": "Dá denominação de  EEPG \"Profª Maria Aparecida Queiroz Casari\", ao Grupo Escolar de Piquerobi.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43634",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00804": {
+   "label": "Lei nº 804, de 04/12/1975",
+   "title": "Declara de utilidade pública o Centro Social de Votuporanga, com sede em Votuporanga",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43647",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00805": {
+   "label": "Lei nº 805, de 04/12/1975",
+   "title": "Dá denominação de EEPG de \"Vila São Paulo\" ao Grupo Escolar de \"Vila São Paulo\", em Tupã.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43660",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00806": {
+   "label": "Lei nº 806, de 04/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"José dos Santos Almeida\" ao Grupo Escolar \"José dos Santos Almeida\", de Cândido Mota",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43675",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00807": {
+   "label": "Lei nº 807, de 04/12/1975",
+   "title": "Declara de utilidade pública a Associação Profissional dos Trabalhadores em Empresas Ferroviárias da Zona Araraquarense, com sede em São José do Rio Preto",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00808": {
+   "label": "Lei nº 808, de 04/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.° Grau \"Prof. Astrogildo Arruda\" ao Ginásio Estadual de Vila Esperança, na Capital",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00809": {
+   "label": "Lei nº 809, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Dr. Edgar Raimundo da Costa\" ao Grupo Escolar \"Dr. Edgar Raimundo da Costa\", de Mirandópolis.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43712",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00810": {
+   "label": "Lei nº 810, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Tomica Abe\" ao Grupo Escolar \"Profª Tomica Abe\", de Mirandópolis.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43729",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00811": {
+   "label": "Lei nº 811, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Mauro Roberto Manoel\" ao Grupo Escolar \"Prof. Mauro Roberto Manoel\" de Castilho.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43741",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00812": {
+   "label": "Lei nº 812, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Armel Miranda\" ao Grupo Escolar \"Armel Miranda\" de Castilho.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43753",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00813": {
+   "label": "Lei nº 813, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Francisco Teodoro de Andrade\" ao Grupo Escolar \"Francisco Teodoro de Andrade\", de Andradina.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43765",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00814": {
+   "label": "Lei nº 814, de 04/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof. Santos Amaro da Cruz\" à Unidade Integrada de 1.º Grau - Grupo Escolar \"Prof. Santos Amaro da Cruz\" e Ginásio Estadual do Jardim Colorado, na Capital ",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00815": {
+   "label": "Lei nº 815, de 04/12/1975",
+   "title": "Declara de utilidade pública o Berçário Creche São Francisco de Assis, com sede em Lins",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00816": {
+   "label": "Lei nº 816, de 04/12/1975",
+   "title": "Dá denominação de EEPG \"Querobim Fuginett\" ao Ginásio Estadual de Itobi.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43801",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00817": {
+   "label": "Lei nº 817, de 04/12/1975",
+   "title": "Declara de utilidade pública a Casa da Criança \"Lírio dos Vales\", com sede em Guarulhos",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00818": {
+   "label": "Lei nº 818, de 04/12/1975",
+   "title": "Dá denominação de \"Dr. João Batista Marques da Silva\" ao Fórum da Comarca de Paraguaçu Paulista.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00819": {
+   "label": "Lei nº 819, de 04/12/1975",
+   "title": "Declara de utilidade pública o Instituto Brasileiro de Incentivos Sociais (IBIS), com sede na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00820": {
+   "label": "Lei nº 820, de 04/12/1975",
+   "title": "Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Barretos, com sede em Barretos",
+   "kind": "law",
+   "enacted": "1975-12-04",
+   "published": "1975-12-05",
+   "url": "https://www.al.sp.gov.br/norma/43858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00822": {
+   "label": "Lei nº 822, de 09/12/1975",
+   "title": "Dá denominação de EEPSG \"Prof. João Euclydes Pereira\" ao Colégio Estadual de Quitaúna, em Osasco.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00823": {
+   "label": "Lei nº 823, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"General Asdrubal da Cunha\" ao Grupo Escolar de Vila Pinheiro, em Pirassununga.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43895",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00824": {
+   "label": "Lei nº 824, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"José Serafim da Silva\" ao Grupo Escolar do Bairro de Ecatu, em Tanabi.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43907",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00825": {
+   "label": "Lei nº 825, de 09/12/1975",
+   "title": "Dá denominação de  EEPG \"Antonio de Baptista\" ao Grupo Escolar do Bairro Castelo Branco, em Marília.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43919",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00826": {
+   "label": "Lei nº 826, de 09/12/1975",
+   "title": "Dá denominação de \"Dr. Alberto Pinto Moraes\" ao Fórum da Comarca de Campinas.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00827": {
+   "label": "Lei nº 827, de 09/12/1975",
+   "title": "Declara de utilidade pública o Centro de Proteção à Infância e Maternidade - CEPIM, em São Joaquim da Barra",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00828": {
+   "label": "Lei nº 828, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Nadeide de Lourde Oliveira Scarabucci\" ao Grupo Escolar de Vila São Sebastião, em Franca.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43955",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00829": {
+   "label": "Lei nº 829, de 09/12/1975",
+   "title": "Declara de utilidade pública o Serviço Paroquial de Assistência Social de Santa Bárbara, em Santa Bárbara D'Oeste",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/46928",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00830": {
+   "label": "Lei nº 830, de 09/12/1975",
+   "title": "Dá denominação de \"Dr. Alvaro Landgraf\" ao Centro de Saúde de Guariba",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43982",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00831": {
+   "label": "Lei nº 831, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. David Eugênio dos Santos\" à Unidade Integrada de 1º Grau - Grupo Escolar de Vila Gustavo, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/43994",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00832": {
+   "label": "Lei nº 832, de 09/12/1975",
+   "title": "Dá denominação de EEPSG \"Didio da Silveira Baldy\" ao Colégio Estadual da Mooca, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44006",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00833": {
+   "label": "Lei nº 833, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Italo Bettarello\" ao Ginásio Estadual de Santa Inês, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44018",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00834": {
+   "label": "Lei nº 834, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Tenente Joaquim Marques da Silva Sobrinho\" ao Grupo Escolar do Bairro do Polvilho, em Cajamar.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44030",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00835": {
+   "label": "Lei nº 835, de 09/12/1975",
+   "title": "Dá denominação de \"Prof. Architiclinio Santos\" à EEPG do Parque Continental, na Capital.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44042",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00836": {
+   "label": "Lei nº 836, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Maria Augusta Monteiro\" ao Ginásio Estadual de Presidente Venceslau.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00837": {
+   "label": "Lei nº 837, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Carmem Pereira Delfim\" ao Grupo Escolar de Vila Líder, em Presidente Prudente.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44066",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00838": {
+   "label": "Lei nº 838, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Lauro Sanchez\" ao Grupo Escolar de Vila Barão, em Sorocaba.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00839": {
+   "label": "Lei nº 839, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Murilo do Amaral\" ao Grupo Escolar \"Prof. Murilo do Amaral\", de Aparecida.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44090",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00840": {
+   "label": "Lei nº 840, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Papa João XXIII\", ao Grupo Escolar Papa João XXIII, de Santo André.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44107",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00841": {
+   "label": "Lei nº 841, de 09/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau, mantido o seu atual patronímico, ao Grupo Escolar \"Professora Esmeralda Soares Ferraz\", de Ourinhos",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00842": {
+   "label": "Lei nº 842, de 09/12/1975",
+   "title": "Dá a denominação de Escola Estadual de 1.º Grau \"Prof.ª Adelaide Pedroso Racanello\" ao Grupo Escolar \"Profa. Adelaide Pedroso Racanello\", de Ourinhos",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00843": {
+   "label": "Lei nº 843, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Profª Josepha Maria de Oliveira Bersano\", ao Ginásio Industrial Estadual de Ibitinga.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44143",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00844": {
+   "label": "Lei nº 844, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Dalton Morato Villas Boas\" ao Ginásio Estadual de Vila Odilon, em Ourinhos.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1975-00845": {
+   "label": "Lei nº 845, de 09/12/1975",
+   "title": "Dá denominação de EEPG \"Prof. Armando de Castro Lima\" ao Grupo Escolar de igual nome, de Taquaritinga.",
+   "kind": "law",
+   "enacted": "1975-12-09",
+   "published": "1975-12-10",
+   "url": "https://www.al.sp.gov.br/norma/44166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1975-00795",
+   "short": "Lei 795/1975",
+   "title": "Lei nº 795, de 04/12/1975 (Declara de utilidade pública o Lions Clube de São Bernardo do Campo, com sede em São Bernardo do Campo)",
+   "url": "https://www.al.sp.gov.br/norma/43521",
+   "first_law": "lei-1975-00795",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-795-04.12.1975.html",
+     "sha256": "81a94ba2d2526d6ab71cbd735a49eb17ac8596a5ee84be1826d649bd0e927a18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 795, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública o Lions Clube de São Bernardo do Campo-Rudge\nRamos, com sede em São Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública\no Lions Clube de São Bernardo do Campo-Rudge Ramos, com sede\nem São Bernardo do Campo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00796",
+   "short": "Lei 796/1975",
+   "title": "Lei nº 796, de 04/12/1975 (Declara de utilidade pública o \"Instituto Noroestino de Trabalho, Educação e Cultura\", com sede em Araçatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/43533",
+   "first_law": "lei-1975-00796",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-796-04.12.1975.html",
+     "sha256": "ccd99b47cc3c04e0b770c03d8f509aa65f17c90d8d589b1f8c8630921f4e0793",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 796, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública o Instituto Noroestino de Trabalho,\nEducação e Cultura, com sede em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Instituto Noroestino de Trabalho, Educação e Cultura,\ncom sede em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00797",
+   "short": "Lei 797/1975",
+   "title": "Lei nº 797, de 04/12/1975 (Dá denominação de EEPG \"Prof. Lauro Alves de Lima\", ao Grupo Escolar do Jardim Serrano, em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/43544",
+   "first_law": "lei-1975-00797",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/original-lei-797-04.12.1975.html",
+     "sha256": "18792e56a9ed04ff10e5294c1c58d517ef40a1edb073a50613371b7f6d584c8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 797, DE 04 DE DEZEMBRO DE 1975\nDá denominação de EEPG \"Prof. Lauro Alves de Lima\", ao Grupo Escolar do Jardim Serrano, em Votorantim.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se Escola Estadual de 1º Grau «Prof. Lauro Alves de Lima» o Grupo Escolar do Jardim Serrano, em Votorantim.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00798",
+   "short": "Lei 798/1975",
+   "title": "Lei nº 798, de 04/12/1975 (Dá denominação de EEPG \"Gabriel José Martins\", ao Ginásio Estadual de Barbosa.)",
+   "url": "https://www.al.sp.gov.br/norma/43556",
+   "first_law": "lei-1975-00798",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-798-04.12.1975.html",
+     "sha256": "c54aae0ef909f1b639401861f7e8be75536b4c201564aae696193f329aa86a3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 798, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Gabriel José Martins» ao Ginásio Estadual de\nBarbosa\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau «Gabriel José Martins» o Ginásio\nEstadual de Barbosa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00799",
+   "short": "Lei 799/1975",
+   "title": "Lei nº 799, de 04/12/1975 (Dá denominação de \"Prof. Roberto Alves dos Santos\" à EEPG de Vila Barros, em Guarulhos.)",
+   "url": "https://www.al.sp.gov.br/norma/43568",
+   "first_law": "lei-1975-00799",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-799-04.12.1975.html",
+     "sha256": "1b9b4f0dc17c532402d15241ffeb63ece6c11885ef9f8a210fbbf3612122534b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 799, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de «Prof. Roberto Alves dos\nSantos» à Escola Estadual de 1.° Grau de Vila Barros,\nem Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se «Prof. Roberto\nAlves dos Santos» a Escola Estadual de 1.° Grau de Vila\nBarros, em Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00800",
+   "short": "Lei 800/1975",
+   "title": "Lei nº 800, de 04/12/1975 (Declara de utilidade pública a Congregação das Irmãs Missionárias de Cristo Operário, com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/43597",
+   "first_law": "lei-1975-00800",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-800-04.12.1975.html",
+     "sha256": "3cefe5d7e2114f19d7359b5a441e3afea157ffc54c8affb94ddf773f7ecd0a98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 800, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública a Congregação das Irmãs\nMissionárias de Cristo Operário, com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Congregação das Irmãs Missionárias de\nCristo Operário, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00801",
+   "short": "Lei 801/1975",
+   "title": "Lei nº 801, de 04/12/1975 (Dá denominação de \"Dr. Flávio Pinheiro\" ao Centro de Saúde de Ibitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/43609",
+   "first_law": "lei-1975-00801",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-801-04.12.1975.html",
+     "sha256": "5ca8f1a3cf40c634fdebb485f6a767970a767d5f5b3356266fa8168054ae529c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 801, DE 4 DE DEZEMBRO DE 1975\nDá a denominação de \"Dr. Flávio Pinheiro\" ao Centro de Saúde de Ibitinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denommar-se \"Dr. Flávio Pinheiro\" o Centro de Saude de Ibitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00802",
+   "short": "Lei 802/1975",
+   "title": "Lei nº 802, de 04/12/1975 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Araras\", com sede em Araras)",
+   "url": "https://www.al.sp.gov.br/norma/43621",
+   "first_law": "lei-1975-00802",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-802-04.12.1975.html",
+     "sha256": "c9d2b2b05a6ccb1237e536ea271ea9e338a77fc1c83770cfb033a7edb03d8e95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 802, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Araras, com sede em Araras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a\nAssociação de Pais e Amigos dos Excepcionais de Araras\n(APAE - Araras), com sede em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00803",
+   "short": "Lei 803/1975",
+   "title": "Lei nº 803, de 04/12/1975 (Dá denominação de  EEPG \"Profª Maria Aparecida Queiroz Casari\", ao Grupo Escolar de Piquerobi.)",
+   "url": "https://www.al.sp.gov.br/norma/43634",
+   "first_law": "lei-1975-00803",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-803-04.12.1975.html",
+     "sha256": "5344d5c829764a0bc02bd7ed430b93b1503f78c17b8f80d5fce2069072ff45b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 803, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Maria Aparecida Queiroz Casari\" ao Grupo Escolar de\nPiquerobi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Maria Aparecida Queiroz Casari\" o Grupo Escolar de\nPiquerobi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00804",
+   "short": "Lei 804/1975",
+   "title": "Lei nº 804, de 04/12/1975 (Declara de utilidade pública o Centro Social de Votuporanga, com sede em Votuporanga)",
+   "url": "https://www.al.sp.gov.br/norma/43647",
+   "first_law": "lei-1975-00804",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-804-04.12.1975.html",
+     "sha256": "a89c0b1ad107deb73e9bb0c1d778810973f5b8c534b986d72f8e31f1ae9a77de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 804, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Centro Social de Votuporanga, com sede em Votuporanga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Centro Social de Votuporanga, com sede em Votuporanga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00805",
+   "short": "Lei 805/1975",
+   "title": "Lei nº 805, de 04/12/1975 (Dá denominação de EEPG de \"Vila São Paulo\" ao Grupo Escolar de \"Vila São Paulo\", em Tupã.)",
+   "url": "https://www.al.sp.gov.br/norma/43660",
+   "first_law": "lei-1975-00805",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-805-04.12.1975.html",
+     "sha256": "5dd61bd83ad426ddad663cecdfd9144340fd389fd7c989caa8372e8cd4f88a70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 805, DE 4 DE DEZEMBRO DE 1975\nDá a denominação de Escola Estadual de 1.°\nGrau de Vila São Paulo ao Grupo Escolar de Vila São\nPaulo, em Tupã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1 °",
+       "kind": "article",
+       "text": "Artigo 1 ° - Passa a denominar-se Escola Estadual de 1.°\nGrau de Vila São Paulo o Grupo Escolar de Vila São Paulo,\nem Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00806",
+   "short": "Lei 806/1975",
+   "title": "Lei nº 806, de 04/12/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"José dos Santos Almeida\" ao Grupo Escolar \"José dos Santos Almeida\", de Cândido Mota)",
+   "url": "https://www.al.sp.gov.br/norma/43675",
+   "first_law": "lei-1975-00806",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-806-04.12.1975.html",
+     "sha256": "830b47ee31ab7f268018f42618cfe7e057906fa7fee39ce02e67d5d2f74caab4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 806, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"José dos Santos Almeida\" ao Grupo Escolar \"José dos\nSantos Almeida\", de Cândido Mota\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"José dos Santos Almeida\" o Grupo Escolar\n\"José dos Santos Almeida\", de Cândido Mota.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativo, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 806, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«José dos Santos Almeida» ao Grupo Escolar\n«José dos Santos Almeida», de Cândido Mota\nRetificação\nLeia-se como segue e não como foi publicado.\n«O GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau «José dos Santos Almeida» o Grupo\nEscolar «José dos Santos Almeida», de Cândido Mota.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00807",
+   "short": "Lei 807/1975",
+   "title": "Lei nº 807, de 04/12/1975 (Declara de utilidade pública a Associação Profissional dos Trabalhadores em Empresas Ferroviárias da Zona Araraquarense, com sede em São José do Rio Preto)",
+   "url": "https://www.al.sp.gov.br/norma/43688",
+   "first_law": "lei-1975-00807",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-807-04.12.1975.html",
+     "sha256": "05d533cc4d503807e5bb9c303beedbaf7d1934378b934e4d4cd189b0cbff6be7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 807, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública a Associação Profissional dos\nTrabalhadores em Empresas Ferroviárias da Zona Araraquarense,\ncom sede em São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação Profissional dos Trabalhadores em Empresas\nFerroviárias da Zona Araraquarense, com sede em São\nJosé do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nThomaz Pompeu Borges de Magalhães\nSecretário dos Transportes\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativo, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00808",
+   "short": "Lei 808/1975",
+   "title": "Lei nº 808, de 04/12/1975 (Dá a denominação de Escola Estadual de 1.° Grau \"Prof. Astrogildo Arruda\" ao Ginásio Estadual de Vila Esperança, na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/43700",
+   "first_law": "lei-1975-00808",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-808-04.12.1975.html",
+     "sha256": "629f02a323c7df0c86d0c1dc4627f4a510f250f99b655910c77c18479234e347",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 808, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nAstrogildo Arruda\" ao Ginásio Estadual de Vila Esperança,\nna Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1 °\nGrau \"Prof. Astrogildo Arruda\" o Ginásio Estadual de Vila\nEsperança, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativo, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00809",
+   "short": "Lei 809/1975",
+   "title": "Lei nº 809, de 04/12/1975 (Dá denominação de EEPG \"Dr. Edgar Raimundo da Costa\" ao Grupo Escolar \"Dr. Edgar Raimundo da Costa\", de Mirandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/43712",
+   "first_law": "lei-1975-00809",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-809-04.12.1975.html",
+     "sha256": "3ec07e5babad16ee8b59c881629eb607cc27a8a658d1b15c4c7fa19dac007cd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 809, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr. Edgar\nRaimundo da Costa\" ao Grupo Escolar \"Dr. Edgar Raimundo da Costa\", de\nMirandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Dr. Edgar Raimundo da Costa\" o Grupo Escolar \"Dr. Edgar Raimundo\nda Costa\", de Mirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00810",
+   "short": "Lei 810/1975",
+   "title": "Lei nº 810, de 04/12/1975 (Dá denominação de EEPG \"Profª Tomica Abe\" ao Grupo Escolar \"Profª Tomica Abe\", de Mirandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/43729",
+   "first_law": "lei-1975-00810",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-810-04.12.1975.html",
+     "sha256": "9789d41ea361868f1fa4a9b8db9db1b8d9f599a8c0e90cd7e13539dad883c228",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 810, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Prof.ª Tomica Abe\" ao Grupo Escolar \"Prof.ª Tomica Abe\", de\nMirandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Tomica Abe\" o Grupo Escolar \"Prof.ª Tomica Abe\",\nde Mirandópolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00811",
+   "short": "Lei 811/1975",
+   "title": "Lei nº 811, de 04/12/1975 (Dá denominação de EEPG \"Prof. Mauro Roberto Manoel\" ao Grupo Escolar \"Prof. Mauro Roberto Manoel\" de Castilho.)",
+   "url": "https://www.al.sp.gov.br/norma/43741",
+   "first_law": "lei-1975-00811",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-811-04.12.1975.html",
+     "sha256": "f206852322684ce2473afcbb27f1dccfa64056109859c7d3d87780ff4c13f562",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 811, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nMauro Roberto Manoel\" ao Grupo Escolar \"Prof. Mauro Roberto Manoel\", de\nCastilho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Mauro Roberto Manoel\" o Grupo Escolar \"Prof. Mauro Roberto\nManoel\", de Castilho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00812",
+   "short": "Lei 812/1975",
+   "title": "Lei nº 812, de 04/12/1975 (Dá denominação de EEPG \"Armel Miranda\" ao Grupo Escolar \"Armel Miranda\" de Castilho.)",
+   "url": "https://www.al.sp.gov.br/norma/43753",
+   "first_law": "lei-1975-00812",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-812-04.12.1975.html",
+     "sha256": "a6eb9f2c41267b5158d5b1b36399cc4e002e8eb1dd55502368b6e4213bbaa101",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 812, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Armel Miranda» ao Grupo Escolar «Armel\nMiranda», de Castilho\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Armel Miranda» o Grupo Escolar «Armel\nMiranda» de Castilho.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00813",
+   "short": "Lei 813/1975",
+   "title": "Lei nº 813, de 04/12/1975 (Dá denominação de EEPG \"Francisco Teodoro de Andrade\" ao Grupo Escolar \"Francisco Teodoro de Andrade\", de Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/43765",
+   "first_law": "lei-1975-00813",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-813-04.12.1975.html",
+     "sha256": "d9f957015076bd44fbd1878b09d7960a395bdb94041cfee4af423a40a19dc9f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 813, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Francisco Teodoro de Andrade» ao Grupo Escolar\n«Francisco Teodoro de Andrade», de Andradina\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Francisco Teodoro de Andrade», o Grupo Escolar\n«Francisco Teodoro de Andrade», de Andradina.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00814",
+   "short": "Lei 814/1975",
+   "title": "Lei nº 814, de 04/12/1975",
+   "url": "https://www.al.sp.gov.br/norma/43777",
+   "first_law": "lei-1975-00814",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-814-04.12.1975.html",
+     "sha256": "485bfdfd16eea4ef89782c1d9d824abf0ac40db2a22e6fc765354afb046d91ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 814, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. Santos Amaro da Cruz» à Unidade Integrada de\n1.º Grau-Grupo Escolar «Prof. Santos Amaro da Cruz»\ne\nGinásio Estadual do Jardim Colorado, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof. Santos Amaro da Cruz» a Unidade\nIntegrada de 1.º Grau-Grupo Escolar «Prof. Santos Amaro da\nCruz» e Ginásio Estadual do Jardim Colorado, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 814, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.\nSantos Amaro da Cruz\" à Unidade Integrada de 1.º Grau-Grupo\nEscolar \"Prof. Santos Amaro da Cruz\"\ne Ginásio Estadual do\nJardim Colorado, na Capital\nRetificação\nOnde se lê:\n\"Artigo 1.º - ................. da Cruz o Ginásio................\"\nLeia-se:\n\"Artigo 1.º -..................... da Cruz\" e Ginásio ...........\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00815",
+   "short": "Lei 815/1975",
+   "title": "Lei nº 815, de 04/12/1975 (Declara de utilidade pública o Berçário Creche São Francisco de Assis, com sede em Lins)",
+   "url": "https://www.al.sp.gov.br/norma/43789",
+   "first_law": "lei-1975-00815",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-815-04.12.1975.html",
+     "sha256": "d8881d60442259ab103d364493fd394f469ec78993180e209784c695c7544b87",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 815, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Berçário Creche São Francisco de Assis, com sede em Lins\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Berçário Creche São Francisco de Assis, com sede\nem Lins.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00816",
+   "short": "Lei 816/1975",
+   "title": "Lei nº 816, de 04/12/1975 (Dá denominação de EEPG \"Querobim Fuginett\" ao Ginásio Estadual de Itobi.)",
+   "url": "https://www.al.sp.gov.br/norma/43801",
+   "first_law": "lei-1975-00816",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-816-04.12.1975.html",
+     "sha256": "dc4957f142bd8a568530e03ed0d370cdd433bef96fd3b3953d011966dc8108c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 816, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Querubim Fuginett» ao Ginásio Estadual de Itobi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau «Querubim Fuginett» o Ginásio Estadual de Itobi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00817",
+   "short": "Lei 817/1975",
+   "title": "Lei nº 817, de 04/12/1975 (Declara de utilidade pública a Casa da Criança \"Lírio dos Vales\", com sede em Guarulhos)",
+   "url": "https://www.al.sp.gov.br/norma/43813",
+   "first_law": "lei-1975-00817",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-817-04.12.1975.html",
+     "sha256": "3b2f204b060b303687a7a06603faa8874d1944bb17829dbb6acd1ac15bb7e7cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 817, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade pública a Casa da Criança «Lírio dos Vales», com sede em Guarulhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Casa da Criança «Lírio dos Vales», com sede\nem Guarulhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00818",
+   "short": "Lei 818/1975",
+   "title": "Lei nº 818, de 04/12/1975 (Dá denominação de \"Dr. João Batista Marques da Silva\" ao Fórum da Comarca de Paraguaçu Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/43825",
+   "first_law": "lei-1975-00818",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-818-04.12.1975.html",
+     "sha256": "6ae0be8934898c5d4f050bb1ae27839572abb208de93fba51c45033955cf6a5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 818, DE 4 DE DEZEMBRO DE 1975\nDá a\ndenominação de \"Dr. João Batista Marques da Silva\"\nao Forum da Comarca de Paraguaçu Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. João Batista Marques da Silva\" o Forum da Comarca de Paraguaçu Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00819",
+   "short": "Lei 819/1975",
+   "title": "Lei nº 819, de 04/12/1975 (Declara de utilidade pública o Instituto Brasileiro de Incentivos Sociais (IBIS), com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/43838",
+   "first_law": "lei-1975-00819",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-819-04.12.1975.html",
+     "sha256": "546a86aca4ae8b767c6277040cd72e3a72cc93c811f444e0f5d1336ea55be3c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 819, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade pública o Instituto Brasileiro de Incentivos Sociais (IBIS), com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o Instituto Brasileiro de Incentivos Sociais (IBIS), com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00820",
+   "short": "Lei 820/1975",
+   "title": "Lei nº 820, de 04/12/1975 (Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais de Barretos, com sede em Barretos)",
+   "url": "https://www.al.sp.gov.br/norma/43858",
+   "first_law": "lei-1975-00820",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-820-04.12.1975.html",
+     "sha256": "78ea1bedf7a2fedb7110803a8741600ae0395c6c22b70b08530d2a1de375e320",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 820, DE 4 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública a Associação de Pais e Amigos dos\nExcepcionais de Barretos, com sede em Barretos\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Associação de Pais e Amigos dos Excepcionais de\nBarretos, com sede em Barretos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1975\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00822",
+   "short": "Lei 822/1975",
+   "title": "Lei nº 822, de 09/12/1975 (Dá denominação de EEPSG \"Prof. João Euclydes Pereira\" ao Colégio Estadual de Quitaúna, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/43883",
+   "first_law": "lei-1975-00822",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-822-09.12.1975.html",
+     "sha256": "91057654a51a9edb42a78857158a5bb7ae740b359cd47d94ecf3618d2d841a7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 822, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º e 2.º\nGraus «Prof. João Euclydes Pereira» ao\nColégio Estadual de Quitaúna, em Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus «Prof. João Euclydes\nPereira» o Colégio Estadual de Quitaúna, em Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00823",
+   "short": "Lei 823/1975",
+   "title": "Lei nº 823, de 09/12/1975 (Dá denominação de EEPG \"General Asdrubal da Cunha\" ao Grupo Escolar de Vila Pinheiro, em Pirassununga.)",
+   "url": "https://www.al.sp.gov.br/norma/43895",
+   "first_law": "lei-1975-00823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-823-09.12.1975.html",
+     "sha256": "322e8b24e0e9a11052626fb9777c44441abc8bc623487eee0e2fcb9a0746c1b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 823, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«General Asdrúbal da Cunha» ao Grupo Escolar de Vila\nPinheiro, em Piraçununga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau\n«General Asdrúbal da Cunha» o Grupo Escolar de Vila Pinheiro, em\nPiraçununga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00824",
+   "short": "Lei 824/1975",
+   "title": "Lei nº 824, de 09/12/1975 (Dá denominação de EEPG \"José Serafim da Silva\" ao Grupo Escolar do Bairro de Ecatu, em Tanabi.)",
+   "url": "https://www.al.sp.gov.br/norma/43907",
+   "first_law": "lei-1975-00824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-824-09.12.1975.html",
+     "sha256": "60047292c78b57e76fda258e0d1159dd8e07e96ae5aa862aec30bb4ef6ff1d1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 824, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«José Serafim da Silva» ao Grupo Escolar do Bairro\nde Ecatu, em Tanabi\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «José Serafim da Silva» o Grupo Escolar do\nBairro de Ecatu, em Tanabi.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00825",
+   "short": "Lei 825/1975",
+   "title": "Lei nº 825, de 09/12/1975 (Dá denominação de  EEPG \"Antonio de Baptista\" ao Grupo Escolar do Bairro Castelo Branco, em Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/43919",
+   "first_law": "lei-1975-00825",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-825-09.12.1975.html",
+     "sha256": "9025d1c3a4c6811eff050ffec9211afe690e9f3bbb41ca27a5d2632a6da11196",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 825, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. Antonio de Baptista»» ao Grupo Escolar do\nBairro Castelo Branco, em Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof. Antonio de Baptista» o Grupo Escolar\ndo Bairro Castelo Branco, em Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00826",
+   "short": "Lei 826/1975",
+   "title": "Lei nº 826, de 09/12/1975 (Dá denominação de \"Dr. Alberto Pinto Moraes\" ao Fórum da Comarca de Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/43931",
+   "first_law": "lei-1975-00826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-826-09.12.1975.html",
+     "sha256": "0e51088b55a123177b9a8925057a16d523c1f5456c0e4c8c30d4551b6f1b0b29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 826, DE 9 DE DEZEMBRO DE 1975\nDá a denominação de «Dr. Alberto Pinto de Moraes» ao Forum da Comarca de Campinas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dr. Alberto Pinto de Moraes» o Forum da Comarca de Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00827",
+   "short": "Lei 827/1975",
+   "title": "Lei nº 827, de 09/12/1975 (Declara de utilidade pública o Centro de Proteção à Infância e Maternidade - CEPIM, em São Joaquim da Barra)",
+   "url": "https://www.al.sp.gov.br/norma/43943",
+   "first_law": "lei-1975-00827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-827-09.12.1975.html",
+     "sha256": "691e2636fa93692f322768e020eb9207599a9ef005b8e8661459747767ed84ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 827, DE 9 DE DEZEMBRO DE 1975\nDeclara de utilidade\npública o Centro de Proteção à\nInfância e Maternidade - CEPIM, com sede em São Joaquim da\nBarra\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Centro de Proteção à Infância e\nMaternidade - CEPIM, com sede em São Joaquim da Barra.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00828",
+   "short": "Lei 828/1975",
+   "title": "Lei nº 828, de 09/12/1975 (Dá denominação de EEPG \"Profª Nadeide de Lourde Oliveira Scarabucci\" ao Grupo Escolar de Vila São Sebastião, em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/43955",
+   "first_law": "lei-1975-00828",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-828-09.12.1975.html",
+     "sha256": "3f6d2e8b8458e1216c443768f299b95ab4299ae0e2c08958b1444471ca86696e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 828, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nNadeide de Lourde Oliveira Scarabucci\" ao Grupo Escolar de Vila\nSão Sebastião, em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Nadeide de Lourde Oliveira Scarabucci\" o atual Grupo\nEscolar de Vila São Sebastião, em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00829",
+   "short": "Lei 829/1975",
+   "title": "Lei nº 829, de 09/12/1975 (Declara de utilidade pública o Serviço Paroquial de Assistência Social de Santa Bárbara, em Santa Bárbara D'Oeste)",
+   "url": "https://www.al.sp.gov.br/norma/46928",
+   "first_law": "lei-1975-00829",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-829-09.12.1975.html",
+     "sha256": "5c6faefec7e6652ab64d9e44684e138eac77cd0e5b79a49d7653c0c60601899a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 829, DE 9 DE DEZEMBRO DE 1975\nDeclara\nde utilidade pública o Serviço Paroquial de Assistência\nSocial e Santa Bárbara, com sede em Santa Bárbara\nD'Oeste\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- É declarado de utilidade pública o Serviço\nParoquial de Assistência Social de Santa Bárbara, com\nsede em Santa Bárbara D'Oeste.\nArtigo\n2.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 9 de dezembro de 1975.\nPAULO\nEGYDIO MARTINS\nManoel Pedro\nPimentel Secretário da Justiça\nMário\nde Moraes Altenfelder Silva\nSecretário da Promoção\nSocial\nPublicada na Assessoria\nTécnico-Legislativa, aos 9 de dezembro de 1975.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n829, DE 9 DE DEZEMBRO DE 1975\nDeclara\nde utilidade pública o Serviço Paroquial de Assistência\nSocial de Santa Bárbara, com sede em Santa Bárbara\nD'Oeste\nRetificação\nOnde se lê:\n\"Artigo 1.º - .............\nAssistência Socia de.................. \"\nLeia-se:\n\"Artigo 1.º - ..............\nAssistência Socia de................. \"\nLEI N. 829, DE 9 DE DEZEMBRO DE 1975\nDeclara\nde utilidade pública o Serviço Paroquial de Assistência\nSocial de Santa Bárbara, com sede em Santa Bárbara\nD'Oeste\nRetificação\nNa\npublicação do D.O. de 13-12-75 - pág. 2\nOnde\nse lê:\n\"Artigo 1.º - ... Assistência Socia\nde ...\"\nLeia-se:\n\"Artigo 1.º - ... Assistência\nSocial de ... \"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00830",
+   "short": "Lei 830/1975",
+   "title": "Lei nº 830, de 09/12/1975 (Dá denominação de \"Dr. Alvaro Landgraf\" ao Centro de Saúde de Guariba)",
+   "url": "https://www.al.sp.gov.br/norma/43982",
+   "first_law": "lei-1975-00830",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-830-09.12.1975.html",
+     "sha256": "5776e35d9e700337a500d986b088824e17168095e6224d569abf7d087dabd892",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 830, DE 9 DE DEZEMBRO DE 1975\nDá a denominação de \"Dr. Álvaro Landgraf\" ao Centro de Saúde de Guariba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Álvaro Landgraf\" o Centro de Saúde de Guariba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00831",
+   "short": "Lei 831/1975",
+   "title": "Lei nº 831, de 09/12/1975 (Dá denominação de EEPG \"Prof. David Eugênio dos Santos\" à Unidade Integrada de 1º Grau - Grupo Escolar de Vila Gustavo, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/43994",
+   "first_law": "lei-1975-00831",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-831-09.12.1975.html",
+     "sha256": "8f2da5fe5c70a3345e1d8bdb13a40717a806c7c1a10a4c24a0c899af3a2c681d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 831, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n«Prof. David Eugênio dos Santos» à Unidade\nIntegrada de 1.º Grau-Grupo Escolar de Vila Gustavo, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau «Prof. David Eugênio dos Santos» a\nUnidade Integrada de 1.º Grau-Grupo Escolar de Vila Gustavo e\n2.º Ginásio Estadual de Vila Gustavo, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Continho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00832",
+   "short": "Lei 832/1975",
+   "title": "Lei nº 832, de 09/12/1975 (Dá denominação de EEPSG \"Didio da Silveira Baldy\" ao Colégio Estadual da Mooca, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44006",
+   "first_law": "lei-1975-00832",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-832-09.12.1975.html",
+     "sha256": "9056387f871deba205fa284934b4e31fba1f3abe0cff5b1da9c10aba15db3967",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 832, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n«Prof. Dídio da Silveira Baldy» ao Colégio\nEstadual da Moóca, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\ne 2.° Graus «Prof. Dídio da Silveira Baldy» o\nColégio Estadual da Moóca, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00833",
+   "short": "Lei 833/1975",
+   "title": "Lei nº 833, de 09/12/1975 (Dá denominação de EEPG \"Prof. Italo Bettarello\" ao Ginásio Estadual de Santa Inês, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44018",
+   "first_law": "lei-1975-00833",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-833-09.12.1975.html",
+     "sha256": "c55fa63907af4170ca2fcc9794f1af7a80a91e5af18dd6c0ed95135571028d37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 833, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau\n«Prof. Italo Bettarello» ao Ginásio Estadual de\nSanta Inês, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau «Prof. Italo Bettarello» o Ginásio Estadual de\nSanta Inês, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação.\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00834",
+   "short": "Lei 834/1975",
+   "title": "Lei nº 834, de 09/12/1975 (Dá denominação de EEPG \"Tenente Joaquim Marques da Silva Sobrinho\" ao Grupo Escolar do Bairro do Polvilho, em Cajamar.)",
+   "url": "https://www.al.sp.gov.br/norma/44030",
+   "first_law": "lei-1975-00834",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-834-09.12.1975.html",
+     "sha256": "53bacabf95da566cb195c83d0146c84e875f7b7f146b5c75bb265f7561b0086e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 834, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Tenente\nJoaquim Marques da Silva Sobrinho\" ao Grupo Escolar do Bairro do\nPolvilho, em Cajamar\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Tenente Joaquim Marques da Silva Sobrinho\" o Grupo\nEscolar do Bairro do Polvilho, em Cajamar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00835",
+   "short": "Lei 835/1975",
+   "title": "Lei nº 835, de 09/12/1975 (Dá denominação de \"Prof. Architiclinio Santos\" à EEPG do Parque Continental, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/44042",
+   "first_law": "lei-1975-00835",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-835-09.12.1975.html",
+     "sha256": "2b83e7fac161c00c10ae3bc4e600684dbdf88c8cb421d980af6792690ffdd951",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 835, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de \"Prof. Architiclino Santos\" a Escola\nEstadual de 1.º Grau do Parque Continental, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof. Architiclino Santos\" a Escola Estadual de 1.º Grau do Parque Continental, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00836",
+   "short": "Lei 836/1975",
+   "title": "Lei nº 836, de 09/12/1975 (Dá denominação de EEPG \"Profª Maria Augusta Monteiro\" ao Ginásio Estadual de Presidente Venceslau.)",
+   "url": "https://www.al.sp.gov.br/norma/44054",
+   "first_law": "lei-1975-00836",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-836-09.12.1975.html",
+     "sha256": "b5c9a0543919398d59b196214da734d39c8cc6be92a0f448bcd3d9bb16e40e31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 836, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nMaria Augusta Monteiro\" ao Ginásio Estadual de Presidente\nVenceslau\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Maria Augusta Monteiro\" o Ginásio Estadual de\nPresidente Venceslau.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00837",
+   "short": "Lei 837/1975",
+   "title": "Lei nº 837, de 09/12/1975 (Dá denominação de EEPG \"Profª Carmem Pereira Delfim\" ao Grupo Escolar de Vila Líder, em Presidente Prudente.)",
+   "url": "https://www.al.sp.gov.br/norma/44066",
+   "first_law": "lei-1975-00837",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-837-09.12.1975.html",
+     "sha256": "91551a9b30de3293bf72d157f931b4ae89bf494b6a6e0c4f96192707718eaded",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 837, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Prof.ª Carmen Pereira Delfim\" ao Grupo Escolar da Vila Lider, em\nPresidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Carmen Pereira Delfim\" o Grupo Escolar da Vila Lider,\nem Presidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00838",
+   "short": "Lei 838/1975",
+   "title": "Lei nº 838, de 09/12/1975 (Dá denominação de EEPG \"Prof. Lauro Sanchez\" ao Grupo Escolar de Vila Barão, em Sorocaba.)",
+   "url": "https://www.al.sp.gov.br/norma/44078",
+   "first_law": "lei-1975-00838",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-838-09.12.1975.html",
+     "sha256": "bdf83c2ef13b24ed0c18eb0834fe3de89f76413364816b4b4cad9c01d22ac444",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 838, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nLauro Sanchez\" ao Grupo Escolar de Vila Barão, em Sorocaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof. Lauro Sanchez\" o Grupo Escolar de Vila Barão, em Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00839",
+   "short": "Lei 839/1975",
+   "title": "Lei nº 839, de 09/12/1975 (Dá denominação de EEPG \"Prof. Murilo do Amaral\" ao Grupo Escolar \"Prof. Murilo do Amaral\", de Aparecida.)",
+   "url": "https://www.al.sp.gov.br/norma/44090",
+   "first_law": "lei-1975-00839",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-839-09.12.1975.html",
+     "sha256": "2b70b78d0d1136d5f6fd9a241579772cb013017fca3f94e0aac54dbec6c19d73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 839, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nMurillo do Amaral\" ao Grupo Escolar \"Prof. Murillo do Amaral\", de\nAparecida\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof. Murillo do Amaral\" o Grupo Escolar \"Prof. Murillo do\nAmaral\", de Aparecida.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTTNS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00840",
+   "short": "Lei 840/1975",
+   "title": "Lei nº 840, de 09/12/1975 (Dá denominação de EEPG \"Papa João XXIII\", ao Grupo Escolar Papa João XXIII, de Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/44107",
+   "first_law": "lei-1975-00840",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-840-09.12.1975.html",
+     "sha256": "dbd7161bc7d9860d5540f6a4594092383e4180f9d91917ef53fff08b4d851ebd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 840, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Papa\nJoão XXIII\", ao Grupo Escolar \"Papa João XXIII\", de Santo\nAndré\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Papa João XXIII\" o Grupo Escolar \"Papa João\nXXIII\", de Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Tecnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00841",
+   "short": "Lei 841/1975",
+   "title": "Lei nº 841, de 09/12/1975 (Dá a denominação de Escola Estadual de 1.º Grau, mantido o seu atual patronímico, ao Grupo Escolar \"Professora Esmeralda Soares Ferraz\", de Ourinhos)",
+   "url": "https://www.al.sp.gov.br/norma/44119",
+   "first_law": "lei-1975-00841",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-841-09.12.1975.html",
+     "sha256": "e1822bc1ddfdef7101b50ca45e386cccda4347bd850ca1d357838aa778040ada",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 841, DE 9 DE DEZEMBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º Grau,\nmantido o seu atual patronímico, ao Grupo Escolar \"Professora\nEsmeralda Soares Ferraz\", de Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º\n- Passa a denominar-se Escola Estadual de 1.º Grau, mantido o\nseu patronímico, o Grupo Escolar \"Prof.ª Esmeralda\nSoares Ferraz\", de Ourinhos.\nArtigo\n2.º - Esta lei entrará em\nvigor na data de sua publicação\nPalácio\ndos Bandeirantes, 9 de dezembro de 1975.\nPAULO\nEGYDIO MARTINS\nJosé Bonifácio\nCoutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 9 de dezembro de 1975.\nNelson\nPetersen da Costa\nDiretor Administrativo, Subst.\nLEI N.\n841, DE 9 DE DEZEMBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º Grau,\nmantido o seu atual patronímico, ao Grupo Escolar \"Profa.\nEsmeralda Soares Ferraz\", de Ourinhos\nRetificação\nOnde se lê:\n\"Artigo 1.º - ............. de 1.º Grau mantido\nLeia-se:\n\"Artigo 1.º -\n............. de 1.º Grau, mantido...........\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00842",
+   "short": "Lei 842/1975",
+   "title": "Lei nº 842, de 09/12/1975 (Dá a denominação de Escola Estadual de 1.º Grau \"Prof.ª Adelaide Pedroso Racanello\" ao Grupo Escolar \"Profa. Adelaide Pedroso Racanello\", de Ourinhos)",
+   "url": "https://www.al.sp.gov.br/norma/44131",
+   "first_law": "lei-1975-00842",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-842-09.12.1975.html",
+     "sha256": "840bcc289b7b999a9aeeb7942598ec6c6db9f69f175662d5a3d51b2d58b7af06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 842, DE 9 DE DEZEMBRO DE 1975\nDá\na denominação de Escola Estadual de 1.º Grau\n\"Prof.ª Adelaide Pedroso Racanello\" ao Grupo Escolar\n\"Prof.ª Adelaide Pedroso Racanello\", de Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se Escola Estadual de 1.º Grau \"Prof.ª\nAdelaide Pedroso Racanello\" o Grupo Escolar \"Prof.ª\nAdelaide Pedroso Racanello\", de Ourinhos.\nArtigo\n2.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 9 de dezembro de 1975.\nPAULO\nEGYDIO MARTINS\nJosé Bonifácio\nCoutinho Nogueira\nSecretário da Educação\nPublicada\nna Assessoria Técnico-Legislativa, aos 9 de dezembro de\n1975\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI N.\n842, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nAdelaide Pedroso Racanello\" ao Grupo Escolar \"Profa.\nAdelaide Pedroso Racanello\", de Ourinhos\nRetificação\nOnde\nse lê:\n\"Artigo 1.º - \"Profa. Adelaide\nPedroso Racanello\", o Grupo...............\nLeia-se:\n\"Artigo\n1.º - \"Profa. Adelaide Pedroso Racanello\" o Grupo\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00843",
+   "short": "Lei 843/1975",
+   "title": "Lei nº 843, de 09/12/1975 (Dá denominação de EEPG \"Profª Josepha Maria de Oliveira Bersano\", ao Ginásio Industrial Estadual de Ibitinga.)",
+   "url": "https://www.al.sp.gov.br/norma/44143",
+   "first_law": "lei-1975-00843",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-843-09.12.1975.html",
+     "sha256": "e32cf2b174eb23853448a5c30c6cf186aaa48c7bfe54e81a8f834786fb58464b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 843, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nJosepha Maria de Oliveira Bersano\" ao Ginásio Industrial\nEstadual de Ibitinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa deereta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de 1.°\nGrau \"Prof.ª Josepha Maria de Oliveira Bersano\" o Ginásio\nIndustrial Estadual de Ibitinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00844",
+   "short": "Lei 844/1975",
+   "title": "Lei nº 844, de 09/12/1975 (Dá denominação de EEPG \"Prof. Dalton Morato Villas Boas\" ao Ginásio Estadual de Vila Odilon, em Ourinhos.)",
+   "url": "https://www.al.sp.gov.br/norma/44154",
+   "first_law": "lei-1975-00844",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-844-09.12.1975.html",
+     "sha256": "a663ee7c1419942460ef0142bfb911aac9759e75a1617e14cde577228fc8b220",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 844, DE 9 DE DEZEMBRO DE 1975\nRetifica a Lei de 20 de outubro de 1970, que deu denominação a estabelecimento de ensino situado em Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O Artigo 1.° da Lei de 20 de outubro de 1970 fica assim redigido:\n\"Artigo 1.° - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof. Dalton Morato Villas Boas\" o Ginásio Estadual de Vila\nOdilon, em Ourinhos\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1975-00845",
+   "short": "Lei 845/1975",
+   "title": "Lei nº 845, de 09/12/1975 (Dá denominação de EEPG \"Prof. Armando de Castro Lima\" ao Grupo Escolar de igual nome, de Taquaritinga.)",
+   "url": "https://www.al.sp.gov.br/norma/44166",
+   "first_law": "lei-1975-00845",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1975-12-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-845-09.12.1975.html",
+     "sha256": "0cf7addd98e174ca59663b9b3641ed3ec226deaf980e4b0f42d7a0d53a2dcb93",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 845, DE 9 DE DEZEMBRO DE 1975\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nAmando de Castro Lima\" ao Grupo Escolar de igual nome, de Taquaritinga\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa deereta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof. Amando de Castro Lima\" o Grupo Escolar \"Prof.\nAmando de Castro Lima\", de Taquaritinga.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 9 de dezembro de 1975.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 9 de dezembro de 1975.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

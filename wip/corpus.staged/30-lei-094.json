@@ -1,0 +1,2267 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1978-01823": {
+   "label": "Lei nº 1.823, de 30/10/1978",
+   "title": "Dá denominação de \"Dona Maria Alice Crissiuma Mesquita\" à EEPG do Educandário Santa Terezinha, em Carapicuíba.",
+   "kind": "law",
+   "enacted": "1978-10-30",
+   "published": "1978-10-31",
+   "url": "https://www.al.sp.gov.br/norma/30823",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01824": {
+   "label": "Lei nº 1.824, de 30/10/1978",
+   "title": "Declara de utilidade pública o \"Centro de Estudos Rurais e Urbanos - CERU\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1978-10-30",
+   "published": "1978-10-31",
+   "url": "https://www.al.sp.gov.br/norma/30825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01826": {
+   "label": "Lei nº 1.826, de 07/11/1978",
+   "title": "Declara de utilidade pública a \"Associação Beneficente José Martins de Barros\", com sede em Batatais.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01827": {
+   "label": "Lei nº 1.827, de 07/11/1978",
+   "title": "Declara de utilidade pública o \"Asilo São Vicente de Paulo\", com sede em Assis.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01828": {
+   "label": "Lei nº 1.828, de 07/11/1978",
+   "title": "Dá denominação de \"Prof. José Marciliano da Costa Junior\" à EEPG do Jardim Nova Suíça, em Limeira.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30833",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01829": {
+   "label": "Lei nº 1.829, de 07/11/1978",
+   "title": "Dá denominação de \"Dr. Elyeser Montenegro Magalhães\" à Rodovia SP-463, entre Jales e Araçatuba.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30835",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01830": {
+   "label": "Lei nº 1.830, de 07/11/1978",
+   "title": "Dá denominação de \"Profª Maria Aparecida Viana Muniz\" à EEPG de Eldorado, em Eldorado.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30842",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01831": {
+   "label": "Lei nº 1.831, de 07/11/1978",
+   "title": "Dá denominação de \"Profª Antonieta Di Lascio Ozeki\" à EEPG do Bairro do Rio Cotia, em Cotia.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01832": {
+   "label": "Lei nº 1.832, de 07/11/1978",
+   "title": "Dá denominação de \"Profª Maria da Conceição Oliveira Marcondes\" à EEPG(A) do Bairro do Valinho, em Tatuí.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01833": {
+   "label": "Lei nº 1.833, de 07/11/1978",
+   "title": "Dá denominação de \"Dr. Antonio Pires de Almeida\" ao Centro de Saúde I de Boituva.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01834": {
+   "label": "Lei nº 1.834, de 07/11/1978",
+   "title": "Restaura a Lei nº 1.599, de 17/04/78, que deu denominação de \"Francisco de Paula Vicente de Azevedo\" à EEPG do Jardim Bologne, Capela do Socorro, Capital; e REVOGA a <a target='_blank' class='anotacao-link' href='/norma/30359'>Lei nº 1.640/78</a>.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01835": {
+   "label": "Lei nº 1.835, de 07/11/1978",
+   "title": "Dá denominação de \"Lauri Simões de Barros\" à Casa da Agricultura de Buri.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01836": {
+   "label": "Lei nº 1.836, de 07/11/1978",
+   "title": "Autoriza o Departamento de Estradas e Rodagem - DER a alienar, por doação, ao Município de Jaú, faixas de terras ali situadas",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01838": {
+   "label": "Lei nº 1.838, de 07/11/1978",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, à Fundação Prefeito Faria Lima, imóvel situado na Capital",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01840": {
+   "label": "Lei nº 1.840, de 07/11/1978",
+   "title": "Declara de utilidade pública a \"Fundação Regional de Ensino Superior em Araras - FRESA\", em Araras.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01841": {
+   "label": "Lei nº 1.841, de 07/11/1978",
+   "title": "Declara de utilidade pública o \"Centro Assistencial Espírita do Calvário ao Céu\", em Bebedouro.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30868",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01842": {
+   "label": "Lei nº 1.842, de 07/11/1978",
+   "title": "Dispõe sobre as pensões dos beneficiários de servidores policiais militares e civis, falecidos em consequência de lesões recebidas quando em serviço",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30870",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01843": {
+   "label": "Lei nº 1.843, de 07/11/1978",
+   "title": "Declara de utilidade pública a \"Comunidade Kolping de Santa Cecília\", com sede em Assis.",
+   "kind": "law",
+   "enacted": "1978-11-07",
+   "published": "1978-11-08",
+   "url": "https://www.al.sp.gov.br/norma/30872",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01845": {
+   "label": "Lei nº 1.845, de 17/11/1978",
+   "title": "Declara de utilidade pública a \"Creche São Vicente de Paulo\", com sede em Piracicaba.",
+   "kind": "law",
+   "enacted": "1978-11-17",
+   "published": "1978-11-18",
+   "url": "https://www.al.sp.gov.br/norma/30876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01846": {
+   "label": "Lei nº 1.846, de 17/11/1978",
+   "title": "Declara de utilidade pública a \"Associação dos Ex-Combatentes do Brasil - Secção ABCDMRR\", com sede em São Caetano do Sul.",
+   "kind": "law",
+   "enacted": "1978-11-17",
+   "published": "1978-11-18",
+   "url": "https://www.al.sp.gov.br/norma/30878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01847": {
+   "label": "Lei nº 1.847, de 28/11/1978",
+   "title": "Dá denominação de \"Zequinha de Abreu\" à variante que liga Santa Rita do Passa Quatro à Via Anhanguera.",
+   "kind": "law",
+   "enacted": "1978-11-28",
+   "published": "1978-11-29",
+   "url": "https://www.al.sp.gov.br/norma/30880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01848": {
+   "label": "Lei nº 1.848, de 28/11/1978",
+   "title": "Dá denominação de \"Dirceu Dias Carneiro\" à Casa da Agricultura de Santa Bárbara D'Oeste.",
+   "kind": "law",
+   "enacted": "1978-11-28",
+   "published": "1978-11-29",
+   "url": "https://www.al.sp.gov.br/norma/46916",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01849": {
+   "label": "Lei nº 1.849, de 28/11/1978",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq, imóvel situado no Município de Cachoeira Paulista",
+   "kind": "law",
+   "enacted": "1978-11-28",
+   "published": "1978-11-29",
+   "url": "https://www.al.sp.gov.br/norma/30883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01850": {
+   "label": "Lei nº 1.850, de 29/11/1978",
+   "title": "Declara de utilidade pública a \"Casa da Criança de Paranapanema\", com sede em Paranapanema.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01851": {
+   "label": "Lei nº 1.851, de 29/11/1978",
+   "title": "Oficializa hino que faz parte de competição esportiva inscrita no calendário turístico do Estado",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01852": {
+   "label": "Lei nº 1.852, de 29/11/1978",
+   "title": "Declara de utilidade pública a \"Sociedade Espírita Veneranda\", com sede em Franca.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01853": {
+   "label": "Lei nº 1.853, de 29/11/1978",
+   "title": "Dá denominação de \"Cesar Sgavioli\" à rodovia que liga os municípios de Pederneiras e Boracéia.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30895",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01854": {
+   "label": "Lei nº 1.854, de 29/11/1978",
+   "title": "Declara de utilidade pública o \"Lar Altair Martins\", com sede na Capital.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30897",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01855": {
+   "label": "Lei nº 1.855, de 29/11/1978",
+   "title": "Declara de utilidade pública o \"Lar Espírita Bezerra de Menezes\", em Ribeirão Pires.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30899",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01856": {
+   "label": "Lei nº 1.856, de 29/11/1978",
+   "title": "Institui o \"Dia dos Barbeiros, Cabelereiros e Artes Afins\", comemorado, anualmente em 03 de novembro.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30901",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01857": {
+   "label": "Lei nº 1.857, de 29/11/1978",
+   "title": "Declara de utilidade pública a \"Associação Metodista de Assistência Social - AMAS\", em São Caetano do Sul.",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30903",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01858": {
+   "label": "Lei nº 1.858, de 29/11/1978",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Ibitinga, imóvel ali situado",
+   "kind": "law",
+   "enacted": "1978-11-29",
+   "published": "1978-11-30",
+   "url": "https://www.al.sp.gov.br/norma/30905",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01859": {
+   "label": "Lei nº 1.859, de 30/11/1978",
+   "title": "Declara de utilidade pública o \"Clube Infanto-Juvenil de Orientação Profissional - CIJOP\", com sede em Americana.",
+   "kind": "law",
+   "enacted": "1978-11-30",
+   "published": "1978-12-01",
+   "url": "https://www.al.sp.gov.br/norma/30907",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01860": {
+   "label": "Lei nº 1.860, de 30/11/1978",
+   "title": "Declara de utilidade pública a \"Instituição Assistencial Espírita Albergue Noturno Homens do Caminho\", em Mairinque.",
+   "kind": "law",
+   "enacted": "1978-11-30",
+   "published": "1978-12-01",
+   "url": "https://www.al.sp.gov.br/norma/30913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01861": {
+   "label": "Lei nº 1.861, de 30/11/1978",
+   "title": "Dá denominação de \"José Ferreira de Mello\" à Casa da Agricultura de Conchal.",
+   "kind": "law",
+   "enacted": "1978-11-30",
+   "published": "1978-12-01",
+   "url": "https://www.al.sp.gov.br/norma/30915",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01862": {
+   "label": "Lei nº 1.862, de 30/11/1978",
+   "title": "Dá denominação de \"Joviniano de Castilho\" ao Fórum estadual de Urupês.",
+   "kind": "law",
+   "enacted": "1978-11-30",
+   "published": "1978-12-01",
+   "url": "https://www.al.sp.gov.br/norma/30917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01863": {
+   "label": "Lei nº 1.863, de 01/12/1978",
+   "title": "Dá denominação de \"Francisco Antonio Gonçalves\" à EEPG do Jardim Santo Antônio, em Moji Guaçu.",
+   "kind": "law",
+   "enacted": "1978-12-01",
+   "published": "1978-12-02",
+   "url": "https://www.al.sp.gov.br/norma/30919",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01864": {
+   "label": "Lei nº 1.864, de 01/12/1978",
+   "title": "Dá denominação de \"Francisco Vianna\" à rodovia que liga Timburi à Via Raposo Tavares - SP 270.",
+   "kind": "law",
+   "enacted": "1978-12-01",
+   "published": "1978-12-02",
+   "url": "https://www.al.sp.gov.br/norma/30921",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01865": {
+   "label": "Lei nº 1.865, de 04/12/1978",
+   "title": "Declara de utilidade pública a \"Conferência de Santa Genoveva\", da Sociedade de São Vicente de Paulo, com sede em Orlândia.",
+   "kind": "law",
+   "enacted": "1978-12-04",
+   "published": "1978-12-05",
+   "url": "https://www.al.sp.gov.br/norma/30923",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01866": {
+   "label": "Lei nº 1.866, de 04/12/1978",
+   "title": "Autoriza o Poder Executivo a instituir a \"Fundação Sistema Estadual de Análise de Dados - SEADE\"",
+   "kind": "law",
+   "enacted": "1978-12-04",
+   "published": "1978-12-05",
+   "url": "https://www.al.sp.gov.br/norma/30925",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01867": {
+   "label": "Lei nº 1.867, de 05/12/1978",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel situado nessa localidade",
+   "kind": "law",
+   "enacted": "1978-12-05",
+   "published": "1978-12-06",
+   "url": "https://www.al.sp.gov.br/norma/30927",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01868": {
+   "label": "Lei nº 1.868, de 05/12/1978",
+   "title": "Declara de utilidade pública a \"Tenda Espírita de Umbanda Estrela de Oxalá\", com sede em Mauá.",
+   "kind": "law",
+   "enacted": "1978-12-05",
+   "published": "1978-12-06",
+   "url": "https://www.al.sp.gov.br/norma/30929",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01869": {
+   "label": "Lei nº 1.869, de 08/12/1978",
+   "title": "Dá denominação de \"Vergínio Dallafini\" à EEPG(A) das Termas, em Ibirá.",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01870": {
+   "label": "Lei nº 1.870, de 08/12/1978",
+   "title": "Dá denominação de \"Prof. Gastão Ramos\" à EEPG do Jardim Três Montanhas, em Osasco.",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30937",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01871": {
+   "label": "Lei nº 1.871, de 08/12/1978",
+   "title": "Dá denominação de \"Leonardo Soares Rodrigues\" à EEPG do Distrito Raposo Tavares, em Cotia.",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30939",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01872": {
+   "label": "Lei nº 1.872, de 08/12/1978",
+   "title": "Dá denominação de \"José Soares Rosa\" à Casa da Agricultura de Boituva.",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30941",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01873": {
+   "label": "Lei nº 1.873, de 08/12/1978",
+   "title": "Dá denominação de \"Prof. Silvério Monteiro\" à EEPG(A) do Bairro Pacovinha, em Itapeva.",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01874": {
+   "label": "Lei nº 1.874, de 08/12/1978",
+   "title": "Dá nova redação aos Artigos 7.° e 8.° da <a target='_blank' class='anotacao-link' href='/norma/46075'>Lei n. 997, de 31 de maio de 1976</a>",
+   "kind": "law",
+   "enacted": "1978-12-08",
+   "published": "1978-12-09",
+   "url": "https://www.al.sp.gov.br/norma/30945",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01878": {
+   "label": "Lei nº 1.878, de 15/12/1978",
+   "title": "Dá denominação de \"Reverendo Professor José Carlos Nogueira\" à EEPG do Conjunto Habitacional do Bairro da Boa Vista, em Campinas.",
+   "kind": "law",
+   "enacted": "1978-12-15",
+   "published": "1978-12-16",
+   "url": "https://www.al.sp.gov.br/norma/30954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1978-01879": {
+   "label": "Lei nº 1.879, de 15/12/1978",
+   "title": "Declara de utilidade pública a \"Associação Maria Helen Drexel\", na Capital.",
+   "kind": "law",
+   "enacted": "1978-12-15",
+   "published": "1978-12-16",
+   "url": "https://www.al.sp.gov.br/norma/30956",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1978-01823",
+   "short": "Lei 1823/1978",
+   "title": "Lei nº 1.823, de 30/10/1978 (Dá denominação de \"Dona Maria Alice Crissiuma Mesquita\" à EEPG do Educandário Santa Terezinha, em Carapicuíba.)",
+   "url": "https://www.al.sp.gov.br/norma/30823",
+   "first_law": "lei-1978-01823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1823-30.10.1978.html",
+     "sha256": "f5a1c429f2d2f990ec679ad2599ca0d7351dc79cf50d7d43882e67483e6a35ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.823, DE 30 DE OUTUBRO DE 1978\nDá a\ndenominação de \"Da. Maria Alice Crissiuma Mesquita\" à\nEscola Estadual de 1.° Grau do Educandário Santa Terezinha,\nem Carapicuíba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Da. Maria Alice Crissiuma\nMesquita\" a Escola Estadual de 1.° Grau do Educandário Santa\nTerezinha, em Carapicuíba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01824",
+   "short": "Lei 1824/1978",
+   "title": "Lei nº 1.824, de 30/10/1978 (Declara de utilidade pública o \"Centro de Estudos Rurais e Urbanos - CERU\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30825",
+   "first_law": "lei-1978-01824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-10-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1824-30.10.1978.html",
+     "sha256": "a101022c970c8c3c6aac7dba8180e83c08f3d2ef4fbadefc03aa85cb78635c8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.824, DE 30 DE OUTUBRO DE 1978\nDeclara de utilidade pública o Centro de Estudos Rurais e Urbanos - CERU, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Centro de Estudos Rurais e Urbanos - CERU, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de outubro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01826",
+   "short": "Lei 1826/1978",
+   "title": "Lei nº 1.826, de 07/11/1978 (Declara de utilidade pública a \"Associação Beneficente José Martins de Barros\", com sede em Batatais.)",
+   "url": "https://www.al.sp.gov.br/norma/30829",
+   "first_law": "lei-1978-01826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1826-07.11.1978.html",
+     "sha256": "fb6e05df415353268bbb74078d51d8985e4621f0e57181fc042c5afe1b7596b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.826, DE 7 DE NOVEMBRO DE 1978\nDeclara de utilidade\npública a «Associação Beneficente\nJosé Martins de Barros», com sede em Batatais\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na «Associação Beneficiente José Martins de\nBarros», com sede em Batatais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01827",
+   "short": "Lei 1827/1978",
+   "title": "Lei nº 1.827, de 07/11/1978 (Declara de utilidade pública o \"Asilo São Vicente de Paulo\", com sede em Assis.)",
+   "url": "https://www.al.sp.gov.br/norma/30831",
+   "first_law": "lei-1978-01827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1827-07.11.1978.html",
+     "sha256": "1cc0ba07dd474fdb5a514ce31b02bbaa4a6aa6c8cff939f5e32046d760ec7bf8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.827, DE 7 DE NOVEMBRO DE 1978\nDeclara de utilidade pública o «Asilo São Vicente de Paulo», com sede em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o «Asilo São Vicente de Paulo», com sede em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação,\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01828",
+   "short": "Lei 1828/1978",
+   "title": "Lei nº 1.828, de 07/11/1978 (Dá denominação de \"Prof. José Marciliano da Costa Junior\" à EEPG do Jardim Nova Suíça, em Limeira.)",
+   "url": "https://www.al.sp.gov.br/norma/30833",
+   "first_law": "lei-1978-01828",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1828-07.11.1978.html",
+     "sha256": "40db3898da5b521963da147bcefcdfd40d63f2026b3b4a7973e2be9eb64cfda9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.828, DE 7 DE NOVEMBRO DE 1978\nDá a\ndenominação de «Prof. José Marciliano da\nCosta Júnior» à Escola Estadual de 1.° Grau do Jardim\nNova Suíça, em Limeira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof. José\nMarciliano da Costa Júnior» a Escola Estadual de 1.°\nGrau do Jardim Nova Suíça, em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01829",
+   "short": "Lei 1829/1978",
+   "title": "Lei nº 1.829, de 07/11/1978 (Dá denominação de \"Dr. Elyeser Montenegro Magalhães\" à Rodovia SP-463, entre Jales e Araçatuba.)",
+   "url": "https://www.al.sp.gov.br/norma/30835",
+   "first_law": "lei-1978-01829",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1829-07.11.1978.html",
+     "sha256": "f409411e52c9a3dda6c35f5b997582aded904edd5acca09f27b77391bbb3036c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.829, DE 7 DE NOVEMBRO DE 1978\nDá a\ndenominação de \"Dr. Elyeser Montenegro Magalhães\"\nà Rodovia SP-463, que interliga Jales e Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Dr. Elyeser Montenegro Magalhães\" a Rodovia SP-463, que interliga Jales e Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nThomaz Pompeu Borges Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível III) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01830",
+   "short": "Lei 1830/1978",
+   "title": "Lei nº 1.830, de 07/11/1978 (Dá denominação de \"Profª Maria Aparecida Viana Muniz\" à EEPG de Eldorado, em Eldorado.)",
+   "url": "https://www.al.sp.gov.br/norma/30842",
+   "first_law": "lei-1978-01830",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1830-07.11.1978.html",
+     "sha256": "ea419715f2e34446652a6760be839a32eb96ede590012c9efd4e8642a85d75b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.830, DE 7 DE NOVEMBRO DE 1978\nDá a denominação de\n\"Prof.ª Maria Aparecida Viana Muniz\" à Escola Estadual de 1.°\nGrau de Eldorado, em Eldorado\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Maria Aparecida Viana Muniz\" a Escola Estadual de 1.º Grau de Eldorado, em Eldorado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01831",
+   "short": "Lei 1831/1978",
+   "title": "Lei nº 1.831, de 07/11/1978 (Dá denominação de \"Profª Antonieta Di Lascio Ozeki\" à EEPG do Bairro do Rio Cotia, em Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/30844",
+   "first_law": "lei-1978-01831",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1831-07.11.1978.html",
+     "sha256": "2525c4604c3e2d7fa04f7ffc73302349dcd74a28e6274d368a4460897d8855e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.831, DE 7 DE NOVEMBRO DE 1978\nDá á\ndenominação de \"Prof.ª Antonieta Di Lascio Ozeki\"\nà Escola Estadual de 1.° Grau do Bairro do Rio Cotia, em\nCotia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Antonieta Di\nLascio Ozeki\" a Escola Estadual de 1.º Grau do Bairro do Rio\nCotia, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessona Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01832",
+   "short": "Lei 1832/1978",
+   "title": "Lei nº 1.832, de 07/11/1978 (Dá denominação de \"Profª Maria da Conceição Oliveira Marcondes\" à EEPG(A) do Bairro do Valinho, em Tatuí.)",
+   "url": "https://www.al.sp.gov.br/norma/30846",
+   "first_law": "lei-1978-01832",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1832-07.11.1978.html",
+     "sha256": "14e0dd311bdc776e93705548bffe1b1ef5c965d09cbdfdafc1e0f403bae87308",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.832, DE 7 DE NOVEMBRO DE 1978\nDá a\ndenominação de \"Prof.ª Maria da Conceição\nOliveira Marcondes\" à Escola Estadual de 1.° Grau (Agrupada) do\nBairro do Valinho, em Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a secretaria lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof.ª Maria da\nConceição Oliveira Marcondes\" a Escola Estadual de\n1.° Grau (Agrupada) do Bairro do Valinho, em Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01833",
+   "short": "Lei 1833/1978",
+   "title": "Lei nº 1.833, de 07/11/1978 (Dá denominação de \"Dr. Antonio Pires de Almeida\" ao Centro de Saúde I de Boituva.)",
+   "url": "https://www.al.sp.gov.br/norma/30848",
+   "first_law": "lei-1978-01833",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1833-07.11.1978.html",
+     "sha256": "22ba77b89b76a68a2e7c186557bbe38813005c8afaeac53f50eabe92c896713f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.833, DE 7 DE NOVEMBRO DE 1978\nDá a denominação de \"Dr. Antonio Pires de Almeida\" ao Centro de Saúde I de Boituva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Antonio Pires de Almeida\" o Centro de Saúde I de Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nWalter Sidney Pereira Leser\nSecretário da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01834",
+   "short": "Lei 1834/1978",
+   "title": "Lei nº 1.834, de 07/11/1978",
+   "url": "https://www.al.sp.gov.br/norma/30850",
+   "first_law": "lei-1978-01834",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1834-07.11.1978.html",
+     "sha256": "1a37cc1ecb0a8b4459e88a0cf0f5e95ed5c86448a6b754fc59f95f29ac60ab0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.834, DE 7 DE NOVEMBRO DE 1978\nRestaura a Lei n. 1.599, de\n17 de abril de 1978, que deu a denominação de \"Francisco\nde Paula Vicente de Azevedo\" à Escola Estadual de 1.º Grau\ndo Jardim Bologne, no Subdistrito de Capela do Socorro, na Capital, e\nrevoga a Lei n. 1.640, de 11 de maio de 1978\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É restaurada a Lei n. 1.599, de\n17 de abril de 1978, que deu a denominação de \"Francisco\nde Paula Vicente de Azevedo\" à Escola Estadual de 1.º Grau\ndo Jardim Bologne, no Subdistrito de Capela do Socorro, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação, retroagindo os seus efeitos a 12 de maio\nde 1978, revogada expressamente a Lei n. 1.640, de 11 de maio de\n1978.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01835",
+   "short": "Lei 1835/1978",
+   "title": "Lei nº 1.835, de 07/11/1978 (Dá denominação de \"Lauri Simões de Barros\" à Casa da Agricultura de Buri.)",
+   "url": "https://www.al.sp.gov.br/norma/30852",
+   "first_law": "lei-1978-01835",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1835-07.11.1978.html",
+     "sha256": "472754b2cdb34e5fc60e1d0ce339254033e067efa16548d1b0d233059e48fdca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.835, DE 7 DE NOVEMBRO DE 1978\nDá a denominação de «Lauri Simões de Barros» à Casa da Agricultura de Buri\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Lauri Simões de Barros» a Casa da Agricultura de Buri.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nPaulo da Rocha Camargo\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01836",
+   "short": "Lei 1836/1978",
+   "title": "Lei nº 1.836, de 07/11/1978 (Autoriza o Departamento de Estradas e Rodagem - DER a alienar, por doação, ao Município de Jaú, faixas de terras ali situadas)",
+   "url": "https://www.al.sp.gov.br/norma/30854",
+   "first_law": "lei-1978-01836",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1836-07.11.1978.html",
+     "sha256": "817b1dac7d12f8e0232f53caeac17afb426d4151a9c7a113ce495fd8a24241b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.836, DE 7 DE NOVEMBRO DE 1978\nAutoriza\no Departamento de Estradas de Rodagem - DER a alienar, por doação,\nao Município de Jaú, faixas de terras ali situadas\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica o Departamento de Estradas de Rodagem - DER autorizado a\nalienar, por doação, ao Município de Jaú,\nas faixas de terras «A», «B» e «C»\ndo acesso à cidade da rodovia Jaú-Bauru, com área\nde 17.260m²\n(dezessete\nmil, duzentos e sessenta metros quadrados), a fim de que passem a\nconstituir via pública municipal, caracterizadas no Desenho\nn.º 929-75 do DER, assim descritas e confrontadas:\nI\n- FAIXA «A»:\ninicia no ponto A, na perpendicular\nda estaca 0 (zero), a 25m (vinte e cinco metros) à esquerda do\neixo do acesso a Jaú; daí segue paralelo ao eixo do\nacesso a Jaú na distância de 320m (trezentos e vinte\nmetros), até o ponto B, na altura da estaca 15+8 m,\nconfrontando com o Condomínio da Fazenda Maria Luiza; daí,\nsegue pela margem da estrada municipal, na distância de 316m\n(trezentos e dezesseis metros), até o ponto C, confrontando\ncom a estrada municipal; daí, com perpendicular à\ndireita segue na distância de 12m (doze metros), confrontando\ncom o antigo perímetro urbano, até o ponto A inicial,\nencerrando a área de 5.680m²\n(cinco\nmil, seiscentos e oitenta metros quadrados).\nII\nFAIXA «B»:\ninicia no ponto A, na perpendicular\nda estaca 0 (zero) a 5m (cinco metros) à direita do eixo do\nacesso a Jaú; daí, segue pela margem da estrada\nmunicipal, na distância de 277m (duzentos e setenta e sete\nmetros), até o ponto B, confrontando com a estrada municipal;\ndaí deflete à direita e segue pela margem da estrada\nmunicipal, na distância de 212m (duzentos e doze metros), até\no ponto C, na altura da estaca 24+13,60m, confrontando com a estrada\nmunicipal; daí, segue perpendicular ao eixo do acesso a Jaú,\nna distância de 4m (quatro metros), até o ponto D,\nconfrontando com o DER; daí, segue na distância de 126m\n(cento e vinte e seis metros), paralelo ao eixo do acesso a Jaú\naté o ponto E, confrontando com Antonio Sant'Anna Galvão;\ndaí, segue paralelo ao eixo do acesso a Jaú, na\ndistância de 352m (trezentos e cinquenta e dois metros), até\no ponto P, confrontando com o Condomínio da Fazenda Maria\nLuiza: daí, segue perpendicular ao eixo do acesso a Jaú,\nna distância de 20m (vinte metros), até o ponto A,\nconfrontando com o antigo perímetro urbano e encerrando a área\nde 6.740m²\n(seis\nmil, setecentos e quarenta metros quadrados).\nIII\nFAIXA «C»:\ninicia no ponto A, na perpendicular à\nestaca 16+17m, a 25m (vinte e cinco metros) à esquerda do eixo\ndo acesso a Jaú; daí, segue paralelo ao eixo do acesso\na Jaú, na distância de 30m (trinta metros), até o\nponto B, confrontando com o Condomínio da Fazenda Maria Luiza;\ndaí, segue paralelo ao eixo do acesso a Jaú, na\ndistância de 126m (cento e vinte e seis metros), até o\nponto C, confrontando com Antonio Sant'Anna Galvão; daí,\ncom perpendicular à direita, segue na distância de 37m\n(trinta e sete metros), até o ponto D, confrontando com o DER;\ndaí, segue pela margem da estrada municipal, na distância\nde 189m (cento e oitenta e nove metros), até o ponto E,\nsituado na altura da estaca 15+6m, confrontando com a estrada\nmunicipal; daí, deflete à direita e segue pela margem\nda estrada municipal, na distância de 36m (trinta e seis\nmetros), até o ponto A, confrontando com a estrada municipal e\nencerrando a área de 4.840m²\n(quatro\nmil, oitocentos e quarenta metros quadrados).\nArtigo\n2.º -\nDa escritura deverá constar cláusula vedando seja\nalterada a destinação de via pública das faixas\nde terras de que trata o artigo anterior.\nArtigo\n3.º -\nEsta lei entrará em visor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nThomas Pompeu Borges Magalhães\nSecretário\ndos Transportes\nPublicada na Assessoria Técnico-Legislativa,\naos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão\nNível II) - Subst.\nLEI\nN. 1.836, DE 7 DE NOVEMBRO DE 1978\nAutoriza o\nDepartamento de Estradas de Rodagem - DER a alienar, por doação,\nao Município de Jaú, faixas de terras ali situadas\nRetificações\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- 5.ª linha -\nonde se lê:\ncaracterziadas no Desenho ...»\nLeia-se:\ncaracterizadas no Desenho ...»\nIII - Faixa «C»\n- 11.ª linha -\nonde se lê:\n«... da estrada\nmunicipal ...»\nLeia-se:\n«... da estrada\nmunicipal, ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01838",
+   "short": "Lei 1838/1978",
+   "title": "Lei nº 1.838, de 07/11/1978 (Autoriza a Fazenda do Estado a alienar, por doação, à Fundação Prefeito Faria Lima, imóvel situado na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/30858",
+   "first_law": "lei-1978-01838",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1838-07.11.1978.html",
+     "sha256": "536bb9f2e79f29fb91ffddc509a19fb4e255994d0da0eadfe0616ee719097b12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.838, DE 7 DE NOVEMBRO DE 1978\nAutoriza\na Fazenda do Estado a alienar, por doação, à\nFundação Prefeito Faria Lima, imóvel situado na\nCapital\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a alienar, por doação,\nà Fundação Prefeito Faria Lima - Centro de\nEstudos e Pesquisas de Administração Municipal, para\ninstalação de sua sede, imóvel situado no\nMunicípio da Capital, compreendendo terreno, com 16.000m²\n(dezesseis\nmil metros quadrados), contendo edifício com área\nconstruída de 4.450m²\n(quatro\nmil, quatrocentos e cincoenta metros quadrados), caracterizado no\nDesenho n.º 3.673 da Procuradoria Geral do Estado, sendo o\nterreno assim descrito e confrontado:\ninicia no porto «A»\n(coordenadas X = 475,563, e Y = 596,968), situado na divisa\nda faixa da adutora, distante 65,50m (sessenta e cinco metros e\ncincoenta centímetros) do eixo da Avenida Professor Lineu\nPrestes (antiga rua G), e a 258m (duzentos e cincoenta e oito metros)\ndo eixo da caixa d'água, a qual se encontra a 84m (oitenta e\nquatro metros) do eixo da referida avenida. Do ponto «A»,\nsegue em linha reta, paralelamente à Avenida Lineu Prestes\n(antiga rua G), no azimute de 255º51'20\" e na distância\nde 190m (cento e noventa metros), até o ponto «B»;\ndaí, deflete à direita, no azimute de 16º49'20\",\ne segue em linha reta, na distância de 116,62m (cento e\ndezesseis metros e sessenta e dois centímetros), até o\nponto «C»; daí, deflete à direita, no\nazimute de 75º51'20\", e segue em linha reta, na distância\nde 130m (cento e trinta metros), até o ponto «D»,\nconfrontando, do ponto «B» ao ponto «D», com\nterrenos remanescentes do Instituto Butantan; do ponto «D»,\ndeflete à direita, no azimute de 165º51'20\", e segue\nem linha reta, na distância de 100m (cem metros), confrontando\ncom terrenos cedidos à «FURP», até o ponto\n«A» inicial, encerrando a área de 16.000m²\n(dezesseis\nmil metros quadrados).\nArtigo\n2.º -\nDa escritura deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam sua\ntransferência, a qualquer título, estipulando-se que, em\ncaso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas pela donatária.\nArtigo\n3.º- Da\nescritura constará, igualmente, cláusula dispondo sobre\no pagamento, pela Fazenda do Estado, à Superintendência\nde Controle de Endemias - SUCEN, da importância de Cr$\n10.004.268.67 (dez milhões, quatro mil, duzentos e sessenta e\noito cruzeiros e sessenta e sete centavos), a título de\nressarcimento das despesas decorrentes da construção do\nedifício a que alude o Artigo 1.º.\nArtigo\n4.º - Para\natender à despesa prevista no artigo anterior, fica o Poder\nExecutivo autorizado a abrir, na Secretaria da Fazenda, à\nSecretaria do Interior, crédito especial até o limite\nde Cr$ 10.004.269,00 (dez milhões, quatro mil, duzentos e\nsessenta e nove cruzeiros).\nParágrafo\núnico\n- O valor do crédito a que se refere este artigo será\ncoberto com os recursos de que trata o Artigo 43 da Lei Federal n.\n4.320, de 17 de março de 1964.\nArtigo\n5.º - Esta\nlei entrará em vigor na data de sua publicação,\nrevogada a Lei n. 208, de 20 de maio de 1974.\nPalácio\ndos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO\nMARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nMurilo Macedo\nSecretário da\nFazenda\nWalter Sidney Pereira Leser\nSecretário da\nSaúde\nJorge Wilheim\nSecretário de Economia\ne Planejamento\nJoao Lopes Guimarães\nSecretário\ndo Interior\nPublicada na Assessoria Técnico-Legislativa,\naos 7 de novembro de 1978\nEsther Zinsly\nDiretor (Divisão\nNível II) - Subst.\nLEI\nN. 1.838, DE 7 DE NOVEMBRO DE 1978\nAutoriza a\nFazenda do Estado a alienar, por doação à\nFundação Prefeito Faria Lima, imóvel situado na\nCapital\nRetificações\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- 13.ª linha\nonde se lê:\n«... paraelamente à\nAvenida ...»\nLeia-se:\n«... paralelamente à\nAvenida ...»\n17.ª linha\nonde se lê: «... centímetros). até o\nLeia-se:\n«... centímetros), até\no ...»\n21.ª linha\nonde se lê:\n«... em l ha reta ...»\nLeia-se:\n«... em linha reta, ...»\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.°\nonde se lê:\n«... impeçam s a\ntransferência, ...»\nLeia-se:\n«... impeçam\nsua transferência, ...»\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.°\nonde se lê:\n«... SUCEN da importância\nLeia-se:\n«... SUCEN, da importância\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.°\n- Parágrafo único\nonde se lê:\nos recursos de que ... da Lei Federal ....\nLeia-se:\nos recursos de que ... da Lei federal ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01840",
+   "short": "Lei 1840/1978",
+   "title": "Lei nº 1.840, de 07/11/1978 (Declara de utilidade pública a \"Fundação Regional de Ensino Superior em Araras - FRESA\", em Araras.)",
+   "url": "https://www.al.sp.gov.br/norma/30866",
+   "first_law": "lei-1978-01840",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1840-07.11.1978.html",
+     "sha256": "b3aee544f181887cba2e28e75605a16a7782acc4f9a380fb573a03f3eee78772",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.840, DE 7 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a \"Fundação Regional de Ensino Superior em Araras - FRESA\"\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguintes lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na \"Fundação Regional de Ensino Superior em Araras -\nFRESA\", com sede em Araras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrara em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01841",
+   "short": "Lei 1841/1978",
+   "title": "Lei nº 1.841, de 07/11/1978 (Declara de utilidade pública o \"Centro Assistencial Espírita do Calvário ao Céu\", em Bebedouro.)",
+   "url": "https://www.al.sp.gov.br/norma/30868",
+   "first_law": "lei-1978-01841",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1841-07.11.1978.html",
+     "sha256": "e21bc9a395e79b7e4cd4748bca227a871d7cc93fb0f4a01dbad9f7d339d3ba61",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.841, DE 7 DE NOVEMBRO DE 1978\nDeclara de utilidade\npública o Centro Assistencial Espírita do Calvário\nao Céu, com sede em Bebedouro\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública\no Centro Assistencial Espírita do Calvário ao Céu,\ncom sede em Bebedouro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01842",
+   "short": "Lei 1842/1978",
+   "title": "Lei nº 1.842, de 07/11/1978 (Dispõe sobre as pensões dos beneficiários de servidores policiais militares e civis, falecidos em consequência de lesões recebidas quando em serviço)",
+   "url": "https://www.al.sp.gov.br/norma/30870",
+   "first_law": "lei-1978-01842",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1842-07.11.1978.html",
+     "sha256": "a1816cb0dcc4f17a224da5d903c9c476bc28eace6bdc1ec8a03a7c221da53ef4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.842, DE 7 DE NOVEMBRO DE 1978\nDispõe sobre as\npensões dos beneficiários de servidores policiais\nmilitares e civis, falecidos em consequência de lesões\nrecebidas quando em serviço\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - O valor da pensão devida aos\nbeneficiários de servidor policial militar, que falecer em\nconsequência de ato praticado quando em serviço,\ncorresponderá aos vencimentos integrais do posto ou\ngraduação em que se verificar a promoção\n«post mortem» e será reajustado sempre que houver\nmajoração de caráter geral para o pessoal do\nserviço ativo do mesmo posto ou graduação.\n§ 1.° - O disposto neste artigo será aplicado somente após a ocorrência da promoção.\n§ 2.° - Se o servidor\npolicial militar tinha o posto de Coronel, o valor da pensão\ncorresponderá aos vencimentos integrais desse posto, acrescidos\nde 15% (quinze por cento).\n§ 3.° - Aplica-se a\ndisposição deste artigo às pensões\njá concedidas a beneficiários de integrantes da extinta\nGuarda Civil, a partir da vigência desta lei, sem o direito\nà percepção de quaisquer diferenças\natrasadas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - O disposto no\nartigo anterior e seu § 1.° se aplica à pensão\ndevida aos beneficiários do servidor policial civil falecido em\nidêntica circunstância, tomando-se por base, para a\nfixação dos vencimentos integrais, a classe em que se\nverificar a promoção «post mortem».\n§ 1.° - Se o servidor\npolicial civil pertencia à classe mais elevada de sua\nsérie de classes ou ocupava cargo de classe única, o\nvalor da pensão corresponderá, no primeiro caso, aos\nvencimentos integrais dessa classe, acrescidos de 15% (quinze por\ncento) e, no segundo, aos vencimentos integrais referentes ao grau\nimediatamente superior ao do seu padrão.\n§ 2.° - O excesso,\nque se verificar sobre o valor da pensão devida em conformidade\ncom o regime da Lei Complementar n. 180, de 12 de maio de 1978,\nconstituirá encargo do Tesouro do Estado e responsabilidade\norçamentária do Instituto de Previdência do Estado\nde São Paulo.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.° - A despesa a\nque alude o § 2.° do artigo anterior será atendida\nmediante abertura de crédito suplementar que o Poder Executivo\nestá autorizado a abrir, nos termos do inciso I do Artigo\n7.° da Lei n. 1.491, de 13 de dezembro de 1977.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nMurillo Macêdo\nSecretário da Fazenda\nEnio Viegas Monteiro de Lima\nSecretário da Segurança Pública\nFernando Milliet de Oliveira\nSecretário da Administração\nJorge Wilheim\nSecretário de Economia e Planejamento\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01843",
+   "short": "Lei 1843/1978",
+   "title": "Lei nº 1.843, de 07/11/1978 (Declara de utilidade pública a \"Comunidade Kolping de Santa Cecília\", com sede em Assis.)",
+   "url": "https://www.al.sp.gov.br/norma/30872",
+   "first_law": "lei-1978-01843",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-08",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1843-07.11.1978.html",
+     "sha256": "6b9b8d576b0616e4d050dd378b63a9ca9e1b425ffd9addc35f337a116bbc6054",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.843, DE 7 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a Comunidade Kolping de Santa Cecília, com sede em Assis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a Comunidade Kolping de Santa Cecília, com sede em Assis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 7 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01845",
+   "short": "Lei 1845/1978",
+   "title": "Lei nº 1.845, de 17/11/1978 (Declara de utilidade pública a \"Creche São Vicente de Paulo\", com sede em Piracicaba.)",
+   "url": "https://www.al.sp.gov.br/norma/30876",
+   "first_law": "lei-1978-01845",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1845-17.11.1978.html",
+     "sha256": "b802b6136b169a52a42e5a91e1e32bf1a764e05a552c6a5658de69c8ec8adc9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.845, DE 17 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a «Creche São Vicente de Paulo», com sede em Piracicaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Creche São Vicente de Paulo\", com sede em Piracicaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 17 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01846",
+   "short": "Lei 1846/1978",
+   "title": "Lei nº 1.846, de 17/11/1978 (Declara de utilidade pública a \"Associação dos Ex-Combatentes do Brasil - Secção ABCDMRR\", com sede em São Caetano do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/30878",
+   "first_law": "lei-1978-01846",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1846-17.11.1978.html",
+     "sha256": "f8fab1228d9dd8ca0b7ab14b501c33bf6362fd64be7812320d355f59c0132190",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.846, DE 17 DE NOVEMBRO DE 1978\nDeclara\nde utilidade pública a Associação dos Ex-Combatentes do Brasil -\nSecção ABCDMRR, com sede em São Caetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembleía Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nÉ declarada de utilidade pública a Associação dos\nEx-Combatentes do Brasil - Secção ABCDMRR, com sede em\nSão Caetano do Sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 17 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nEnio Viegas Monteiro de Lima\nSecretário da Segurança Pública\nPublicada na Assessoria Técnico-Legislativa, aos 17 de novemnbro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01847",
+   "short": "Lei 1847/1978",
+   "title": "Lei nº 1.847, de 28/11/1978 (Dá denominação de \"Zequinha de Abreu\" à variante que liga Santa Rita do Passa Quatro à Via Anhanguera.)",
+   "url": "https://www.al.sp.gov.br/norma/30880",
+   "first_law": "lei-1978-01847",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1847-28.11.1978.html",
+     "sha256": "a81d85f054308a3b1f30949df8c312e3b93ebbf89446ba0e908ad68534429626",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.847, DE 28 DE NOVEMBRO DE 1978\nDá a\ndenominação de «Zequinha de Abreu» à\nvariante que liga o Município de Santa Rita do Passa Quatro à\nVia Anhanguera\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de seu\nPresidente, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Zequinha de\nAbreu» a variante que liga o Município de Santa Rita do\nPassa Quatro à Via Anhanguera.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 28 de novembro de 1978.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 28 de novembro de 1978.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01848",
+   "short": "Lei 1848/1978",
+   "title": "Lei nº 1.848, de 28/11/1978 (Dá denominação de \"Dirceu Dias Carneiro\" à Casa da Agricultura de Santa Bárbara D'Oeste.)",
+   "url": "https://www.al.sp.gov.br/norma/46916",
+   "first_law": "lei-1978-01848",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1848-28.11.1978.html",
+     "sha256": "c801f3cd6ec33fa4452c051584be0080e5ce7b461be36e1c888fb10d781eed53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.848, DE 28 DE NOVEMBRO DE 1978\nDá a\ndenominação de «Dirceu Dias Carneiro»\nà Casa da Agricultura de Santa Bárbara D'Oeste\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO decreta e eu, Natal Gale, na qualidade de\nseu Presidente, promulgo, os termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Dirceu Dias Carneiro» a Casa da Agricultura de Santa Barbara D'Oeste.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua\npublicação.\nAssembléia Legislativa do Estado de\nSão Paulo, aos 28 de novembro de 1978.\na) NATAL GALE, Presidente\nPublicada na Secretaria da\nAssembléia Legislativa do Estado de São Paulo, aos 28 de\nnovembro de 1978.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01849",
+   "short": "Lei 1849/1978",
+   "title": "Lei nº 1.849, de 28/11/1978",
+   "url": "https://www.al.sp.gov.br/norma/30883",
+   "first_law": "lei-1978-01849",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1849-28.11.1978.html",
+     "sha256": "6b8c6122f3640a81847ea28ec799dcec0503e33c6e8f12860a91a3cb9f3fc129",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.849, DE 28 DE NOVEMBRO DE 1978\nAutoriza\na Fazenda do Estado a alienar, por doação, ao Conselho\nNacional de Desenvolvimento Cientifico e Tecnológico -\nCNPq,\nimóvel situado no Município de Cachoeira\nPaulista\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Fica a Fazenda do Estado autorizada a alienar, por\ndoação, ao Conselho Nacional de Desenvolvimento\nCientífico e Tecnológico - CNPq, imóvel situado\nno Município de Cachoeira Paulista, caracterizado na Planta\nn.º 5.607 da Procuradoria Geral do Estado, assim descrito e\nconfrontado:\ninicia no ponto zero = «1», situado na\ninterseção dos alinhamentos da margem esquerda da\nRodovia Presidente Dutra com a margem direita da estrada municipal\nCachoeira-Sertão; do ponto zero segue pela margem desta\núltima, na distância de aproximadamente 2.500m (dois mil\ne quinhentos metros), até o ponto 1 = «54»,\nlocalizado no alinhamento da faixa de servidão da Light,\nconfrontando com propriedade de Antonio Vieira Filho, Palmira\nRodrigues Mendes, Roberto Mendes, herdeiros de Benedito de Oliveira\nPontes, Maria Arlete Rodrigues Fontes, Esmerino Palmeira Guimarães,\nCid Carneiro Marcondes; do ponto 1 = «54», deflete à\ndireita e segue em linha reta pelo alinhamento da faixa de servidão\nda Light, na distância de aproximadamente 4.380m (quatro mil,\ntrezentos e oitenta metros) até o ponto 2 = «90»,\nlocalizado à margem do Ribeirão Caninhas, confrontando\nnesta extensão com propriedade de Cid Carneiro Marcondes,\nEsmerino Palmeira Guimarães, Pedro Ivo Vieira, Francisco José\nde Andrade Costa, Danilo Andrade Costa e José Rodrigues da\nCosta ou José Rodrigues da Silva; do ponto 2 = «90»,\ndeflete à direita e segue pela margem do Ribeirão\nCaninhas na distância de aproximadamente 2.720m (dois mil,\nsetecentos e vinte metros) até o ponto 3 = «89»,\nlocalizado no alinhamento da margem esquerda da Rodovia Presidente\nDutra, confrontando com a propriedade de José Rodrigues da\nSilva, José Milhem Chalita e Celso Regiani; do ponto 3 = «89»,\ndeflete à direita e segue pelo alinhamento da Rodovia\nPresidente Dutra, na distância de aproximadamente 4.809m\n(quatro mil oitocentos e nove metros) até o ponto zero\ninicial, encerrando a área de 1.161,06ha.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 28 de novembro de 1978.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nPublicada na Assessoria Tecnico-Legislativa, aos\n28 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão\nNível II) - Substit.\nLEI\nN. 1.849, DE 28 DE NOVEMBRO DE 1978\nAutoriza a\nFazenda do Estado a alienar, por doação, ao Conselho\nNacional de Desenvolvimento Científico e Tecnológico -\nCNPq imóvel situado no Município de Cachoeira Paulista\nRetificações\nArtigo 1.° -\n11.ª linha -\nonde se lê.\n« ...Rodrigues Fontes. »\nleia-se:\nRodrigues Fontes,»\n12.ª linha -\nonde se lê:\n« ... Guimarães Cid. Carneiro ...»\nleia-se:\n«... Guimarães e Cid. Carneiro ... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01850",
+   "short": "Lei 1850/1978",
+   "title": "Lei nº 1.850, de 29/11/1978 (Declara de utilidade pública a \"Casa da Criança de Paranapanema\", com sede em Paranapanema.)",
+   "url": "https://www.al.sp.gov.br/norma/30889",
+   "first_law": "lei-1978-01850",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1850-29.11.1978.html",
+     "sha256": "687e0436076e274313f41a0595d1d746ddd036469530e22deb6530a2bdf587fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.850, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a Casa da Criança de Paranapanema, com sede em Paranapanema\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Casa da Criança de Paranapanema, com sede em Paranapanema.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\nLEI N. 1.850, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a Casa da Criança de Paranapanema, com sede em Paranapanema\nRetificação\nOnde se lê:\n«Faço saber que a Assetmbléia ...»\nleia-se:\n«Faço saber que a Assembléia ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01851",
+   "short": "Lei 1851/1978",
+   "title": "Lei nº 1.851, de 29/11/1978 (Oficializa hino que faz parte de competição esportiva inscrita no calendário turístico do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/30891",
+   "first_law": "lei-1978-01851",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/original-lei-1851-29.11.1978.html",
+     "sha256": "a71fc547d29e7fa365e5531472a94839a205ff91624486a61a9958bf47daaece",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.851, DE 29 DE NOVEMBRO DE 1978\nOficializa hino que faz parte de competição esportiva inscrita no calendário turístico do Estado\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica oficializada como hino da «Corrida Internacional de São Silvestre», realizada, anualmente, a 31 de dezembro, pelo jornal «A Gazeta Esportiva», a marcha «Saída Atlética São Silvestre», de autoria de Adolphino Rosário Cruz e José da Silva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nRuy Silva\nSecretário de Esportes e Turismo\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978\nEsther Zinsly\nDiretor (Divisão Nível II) Substº\nLEI N. 1.851, DE 29 DE NOVEMBRO DE 1978\nOficializa hino que faz parte de competição esportiva inscrita no Calendário Turístico do Estado\nRetificação\nOnde se lê:\n«Faço saber que a Assetmbléia ...»\nleia-se:\n«Faço saber que a Assembléia...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01852",
+   "short": "Lei 1852/1978",
+   "title": "Lei nº 1.852, de 29/11/1978 (Declara de utilidade pública a \"Sociedade Espírita Veneranda\", com sede em Franca.)",
+   "url": "https://www.al.sp.gov.br/norma/30893",
+   "first_law": "lei-1978-01852",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1852-29.11.1978.html",
+     "sha256": "b964941b5b09d7323a30b615f33c8ca6045fbdc7ea9a4c8cec59e2dd0cc7ac52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.852, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a «Sociedade Espírita Veneranda», com sede em Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a «Sociedade Espírita Veneranda», com sede em Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\nLEI N. 1.852, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública a «Sociedade Espírita Veneranda», com sede em Franca\nRetificação\nOnde se lê:\n«Faço saber que a Assetmbléia ...»\nleia-se:\n«Faço saber que a Assembléia... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01853",
+   "short": "Lei 1853/1978",
+   "title": "Lei nº 1.853, de 29/11/1978 (Dá denominação de \"Cesar Sgavioli\" à rodovia que liga os municípios de Pederneiras e Boracéia.)",
+   "url": "https://www.al.sp.gov.br/norma/30895",
+   "first_law": "lei-1978-01853",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1853-29.11.1978.html",
+     "sha256": "bf2780f0b7aa87830fc3520cfa27eb0387135c16ffb0af7f08bca0cad76b1c1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.853, DE 29 DE NOVEMBRO DE 1978\nDá a\ndenominação de «Cesar Augusto Sgavioli»\nà rodovia que liga os municípios de Pederneiras e\nBoracéia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Cesar Augusto Sgavioi\" a\nrodovia estadual que liga os municípios de Pederneiras e\nBoracéia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nThomaz Pompeu Borges Magalhães\nSecretário dos Transportes\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01854",
+   "short": "Lei 1854/1978",
+   "title": "Lei nº 1.854, de 29/11/1978 (Declara de utilidade pública o \"Lar Altair Martins\", com sede na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30897",
+   "first_law": "lei-1978-01854",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1854-29.11.1978.html",
+     "sha256": "5e734e34ec39449a4e50c0ecc69aafdbf25fa58f250dda659d15a0516924f5c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.854, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública o «Lar Altair Martins», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade pública o «Lar Altair Martins», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01855",
+   "short": "Lei 1855/1978",
+   "title": "Lei nº 1.855, de 29/11/1978 (Declara de utilidade pública o \"Lar Espírita Bezerra de Menezes\", em Ribeirão Pires.)",
+   "url": "https://www.al.sp.gov.br/norma/30899",
+   "first_law": "lei-1978-01855",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1855-29.11.1978.html",
+     "sha256": "3f867d5651eff753f92083d2895bcc2ea5167bcc47fee6497bcbd8801a9697d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.855, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade pública o Lar Espírita «Bezerra de Menezes», com sede em Ribeirão Pires\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a se guinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarado de utilidade\npública o Lar Espírita «Bezerra de Menezes», com\nsede em Ribeirão Pires.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01856",
+   "short": "Lei 1856/1978",
+   "title": "Lei nº 1.856, de 29/11/1978 (Institui o \"Dia dos Barbeiros, Cabelereiros e Artes Afins\", comemorado, anualmente em 03 de novembro.)",
+   "url": "https://www.al.sp.gov.br/norma/30901",
+   "first_law": "lei-1978-01856",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1856-29.11.1978.html",
+     "sha256": "7e6f3d3a0c363d28c27a789fa0d495aaec70e8507b89679bb8b5bb5534200822",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.856, DE 29 DE NOVEMBRO DE 1978\nInstitui o \"Dia dos Barbeiros, Cabeleireiros e Artes Afins\"\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a segumte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É instituído o \"Dia dos\nBarbeiros, Cabeleireiros e Artes Afins\", a ser comemorado, anualmente,\nem 3 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nIsmael Menezes Armond\nSecretáro de Relações do Trabalho\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01857",
+   "short": "Lei 1857/1978",
+   "title": "Lei nº 1.857, de 29/11/1978 (Declara de utilidade pública a \"Associação Metodista de Assistência Social - AMAS\", em São Caetano do Sul.)",
+   "url": "https://www.al.sp.gov.br/norma/30903",
+   "first_law": "lei-1978-01857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1857-29.11.1978.html",
+     "sha256": "d132d1d28eb5af3171bf8ba8a781cd7982f1a4711b7971e6a9e61eaa28b2e850",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.857, DE 29 DE NOVEMBRO DE 1978\nDeclara de utilidade\npública a Associação Metodista de\nAssistência Social - AMAS, com sede em São Caetano do Sul\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarada de utilidade pública a\nAssociação Metodista de Assistência Social - AMAS,\ncom sede em São Caetano do sul.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 29 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01858",
+   "short": "Lei 1858/1978",
+   "title": "Lei nº 1.858, de 29/11/1978 (Autoriza a Fazenda do Estado a ceder, em comodato, ao Município de Ibitinga, imóvel ali situado)",
+   "url": "https://www.al.sp.gov.br/norma/30905",
+   "first_law": "lei-1978-01858",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-11-30",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1858-29.11.1978.html",
+     "sha256": "7a1743843c932fc52925d2e965ccabadf3d32314f5aeac481329dbf5eeccc49b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.858, DE 29 DE NOVEMBRO DE 1978\nAutoriza\na Fazenda do Estado a ceder em comodato, ao Município de\nIbitinga, imóvel ali situado\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º -\nFica a Fazenda do Estado autorizada a ceder em comodato, ao Município\nde Ibitinga, pelo prazo de 20 (vinte) anos, imóvel com\nbenfeitorias, situado à Rua José Custódio, 360,\nnessa localidade, caracterizado na Planta n. 3.927 da Procuradoria\nGeral do Estado, destinado à instalação de\ndependências municipais, cujo terreno é assim descrito e\nconfrontado:\nTem início no ponto \"A\", que está\nafastado 24,50m (vinte e quatro metros e cinquenta centímetros)\nda interseção dos alinhamentos prediais das ruas José\nCustódio e Miguel Landin, deste ponto ao ponto \"B\"\nseguem as divisas pelo alinhamento predial da rua José\nCustódio, na distância de 26m (vinte e seis metros),\ndaí, defletindo à direita, seguem confrontando com\nCarmelo Rainere, na distância de 44,25m (quarenta e quatro\nmetros e vinte e cinco centímetros), até o ponto \"C\",\ndaí, defletindo à direita, seguem confrontando com as\npropriedades da Convenção Batista Paulistana e de\nAntonio Carvalho, na distância de 24,50m (vinte e quatro metros\ne cinquenta centímetros), até o ponto \"D\",\ndaí, defletindo à direita, seguem confrontando com a\nantiga Cadeia Pública de Ibitinga, na distância de\n22,75m (vinte e dois metros e setenta e cinco centímetros),\naté o ponto \"E\", daí, defletindo à\nesquerda, seguem confrontando ainda com a antiga Cadeia Pública\nde Ibitinga, na distância de 1,50m (um metro e cinquenta\ncentímetros), até o ponto \"F\", daí,\ndefletindo à direita seguem por uma linha de divisa em comum,\nconfrontando com a propriedade da Prefeitura Municipal de Ibitinga.\nna distância de 21,50m (vinte e um metros e cinquenta\ncentímetros), até o ponto \"A\" inicial\nperfazendo esses alinhamentos e distância a superfície\nde 1.116,38m²\n(um\nmil, cento e dezesseis metros quadrados e trinta e oito decímetros\nquadrados).\nArtigo\n2.º -\nDo contrato deverão constar cláusulas, termos e\ncondições que assegurem a efetiva utilização\ndo imóvel para o fim a que se destina e que impeçam a\nsua transferência, a qualquer título, estipulando-se\nque, em caso de inadimplemento, será o contrato rescindido\nindependentemente de indenização por benfeitorias\nrealizadas.\nArtigo\n3.º -\nO imóvel a que se refere esta lei será restituído\nao Estado, independentemente de indenização por\nquaisquer benfeitorias, ao término do prazo contratual.\nArtigo\n4.º -\nEsta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 29 de novembro de 1978.\nPAULO\nEGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da\nJustiça\nAntonio Erasmo Dias\nSecretário da\nSegurança Pública\nPublicada na Assessoria\nTécnico-Legislativa, aos 29 de novembro de 1978.\nEsther\nZinsly\nDiretor (Divisão Nível II) - Subst.\nLEI\nN. 1.858, DE 29 DE NOVEMBRO DE 1978\nAutoriza a\nFazenda do Estado a ceder, em comodato, ao Município de\nIbitinga, imóvel ali situado\nRetificações\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.°\n- 8.ª linha -\nonde se lê:\n« ... as divisas\npe o»\nleia-se:\n« ... as divisas pelo»\n10.ª\nlinha\nonde se lê:\n« ... Rainere, a»\nleia-se:\n« ... Rainere, na»\n20.ª\nlinha\nonde se lê:\n« ... de Ibitinga. na»\nleia-se:\n« ... de Ibitinga, na»\n22.ª\nlinha\nonde se lê:\n« ... e distância a\nsuperfície ... »\nleia-se:\n« ... e\ndistâncias a superfície ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01859",
+   "short": "Lei 1859/1978",
+   "title": "Lei nº 1.859, de 30/11/1978 (Declara de utilidade pública o \"Clube Infanto-Juvenil de Orientação Profissional - CIJOP\", com sede em Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/30907",
+   "first_law": "lei-1978-01859",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1859-30.11.1978.html",
+     "sha256": "787107141b693c7296164165b4249adcbaf09e25d8b789a2da56a1ebed141a10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.859, DE 30 DE NOVEMBRO DE 1978\nDeclara de utilidade\npública o Clube Infanto-Juvenil de Orientação\nProfissional «CIJOP», com sede em Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Fica declarado de utilidade pública o\nClube Infanto-Juvenil de Orientação Profissional\n«CIJOP», com sede em Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01860",
+   "short": "Lei 1860/1978",
+   "title": "Lei nº 1.860, de 30/11/1978 (Declara de utilidade pública a \"Instituição Assistencial Espírita Albergue Noturno Homens do Caminho\", em Mairinque.)",
+   "url": "https://www.al.sp.gov.br/norma/30913",
+   "first_law": "lei-1978-01860",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1860-30.11.1978.html",
+     "sha256": "ab9f64ef27b457d749adcf9036a8254d6fb374445568c6702ed823d438b30561",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.860, DE 30 DE NOVEMBRO DE 1978\nDeclara de utilidade\npública a Instituição Assistencial Espírita\nAlbergue Noturno «Homens do Caminho», com sede em Mairinque\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Instituição Assistencial Espírita Albergue\nNoturno «Homens do Caminho», com sede em Mairinque.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de novembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 30 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01861",
+   "short": "Lei 1861/1978",
+   "title": "Lei nº 1.861, de 30/11/1978 (Dá denominação de \"José Ferreira de Mello\" à Casa da Agricultura de Conchal.)",
+   "url": "https://www.al.sp.gov.br/norma/30915",
+   "first_law": "lei-1978-01861",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1861-30.11.1978.html",
+     "sha256": "8f6869a39d0f826fa696a35a6e82ec2e9326e3ecb37bc119d2d699ef53d1b08d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.861, DE 30 DE NOVEMBRO DE 1978\nDá a denominação de «José Ferreira de Mello» à Casa da Agricultura de Conchal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «José Ferreira de Melo» a Casa da Agricultura de Conchal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 30 de novembro de 1978.\nPAULO EGYDIO MARTINS\nPaulo da Rocha Camargo\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 30 de novembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01862",
+   "short": "Lei 1862/1978",
+   "title": "Lei nº 1.862, de 30/11/1978 (Dá denominação de \"Joviniano de Castilho\" ao Fórum estadual de Urupês.)",
+   "url": "https://www.al.sp.gov.br/norma/30917",
+   "first_law": "lei-1978-01862",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-01",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1862-30.11.1978.html",
+     "sha256": "d2029fcaa48838a4c7ced0e758010dff26403af007bba56b9156722c6818db8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.862, DE 30 DE NOVEMBRO DE 1978\nDá denominação a próprio estadual\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, NATAL GALE, NA QUALIDADE DE\nSEU PRESIDENTE, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Joviniano de Castilho» o Forum de Urupês.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, 30 de novembro de 1978.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 30 de novembro de 1978.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01863",
+   "short": "Lei 1863/1978",
+   "title": "Lei nº 1.863, de 01/12/1978 (Dá denominação de \"Francisco Antonio Gonçalves\" à EEPG do Jardim Santo Antônio, em Moji Guaçu.)",
+   "url": "https://www.al.sp.gov.br/norma/30919",
+   "first_law": "lei-1978-01863",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1863-01.12.1978.html",
+     "sha256": "1d2f540cdb8fa2a76e2d6e96ccf4a3e75ca8393ba203613eb913b9002fec11b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.863, DE 1 DE DEZEMBRO DE 1978\nDá denominação a estabelecimento de ensino\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO DECRETA E EU, NATAL GALE, NA QUALIDADE DE SEU\nPRESIDENTE, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Francisco Antônio\nGonçalves\" a Escola Estadual de 1.° Grau do Jardim Santo\nAntônio, em Mogi Guaçu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, em 1.° de dezembro de 1978.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, em 1.° de dezembro de 1978.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01864",
+   "short": "Lei 1864/1978",
+   "title": "Lei nº 1.864, de 01/12/1978 (Dá denominação de \"Francisco Vianna\" à rodovia que liga Timburi à Via Raposo Tavares - SP 270.)",
+   "url": "https://www.al.sp.gov.br/norma/30921",
+   "first_law": "lei-1978-01864",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-02",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1864-01.12.1978.html",
+     "sha256": "e5fde05a96a13da7d46c402a19ec00d7a95bcf4709cece4620eb9e6e0627826e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.864, DE 1 DE DEZEMBRO DE 1978\nDá denominação a rodovia estadual\nA ASSEMBLÉIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA E EU, NATAL GALE, NA QUALIDADE DE\nSEU PRESIDENTE, promulgo, nos termos do § 4.° do Artigo 26 da\nConstituição do Estado (Emenda Constitucional n. 2,\nde 30 de outubro de 1969), a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Francisco Vianna\" a\nrodovia estadual que liga a sede do Município de Timburi\nà Via Raposo Tavares (SP-270).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, em 1.° de dezembro de 1978.\na) NATAL GALE, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, em 1.° de dezembro de 1978.\na) Andyara Klopstok Sproesser, Diretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01865",
+   "short": "Lei 1865/1978",
+   "title": "Lei nº 1.865, de 04/12/1978 (Declara de utilidade pública a \"Conferência de Santa Genoveva\", da Sociedade de São Vicente de Paulo, com sede em Orlândia.)",
+   "url": "https://www.al.sp.gov.br/norma/30923",
+   "first_law": "lei-1978-01865",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1865-04.12.1978.html",
+     "sha256": "0c7fc10fbf58a93a46f81b91d1b2088246aa780ae1449d2c05ffa15b27cf8668",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.865, DE 4 DE DEZEMBRO DE 1978\nDeclara de utilidade\npública a Conferência de Santa Genoveva, da Sociedade de\nSão Vicente de Paulo, com sede em Orlândia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na Conferência de Santa Genoveva, da Sociedade de São\nVicente de Paulo, com sede em Orlândia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 4 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 4 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01866",
+   "short": "Lei 1866/1978",
+   "title": "Lei nº 1.866, de 04/12/1978 (Autoriza o Poder Executivo a instituir a \"Fundação Sistema Estadual de Análise de Dados - SEADE\")",
+   "url": "https://www.al.sp.gov.br/norma/30925",
+   "first_law": "lei-1978-01866",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1866-04.12.1978.html",
+     "sha256": "88c4df7311ca8643c3c5c8d99d5c7dbfc5df9c46a3e1a467c854f2062c1fd784",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 1.866, DE 4 DE DEZEMBRO DE 1978\nAutoriza\no Poder Executivo a instituir a «Fundação Sistema\nEstadual de Análise de Dados - SEADE»\nO GOVERNADOR DO\nESTADO DE SÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - Fica o Poder Executivo autorizado a instituir a\n«Fundação Sistema Estadual de Análise de\nDados - SEADE», vinculada à Secretaria de Economia e\nPlanejamento, a qual se regerá por esta lei e por estatutos\naprovados por decreto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A Fundação\nterá prazo de duração indeterminado, sede e foro\nna Capital do Estado e adquirirá personalidade jurídica\na partir da inscrição de seu ato institutivo no\nregistro competente, com o qual serão apresentados os\nestatutos e o respectivo decreto de aprovação.\nParágrafo único - O Estado será\nrepresentado no ato da instituição da Fundação\npelo Procurador Geral do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - São\nfinalidades básicas da Fundação:\nI -\ncoletar, organizar, analisar e divulgar informações\ntécnicas e dados estatísticos;\nII -\nidentificar a situação do desenvolvimento econômico\ne social do Estado, através do levantamento e análise\nde dados;\nIII - proceder a análises conjunturais e\nestruturais, através da realização de estudos e\npesquisas, tendo em vista o preparo de indicadores, que subsidiem a\nação governamental;\nIV - definir\nmetodologias e formas de execução no âmbito da\nAdministração centralizada e descentralizada do Estado,\ndas atividades de identificação, obtenção,\nseleção e processamento de informações\ntécnicas e dados estatísticos, para uso e divulgação\npelos diversos órgãos da Administração do\nEstado, de acordo com os objetivos do Sistema Estadual de Análise\nde Dados Estatísticos - SEADE;\nV - acompanhar\nprogramas e projetos governamentais e informar sobre o seu andamento;\nVI - divulgar, para a sociedade como um todo, informações\ntécnicas e dados estatísticos;\nVII -\ncapacitar recursos humanos da Administração do Estado\npara operação e uso de informações\ntécnicas e dados estatísticos;\nVIII -\nrealizar estudos e projetos de sua especialidade, mediante\nremuneração excetuados os elaborados para órgãos\nda Administração do Estado, quando de interesse mútuo;\ne\nIX - desenvolver outras atividades compatíveis\ncom as suas finalidades.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - O patrimônio\nda Fundação será constituído:\nI -\npela dotação inicial de Cr$ 5.000.000,00 (cinco milhões\nde cruzeiros), proveniente do Tesouro Estadual;\nII - pela\ndotação consignada anualmente no Orçamento do\nEstado;\nIII - pelas receitas oriundas de suas atividades\nou de seus bens patrimoniais;\nIV - por doações,\nlegados, subvenções, auxílios e contribuições\nque lhe venham a ser destinados por pessoas de direito público\nou privado;\nV - pelos bens que vier a adquirir a qualquer\ntítulo;\nVI - pelo acervo e saldo de dotação\nda Coordenadoria de Análise de Dados da Secretaria de Economia\ne Planejamento; e\nVII - de recursos decorrentes de\ncontratos e convênios.\n§ 1.º - Os bens e\ndireitos da Fundação serão utilizados,\nexclusivamente para a consecução de seus fins.\n2.º - No caso de extinguir-se a Fundação, seus\nbens e direitos passarão a integrar o patrimônio do\nEstado.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - A Fundação se\nsub-rogará nos direitos e obrigações decorrentes\nde convênios e outros compromissos assumidos pela Coordenadoria\nde Análise de Dados da Secretaria de Economia e Planejamento.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Contará a Fundação\ncom o Conselho de Curadores, a Diretoria e o Presidente.\nArtigo\n7.º - O Conselho de Curadores, órgão normativo\nda Fundação, designado pelo Governador, será\ncomposto pelos seguintes representantes:\nI - 1 (um) da\nSecretaria de Economia e Planejamento;\nII - 1 (um) da\nFundação de Desenvolvimento Administrativo;\nIII\n- 1 (um) da Universidade de São Paulo;\nIV - 1\n(um) da Universidade Estadual de Campinas;\nV - 1 (um) da\nUniversidade Estadual Paulista \"Júlio de Mesquita Filho\";\nVI - 4 (quatro) livremente designados pelo Governador,\nsendo 1 (um) deles pertencente a órgão privado de\npesquisa de opinião pública.\n§ 1.º -\nCada membro do Conselho contará com um suplente.\n2.º - Os membros do Conselho e os suplentes serão\ndesignados pelo Governador dentre pessoas indicadas pela Secretaria\nde Economia e Planejamento e, em listas tríplices, pelas\nentidades que devam representar, exceto os do inciso VI.\n3.º - É vedada a acumulação da função\nde membro do Conselho de Curadores ou de suplente com qualquer outra\nde natureza técnica ou administrativa da Fundação.\n§ 4.º - Os Estatutos da Fundação\nespecificarão os requisitos exigíveis dos membros do\nConselho de Curadores.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - O mandato dos\nmembros so Conselho de Curadores e dos respectivos suplentes será\nde 5 (cinco) anos, renovável por uma só vez.\nParágrafo\núnico - No caso de vacância antes do término\ndo mandato de membro do Conselho de Curadores ou de suplentes\nfar-se-á nova designação para o período\nrestante.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - A Diretoria, órgão\nexecutivo da Fundação, compreenderá a Diretoria\nExecutiva e as Diretorias Adjuntas.\n"
+      },
+      "art-0010-o": {
+       "label": "Artigo 10 - O",
+       "kind": "article",
+       "text": "Artigo 10 - O\nPresidente da Fundação, de livre escolha do Governador,\ndentre pessoas de notório saber e reputação\nilibada terá mandato de 5 (cinco) anos renovável por\nigual período, com as atribuições constantes dos\nEstatutos e as seguintes:\nI - representar a Fundação\nem Juízo e fora dele;\nII - presidir as reuniões\ndo Conselho de Curadores, com direito a voto, cabendo-lhe, ainda, o\nde desempate.\nParágrafo único - Os membros\ndo Conselho de Curadores, inclusive o Presidente, bem como seus\nsuplentes quando convocados, farão jus, por sessão a\nque comparecerem, a \"jeton\" fixado pelo Conselho de\nCuradores \"ad referendum\" do Governador.\nArtigo\n11 - O Diretor-Executivo e os Diretores Adjuntos serão\ndesignados pelo Governador dentre pessoas indicadas em lista tríplice\napresentadas pelo Conselho de Curadores.\n§ 1.º -\nOs mandatos do Diretor-Executivo e dos Diretores Adjuntos serão\nEstatutos da Fundação.\n§ 2.º - O\nDiretor-Executivo e os Diretores Adjuntos deverão possuir\nnível universitário e contar com experiência\nadministrativa e de pesquisa.\n§ 3.º - O\nDiretor-Executivo participará das reuniões do Conselho\nde Curadores, sem direito a voto.\n§ 4.º - Serão\nlivremente designados pelo Governador os primeiros Diretor-Executivo\ne Diretores Adjuntos.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Os Estatutos\nestabelecerão a organização administrativa da\nFundação.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - O pessoal da Fundação,\ninclusive o Diretor-Executivo e os Diretores Adjuntos, será\nregido pela legislação trabalhista e leis\ncomplementares.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Poderão ser postos à\ndisposição da Fundação funcionários\ne servidores da Administração, centralizada e\ndescentralizada, do Estado, com prejuízo de vencimentos ou de\nsalários, contando-se-lhes o tempo de serviço para fins\nde aposentadoria e disponibilidade.\nParágrafo único\n- Em caráter excepcional e a critério da Fundação,\npoderão ficar à disposição desta, sem\nprejuízo dos vencimentos ou salários e das demais\nvantagens inerentes a seus cargos e funções-atividades,\nos funcionários e servidores públicos remanescentes à\nextinção da Coordenadoria de Análise de Dados da\nSecretaria de Economia e Planejamento.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Caberá\nà Secretaria de Economia e Planejamento, dentro de 60\n(sessenta) dias, promover a constituição e instalação\nda Fundação.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - O Estado fará\nà Fundação a cessão dos bens móveis\ne das instalações da Coordenadoria de Análise de\nDados, e os dos órgãos que a integram.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17\n- A Fundação gozará de isenção\nde tributos estaduais e das mesmas prerrogativas da Fazenda Estadual,\nem relação aos atos judiciais e extra-judiciais que\npraticar.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - Para atender às despesas\ndecorrentes da constituição e implantação\nda Fundação, fica o Poder Executivo autorizado a abrir,\nna Secretaria da Fazenda, ao Gabinete do Governador - Secretaria de\nEconomia e Planejamento, crédito especial, de Cr$ 5.000.000,00\n(cinco milhões de cruzeiros).\nParágrafo\núnico - O valor do crédito a que se refere este\nartigo será coberto com recursos provenientes das hipóteses\nprevistas no Artigo 43 da Lei federal n. 4.320, de 17 de março\nde 1964.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - Esta lei entrará em vigor na\ndata de sua publicação.\nPalácio dos\nBandeirantes, 4 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nManoel\nPedro Pimentel\nSecretário da Justiça\nMurillo\nMacêdo\nSecretário da Fazenda\nJorge\nWilheim\nSecretário de Economia e Planejamento\nPéricles\nEugênio da Silva Ramos\nSecretário Extraordinário\ndo Governo\nPublicada na Assessoria Técnico-Legislativa,\naos 4 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão\nNível II) - Subst.\nLEI\nN. 1.866, DE 4 DE DEZEMBRO DE 1978\nAutoriza o\nPoder Executivo a instituir a «Fundação Sistema\nEstadual de Análise de Dados - SEADE»\nRetificações\nArtigo 10 -\nonde se lê:\n«...de notório saber a\nreputação...»\nleia-se:\n«...de\nnotório saber e reputação...»\nParágrafo\núnico -\nonde se lê:\n«...por sessão\na que compareceram, ...»\nleia-se:\n«...por sessão\na que comparecerem, ...»\nArtigo 12 -\nonde se lê:\n«Os Estatutos estabelecrão\na...»\nleia-se:\n«Os Estatutos estabelecerão\na...»\nArtigo 17 -\nonde se lê:\n«...das mesmas prerrogat vas...»\nleia-se:\n«...das mesmas prerrogativas...»\nArtigo 18\n- Parágrafo único -\nonde se lê:\n«...este artigo erá coberto... da ei federal n.º\n4.320, ...»\nleia-se:\n«...este artigo será\ncoberto... da Lei Federal n.º 4.320, ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01867",
+   "short": "Lei 1867/1978",
+   "title": "Lei nº 1.867, de 05/12/1978 (Autoriza a Fazenda do Estado a alienar, por doação, ao Município de São José do Rio Preto, imóvel situado nessa localidade)",
+   "url": "https://www.al.sp.gov.br/norma/30927",
+   "first_law": "lei-1978-01867",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1867-05.12.1978.html",
+     "sha256": "13ae87b5088af7fab6dd78af41a4691212870deaaa90a636f33690bc556c3df6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.867, DE 5 DE DEZEMBRO DE 1978\nAutoriza a Fazenda do Estado a\nalienar, por doação, ao Município de São\nJosé do Rio Preto, imóvel situado nessa localidade\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica a Fazenda do Estado autorizada a alienar, por\ndoação, ao Município de São José do Rio Preto, imóvel, sem\nbenfeitorias, situado na Avenida Bady Bassitt da referida cidade,\ncaracterizado na Planta n.º 65/1978 da Procuradoria Geral do Estado,\nassim descrito e confrontado:\ninicia no ponto «A» denominado em planta\nanexa e situado na intersecção dos alinhamentos da Avenida Bady Bassitt\ne da Rua Paquetá; daí, segue pelo alinhamento da Rua Paquetá na\nextensão de 18,60m (dezoito metros e sessenta centímetros), até o\nponto «B»; deste, defletindo à direita segue na distância de 87,30m\n(oitenta e sete metros e oitenta centímetros), até o ponto «C» situado\nno alinhamento da Rua Seminário, dividindo com os lotes pertencentes a\nquem de direito, Hilda Lopes da Silva, Eduardo Lombardi, Vicente\nGiovinazzo, Jaime Trovador, Ginez Ortega Garcia, Rafael Garcia e Helio\nGuiduci; do ponto «C», defletindo à direita, segue pelo alinhamento da\nRua Seminário na distância de 23,90m (vinte e três metros e noventa\ncentímetros), até o ponto «D», situado na intersecção dos alinhamentos\nda Rua Seminário à Avenida Bady Bassitt; do ponto «D», defletindo à\ndireita, segue pelo alinhamento da Avenida Bady Bassitt, na distância\nde 88m (oitenta e oito metros), até o ponto «A» onde teve início esta\ndescrição.\nO imóvel assim descrito encerrá uma área de 1.865,75m² (um mil\noitocentos e sessenta e cinco metros quadrados e setenta e cinco\ndecímetros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMurillo Macedo\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01868",
+   "short": "Lei 1868/1978",
+   "title": "Lei nº 1.868, de 05/12/1978 (Declara de utilidade pública a \"Tenda Espírita de Umbanda Estrela de Oxalá\", com sede em Mauá.)",
+   "url": "https://www.al.sp.gov.br/norma/30929",
+   "first_law": "lei-1978-01868",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1868-05.12.1978.html",
+     "sha256": "6feaa0c1b67d169b491d50be225cee5bf302ed835353288b18c5f04303348657",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.868, DE 5 DE DEZEMBRO DE 1978\nDeclara de utilidade\npública a «Tenda Espírita de Umbanda Estrela de\nOxalá», com sede em Mauá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública\na «Tenda Espírita de Umbanda Estrela de\nOxalá», com sede em Mauá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 5 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMario de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicado na Assessoria Técnico-Legislativa, aos 5 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01869",
+   "short": "Lei 1869/1978",
+   "title": "Lei nº 1.869, de 08/12/1978 (Dá denominação de \"Vergínio Dallafini\" à EEPG(A) das Termas, em Ibirá.)",
+   "url": "https://www.al.sp.gov.br/norma/30931",
+   "first_law": "lei-1978-01869",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1869-08.12.1978.html",
+     "sha256": "feb9ab3102210be73eee3d7112ead9ffd7ba2d5d4b8ad3a59a1f5d904694ff48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.869, DE 8 DE DEZEMBRO DE 1978\nDá a\ndenominação de \"Vergínio Dallafini\" à\nEscola Estadual de 1.° Grau (Agrupada) das Termas, em Ibirá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Vergínio Dallafini\" a Escola Estadual de 1.° Grau (Agrupada) das Termas, em Ibirá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01870",
+   "short": "Lei 1870/1978",
+   "title": "Lei nº 1.870, de 08/12/1978 (Dá denominação de \"Prof. Gastão Ramos\" à EEPG do Jardim Três Montanhas, em Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/30937",
+   "first_law": "lei-1978-01870",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1870-08.12.1978.html",
+     "sha256": "1a2827c66f2b895c1ebe3fce4c2bcc1daacf50c7a832087ab4f77ac915eff9c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.870, DE 8 DE DEZEMBRO DE 1978\nDá a\ndenominação de \"Prof. Gastão Ramos'' à\nEscola Estadual de 1.° Grau do Jardim Três Montanhas, em\nOsasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Prof. Gastão Ramos\" a Escola Estadual de 1.° Grau do Jardim Três Montanhas, em Osasco\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nJose Bonifacio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01871",
+   "short": "Lei 1871/1978",
+   "title": "Lei nº 1.871, de 08/12/1978 (Dá denominação de \"Leonardo Soares Rodrigues\" à EEPG do Distrito Raposo Tavares, em Cotia.)",
+   "url": "https://www.al.sp.gov.br/norma/30939",
+   "first_law": "lei-1978-01871",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1871-08.12.1978.html",
+     "sha256": "36f9c1fbbd870da010c878599d7ba5bf264abfdeeae0085f13fead6eff6c4237",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.871, DE 8 DE DEZEMBRO DE 1978\nDá a\ndenominação de \"Leonardo Soares Rodrigues\" à\nEscola Estadual de 1.° Grau do Distrito Raposo Tavares, em Cotia\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Leonardo Soares Rodrigues\" a Escola Estadual de 1.º Grau do Distrito Raposo Tavares, em Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01872",
+   "short": "Lei 1872/1978",
+   "title": "Lei nº 1.872, de 08/12/1978 (Dá denominação de \"José Soares Rosa\" à Casa da Agricultura de Boituva.)",
+   "url": "https://www.al.sp.gov.br/norma/30941",
+   "first_law": "lei-1978-01872",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1872-08.12.1978.html",
+     "sha256": "d0a58238621bc3c3a3b230612a3c9e346078aaa9f977c17a6e1f8dfe13048ebf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.872, DE 8 DE DEZEMBRO DE 1978\nDá a denominação de «José Soares Rosa» à Casa da Agricultura de Boituva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «José Soares Rosa», a Casa da Agricultura de Boituva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nPaulo da Rocha Camargo\nSecretário da Agricultura\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01873",
+   "short": "Lei 1873/1978",
+   "title": "Lei nº 1.873, de 08/12/1978 (Dá denominação de \"Prof. Silvério Monteiro\" à EEPG(A) do Bairro Pacovinha, em Itapeva.)",
+   "url": "https://www.al.sp.gov.br/norma/30943",
+   "first_law": "lei-1978-01873",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1873-08.12.1978.html",
+     "sha256": "6a1b39fe923ceda242d7674778d70a11756912471e8a3f845dd79bc8e765c542",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.873, DE 8 DE DEZEMBRO DE 1978\nDá a\ndenominação de «Prof. Silvério\nMonteiro» à Escola Estadual de 1.º Grau (Agrupada) do\nBairro da Pacovinha, em Itapeva\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se «Prof.\nSilvério Monteiro» a Escola Estadual de 1.° Grau\n(Agrupada) do Bairro da Pacovinha, em Itapeva.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão - Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01874",
+   "short": "Lei 1874/1978",
+   "title": "Lei nº 1.874, de 08/12/1978 (Dá nova redação aos Artigos 7.° e 8.° da <a target='_blank' class='anotacao-link' href='/norma/46075'>Lei n. 997, de 31 de maio de 1976</a>)",
+   "url": "https://www.al.sp.gov.br/norma/30945",
+   "first_law": "lei-1978-01874",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1874-08.12.1978.html",
+     "sha256": "5c4a4c7b8eed64c5f5eb9335a62a7dc52678430f87b1e64ba5a14ba579f05fa0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.874, DE 08 DE DEZEMBRO DE 1978\nDá nova redação aos Artigos 7.° e 8.° da Lei n. 997, de 31 de maio de 1976\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Os Artigos 7.° e 8.° da Lei n. 997, de 31 de maio de 1976, passam a vigorar com a seguinte redação:\n«Artigo 7.° - As infrações desta lei, de seu regulamento e das demais normas dela decorrentes serão, a critério da autoridade competente, classificadas em leves, graves e gravíssimas, levando-se em conta:\nI - sua maior ou menor gravidade;\nII - suas circunstâncias atenuantes e agravantes;\nIII - os antecedentes do infrator.\nParágrafo único - Responderá pela infração quem, por qualquer modo, a cometer, concorrer para sua prática ou dela se beneficiar».\n«Artigo 8.° - As infrações de que trata o artigo anterior serão punidas com as seguintes penalidades:\nI - advertência;\nII - multa de 10 (dez) a 1.000 (mil) vezes o valor nominal da ORTN, à data da infração;\nIII - interdição temporária ou definitiva;\nIV - embargo e demolição.\n§ 1.° - A penalidade de multa será aplicada observados os seguintes limites:\n1. de 10 (dez) a 100 (cem) vezes o valor nominal da ORTN nas infrações leves;\n2. de 101 (cento e uma) a 500 (quinhentas) vezes o mesmo valor, nas infrações graves;\n3. de 501 (quinhentas e uma) a 1.000 (mil) vezes o mesmo valor, nas infrações gravíssimas.\n§ 2.° - A critério da autoridade competente, poderá ser imposta multa diária, nos mesmos limites e valores estabelecidos no parágrafo anterior, e que será devida até que o infrator corrija a irregularidade.\n§ 3.° - A penalidade de interdição, definitiva ou temporária, será sempre aplicada nos casos de perigo iminente à saúde pública e, a critério da autoridade competente, nos casos de infração continuada, implicando, quando for o caso, na cessação ou suspensão das licenças de instalação e de funcionamento.\n§ 4.° - A penalidade de embargo e demolição será aplicada no caso de obras e construções executadas sem a necessária licença ou em desacordo com a licença expedida, quando sua permanência ou manutenção contrariar as disposições desta lei, de seu regulamento e das normas dela decorrentes.\n§ 5.º - As penalidades previstas nos incisos III e IV deste artigo poderão ser aplicadas sem prejuízo das indicadas em seus incisos I e II.\"\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nFrancisco Henrique Fernando de Barros\nSecretário de Obras e do Meio Ambiente\nRoberto Cerqueira Cesar\nSecretário dos Negócios Metropolitanos\nPublicada na Assessoria Técnico-Legislativa, aos 8 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01878",
+   "short": "Lei 1878/1978",
+   "title": "Lei nº 1.878, de 15/12/1978 (Dá denominação de \"Reverendo Professor José Carlos Nogueira\" à EEPG do Conjunto Habitacional do Bairro da Boa Vista, em Campinas.)",
+   "url": "https://www.al.sp.gov.br/norma/30954",
+   "first_law": "lei-1978-01878",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1878-15.12.1978.html",
+     "sha256": "a37e1bdbd3d677f3e04aa834671a90b7b5e43c43a021205ae8ccf0a8b56761dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.878, DE 15 DE DEZEMBRO DE 1978\nDá a\ndenominação de \"Reverendo Professor José Carlos\nNogueira\" à Escola Estadual de 1.° Grau do Conjunto Habitacional do\nBairro da Boa Vista, em Campinas\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a denominar-se \"Reverendo Professor\nJosé Carlos Nogueira\" a Escola Estadual de 1.° Grau do\nConjunto Habitacional do Bairro da Boa Vista, em Campinas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nJosé Bonifácio Coutinho Nogueira\nSecretário da Educação\nPublicada na Assessoria Técnica-Legislativa, aos 15 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1978-01879",
+   "short": "Lei 1879/1978",
+   "title": "Lei nº 1.879, de 15/12/1978 (Declara de utilidade pública a \"Associação Maria Helen Drexel\", na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/30956",
+   "first_law": "lei-1978-01879",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1978-12-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1978/lei-1879-15.12.1978.html",
+     "sha256": "f12bdf1e6d46d597d4cb6a9c5f7901c686987f70b80b306022225edf6aedf442",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 1.879, DE 15 DE DEZEMBRO DE 1978\nDeclara de utilidade pública a \"Associação Maria Helen Drexel\", com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de utilidade pública a \"Associação Maria Helen Drexel\", com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de dezembro de 1978.\nPAULO EGYDIO MARTINS\nManoel Pedro Pimentel\nSecretário da Justiça\nMário de Moraes Altenfelder Silva\nSecretário da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 15 de dezembro de 1978.\nEsther Zinsly\nDiretor (Divisão Nível II) - Subst.\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

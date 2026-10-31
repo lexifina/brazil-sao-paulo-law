@@ -1,0 +1,2897 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1962-06700": {
+   "label": "Lei nº 6.700, de 04/01/1962",
+   "title": "DENOMINA \"DR. JOÃO FRANCO DE GODOY\" AO GRUPO ESCOLAR DE PRESIDENTE PRUDENTE.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41942",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06701": {
+   "label": "Lei nº 6.701, de 04/01/1962",
+   "title": "DENOMINA \"PROFª ALICE MACIEL SANCHES\" AO 3º GRUPO ESCOLAR DE SANTO ANASTÁCIO.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06702": {
+   "label": "Lei nº 6.702, de 04/01/1962",
+   "title": "DENOMINA \"PERCILIANO JOSÉ BUENO\" AO GRUPO ESCOLAR DE IBIRÁ.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06703": {
+   "label": "Lei nº 6.703, de 04/01/1962",
+   "title": "DENOMINA \"PROFESSOR JOSÉ SILVA JÚNIOR\" AO ATUAL GRUPO ESCOLAR DO BAIRRO DE JUNDIAÍ-MIRIM, DE JUNDIAÍ.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41945",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06704": {
+   "label": "Lei nº 6.704, de 04/01/1962",
+   "title": "DENOMINA \"NENÊ LOURENÇO\" AO GRUPO ESCOLAR DO DISTRITO DE RIBEIRÃO CORRENTE, EM FRANCA.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41946",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06705": {
+   "label": "Lei nº 6.705, de 04/01/1962",
+   "title": "DENOMINA \"RYOITI YASSUDA\", AO GRUPO ESCOLAR DE CAMPO ALEGRE, EM PINDAMONHANGABA.",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41947",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06706": {
+   "label": "Lei nº 6.706, de 04/01/1962",
+   "title": "Dispõe sobre o enquadramento dos cargos de direção, cujas funções correspondem às das carreiras de nível universitário",
+   "kind": "law",
+   "enacted": "1962-01-04",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41948",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06709": {
+   "label": "Lei nº 6.709, de 05/01/1962",
+   "title": "DENOMINA \"DR. CÍCERO JONES\" O PAMS DE AMERICANA",
+   "kind": "law",
+   "enacted": "1962-01-05",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41951",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06710": {
+   "label": "Lei nº 6.710, de 05/01/1962",
+   "title": "DENOMINA \"ARLINDA PESSOA MORBECK\" O 2º GRUPO ESCOLAR DE VALPARAISO",
+   "kind": "law",
+   "enacted": "1962-01-05",
+   "published": "1962-01-06",
+   "url": "https://www.al.sp.gov.br/norma/41954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06712": {
+   "label": "Lei nº 6.712, de 09/01/1962",
+   "title": "DENOMINA \"PROFESSOR JORGE MOYSÉS BETTI\" O FÓRUM DE SOROCABA",
+   "kind": "law",
+   "enacted": "1962-01-09",
+   "published": "1962-01-11",
+   "url": "https://www.al.sp.gov.br/norma/41956",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06715": {
+   "label": "Lei nº 6.715, de 10/01/1962",
+   "title": "Declara de utilidade pública a Obra Unida à Sociedade de São Vicente de Paulo da Paróquia de São João Batista de Olímpia",
+   "kind": "law",
+   "enacted": "1962-01-10",
+   "published": "1962-01-11",
+   "url": "https://www.al.sp.gov.br/norma/41959",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06720": {
+   "label": "Lei nº 6.720, de 10/01/1962",
+   "title": "Declara de utilidade pública a Associação Albergue Noturno \"Senhor Bom Jesus da Lapa\", com sede em Araçatuba",
+   "kind": "law",
+   "enacted": "1962-01-10",
+   "published": "1962-01-11",
+   "url": "https://www.al.sp.gov.br/norma/41966",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06723": {
+   "label": "Lei nº 6.723, de 16/01/1962",
+   "title": "DENOMINA \"ALBERTO DOS SANTOS\" AO FÓRUM DE TATUÍ.",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41969",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06724": {
+   "label": "Lei nº 6.724, de 16/01/1962",
+   "title": "DENOMINA \"DESEMBARGADOR VASCO CONCEIÇÃO\" AO FÓRUM DE OURINHOS.",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41970",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06725": {
+   "label": "Lei nº 6.725, de 16/01/1962",
+   "title": "DENOMINA \"DR. RODRIGO ROMEIRO\" AO FÓRUM DE BAURU.",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41971",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06726": {
+   "label": "Lei nº 6.726, de 16/01/1962",
+   "title": "Declara de utilidade pública a Sociedade Amigos da Cidade Comerciária de Suzano",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41972",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06727": {
+   "label": "Lei nº 6.727, de 16/01/1962",
+   "title": "Declara de utilidade pública a Instituição Beneficente \"Socorristas Cristãs\", de Americana",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41973",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06729": {
+   "label": "Lei nº 6.729, de 16/01/1962",
+   "title": "Declara de utilidade pública a Associação dos Administradores Escolares do Estado de São Paulo, com sede na Capital",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06730": {
+   "label": "Lei nº 6.730, de 16/01/1962",
+   "title": "Declara de utilidade pública o \"Berçário de Tupã\", em Tupã",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41978",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06731": {
+   "label": "Lei nº 6.731, de 16/01/1962",
+   "title": "Declara de utilidade pública a União Espírita \"Allan Kardec\", de Morro Agudo",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41979",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06733": {
+   "label": "Lei nº 6.733, de 16/01/1962",
+   "title": "Declara de utilidade pública a \"Irmandade de Misericórdia de Taubaté\", em Taubaté",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41981",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06737": {
+   "label": "Lei nº 6.737, de 16/01/1962",
+   "title": "Declara de utilidade pública a \"Organização Social Feminina no Vale do Paraíba\", com sede em Taubaté",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41985",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06738": {
+   "label": "Lei nº 6.738, de 16/01/1962",
+   "title": "Declara de utilidade pública o \"Centro Espírita Caridadade\", de Pitangueiras ",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41986",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06739": {
+   "label": "Lei nº 6.739, de 16/01/1962",
+   "title": "Declara de utilidade pública a Fundação Casa de Saúde \"Allan Kardec\", com sede na cidade de Franca",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/41987",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06755": {
+   "label": "Lei nº 6.755, de 16/01/1962",
+   "title": "DENOMINA \"VALÊNCIO SOARES RODRIGUES\" AO GRUPO ESCOLAR DE VARGEM GRANDE, MUNICÍPIO DE COTIA.",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/42007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06756": {
+   "label": "Lei nº 6.756, de 16/01/1962",
+   "title": "DENOMINA \"MELVIM JONES\" AO GINÁSIO ESTADUAL DO BAIRRO DA PEDREIRA, DISTRITO DE SANTO AMARO, NESTA CAPITAL.",
+   "kind": "law",
+   "enacted": "1962-01-16",
+   "published": "1962-01-17",
+   "url": "https://www.al.sp.gov.br/norma/42008",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06761": {
+   "label": "Lei nº 6.761, de 23/01/1962",
+   "title": "Declara de utilidade pública a Associação Atlética Riopardense, de São José do Rio Pardo",
+   "kind": "law",
+   "enacted": "1962-01-23",
+   "published": "1962-01-24",
+   "url": "https://www.al.sp.gov.br/norma/42015",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06775": {
+   "label": "Lei nº 6.775, de 30/03/1962",
+   "title": "Altera a denominação das atuais Delegacias de Ensino Primário, da Secretaria de Estado dos Negócios da Educação, dispõe sôbre seu número, e dá outras providências",
+   "kind": "law",
+   "enacted": "1962-03-30",
+   "published": "1962-03-31",
+   "url": "https://www.al.sp.gov.br/norma/42031",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06778": {
+   "label": "Lei nº 6.778, de 03/04/1962",
+   "title": "Declara de utilidade pública o Aprazível Clube, com sede em Monte Aprazível",
+   "kind": "law",
+   "enacted": "1962-04-03",
+   "published": "1962-04-04",
+   "url": "https://www.al.sp.gov.br/norma/42034",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06779": {
+   "label": "Lei nº 6.779, de 03/04/1962",
+   "title": "Dá a denominação de \"Armando de Salles Oliveira\" à rodovia Ribeirão Prêto-Paulo de Faria",
+   "kind": "law",
+   "enacted": "1962-04-03",
+   "published": "1962-04-04",
+   "url": "https://www.al.sp.gov.br/norma/42035",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06781": {
+   "label": "Lei nº 6.781, de 03/04/1962",
+   "title": "DENOMINA \"MESTRE JOSÉ BARRETO\", À ATUAL ESCOLA DE INICIAÇÃO AGRÍCOLA DE COTIA.",
+   "kind": "law",
+   "enacted": "1962-04-03",
+   "published": "1962-04-04",
+   "url": "https://www.al.sp.gov.br/norma/42040",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06782": {
+   "label": "Lei nº 6.782, de 03/04/1962",
+   "title": "DENOMINA \"HUMBERTO PIVA\" AO GINÁSIO DE PEDREIRA.",
+   "kind": "law",
+   "enacted": "1962-04-03",
+   "published": "1962-04-04",
+   "url": "https://www.al.sp.gov.br/norma/42041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06787": {
+   "label": "Lei nº 6.787, de 06/04/1962",
+   "title": "Dispõe sobre o enquadramento dos cargos de Direção cujas funções correspondem às carreiras de nível universitário",
+   "kind": "law",
+   "enacted": "1962-04-06",
+   "published": "1962-05-24",
+   "url": "https://www.al.sp.gov.br/norma/42046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06788": {
+   "label": "Lei nº 6.788, de 06/04/1962",
+   "title": "Dispõe sobre concessão de pensão",
+   "kind": "law",
+   "enacted": "1962-04-06",
+   "published": "1962-04-10",
+   "url": "https://www.al.sp.gov.br/norma/42047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06789": {
+   "label": "Lei nº 6.789, de 11/04/1962",
+   "title": "Dispõe sobre concessão de pensão mensal",
+   "kind": "law",
+   "enacted": "1962-04-11",
+   "published": "1962-04-12",
+   "url": "https://www.al.sp.gov.br/norma/42048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06791": {
+   "label": "Lei nº 6.791, de 13/04/1962",
+   "title": "Dispõe sobre concessão de pensão",
+   "kind": "law",
+   "enacted": "1962-04-13",
+   "published": "1962-04-14",
+   "url": "https://www.al.sp.gov.br/norma/42052",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06793": {
+   "label": "Lei nº 6.793, de 13/04/1962",
+   "title": "Dispõe sobre permissão para a prática de corridas de cavalos no território do Estado",
+   "kind": "law",
+   "enacted": "1962-04-13",
+   "published": "1962-04-14",
+   "url": "https://www.al.sp.gov.br/norma/42054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06797": {
+   "label": "Lei nº 6.797, de 18/04/1962",
+   "title": "Dispõe sôbre declaração de utilidade pública",
+   "kind": "law",
+   "enacted": "1962-04-18",
+   "published": "1962-04-19",
+   "url": "https://www.al.sp.gov.br/norma/42058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06801": {
+   "label": "Lei nº 6.801, de 08/05/1962",
+   "title": "Dispõe sobre concessão de pensão",
+   "kind": "law",
+   "enacted": "1962-05-08",
+   "published": "1962-05-09",
+   "url": "https://www.al.sp.gov.br/norma/42069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06803": {
+   "label": "Lei nº 6.803, de 18/05/1962",
+   "title": "Declara de utilidade pública a Juventude Espírita \"Eurípedes Barsanulfo\", de Igarapava",
+   "kind": "law",
+   "enacted": "1962-05-18",
+   "published": "1962-05-20",
+   "url": "https://www.al.sp.gov.br/norma/42071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06805": {
+   "label": "Lei nº 6.805, de 30/05/1962",
+   "title": "Amplia e define encargos do pessoal do Quadro de Ensino, da Secretaria de Estado dos Negócios da Educação, estabelecendo novas condições de recrutamento, de regime de trabalho e de retribuição e dá outras providências",
+   "kind": "law",
+   "enacted": "1962-05-30",
+   "published": "1962-05-31",
+   "url": "https://www.al.sp.gov.br/norma/42073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06812": {
+   "label": "Lei nº 6.812, de 15/06/1962",
+   "title": "Amplia e define encargos do pessoal do Quadro do Ensino, da Secretaria de Estado dos Negócios da Educação, estabelecendo novas condições de recrutamento, de regime de trabalho e de retribuição e dá outras providências",
+   "kind": "law",
+   "enacted": "1962-06-15",
+   "published": "1962-06-19",
+   "url": "https://www.al.sp.gov.br/norma/42083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06815": {
+   "label": "Lei nº 6.815, de 20/06/1962",
+   "title": "DENOMINA \"CAPITÃO LEOVIGILDO SILVÉRIO GOMES DOS REIS\", AO GINÁSIO DE SÃO JOSÉ DO BARREIRO.",
+   "kind": "law",
+   "enacted": "1962-06-20",
+   "published": "1962-06-21",
+   "url": "https://www.al.sp.gov.br/norma/42086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06819": {
+   "label": "Lei nº 6.819, de 04/07/1962",
+   "title": "Declara de utilidade pública a Associação Santo Agostinho (A.S.A.), com sede nesta Capital",
+   "kind": "law",
+   "enacted": "1962-07-04",
+   "published": "1962-07-05",
+   "url": "https://www.al.sp.gov.br/norma/42090",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06823": {
+   "label": "Lei nº 6.823, de 04/07/1962",
+   "title": "DENOMINA \"PROFESSOR BENEDITO NASCIMENTO ROSAS\" AO GRUPO ESCOLAR DE VILA CENTENÁRIO, EM PINHAL.",
+   "kind": "law",
+   "enacted": "1962-07-04",
+   "published": "1962-07-05",
+   "url": "https://www.al.sp.gov.br/norma/42096",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06825": {
+   "label": "Lei nº 6.825, de 05/07/1962",
+   "title": "Isenta de impostos as carretas rebocadas por tratores, nas condições que especifica",
+   "kind": "law",
+   "enacted": "1962-07-05",
+   "published": "1962-07-07",
+   "url": "https://www.al.sp.gov.br/norma/42098",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06847": {
+   "label": "Lei nº 6.847, de 18/07/1962",
+   "title": "DENOMINA \"ALBERTO DE AZEVEDO\" AO FÓRUM DE FRANCA.",
+   "kind": "law",
+   "enacted": "1962-07-18",
+   "published": "1962-07-19",
+   "url": "https://www.al.sp.gov.br/norma/42124",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06848": {
+   "label": "Lei nº 6.848, de 18/07/1962",
+   "title": "Declara de utilidade pública a Santa Casa de Misericórdia de Igarapava",
+   "kind": "law",
+   "enacted": "1962-07-18",
+   "published": "1962-07-19",
+   "url": "https://www.al.sp.gov.br/norma/42125",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06849": {
+   "label": "Lei nº 6.849, de 18/07/1962",
+   "title": "Declara de utilidade pública o Lar Beneficente Sírio, da Capital",
+   "kind": "law",
+   "enacted": "1962-07-18",
+   "published": "1962-07-19",
+   "url": "https://www.al.sp.gov.br/norma/42126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1962-06855": {
+   "label": "Lei nº 6.855, de 18/07/1962",
+   "title": "DENOMINA \"ISAAC VILELA DE ANDRADE\" AO GRUPO ESCOLAR DO DISTRITO DE RESTINGA, MUNICÍPIO DE FRANCA.",
+   "kind": "law",
+   "enacted": "1962-07-18",
+   "published": "1962-07-19",
+   "url": "https://www.al.sp.gov.br/norma/42134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1962-06700",
+   "short": "Lei 6700/1962",
+   "title": "Lei nº 6.700, de 04/01/1962 (DENOMINA \"DR. JOÃO FRANCO DE GODOY\" AO GRUPO ESCOLAR DE PRESIDENTE PRUDENTE.)",
+   "url": "https://www.al.sp.gov.br/norma/41942",
+   "first_law": "lei-1962-06700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6700-04.01.1962.html",
+     "sha256": "4b7b4e4b07cfc3b71d1a95b172f944761c7df14abe539b82131b53b173028494",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.700, DE 4 DE JANEIRO DE 1962\nDá denominação a Grupo Escolar, em Presidente Prudente\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Grupo Escolar \"Dr.\nJoão Franco de Godoy\" o Grupo Escolar do Jardim Paulista, em\nPresidente Prudente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06701",
+   "short": "Lei 6701/1962",
+   "title": "Lei nº 6.701, de 04/01/1962 (DENOMINA \"PROFª ALICE MACIEL SANCHES\" AO 3º GRUPO ESCOLAR DE SANTO ANASTÁCIO.)",
+   "url": "https://www.al.sp.gov.br/norma/41943",
+   "first_law": "lei-1962-06701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6701-04.01.1962.html",
+     "sha256": "36f88709376c9841bb42ee44aea354841578cc289ae38cdc62e80f65c72a6dea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.701, DE 4 DE JANEIRO DE 1962\nDá a denominação de \"Prof.ª Alice Maciel\nSanches\", ao 3.º Grupo Escolar de Santo Anastácio.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Prof.ª Alice Maciel Sanches\" o 3.º Grupo Escolar de Santo Anastácio.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06702",
+   "short": "Lei 6702/1962",
+   "title": "Lei nº 6.702, de 04/01/1962 (DENOMINA \"PERCILIANO JOSÉ BUENO\" AO GRUPO ESCOLAR DE IBIRÁ.)",
+   "url": "https://www.al.sp.gov.br/norma/41944",
+   "first_law": "lei-1962-06702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6702-04.01.1962.html",
+     "sha256": "001d10c6745b52b610ae6df729afe2aac89be1063d5800d76ba65bfb375d5cd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.702, DE 4 DE JANEIRO DE 1962\nDá a denominação de \"Perciliano José Bueno\", ao Grupo Escolar de Ibirá\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Grupo Escolar \"Perciliano José Bueno\", o Grupo Escolar de Ibirá.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06703",
+   "short": "Lei 6703/1962",
+   "title": "Lei nº 6.703, de 04/01/1962 (DENOMINA \"PROFESSOR JOSÉ SILVA JÚNIOR\" AO ATUAL GRUPO ESCOLAR DO BAIRRO DE JUNDIAÍ-MIRIM, DE JUNDIAÍ.)",
+   "url": "https://www.al.sp.gov.br/norma/41945",
+   "first_law": "lei-1962-06703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6703-04.01.1962.html",
+     "sha256": "7ee917c4a7d1613465fc953538809a829c4db0b91920c6108c9629195d4d37d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.703, DE 4 DE JANEIRO DE 1962\nDispõe sôbre denominação do Grupo Escolar do Bairro de Jundiaí-Mirim, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Professor José\nSilva Junior , o atual Grupo Escolar de Bairro de Jundiaí-Mirim,\nem Jundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno da Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06704",
+   "short": "Lei 6704/1962",
+   "title": "Lei nº 6.704, de 04/01/1962 (DENOMINA \"NENÊ LOURENÇO\" AO GRUPO ESCOLAR DO DISTRITO DE RIBEIRÃO CORRENTE, EM FRANCA.)",
+   "url": "https://www.al.sp.gov.br/norma/41946",
+   "first_law": "lei-1962-06704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6704-04.01.1962.html",
+     "sha256": "77fd16859e4f8e7f7fbdc1a49d15855ac8995502a9063059af68c78d9d146cac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.704, DE 4 DE JANEIRO DE 1962\nAtribui a denominação de \"Nenê\nLourenço\" ao Grupo Escolar do Distrito de Ribeirão\nCorrente, município de Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Nenê\nLourenço\", o Grupo Escolar do Distrito de Riberão\nCorrente, município de Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcelos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Sigueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06705",
+   "short": "Lei 6705/1962",
+   "title": "Lei nº 6.705, de 04/01/1962 (DENOMINA \"RYOITI YASSUDA\", AO GRUPO ESCOLAR DE CAMPO ALEGRE, EM PINDAMONHANGABA.)",
+   "url": "https://www.al.sp.gov.br/norma/41947",
+   "first_law": "lei-1962-06705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6705-04.01.1962.html",
+     "sha256": "7349f01c5e617b8a812b0d39eebb00857b8c2bec0b208b9711270a65544a35a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.705, DE 4 DE JANEIRO DE 1962\nDenomina \"Ryoiti Yassuda\" o Grupo Escolar do Bairro de Campo Alegre, em Pindamonhangaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ryoiti Yassuda\" o grupo escolar do Bairro de Campo Alegre, Pindamonhangaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06706",
+   "short": "Lei 6706/1962",
+   "title": "Lei nº 6.706, de 04/01/1962 (Dispõe sobre o enquadramento dos cargos de direção, cujas funções correspondem às das carreiras de nível universitário)",
+   "url": "https://www.al.sp.gov.br/norma/41948",
+   "first_law": "lei-1962-06706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6706-04.01.1962.html",
+     "sha256": "0094ea0fe963bd202f0c35dd272112d58238561828b91a9e8236c9ab52591bb0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.706, DE 04 DE JANEIRO DE 1962\nDispõe sobre o enquadramento dos cargos de direção, cujas funções correspondem às das carreiras de nível universitário\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Para efeito de enquadramento dos cargos de direção, cujas funções correspondem às das carreiras mencionadas no Artigo 13 da Lei n. 5.588, de 27 de janeiro de 1960, ficam os órgãos da Administração pública estadual e as Unidades que os compõem classificados em 8 (oito) grupos, a seguir especificados:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Os cargos de direção correspondentes aos órgãos e unidades mencionadas no artigo anterior ficam com a denominação alterada e os vencimentos fixados na seguinte conformidade:\nParágrafo único - Fica mantida a atual denominação dos cargos de Procurador Geral e de Procurador Chefe, todos pertencentes ao Departamento Jurídico do Estado, bem como a dos cargos de Assessor Chefe da Assessoria Técnico-Legislativa e de Contador Geral da Contadoria Geral do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Os órgãos a que alude o Artigo 1º e o parágrafo único do Artigo 2º, bem como os cargos de direção a eles correspondentes, ficam classificados de acôrdo com a Tabela anexa, que faz parte integrante desta lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - A relação nominal dos atuais ocupantes dos cargos referidos no Artigo 2º será publicado pelo Departamento Estadual de Administração, dentro do prazo de 30 (trinta) dias, a contar da publicação desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Aos funcionários de que trata o artigo anterior cujos cargos foram enquadrados em referência inferior à atual, fica assegurada para todos os efeitos legais, a respectiva diferença.\nParágrafo único - O direito à diferença de vencimentos ora assegurado deixará de existir no caso de nomeação para outro cargo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - O disposto nesta lei se aplica, pela forma índicada na Tabela anexa, às autarquias cujos quadros são fixados por lei.\nParágrafo único - As demais autarquias submeterão ao Chefe do Poder Executivo projetos de decretos elaborados em conjunto, com o Departamento Estadual de Administração, promovendo o enquadramento nos cargas de direção a que se refere o § 1º do Artigo 12 da Lei n. 5.588, de 27 de janeiro de 1960, segundo os critérios adotados nesta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Ficam revogadas tôdas as disposições gerais ou especiais que exijam diploma de nível superior para provimento de cargo de direção não abrangido por esta lei.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Vetado.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Vetado.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Dentro de 120 (cento e vinte) dias, a contar da publicação desta lei, o Poder Executivo proporá o enquadramento dos cargos de direção (... vetado ...) por ela não abrangidos.\nParágrafo único - O enquadramento a que alude êste artigo obedecerá à posição hierárquica do órgão, ao grau de responsabilidade de suas atribuições e a natureza e complexidade dos seus serviços.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Os proventos dos servidores aposentados nos cargos constantes da Tabela anexa serão reajustados nas mesmas bases estabelecidas na presente lei.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Para atender às despesas decorrentes da execução da presente lei, fica o Poder Executivo autorizado a abrir, na Secretaria da Fazenda, os seguintes créditos adicionais:\nI - de Cr$ 8.000.000.00 (oito milhões de cruzeiros), especial, para o atendimento das despesas relativas ao periodo de 1º de julho a 31 de dezembro de 1960; e\nII - de Cr$ 16.000.000.00 (dezesseis milhões de cruzeiros), suplementar às verbas próprias do orçamento vigente.\nParágrafo único - Os créditos a que se refere êste artigo serão cobertos com os recursos provenientes do produto de operações de crédito que a Secretaria da Fazenda fica autorizada a realizar, de conformidade com a legislação em vigor.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Os títulos dos servidores abrangidos pela presente lei serão apostilados pelos respectivos Secretários de Estado e dirigentes de órgãos diretamente subordinados ao Governador do Estado.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Esta lei entrará em vigor na data de sua publicação, retroagindo seus efeito (... vetado ...) a 1º de julho de 1960.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nGastão Eduardo de Bueno Vidigal\nJosé Bonifácio Coutinho Nogueira\nFrancisco de Paula Machado de Campos\nLuciano Vasconcellos de Carvalho\nVirgílio Lopes, da Silva\nMárcio Ribeiro Pôrto\nPaulo Marzagão\nFauze Carlos\nAntônio Barros de Ulhôa Cintra\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nLEI N. 6.706, DE 4 DE JANEIRO DE 1962\nRetificação\nNa Tabela a que se refere o Artigo 3º -\nOnde se lê:\na) Departamento da Produção Vegetaal\nLeia-se:\na) Departamento da Produção Vegetal\na) Contadoria Geral do Estado - Contadoria Seccional da Agricultura\nOnde se lê:\nd) Departamento de Saúde - Serviço de Fiscalização do Exercício Profissional\nHigiene Visual\ne Higiene Visual\nLeia-se:\nd) Departamento de Saúde - Serviço de Fiscalização do Exercício Profissional\ne) Departamento de Saúde - Instituto do Tracoma e Higiene Visual\nOnde se lê:\nL - Departamento de Profilaxia da Lepra - Sanatório Pirapitingui\nLeia-lê:\nI - Departamento de Profilaxia da Lepra - Sanatório Pirapitingui\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06709",
+   "short": "Lei 6709/1962",
+   "title": "Lei nº 6.709, de 05/01/1962 (DENOMINA \"DR. CÍCERO JONES\" O PAMS DE AMERICANA)",
+   "url": "https://www.al.sp.gov.br/norma/41951",
+   "first_law": "lei-1962-06709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6709-05.01.1962.html",
+     "sha256": "324b06005056ec3516042d595420bb44f95b371411ca65ae29b90840a6a0e46c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.709, DE 5 DE JANEIRO DE 1962\nDispõe sôbre a\natribuição de denominação \"Dr. Cícero\nJones\" ao Pôsto de Assistência\nMédico-Sanitária de Americana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Dr. Cícero Jones o Pôsto de Assistência Médico-Sanitária de Americana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nFauze Carlos\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 5 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nLEI N. 6.709, DE 5 DE JANEIRO DE 1962\nRetificação\nNa ementa - Onde se lê:\nDispõe sôbre a atribuição de\ndenominação 'Dr. Cicero Jones\" ao Pôsto de\nAssistência Médico-Sanitária de Americana.\nLeia-se:\nDispõe sôbre a atribuição de\ndenominação \"Dr. Cicero Jones\" ao Pôsto de\nAssistência Médico-Sanitária de Americana.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06710",
+   "short": "Lei 6710/1962",
+   "title": "Lei nº 6.710, de 05/01/1962 (DENOMINA \"ARLINDA PESSOA MORBECK\" O 2º GRUPO ESCOLAR DE VALPARAISO)",
+   "url": "https://www.al.sp.gov.br/norma/41954",
+   "first_law": "lei-1962-06710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-06",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6710-05.01.1962.html",
+     "sha256": "8373aa42977d812dcf3c374e07aa2f9e4b862ad1698533399c8ddb10a374d6cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.710, DE 5 DE JANEIRO DE 1962\nDá a denominação de \"Arlinda Pessoa Morbeck\" a Grupo Escolar de Valparaíso\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Grupo Escolar \"Arlinda Pessoa Morbeck\" o 2.º Grupo Escolar de Valparaíso.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno aos 5 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nLEI N. 6.710, DE 5 DE JANEIRO DE 1962\nRetificação\nNa ementa - Onde se lê: Dá a denominação de\n\"Arlinda Pessoa Morbeck\" Grupo Escola de Valparaíso.\nLeia-se:\nDá a denominação de \"Arlinda Pessoa Morbeck\" a Grupo Escolar de Valparaíso.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06712",
+   "short": "Lei 6712/1962",
+   "title": "Lei nº 6.712, de 09/01/1962 (DENOMINA \"PROFESSOR JORGE MOYSÉS BETTI\" O FÓRUM DE SOROCABA)",
+   "url": "https://www.al.sp.gov.br/norma/41956",
+   "first_law": "lei-1962-06712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6712-09.01.1962.html",
+     "sha256": "85df167e7e7466fc86360f9a68ca2344d0260b41db01220e19966150d1eaf825",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.712, DE 09 DE JANEIRO DE 1962\nDENOMINA \"PROFESSOR JORGE MOYSÉS BETTI\" O FÓRUM DE SOROCABA\nA Assembléia Legislativa do Estado de São Paulo decreta e eu, Roberto Costa de Abreu Sodré, na qualidade de seu Presidente, promulgo nos têrmos do artigo 24, § 2º, da Constituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Passa a denominar-se \"Professor Jorge Moysés Betti\", o Forum da comarca de Sorocaba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Revogam-se as disposições em contrário\nAssembléia Legislativa do Estado de São Paulo, aos 9 de janeiro de 1962.\na) Roberto Costa de Abreu Sodré, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 3 de janeiro de 1962.\na) Francisco Carlos, Diretor Geral - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06715",
+   "short": "Lei 6715/1962",
+   "title": "Lei nº 6.715, de 10/01/1962 (Declara de utilidade pública a Obra Unida à Sociedade de São Vicente de Paulo da Paróquia de São João Batista de Olímpia)",
+   "url": "https://www.al.sp.gov.br/norma/41959",
+   "first_law": "lei-1962-06715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6715-10.01.1962.html",
+     "sha256": "e5895c53524f101fa0b95ae769424530873087c9942b979156477ef75d30e352",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.715, DE 10 DE JANEIRO DE 1962\nDeclara de utilidade\npública a Obra Unida à Sociedade de São Vicente de\nPaulo da Paróquia de São João Batista de\nOlímpia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Obra\nUnida à Sociedade de São Vicente de Paulo, da\nParóquia de São João Batista de Olímpia,\ncom sede em Olímpia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 10 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 10 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06720",
+   "short": "Lei 6720/1962",
+   "title": "Lei nº 6.720, de 10/01/1962 (Declara de utilidade pública a Associação Albergue Noturno \"Senhor Bom Jesus da Lapa\", com sede em Araçatuba)",
+   "url": "https://www.al.sp.gov.br/norma/41966",
+   "first_law": "lei-1962-06720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6720-10.01.1962.html",
+     "sha256": "045f93a8e263298a3c4a0eb1d498c0146fceb3d2c3907f25d89f91ae32ed9e2c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.720, DE 10 DE JANEIRO DE 1962\nDeclara de ultilidade\npública a Associação Albergue Noturno \"Senhor Bom\nJesus da Lapa\", com sede em Araçatuba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Associação Albergue Noturno \"Senhor Bom Jesus da Lapa\",\ncom sede em Araçatuba.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 10 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nJosé Bonifácio Cutinho Nogueira.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 10 de janeiro de 1962.\nJoão de Siqueira Campos\nDireter Geral, Substituto\nLEIS N. 6.720, DE 10 DE JANEIRO DE 1962\nRetificação\nNos referenduns - Leia-se:\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06723",
+   "short": "Lei 6723/1962",
+   "title": "Lei nº 6.723, de 16/01/1962 (DENOMINA \"ALBERTO DOS SANTOS\" AO FÓRUM DE TATUÍ.)",
+   "url": "https://www.al.sp.gov.br/norma/41969",
+   "first_law": "lei-1962-06723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6723-16.01.1962.html",
+     "sha256": "100759bc02dd00e18220077c42039d6da311f457491fe95dd6b69d005ce9646b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.723, DE 16 DE JANEIRO DE 1962\nDá a denominação de \"Alberto dos Santos\" ao forum da comarca de Tatuí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Alberto dos Santos\" o Forum da comarca de Tatuí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06724",
+   "short": "Lei 6724/1962",
+   "title": "Lei nº 6.724, de 16/01/1962 (DENOMINA \"DESEMBARGADOR VASCO CONCEIÇÃO\" AO FÓRUM DE OURINHOS.)",
+   "url": "https://www.al.sp.gov.br/norma/41970",
+   "first_law": "lei-1962-06724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6724-16.01.1962.html",
+     "sha256": "88042a898a40bab7d17cca84efea69c1c6fdf359ccc854ae6e68b02e0cc9c5f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.724, DE 16 DE JANEIRO DE 1962\nAtribui a denominação de Desembargador Vasco Conceição ao forum de Ourinhos\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Desembargador Vasco Conceição\" o Forum de Ourinhos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nLEI N. 6.724, DE 16 DE JANEIRO DE 1962\nRetificação\nOnde se lê:\nArtigo 1.º - Passa a denominar-se \"Desembargador Vasco\nConceição\" o Forum de Ourinhos.\nArtigo 2.º - Esta lei entrará em vigor na data de sua\npublicação. de Ourinhos\nLeia-se:\nArtigo 1.º - Passa a denominar-se \"Desembargador Vasco Concelção\" o Forum de Ourinhos.\nArtigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06725",
+   "short": "Lei 6725/1962",
+   "title": "Lei nº 6.725, de 16/01/1962 (DENOMINA \"DR. RODRIGO ROMEIRO\" AO FÓRUM DE BAURU.)",
+   "url": "https://www.al.sp.gov.br/norma/41971",
+   "first_law": "lei-1962-06725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6725-16.01.1962.html",
+     "sha256": "5ac0da93431c5c0f1e986cad98296c9ac01eedc9c298f4ac2fa3b4b4f24c96a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.725, DE 16 DE JANEIRO DE 1962\nDá denominação ao Forum de Bauru\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Rodrigo Romeiro\" o Forum de Bauru.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06726",
+   "short": "Lei 6726/1962",
+   "title": "Lei nº 6.726, de 16/01/1962 (Declara de utilidade pública a Sociedade Amigos da Cidade Comerciária de Suzano)",
+   "url": "https://www.al.sp.gov.br/norma/41972",
+   "first_law": "lei-1962-06726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6726-16.01.1962.html",
+     "sha256": "699d012ebfbf09a4cc07b5aac152aca03b1030bd19023f28e525de1a3de7eb48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.726, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública a Sociedade Amigos da Cidade Comerciária de Suzano\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Sociedade Amigos da Cidade Comerciária de Suzano, com sede em Suzano.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06727",
+   "short": "Lei 6727/1962",
+   "title": "Lei nº 6.727, de 16/01/1962 (Declara de utilidade pública a Instituição Beneficente \"Socorristas Cristãs\", de Americana)",
+   "url": "https://www.al.sp.gov.br/norma/41973",
+   "first_law": "lei-1962-06727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6727-16.01.1962.html",
+     "sha256": "9b3bb94c6ff78bd1b8de343210286d2db988710eaaeb53b3052a7896dac2d825",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.727, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública a Instituição Beneficente \"Socorristas Cristãs\", de Americana\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Instituição Beneficente \"Socorristas Cristãs\", de\nAmericana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06729",
+   "short": "Lei 6729/1962",
+   "title": "Lei nº 6.729, de 16/01/1962 (Declara de utilidade pública a Associação dos Administradores Escolares do Estado de São Paulo, com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/41975",
+   "first_law": "lei-1962-06729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6729-16.01.1962.html",
+     "sha256": "eaf64464ef949aa359d4b444c42f86337cab03f774e087144b824a59220d3f8d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.729, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade\npública a Associação dos Administradores Escolares\ndo Estado de São Paulo, com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na \"Associação dos Administradores Escolares do Estado de\nSão Paulo\", com sede nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06730",
+   "short": "Lei 6730/1962",
+   "title": "Lei nº 6.730, de 16/01/1962 (Declara de utilidade pública o \"Berçário de Tupã\", em Tupã)",
+   "url": "https://www.al.sp.gov.br/norma/41978",
+   "first_law": "lei-1962-06730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6730-16.01.1962.html",
+     "sha256": "1e76daa88a9aeb47783dc3645bd8b2c9a5e0d40365c8b3c29b5edd324e511d41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.730, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública o \"Berçário de Tupã\", em Tupã\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na instituição assistencial a recém-nascidos denominada\n\"Berçário de Tupã\", com sede e fôro na\ncidade de Tupã.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06731",
+   "short": "Lei 6731/1962",
+   "title": "Lei nº 6.731, de 16/01/1962 (Declara de utilidade pública a União Espírita \"Allan Kardec\", de Morro Agudo)",
+   "url": "https://www.al.sp.gov.br/norma/41979",
+   "first_law": "lei-1962-06731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6731-16.01.1962.html",
+     "sha256": "92afd00d939e3f994f4c9f73ebc0f94bf0bf9530bdde9559e150aff529fd7b61",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.731, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública a União Espírita \"Allan Kardec\", de Morro Agudo\nO GOVERNO DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidadde pública a União Espírita \"Alan Kardec\", de Morro Agudo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na diretoria Geral da secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06733",
+   "short": "Lei 6733/1962",
+   "title": "Lei nº 6.733, de 16/01/1962 (Declara de utilidade pública a \"Irmandade de Misericórdia de Taubaté\", em Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/41981",
+   "first_law": "lei-1962-06733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6733-16.01.1962.html",
+     "sha256": "f1da4df6315644502312282058ede176af3093ee861c8b7af2492f7c0f2dd5b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.733, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública a \"Irmandade de Misericórdia de Taubaté\", em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a \"Irmandade de Misericórdia de Taubaté\", em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06737",
+   "short": "Lei 6737/1962",
+   "title": "Lei nº 6.737, de 16/01/1962 (Declara de utilidade pública a \"Organização Social Feminina no Vale do Paraíba\", com sede em Taubaté)",
+   "url": "https://www.al.sp.gov.br/norma/41985",
+   "first_law": "lei-1962-06737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6737-16.01.1962.html",
+     "sha256": "a8831a9cafa1b898ec6bbfd477eb4b48f68837bafb519c9a4bfd51ddd5c5d851",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.737, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade\npública a \"Organização Social Feminina no Vale do\nParaíba\", com sede em Taubaté\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a\n\"Organização Social Feminina no Vale do Paraíba\", com\nsede em Taubaté.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estados dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06738",
+   "short": "Lei 6738/1962",
+   "title": "Lei nº 6.738, de 16/01/1962 (Declara de utilidade pública o \"Centro Espírita Caridadade\", de Pitangueiras )",
+   "url": "https://www.al.sp.gov.br/norma/41986",
+   "first_law": "lei-1962-06738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6738-16.01.1962.html",
+     "sha256": "e6fd3918dbfb0cc74c49578305b6ccfdf79b69fe8c0835aac73d987029c670a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.738, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública o \"Centro Espírita Caridadade\", de Pitangueiras\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o \"Centro Espírita Caridade\", com sede em Pitangueiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data da sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estados dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06739",
+   "short": "Lei 6739/1962",
+   "title": "Lei nº 6.739, de 16/01/1962 (Declara de utilidade pública a Fundação Casa de Saúde \"Allan Kardec\", com sede na cidade de Franca)",
+   "url": "https://www.al.sp.gov.br/norma/41987",
+   "first_law": "lei-1962-06739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6739-16.01.1962.html",
+     "sha256": "2c221d147c77dbb5825c22405d3a3b2b8555d8911482d85a85aa1f12522603d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.739, DE 16 DE JANEIRO DE 1962\nDeclara de utilidade pública a Fundação Casa de Saúde \"Allan Kardec\", com sede na cidade de Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Fundação Casa de Saúde \"Allan Kardec\", com sede\nna cidade de Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06755",
+   "short": "Lei 6755/1962",
+   "title": "Lei nº 6.755, de 16/01/1962 (DENOMINA \"VALÊNCIO SOARES RODRIGUES\" AO GRUPO ESCOLAR DE VARGEM GRANDE, MUNICÍPIO DE COTIA.)",
+   "url": "https://www.al.sp.gov.br/norma/42007",
+   "first_law": "lei-1962-06755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6755-16.01.1962.html",
+     "sha256": "97d7bc4a39e67f660e9009ba69ecb9ba0e5b3174fe37540eaf7f10f06b75da1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.755, DE 16 DE JANEIRO DE 1962\nDá a\ndenominação de \"Valêncio Soares Rodrigues\" ao Grupo\nEscolar de Vargem Grande, município de Cotia\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Valêncio Soares Rodrigues\" o Grupo Escolar de Vargem Grande, município de Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06756",
+   "short": "Lei 6756/1962",
+   "title": "Lei nº 6.756, de 16/01/1962 (DENOMINA \"MELVIM JONES\" AO GINÁSIO ESTADUAL DO BAIRRO DA PEDREIRA, DISTRITO DE SANTO AMARO, NESTA CAPITAL.)",
+   "url": "https://www.al.sp.gov.br/norma/42008",
+   "first_law": "lei-1962-06756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6756-16.01.1962.html",
+     "sha256": "99d1d692ebaa66466906af94b3dcf092db9950386c58fb1015aae40add5d36ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.756, DE 16 DE JANEIRO DE 1962\nDenomina \"Melvin Jones\" o Ginásio Estadual do Bairro da Pedreira, subdistrito de Santo Amaro, Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Melvin Jones\" o\nGinásio Estadual do Bairro da Pedreira, subdistrito de Santo\nAmaro, município da Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 16 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcellos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 16 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06761",
+   "short": "Lei 6761/1962",
+   "title": "Lei nº 6.761, de 23/01/1962 (Declara de utilidade pública a Associação Atlética Riopardense, de São José do Rio Pardo)",
+   "url": "https://www.al.sp.gov.br/norma/42015",
+   "first_law": "lei-1962-06761",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-01-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6761-23.01.1962.html",
+     "sha256": "60b6962c4d57767fefb60417d4c623ffd9f7e5621dc7f5fcb1cdfe93f42da8d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.761, DE 23 DE JANEIRO DE 1962\nDeclara de utilidade\npública a Associação Atlética Riopardense,\nde São José do Rio Pardo\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública a\nAssociação Atlética Riopardense, de São\nJosé do Rio Pardo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 23 de janeiro de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nAntonio Queiroz Filho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 23 de janeiro de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06775",
+   "short": "Lei 6775/1962",
+   "title": "Lei nº 6.775, de 30/03/1962",
+   "url": "https://www.al.sp.gov.br/norma/42031",
+   "first_law": "lei-1962-06775",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-03-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6775-30.03.1962.html",
+     "sha256": "134db3333dfcd93f04d8265bf3367c7d514e632f5ffe42aefebc226fe9f5a210",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.775, DE 30 DE MARÇO DE 1962\nAltera a\ndenominação das atuais Delegacias de Ensino\nPrimário, da Secretaria de Estado dos Negócios da\nEducação,\ndispõe sôbre seu número, e dá\noutras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passam a denominar-se Delegacias de Ensino\nElementar as atuais Delegacias de Ensino Primário, da\nSecretaria de Estado dos Negócios da Educação,\nmantidas suas atribuições.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Fica fixado em 51 (cinquenta e um) o número de Delegacias de Ensino Elementar.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ficam criados na Tabela II, da Parte Permanente, do Quadro do Ensino, os seguintes cargos:\nI - 6 (seis) de Delegado de Ensino, referência \"63\";\nII - 29 (vinte e nove) de Secretário de Delegacia de Ensino, referência \"45\".\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Ficam criados na Tabela III, da Parte\nPermanente do Quadro da Secretaria da Educação, 114\n(cento e quatorze) cargos de Escriturários referência\n\"22\", a serem lotados nas Delegacias de Ensino Elementar.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Nos concursos de ingresso de inspetores\nescolares do magistério primário, só serão\ncomputados pontos relativos ao número de classes dos grupos\nescolares onde o candidato foi titular efetivo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Só poderá a inscrever-se para\nconcurso de ingresso de diretores, inspetores e delegados do ensino, o\ncandidato que tenha exercido as funções do cargo para o\nqual foi nomeado, respeitando os tempos de exercício exigidos pelo\nDecreto n. 17.698, de 26 de novembro de 1947.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Os cargos de Secretário de Delegacia\nserão providos, preferencialmente, pelo aproveitamento, nos\ntermos da legislação vigente, dos atuais auxiliares\nefetivos, ou professores primários à\ndisposição das Delegacias de Ensino, responsáveis,\natualmente, por essas funções, nas delegacias onde\nnão existe o cargo lotado, obedecidas as seguintes\nexigências:\nI - proposta do Delegado de Ensino e aprovação do Diretor Geral do Departamento de Educação;\nII - encontrar-se o candidato\nindicado exercendo as funções de Secretário de\nDelegacia há mais de dois anos;\nIII - ser auxiliar efetivo de\nDelegacia ou professor primário à sua\ndisposição, há mais de dois anos;\nIV - ter mais de três anos de exercício no serviço público.\nParágrafo único - Os cargos de Secretário\nde\nDelegacia, vagos por falta de enquadramento na forma dêste\nartigo,\nserão providos por auxiliares efetivos lotados nas Delegacias,\nou por professôres primários à sua\ndisposição, e que contem no mínimo,\nrespectivamente, dois\nanos de exercício no cargo de auxiliar ou professor\nprimário à disposição, e três anos no\nserviço\npúblico, obedecidas as seguintes exigências:\nI - proposta do Delegado de Ensino e aprovação do Diretor Geral do Departamento de Educação;\nII - por ordem de\npreferência deverá ser indicado, preenchidas as\ncondições instituidas, candidato com exercício em cuja\nDelegacia exista a vaga;\nIII - no caso de haver mais\nde um nas mesmas condições, deverá ser indicado o\ncandidato que possuir diploma de técnico em contabilidade,\ncertificado de conclusão de curso de secretariado ou de 2.°\nciclo de curso científico.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Os cargos de Delegado de Ensino e de\nEscriturário, ora criados, serão providos nos\ntêrmos da legislação vigente.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Dentro do prazo de 60 (sessenta) dias, a contar\ndesta data, o Poder Executivo expedirá a\nregulamentação da presente lei.\nParágrafo único - Dentro do mesmo prazo a que se\nrefere êste artigo os professôres primários\natualmente à disposição das Delegacias de Ensino\npoderão, a requerimento, ser removidos para o desempenho das\nfunções de Auxiliar de Delegacia independentemente de\nestágio.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - As despesas com a execução da presente\nlei correrão à conta das verbas próprias do\norçamento.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Esta lei entrará em vigor na data de sua\npublicação, retroagindo seus efeitos a 1.º de janeiro\nde 1962.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 30 de março de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nCarlos Pasquale, respondente pelo Expediente da Secretaria da Educação\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 30 de março de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06778",
+   "short": "Lei 6778/1962",
+   "title": "Lei nº 6.778, de 03/04/1962 (Declara de utilidade pública o Aprazível Clube, com sede em Monte Aprazível)",
+   "url": "https://www.al.sp.gov.br/norma/42034",
+   "first_law": "lei-1962-06778",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6778-03.04.1962.html",
+     "sha256": "41ee70d2a3ca337ff6c4cb0414ba793114ea59dea147e9c252520bffd1ee4cc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.778, DE 3 DE ABRIL DE 1962\nDeclara de utilidade pública o Aprazível Clube, com sede em Monte Aprazível\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Aprazível Clube, com sede em Monte Aprazível.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio do Govêrno do Estado\nde São Paulo, aos 3 de abril de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho, respondendo p/ expediente da Secretaria da Justiça\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de abril de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06779",
+   "short": "Lei 6779/1962",
+   "title": "Lei nº 6.779, de 03/04/1962 (Dá a denominação de \"Armando de Salles Oliveira\" à rodovia Ribeirão Prêto-Paulo de Faria)",
+   "url": "https://www.al.sp.gov.br/norma/42035",
+   "first_law": "lei-1962-06779",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6779-03.04.1962.html",
+     "sha256": "c1a196c540327b322911e1123454d6cbaf720617ff802e48ac478abbe591e6c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.779, DE 3 DE ABRIL DE 1962\nDá a denominação de \"Armando de Salles Oliveira\" à rodovia Ribeirao Prêto-Paulo de Faria\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Armando de Salles Oliveira\" a rodovia Ribeirão Prêto-Paulo de Faria.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 3 de abril de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho, respondendo p/ expediente da Secretaria da Justiça\nFrancisco de Paula Machado de Campos\nPublicada, na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de abril de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06781",
+   "short": "Lei 6781/1962",
+   "title": "Lei nº 6.781, de 03/04/1962 (DENOMINA \"MESTRE JOSÉ BARRETO\", À ATUAL ESCOLA DE INICIAÇÃO AGRÍCOLA DE COTIA.)",
+   "url": "https://www.al.sp.gov.br/norma/42040",
+   "first_law": "lei-1962-06781",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6781-03.04.1962.html",
+     "sha256": "43a740878813c4eadde5c32bb52258bb896fb34c0ca449ab8daa20bdbd4a2c1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.781, DE 3 DE ABRIL DE 1962\nDá\ndenominação à escola de iniciação agrícola\nde Cotia, criada pela Lei 5.872, de 12 de setembro de 1960\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Mestre José Barreto\" a Escola de Iniciação Agrícola de Cotia.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 3 de abril de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLindolpho Rocha Guimaraes, respondendo pelo expediente da Secretaria da Agricultura\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de abril de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06782",
+   "short": "Lei 6782/1962",
+   "title": "Lei nº 6.782, de 03/04/1962 (DENOMINA \"HUMBERTO PIVA\" AO GINÁSIO DE PEDREIRA.)",
+   "url": "https://www.al.sp.gov.br/norma/42041",
+   "first_law": "lei-1962-06782",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6782-03.04.1962.html",
+     "sha256": "b3f592d4aaddf7b40e29376bb99daa16935b344507d86e6c26636ec8678771fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.782, DE 3 DE ABRIL DE 1962\nDá denominação de \"Humberto Piva\" ao Ginásio Estadual de Pedreira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Ginásio Humberto Piva\", o Ginásio do Estado de Pedreira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 3 de abril de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nCarlos Pasquale, respondendo pelo expediente da Secretaria da Educação\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 3 de abril de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06787",
+   "short": "Lei 6787/1962",
+   "title": "Lei nº 6.787, de 06/04/1962 (Dispõe sobre o enquadramento dos cargos de Direção cujas funções correspondem às carreiras de nível universitário)",
+   "url": "https://www.al.sp.gov.br/norma/42046",
+   "first_law": "lei-1962-06787",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-05-24",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6787-06.04.1962.html",
+     "sha256": "e685679dcc4c4cdb9e9b4b14a9c876427523b524ec2678d94ca09f01d4b46ed9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.787, DE 6 DE ABRIL DE 1962\nDispõe sôbre o\nenquadramento dos cargos de Direção cujas\nfunções correspondem às carreiras de nível\nuniversitário\nROBERTO COSTA DE ABREU SODRÉ,\nPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO, tendo em\nvista a rejeição em parte, do veto parcial apôsto pelo Governador do\nEstado ao Projeto de Lei n. 890, de 1960, de que resultou a Lei n.\n6.706, de 4 de janeiro de 1962, promulga, com fundamento no Artigo 25,\nparágrafo único, da Constituição do Estado e de acôrdo com o Artigo\n243, § 2.º do Regimento Interno, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Para efeito de enquadramento dos cargos de direção,\ncujas funções correspondem às das carreiras mencionadas no Artigo 13 da\nLei n. 5.588, de 27 de janeiro de 1960, ficam os órgãos da\nAdministração pública estadual e as Unidades que os compõem\nclassificados em 8 (oito) grupos, a seguir especificados:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Os cargos de direção correspondentes aos órgãos e\nunidades mencionados no artigo anterior ficam com a denominação\nalterada e vencimentos fixados na seguinte conformidade:\nParágrafo único - Fica mantida a atual denominação dos cargos de\nProcurador Geral e de Procurador Chefe, todos pertencentes ao\nDepartamento Jurídico do Estado, bem como a dos cargos de Assessor\nChefe da Assessoria Técnica-Legislativa e de Contador Geral da\nContadoria Geral do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Os órgãos a que alude o Artigo 1.º e o paragrafo\núnico ao Artigo 2.º, bem como os cargos de direção a êles\ncorrespondentes, ficam classificados de acôrdo com a Tabela anexa, que\nfaz parte integrante desta lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - A relação nominal dos atuais ocupantes dos cargos\nreferidos no Artigo 2.º será publicada pelo Departamento Estadual de\nAdministração, dentro do prazo de 30 (trinta) dias, a contar da\npublicação desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Aos funcionários de que trata o artigo anterior,\ncujos cargos foram enquadrados em referência inferior à atual, fica\nassegurada, para todos os efeitos legais, a respectiva diferença.\nParágrafo único - O direito à\ndiferença de vencimentos ora assegurado deixará de\nexistir no caso de nomeação para outro cargo.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - O disposto nesta lei se aplica, pela forma\nindicada na Tabela anexa, às autarquias cujos quadros são\nfixados por lei.\nParágrafo único - As demais autarquias submeterão ao Chefe do\nPoder Executivo projetos de decretos elaborados, em conjunto, com o\nDepartamento Estadual de Administração, promovendo o enquadramento dos\ncargos de direção a que se refere o § 1.º do Artigo 12 da Lei n. 5.588,\nde 27 de janeiro de 1960, segundo os critérios adotados nesta lei.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Ficam revogadas tôdas as disposições gerais ou\nespeciais que exijam diploma de nivel superior para provimento de\ncargo de direção não abrangido por esta lei.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Aplica-se ao cargo de Subdiretor Geral de\nSecretaria, lotado na Secretaria da Educação, o disposto no Artigo 87\nda Lei n. 6.057, de 24 de março de 1961.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Os cargos de Redator, referências \"56\" e \"59\",\nRedator-Secretário referência \"65\", e Diretor de Redação, referência\n\"68\", ficam fixados, respectivamente, nas referências \"67\", \"71\", \"77\"\ne \"80\", passando a denominar-se Redator-Secretário e para os\nefeitos dêste artigo os cargos de Redator abrangidos pelo parágrafo\núnico do Artigo 1.º da Lei n. 2.657, de 21 de janeiro de 1954.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Mantido o veto.\nParágrafo único - Mantido o veto.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Os proventos dos servidores aposentados\nnos cargos constantes da Tabela anexa serão reajustados nas mesmas\nbases estabelecidas na presente lei.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Para atender às despesas decorrentes da execução da\npresente lei, fica o Poder Executivo autorizado a abrir, na Secretaria\nda Fazenda, os seguintes creditos adicionais:\nI - de Cr$ 8.000.000,00 (oito milhões de cruzeiros), especial,\npara o atendimento das despesas relativas ao periodo de 1.º de julho a\n31 de dezembro de 1960; e\nII - de Cr$ 16.000.000,00 (dezesseis milhões de\ncruzeiros) suplementar às verbas próprias do orçamento\nvigente.\nParágrafo único - Os créditos a que se refere êste artigo serão\ncobertos com os recursos provenientes do produto de operações de\ncrédito que a Secretaria da Fazenda fica autorizada a realizar, de\nconformidade com a legislação em vigor.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Os títulos dos servidores abrangidos pela presente\nlei serão apostilados pelos respectivos Secretários de Estado e\ndirigentes de órgãos diretamente subordinados ao Governador do Estado.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Esta lei entrará em vigor na data de sua publicação,\nretroagindo seus efeitos, salvo quanto ao disposto no Artigo 9., a 1.º\nde julho de 1960.\nAssembléia Legislativa do Estado de São Paulo, aos 6 de abril de1962.\na) Roberto Costa de Abreu Sodré, Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 6 de abril de 1961.\na) Francisco Carlos - Diretor Geral, Substituto\nLEI N. 6.787, DE 6 DE ABRIL DE 1962\nDispõe sôbre o\nenquadramento dos cargos de direção cujas\nfunções correspondem às carreiras de nivel\nuniversitário\nRetificação\nTabela a que se refere o Artigo 3.º da Lei n 6.787, de 6 de abril de 1962\nOnde se lê:\n\"Diretor Técnico (Divisão II)\nSecretaria da Fazenda\n4 - Diretor Seccional ...............................75 61\"\nLeia-se:\n\"Diretor Técnico (Divisão II)\nSecretaria da Fazenda\n4 - Diretor Seccional.................................75 81\"\nLEI N. 6.787, DE 6 DE ABRIL DE 1962\nDispõe sôbre o\nenquadramento dos cargos de direção cujas\nfunções correspondem ás carreiras de nivel\nuniversitário\nRetificação\nTabela a que se refere o Artigo 3.º da Lei n 6.787, de 6 de abril de 1962\nOnde se lê:\n\"Diretor Técnico (Divisão II)\nSecretaria da Fazenda\n4 - Diretor Seccional ...............................75 61\"\nLeia-se:\n\"Diretor Técnico (Divisão II)\nSecretaria da Fazenda\n4 - Diretor Seccional.................................75 81\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06788",
+   "short": "Lei 6788/1962",
+   "title": "Lei nº 6.788, de 06/04/1962 (Dispõe sobre concessão de pensão)",
+   "url": "https://www.al.sp.gov.br/norma/42047",
+   "first_law": "lei-1962-06788",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-10",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6788-06.04.1962.html",
+     "sha256": "bed9e64c068c2548b84d330c9915ebe1bc909687ae7fa1ddd515689ec29cbc70",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.788, DE 6 DE ABRIL DE 1962\nDispõe sôbre concessão de pensão\nA Assembléia Legislativa do Estado de\nSão Paulo decreta e eu, Roberto Costa de Abreu Sodre, na qualidade de\nseu Presidente, promulgo nos têrmos do Artigo 25, paragrafo único, da\nConstituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É concedida a pensão mensal vitalícia de Cr$\n3.000,00 (três mil cruzeiros) a D. Maximina Alacoque Mateo, viúva do\nex-servidor público estadual Pio Celidonio Mateo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - A despesa com a execução da\npresente lei correrá por conta das verbas próprias do\norçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.* - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 6 de abnl de 1962.\na) Roberto Costa de Abreu Sodre, Presidente\nPublicada na Secretaria da Assemblia Legislativa do Estado de São Paulo, aos 6 de abril de 1962.\na) Francisco Carlos, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06789",
+   "short": "Lei 6789/1962",
+   "title": "Lei nº 6.789, de 11/04/1962 (Dispõe sobre concessão de pensão mensal)",
+   "url": "https://www.al.sp.gov.br/norma/42048",
+   "first_law": "lei-1962-06789",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-12",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6789-11.04.1962.html",
+     "sha256": "cc1bb84f947a94f3ad6983cb52aa9d54bd1f437f0b7814f3397f3a59c8a8009e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.789, DE 11 DE ABRIL DE 1962\nDispõe sobre concessão de pensão mensal\nA Assembléia Legislativa do Estado de São Paulo decreta e eu, Roberto Costa de Abreu Sodré, na qualidade de seu Presidente, promulgo nos têrmos do artigo 25, parágrafo único, da Constituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É concedida a pensão mensal de Cr$ 9.440,00 (nove mil quatrocentos e quarenta cruzeiros) a d. Eugênia Cassinelli Pereira, viúva do ex-servidor público estadual Alberto de Castro Pereira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - O beneficio será automáticamente suspenso se a beneficiária convolar novas núpcias ou se vier a possuir bens ou rendas.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A despesa com a execução da presente lei correrá por conta da verba própria do orçamento.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Esta lei entrará em vigor na data de sua publicação.\nAssembléia Legislativa do Estado de São Paulo, aos 11 de abril de 1962.\na) Roberto Costa de Abreu Sodré - Presidente\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 11 de abril de 1962.\na) Francisco Carlos - Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06791",
+   "short": "Lei 6791/1962",
+   "title": "Lei nº 6.791, de 13/04/1962 (Dispõe sobre concessão de pensão)",
+   "url": "https://www.al.sp.gov.br/norma/42052",
+   "first_law": "lei-1962-06791",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6791-13.04.1962.html",
+     "sha256": "0bfeb44f8ea2759b11431c5f2167f7f5c85a64fbb1cfebc7cfbf533908e7a780",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.791, DE 13 DE ABRIL DE 1962\nDispõe sôbre concessão de pensão\nA Assembléia Legislativa do\nEstado de São Paulo decreta e eu, Roberto Costa de Abreu\nSodré, na qualidade de seu Presidente, promulgo nos têrmos\ndo Artigo 25, parágrafo único, da\nConstituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É concedida a pensão mensal de Cr$\n1.500,00 (um mil e quinhentos cruzeiros) a dona Maria Aparecida Dias,\nviúva do ex-servidor estadual Sebastião Borges Dias.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - A despesa com a execução desta lei correrá por conta da verba própria do orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Revogam-se as disposições em\ncontrário.\nAssembléia Legislativa do Estado de São\nPaulo, aos 13 de abril de 1962.\na) Roberto Costa de Abreu Sodré, Presidente\nPublicada na\nSecretaria da Assembléia Legislativa do Estado de São\nPaulo, aos 13 de abril de 1962.\na) Francisco Carlos, Diretor Geral, Subsittuto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06793",
+   "short": "Lei 6793/1962",
+   "title": "Lei nº 6.793, de 13/04/1962 (Dispõe sobre permissão para a prática de corridas de cavalos no território do Estado)",
+   "url": "https://www.al.sp.gov.br/norma/42054",
+   "first_law": "lei-1962-06793",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-14",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6793-13.04.1962.html",
+     "sha256": "ab04880495ea11ba754088c9c9051a44e64b190893960fc62c216edf7f629a77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.793, DE 13 DE ABRIL DE 1962\nDispõe sôbre permissão para a prática de corridas de cavalos no território do Estado\nA Assembléia Legislativa do\nEstado de São Paulo decreta e eu, Roberto Costa de Abreu\nSodré, na qualidade de seu Presidente, promulgo nos têrmos\ndo Artigo 25, parágrafo único, da Constituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - As corridas de cavalos em pistas retas ou\n\"raias\" têm livre prática em todo o território do\nEstado, devendo ser consideradas desporto e diversão\npública.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As pistas retas ou \"raias\" deverão ser\nregistradas na delegacia de polícia a cuja jurisdição\npertencerem.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Revogam-se as disposições em\ncontrário.\nAssembléia Legislativa do Estado de São\nPaulo, aos 13 de abril de 1962.\na) Roberto Costa de Abreu Sodré - Presidente.\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 13 de abril de 1962.\na) Francisco Carlos - Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06797",
+   "short": "Lei 6797/1962",
+   "title": "Lei nº 6.797, de 18/04/1962 (Dispõe sôbre declaração de utilidade pública)",
+   "url": "https://www.al.sp.gov.br/norma/42058",
+   "first_law": "lei-1962-06797",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-04-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6797-18.04.1962.html",
+     "sha256": "8355ec0b7097794949a1779bd2faba77ad07fff9dd78e9845124f7fab62c4bdc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.797, DE 18 DE ABRIL DE 1982\nDispõe sôbre declaração de utilidade pública\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública\na Sociedade Amigos da Região de Santa Inês, com sede nesta\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de abril de 1962\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRui Rabello Pinho, respondendo pelo expediente da Secretaria da Justiça\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 18 de abril de 1962\nLuiz Gianesella Netto\nDiretor-Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06801",
+   "short": "Lei 6801/1962",
+   "title": "Lei nº 6.801, de 08/05/1962 (Dispõe sobre concessão de pensão)",
+   "url": "https://www.al.sp.gov.br/norma/42069",
+   "first_law": "lei-1962-06801",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-05-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6801-08.05.1962.html",
+     "sha256": "8a652b1bfc3660a535e83baa42b10512fcdc32b648af8f4d14f9ec40df580e80",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.801, DE 08 DE MAIO DE 1962\nDispõe sobre concessão de pensão\nA Assembléia Legislativa do Estado de São Paulo decreta e eu, Conceição da Costa Neves, na qualidade de seu Presidente, em exercício, promulgo nos têrmos do artigo 25, parágrafo único, da Constituição Estadual, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Ficam estipuladas em importância equivalente à parte fixa dos subsídios dos deputados estaduais as pensões das sras. Rita D'Andrea Gentil, Angelina Motta Florence, Olga Tarabai, Flordalisa Meira Monte e Judith Moreira Cesar Castelo Branco, previstas, respectivamente, nas Leis n. 258, de 16 de março de 1949, 468, de 30 de setembro de 1949, 1.050, de 12 de junho de 1951 e 2.241, de 11 de agôsto de 1953.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Ficam concedidas às sras. Zizi de Araujo Lobo, Antonia Doria Fernandes, Alice Ferreira Peake Flaquer, Concheta de Barros Serra, Rosa Gomes Carneiro, Rosalia Domingues de Moraes, Maria do Carmo Arruda Campos Andalo e Maria de Lourdes Fortes Pieroni, pensões mensais, vitalícias, intransferiveis, de valor equivalente à parte fixa dos subsidios dos deputados estaduais.\nParágrafo único - A pensão de que trata esta lei será concedida enquanto perdurar o estado de viuvez das beneficiarias.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Fica aberto um crédito de Cr$ 730.000,00 (setecentos e trinta mil cruzeiros), na Secretaria da Fazenda à mesma Secretaria, suplementar a verba n.314 - 8.95.4 - 481 - 4, do orçamento.\nParágrafo único - O presente crédito será coberto com os recursos provenientes do produto de operações de crédito que a Secretaria da Fazenda fica autorizada a realizar, elevado o limite legal da percentagem necessária.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas com a execução da presente lei correrão por conta do crédito suplementar aberto pelo artigo anterior.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Revogam-se as disposições em contrário.\nAssembléia Legislativa do Estado de São Paulo, aos 8 de maio de 1962.\na) Conceição da Costa Neves, Presidente em exercício\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 8 de maio de 1962.\na) Francisco Carlos, Diretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06803",
+   "short": "Lei 6803/1962",
+   "title": "Lei nº 6.803, de 18/05/1962 (Declara de utilidade pública a Juventude Espírita \"Eurípedes Barsanulfo\", de Igarapava)",
+   "url": "https://www.al.sp.gov.br/norma/42071",
+   "first_law": "lei-1962-06803",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-05-20",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6803-18.05.1962.html",
+     "sha256": "87cc6204e035b8abe75c87aedbf421728194b8e765d7db98b0436f1a614cd11e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.803, DE 18 DE MAIO DE 1962\nDeclara de utilidade pública a Juventude Espírita \"Eurípedes Barsanulfo\", de Igarapava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Juventude Espírita \"Eurípedes Barsanulfo\", de Igarapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de maio de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho\nRespondendo pelo Expediente da Secretaria da Justiça.\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 19 de maio de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nLEI N. 6.803, DE 18 DE MAIO DE 1962\nDeclara de utilidade pública a Juventude Espírita \"Eurípides Barsanulfo \", de Igarapava\nRetificação\nNo Artigo 1.º - Onde se lê:\n...\"Euripedes Bersanulfo\", de Igarapava.\nLeia-se:\n...\"euripedes Barsanulfo\", de Igarapava.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06805",
+   "short": "Lei 6805/1962",
+   "title": "Lei nº 6.805, de 30/05/1962",
+   "url": "https://www.al.sp.gov.br/norma/42073",
+   "first_law": "lei-1962-06805",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-05-31",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6805-30.05.1962.html",
+     "sha256": "85e8fef8db054ebb9402f4ff9e2e323643885a0da261cae98cae8df0450d624d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.805, DE 30 DE MAIO DE 1962\nAmplia e define encargos do pessoal do Quadro de Ensino, da Secretaria de Estado dos Negócios da Educação, estabelecendo novas condições de recrutamento, de regime de trabalho e de retribuição e dá outras providências\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O provimento, em caráter efetivo, dos cargos de Professor Secundária e Professor do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, será feito mediante concurso de provas e títulos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para inscrição no concurso a que se refere o artigo anterior o candidato deverá, além de preencher outros requisitos da legislação vigente, ser portador de diplomas de licenciado por Faculdade de Filosofia, Ciência e Letras, oficial ou reconhecida, devidamente registrado na repartição competente.\n§ 1º - Para as disciplinas ou práticas educativas que não constem de curso de Faculdade de Filosofia, Ciência e Letras, poderão inscrever-se portadores de diplomas, devidamente registrados na repartição competente, expedidos por escola de nível superior, oficial ou reconhecida, cujo currículo inclua o ensino intensivo da matéria.\n§ 2º - Para as disciplinas de Cultura Técnica de Escolas Industriais, de Economia Doméstica e Artes Aplicadas, bem como para as disciplinas do Ensino Secundário não abrangidas pelo parágrafo anterior, poderão inscrever-se especialistas de nível médio, com formação pedagógica superior.\n§ 3º - O disposto no presente artigo e parágrafos anteriores não se aplica aos professores e mestres interinos, substitutos ou contratados, que na data da publicação desta lei, contarem dois (2) ou mais anos de exercício na regência da disciplina ou disciplinas afins.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Poderão ser admitidos nos estabelecimentos de Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas, professores para ministrar aulas excedentes ou aulas das disciplinas ou práticas educativas para as quais não houver cargo lotado no respectivo estabelecimento de ensino.\nParágrafo único - Para a docência de cursos extraordinários serão admitidos na condição de contratados.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Nos estabelecimentos de ensino da Capital ou do Interior, a que alude o Artigo 3º, será permitida ainda a admissão de mensalistas, na forma e para os fins previstos no Artigo 47 e parágrafos, da Lei n. 1.309, de 29 de novembro de 1951, exceção feita ao que dispõe o parágrafo 1º dêsse artigo.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - As admissões de que tratam os Artigos 3º e 4º serão feitas:\nI - mediante autorização do Governador do Estado no caso de pessoal contratado;\nII - por ato do Diretor do estabelecimento, homologado pela autoridade escolar imediatamente superior, nos casos dos Artigos 3º, \"caput\", e 4º.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Para a admissão do pessoal de que tratam os Artigos 3º, \"caput\", e 4º prevalecerão no que couberem, as exigências estabelecidas no Artigo 2º e parágrafos da presente lei.\nParágrafo único - A habilitação profissional a que se refere êste artigo poderá ser dispensada, em casos excepcionais, desde que verificada, mediante edital de recrutamento, a inexistência de candidato que a possua.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Para o pessoal admitido nos têrmos dos Artigos 3º e 4º desta lei, aplicam-se as normas legais vigentes relativas à entrada em exercício do pessoal docente da Secretaria da Educação.\nParágrafo único - O prazo de 15 (quinze) dias previsto em lei para a entrada em exercício do pessoal docente da Secretaria da Educação poderá ser prorrogado por igual período a critério da autoridade que der exercício ao servidor.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Os professores nomeados nos têrmos do Artigo 1º, tanto os do Ensino Secundário e Normal como os professores de Cultura Geral, Prática Educativa e de aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas são obrigados à prestação de 15 (quinze) aulas semanais ordinárias, além dos demais trabalhos escolares extraclasse, exames e concursos realizados no estabelecimento, comparecimento às sessões da Congregação, reuniões pedagógicas e culturais, festividades cívicas, artísticas e esportivas e outros atos escolares promovidos pela Diretoria na forma regulamentar.\nParágrafo único - As aulas que ultrapassarem a 68 (sessenta e oito) mensais serão consideradas excedentes.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Os professores nomeados para ministrar as aulas de oficina de Cultura Técnica, do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, são obrigados à prestação de 24 (vinte e quatro) aulas semanais ordinárias, bem assim aos demais trabalhos escolares, inclusive exames realizados no estabelecimento.\nParágrafo único - As aulas que ultrapassarem 110 (cento e dez) mensais serão consideradas excedentes.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Os docentes admitidos na forma prevista no Artigo 3º, \"caput\", e no Artigo 4º, desta lei, estão obrigados, além da prestação das aulas que lhe forem atribuídas, aos demais trabalhos escolares, inclusive semanais, entre ordinárias e excedentes.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Serão consideradas, indistintamente, as aulas diurnas e noturnas da mesma disciplina e de outras, dos diversos cursos do mesmo estabelecimento para cômputo das aulas como ordinárias ou excedentes.\nParágrafo único - Serão computadas, como aulas, as atividades relacionadas com a docência e a prática de laboratório, de acôrdo com o que fôr estabelecido em regulamento.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Os docentes dos estabelecimentos do Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas ficam obrigados a lecionar as mesmas disciplinas nos cursos de 1º e 2º ciclo, quando estes funcionarem no mesmo estabelecimento, sempre que o exigirem as necessidades do ensino e até os limites de horário de trabalho fixados.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Na hipótese do número de aulas da disciplina relativa ao cargo para o qual foi nomeado não atingir os limites previstos nos Artigo 8º e 9º, ficará o docente efetivo obrigado, de acôrdo com critérios, a serem fixados em regulamento, a prestar ao estabelecimento serviços relacionados com a disciplina ou com o ensino de disciplinas afins, até que seja completado o tempo correspondente àquele número de aulas.\n§ 1º - O disposto nêste artigo aplica-se aos casos de acumulação de cargos.\n§ 2º - Se o docente efetivo acumular dois cargos de Magistérios Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas, os limites previstos deverão ser cumpridos para cada um dos cargos.\n§ 3º - Quando, porém, em um dos cargos o número de aulas da disciplina não atingir o limite mínimo, poderá o professor ultrapassar no outro êsse limite, de forma a completar, como aulas ordinárias, o tal exigido para ambos os cargos.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Aos docentes dos estabelecimentos de Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas poderá ser atribuída a regência de aulas teóricas, práticas e teórico-práticas, observadas as respectivas especialidades e o regime de trabalho estatuído.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Não poderão ser lotados cargos de professor que não comportem o número mínimo de aulas a seguir especificadas:\nI - 14 (quatorze) aulas semanais para as disciplinas do Ensino Secundário e Normal e para as de Cultura Geral e Práticas Educativas e aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas;\nII - 20 (vinte) aulas semanais para as disciplinas de oficina de Cultura Técnica do Ensino Industrial e Economia Doméstica e Artes Aplicadas.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - Não serão consideradas, para efeito de acumulação de cargos, as aulas excedentes ministradas pelos professores efetivos de que trata esta lei.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - As aulas excedentes, ministradas pelos professôres secundários e pelos professôres de Cultura Geral e Práticas Educativas e aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas serão pagas na base de 1/100 (um cem avos) das referências de vencimentos dos respectivos cargos.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - As aulas excedentes dos professôres de aulas de oficina de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, serão pagas na base de 1/100 (um cem avos) das referências de vencimentos dos respectivos cargos.\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20 - Os admitidos nos têrmos dos Artigos 3º e 4º desta lei serão pagos na conformidade da Tabela anexa, parte integrante desta lei.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - Aos admitidos nos têrmos dos Artigos 3º e 4º desta lei aplica-se o disposto nos Artigos 1º e 2º da Lei n. 5.067, de 23 de dezembro de 1958.\n"
+      },
+      "art-0022": {
+       "label": "Artigo 22",
+       "kind": "article",
+       "text": "Artigo 22 - A retribuição, por dia de trabalho, realizados dos substitutos efetivos e regentes interinos do ensino primário, corresponderá a 1/30 (um trinta avos) do valor da referência do cargo de Professor Primário.\n"
+      },
+      "art-0023": {
+       "label": "Artigo 23",
+       "kind": "article",
+       "text": "Artigo 23 - Ficam criados, na Tabela II, da Parte Permanente, do Quadro do Ensino, destinados à Secretaria da Educação, os cargos:\nI - 5 (cinco) de Diretor, referência 65;\nII - 172 (cento e setenta e dois) de Orientador Educacional, referência 55.\n§ 1º - O provimento, em caráter efetivo, dos cargos de Orientador Educacional, criados por esta lei e dos já existentes, na Secretaria da Educação, será feito mediante processo de habilitação e seleção entre os elementos de formação universitária portadores de:\na) diploma de curso de especialização em Orientação Educacional com duração mínima de um (1) ano, realizado em Faculdade de Filosofia, Ciências e Letras, oficial ou reconhecida, ou\nb) certificados de cursos de especialização equivalentes aos previstos na letra anterior, obtidos em escolas superiores estrangeiras, se aceitas por Banca Examinadora.\n§ 2º - Os candidatos poderão ainda ser submetidos à exame de personalidade, realizado por Banca Examinadora especial, por instutuição científica ou por especialistas de reconhecida idoneidade, de acôrdo com o que dispuser o regulamento.\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "Artigo 24 - As Tabelas e Partes, denominações e referências dos cargos do Quadro do Ensino, ficam alteradas na seguinte conformidade:\nI - da direção de estabelecimentos de ensino da Secretaria da Educação a que se refere o Artigo 1º desta lei e do Instituto Pedagógico do Ensino Industrial:\na) - Diretor Superintendente, referência 64 para 70;\nb) - Diretor, referência 60 para 70;\nc) - Diretor, referência 58, não abrangido pelo Artigo 34 da Lei n. 5.588, de 27 de janeiro de 1960, para a referência 70;\nd) - Diretor Administrativo, referência 49, a que se refere o Artigo 5º da Lei n. 5.567, de 15 de janeiro de 1960, para a referência 65;\ne) - Diretor, referência 51 e 53 para 65, e\nf) - Vice-Diretor, referência 46 para 63.\nII - de direção de estabelecimento do Ensino Elementar, da Secretaria da Educação:\na) - Diretor de Grupo Escolar, referência 45 para 50;\nb) - Diretor de Jardim de Infância, referência 45 para 50;\nc) - Diretor de Escola Primária, referência 45 para 50; e\nd) - Diretor de Curso Primária Anexo, referência 43 para 50.\nIII - Da Tabela II, da Parte Permanente, do Quadro de Ensino:\n1. Do Ensino Secundário e Normal:\na) - Professor Secundário, referência 41 para 53;\nb) - Orientador Educacional, referência 36 e 38 para 55;\n2. Do Departamento do Ensino Profissional;\na) - 9 (nove) de Auxiliar de Ensino, referência 22 para 53;\nb) - 11 (onze) de Dietista, referência 36 para Técnico em Dietética, referência 39;\nc) - Mestre, referências 34, 36 e 38 e Mestre de Música, referência 31, para Professor, referência 53;\nd) - Orientador Educacional, referências 36 e 38, para referência 55; e\ne) - Professor, referências 31, 36 e 41 para 53.\n3. Do Ensino Primário:\na) - Professor Primário, referência 30 para 36;\nb) - Secretário de Delegacia de Ensino, referência 45 para 50;\nc) - Inspetor Escolar, referência 51 para 61;\nd) - Inspetor de Ensino Rural, referência 51 para 61;\ne) - Delegado de Ensino, referência 63 para 72;\nf) - Técnico de Ensino Primário, referência 45 para 50;\ng) - Técnico de Educação Pré-Primária, referência 46 para 53;\nh) - Chefe de Serviço, referência 65 para 75;\ni) - Assistente Técnico do Ensino Rural, referência 65 para 75;\nj) - Técnico de Educação de Cegos, referência 48 para 55; e\nl) - Assistente de Educação de Cegos, referência 38 para 45.\nIV - Da Tabela II, da Parte Permanente, para a Tabela I, da Parte Suplementar:\n1. Do Ensino Secundário e Normal:\na) - Auxiliar de Ensino, referência 28 para 36;\nb) - Auxiliar de Inspetor, referência 22 para 30;\nc) - Assistente Administrativo, referência 39 para 45;\nd) - Assistente de Diretor Superintendente e Assistente de Diretor, ambos da referência 46, para 53;\ne) - Inspetor Auxiliar, referência 26 para 34;\nf) - Preparador, referência 36 para 41;\ng) - Professor, referências 31, 34, 36 e 41, para 53 e\nh) - Professor Inspetor, referência 36 para 41.\n2. Do Departamento do Ensino Profissional:\na) - Auxiliar de Ensino, referências 22 e 26 para 36;\nb) - Auxiliar de Orientação Profissional, referência 36 para 45; e\nc) - Professor Inspetor, referência 36 para 41.\n3. Do Ensino Primário:\nInspetor de Desenho, referência 49 para 61.\nV - Da Tabela I, da Parte Suplementar:\nDepartamento do Ensino Profissional:\na) - Fiscal, referência 26, para Auxiliar de Ensino, referência 36;\nb) - Professor Fiscal de Internato, referência 34 para 40.\n§ 1º - O disposto no item III, 2, \"a\", aplica-se aos cargos cujos atuais ocupantes efetivos ingressaram no magistério para exercer, anteriormente aos Decretos-leis n. 15.297, 15.400 e 16.599, respectivamente, de 12 e 27 de dezembro de 1945, e 30 de dezembro de 1946, cargos ou funções de Mestre e Mestre Auxiliar.\n§ 2º - Passam a fixar-se na referência 36 os vencimentos dos cargos de Professor, do Quadro do Ensino e dos Quadros das Secretarias de Estado, de referência inferior à 36 e não abrangidos pelos itens III e IV dêste artigo.\n§ 3º - Vetado.\n"
+      },
+      "art-0025": {
+       "label": "Artigo 25",
+       "kind": "article",
+       "text": "Artigo 25 - Passam a integrar a Tabela I, da Parte Suplementar, do Quadro do Ensino, com a denominação alterada para Auxiliar do Ensino, referência 36, os cargos do Quadro da Secretaria da Educação:\n1. - Da Parte Permanente, Tabelas II, III e V:\na) - 7 (sete) cargos de Artífice, sendo 1 (um) da referência 31, 1 (um) referência 28 e 5 (cinco) referência 22;\nb) - 11 (onze) cargos de Atendente, referência 19;\n2. - Da Parte Suplementar, Tabela II:\n6 (seis) cargos de Trabalhador, referência 15.\n§ 1º - Os cargos de Artífice a que êste artigo são os não abrangidos pela transformação determinada pelo Artigo 9º da Lei n. 5.567, de 15 de janeiro de 1960, e os cargos de Atendente são os ocupados em caráter efetivo por funcionários do Departamento do Ensino Profissional.\n§ 2º - Os cargos de Trabalhador de que trata o artigo correspondem aos de Forneiro, classificados como Trabalhador pelo Decreto-lei n.14.138, de 18 de agôsto de 1944.\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 - Vetado.\n"
+      },
+      "art-0027": {
+       "label": "Artigo 27",
+       "kind": "article",
+       "text": "Artigo 27 - No Ensino Médio e Profissional haverá Orientadores Técnicos para o planejamento, orientação ou assistência técnica na organização de curso de aperfetiçoamento de professores.\n§ 1º - Os trabalhos de orientação técnica serão desempenhados por:\na) - Extranumerários, contratados mediante processo de habilitação e seleção entre elementos de formação universitária, com 2 (dois) anos, no mínimo, de experiência na especialidade exigida; e\nb) - Professores efetivos, do ensino de grau médio, da Secretaria da Educação, que contem, pelo menos 2 (dois) anos de efetivo exercício no cargo.\n§ 2º - Os professores a que se refere a letra \"b\" do parágrafo anterior serão postos à disposição dos órgãos de Ensino referido no \"caput\" do artigo, sem prejuizo de vencimento, nos têrmos da legislação vigente, e farão jus à gratificação mensal, arbitrada pelo Governador, mediante proposta devidamente justificada do Secretário da Educação.\n"
+      },
+      "art-0028": {
+       "label": "Artigo 28",
+       "kind": "article",
+       "text": "Artigo 28 - Vetado.\na) - Vetado.\nb) - Vetado.\n"
+      },
+      "art-0029": {
+       "label": "Artigo 29",
+       "kind": "article",
+       "text": "Artigo 29 - A gratificação \"pro labore\" de Assistente de Diretor, a que alude o Artigo 1º da Lei n. 5.082, de 29 de dezembro de 1958, alterado pelo Artigo 36, da Lei n. 5.588, de 27 de janeiro de 1960, é fixada em Cr$ 15.000,00 (quinze mil cruzeiros) mensais.\n"
+      },
+      "art-0030": {
+       "label": "Artigo 30",
+       "kind": "article",
+       "text": "Artigo 30 - Fica elevado para Cr$ 9.000,00 (nove mil cruzeiros) mensais o \"pro labore\" instituido pela Lei n. 6.000, de 30 de dezembro de 1960, aos diretores de grupos escolares, estendendo-se essa vantagem, mas mesmas bases e condições estabelecidas naquela lei, aos cargos de Diretor de Curso Primário Anexo, Diretor de Escola Primária e Diretor de Jardim de Infância, da Secretaria da Educação.\n"
+      },
+      "art-0031": {
+       "label": "Artigo 31",
+       "kind": "article",
+       "text": "Artigo 31 - Os cargos de Orientador Educacional criados por esta lei e os já existentes na Secretaria da Educação, vagos, serão providos por titulares de cargos de Técnico de Educação, que satifizerem as exigências do parágrafo 1º do Artigo 23, e habilitados e classificados, segundo dispuser regulamento, em concurso de títulos.\n§ 1º - O concurso de títulos de que trata êste artigo será realizado dentro de 90 (noventa) dias, a partir da vigência desta lei,\n§ 2º - Após a realização do concurso de títulos, o provimento dos cargos de Orientador Educacional será feito na forma prevista no parágrafo 1º do Artigo 23.\n"
+      },
+      "art-0032": {
+       "label": "Artigo 32",
+       "kind": "article",
+       "text": "Artigo 32 - Os cargos de Diretor, referência 65, criados pelo Artigo 23 serão providos, em caráter efetivo, por Diretores, admitidos para função diretiva de Cursos Práticos de Ensino Profissional, criados pelo Decreto-lei n. 16.108, de 14 de setembro de 1946, transformados em Escolas Artesanais pela Lei n. 2.663, de 21 de janeiro de 1954,\n"
+      },
+      "art-0033": {
+       "label": "Artigo 33",
+       "kind": "article",
+       "text": "Artigo 33 - Para provimento dos cargos de Mestre, Orientador Educacional, e Professor, do Departamento do Ensino Profissional, da Secretaria da Educação, já postos em concurso, não se aplicam às disposições dos Artigos 2º e 23.\n"
+      },
+      "art-0034": {
+       "label": "Artigo 34",
+       "kind": "article",
+       "text": "Artigo 34 - Quando, por conveniência do Ensino, dois estabelecimentos do mesmo nivel estiverem por determinação da Administração funcionando no mesmo local ou fundidos em um só, não se aplicam a êles os preceitos da Lei n. 5.595, de 9 de abril de 1960, modificada pela Lei n. 6.051, de 3 de fevereiro de 1951.\n"
+      },
+      "art-0035": {
+       "label": "Artigo 35",
+       "kind": "article",
+       "text": "Artigo 35 - O disposto nesta lei é extensivo, nas mesma bases e condições, aos inativos.\n"
+      },
+      "art-0036": {
+       "label": "Artigo 36",
+       "kind": "article",
+       "text": "Artigo 36 - Os títulos dos servidores que tiverem sua situação alterada por esta lei, serão apostilados pelas autoridades competentes da Secretaria da Educação, processando-se contudo, o pagamento de acôrdo com os níveis nela fixados, independentemente de sua averbação na Secretaria da Fazenda.\n"
+      },
+      "art-0037": {
+       "label": "Artigo 37",
+       "kind": "article",
+       "text": "Artigo 37 - O Chefe do Poder Executivo, dentro de 90 (noventa) dias, contados da publicação, expedirá regulamento desta lei.\n"
+      },
+      "art-0038": {
+       "label": "Artigo 38",
+       "kind": "article",
+       "text": "Artigo 38 - Para atender às despesas com a execução da presente lei, fica o Poder Executivo autorizado a abrir, na Secretaria da Fazenda, créditos até o limite de Cr$ 2.840.000.000,00 (dois bilhões e oitocentos e quarenta milhões de cruzeiros), suplementares às verbas próprias do orçamento.\nParágrafo único - Os valores dos presentes créditos serão cobertos com os recursos provenientes do produto de operações de crédito que a Secretaria da Fazenda fica autorizada a realizar, nos têrmos da legislação em vigor.\n"
+      },
+      "art-0039": {
+       "label": "Artigo 39",
+       "kind": "article",
+       "text": "Artigo 39 - Esta lei entrará em vigor a partir de 1º de abril de 1962, exceto o disposto no Artigo 22, cuja vigência é fixada para 1º de janeiro de 1963.\n"
+      },
+      "art-0040": {
+       "label": "Artigo 40",
+       "kind": "article",
+       "text": "Artigo 40 - Revogam-se as disposições em contrário, e, especialmente, o Artigo 11 e respectivos parágrafos da Lei n. 6.067, de 25 de maio de 1961.\nPalácio do Govêrno do Estado de São Paulo, aos 30 de maio de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nSólon Borges dos Reis\nLuciano Vasconcelos de Carvalho\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 30 de maio de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\nTABELA A QUE SE REFERE O ARTIGO 20 DA LEI N. 6.805, DE 30 DE MAIO DE 1962\nO pessoal admitido nos têrmos dos Artigos 3º e 4º será pago na seguinte conformidade:\nI - 1/3 (um terço) do valor da referência de vencimentos correspondente ao cargo de Professor Secundário, nos casos em que o número de aulas for igual ou inferior aos seguintes limites:\na) - 27 (vinte e sete) aulas mensais - para as aulas do Ensino Secundário e Normal e para as de Cultura Geral, Prática Educativa e aulas teóricas de Cultura Técnica do Ensino Industrial, Economia Doméstica e Artes Aplicadas;\nb) - 37 (trinta e sete) aulas mensais - para as aulas da oficina de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas.\nII - Quando o número de aulas exceder os limites previstos no item I, a parte fixa será acrescida de uma retribuição variável, proporcional ao número de aulas excedentes efetivamente dadas, calculando-se a aula excedente em frações do valor correspondente à referência de vencimentos do cargo de Professor Secundário, na seguintes conformidade:\n1 - Para os casos referidos na letra \"a\" do item I:\na) - de 28 (vinte e oito) a 81 (oitenta e uma) aulas mensais 1/81 (um oitenta e um avos);\nb) - acima de 81 (oitenta e uma) aulas 1/100 (um cem avos).\n2 - Para os casos referidos na letra \"b\" do item I:\na) - de 38 (trinta e oito) a 110 (cento e dez) aulas, 1/110 (um cento e dez avos);\nb) - acima de 110 (cento e dez) aulas, 1/150 (um cento e cinquenta avos).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06812",
+   "short": "Lei 6812/1962",
+   "title": "Lei nº 6.812, de 15/06/1962",
+   "url": "https://www.al.sp.gov.br/norma/42083",
+   "first_law": "lei-1962-06812",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-06-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6812-15.06.1962.html",
+     "sha256": "a0cddd682b489ec711e881b1532ca214bbc579ec0a447cc5933b544183610ae4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.812, DE 15 DE JUNHO DE 1962\nAmplia e define encargos do pessoal do Quadro do Ensino, da Secretaria de Estado dos Negócios da Educação, estabelecendo novas condições de recrutamento, de regime de trabalho e de retribuição e dá outras providências\nConceição da Costa Neves, Presidente em exercício da Assembléia Legislativa do Estado de São Paulo, tendo em vista a rejeição do veto parcial apôsto pelo Governador do Estado ao Projeto de Lei n. 1.048, de 1961 de que resultou a Lei n. 6.805, de 30 de maio de 1962, promulga, com fundamento no artigo 25, parágrafo único da Constituição do Estado e de acôrdo com o artigo 243, § 2º, do Regimento Interno, a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - O provimento, em caráter efetivo, dos cargos de Professor Secundário e Professor do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, será feito mediante concurso de provas e títulos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para inscrição no concurso a que se refere o artigo anterior o candidato deverá, além de preencher outros requisitos da legislação vigente, ser portador de diploma de licenciado por Faculdade de Filosofia, Ciências e Letras, oficial ou reconhecida, devidamente registrado na repartição competente.\n§ 1º - Para as disciplinas ou práticas educativas que não constam de curso de Faculdade de Filosofia, Ciências e Letras, poderão inscrever-se portadores de diplomas, devidamente registrados na repartição competente, expedidos por escola de nível superior, oficial ou reconhecida, cujo currículo inclua o ensino intersivo da matéria.\n§ 2º - Para as disciplinas de Cultura Técnica de Escolas Industriais, de Economia Doméstica e Artes Aplicadas, bem como para as disciplinas do Ensino Secundário não abrangidas pelo parágrafo anterior, poderão inscrever-se especialistas de nível médio, com formação pedagógica superior.\n§ 3º - O disposto no presente artigo e parágrafos anteriores não se aplica aos professores e mestres interinos, substitutos ou contratados, que, na data da publicação desta lei, contarem dois (2) ou mais anos de exercício na regência da disciplina ou disciplinas afins.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Poderão ser admitidos nos estabelecimentos de Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas, professôres para ministrar aulas excedentes ou aulas das disciplinas ou práticas educativas para as quais não houver cargo lotado no respectivo estabelecimento de ensino.\nParágrafo único - Para a docência de cursos extraordinários serão admitidos na condição de contratados.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - Nos estabelecimentos de ensino da Capital ou do Interior, a que alude o artigo 3º, será permitida, ainda, a admissão de mensalistas, na forma e para os fins previstos no artigo 47 e parágrafos, da Lei n. 1.309, de 29 de novembro de 1951, exceção feita ao que dispõe o parágrafo 1º desse artigo.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - As admissões de que tratam os Artigos 3º e 4º serão feitas:\nI - mediante autorização do Governador do Estado, no caso de pessoal contratado;\nII - por ato do Diretor do estabelecimento, homologado pela autoridade escolar imediatamente superior, nos casos dos artigos 3º, \"caput\", e 4º.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Para a admissão do pessoal de que tratam os artigos 3º, \"caput\", e 4º, prevalecerão, no que couberem, as exigências estabelecidas no artigo 2º e parágrafos da presente lei.\nParágrafo único - A habilitação profissional a que se refere êste artigo poderá ser dispensada, em casos excepcionais, desde que verificada, mediante edital de recrutamento, a inexistência de candidato que a possua.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - Para o pessoal admitido nos têrmos dos artigos 3º e 4º desta lei, aplicam-se as normas legais vigentes relativas à entrada em exercício do pessoal docente da Secretaria da Educação.\nParágrafo único - O prazo de 15 (quinze) dias previsto em lei para a entrada em exercício do pessoal docente da Secretaria da Educação poderá ser prorrogado por igual período, a critério da autoridade que der exercício ao servidor.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Os professôres nomeados nos têrmos do artigo 1º, tanto os do Ensino Secundário e Normal como os professôres de Cultura Geral, Prática Educativa e de aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, são obrigados à prestação de 15 (quinze) aulas semanais ordinárias, além dos demais trabalhos escolares extraclasse, exames e concursos realizados no estabelecimento, comparecimento às sessões da Congregação, reuniões pedagógicas e culturais, festividades cívicas, artísticas e esportivas e outros atos escolares promovidos pela Diretoria na forma regulamentar.\nParágrafo único - As aulas que ultrapassarem a 68 (sessenta e oito) mensais sorão consideradas excedentes.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9º",
+       "kind": "article",
+       "text": "Artigo 9º - Os professôres nomeados para ministrar as aulas de oficina de Cultura Técnica, do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, são obrigados à prestação de 24 (vinte e quatro) aulas semanais ordinárias, bem assim aos demais trabalhos escolares, inclusive exames realizados no estabelecimento.\nParágrafo único - As aulas que ultrapassarem a 110 (cento e dez) mensais serão consideradas excedentes.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Os docentes admitidos na forma prevista no artigo 3º, \"caput\", e no artigo 4º desta lei, estão obrigados, além da prestação das aulas que lhes forem atribuídas, aos demais trabalhos escolares, inclusive exames realizados no estabelecimento.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - O docente efetivo terá preferência para ministrar aulas excedentes facultativas até o limite de 36 (trinta e seis) aulas semanais, entre ordinárias e excedentes.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Serão consideradas, indistintamente, as aulas diurnas e noturnas da mesma disciplina e de outras, dos diversos cursos do mesmo estabelecimento, para cômputo das aulas como ordinárias ou excedentes.\nParágrafo único - Serão computadas, como aulas, as atividades relacionados com a docência e a prática de laboratório, de acôrdo com o que fôr estabelecido em regulamento.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 - Os docentes dos estabelecimentos do Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas ficam obrigados a lecionar as mesmas disciplinas nos cursos de 1º e 2° ciclos, quando êstes funcionarem no mesmo estabelecimento, sempre que o exigirem as necessidades do ensino e até os limites de horário de trabalho fixados.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Na hipótese do número de aulas da disciplina relativa ao cargo para o qual foi nomeado não atingir os limites previstos nos artigos 8º e 9º, ficará o docente efetivo obrigado, de acôrdo com critérios a serem fixados em regulamento, a prestar ao estabelecimento serviços relacionados com a disciplina ou com o ensino de disciplinas afins, até que seja completado o tempo correspondente àquele número de aulas.\n§ 1º - O disposto nêste artigo aplica-se aos casos de acumulação de cargos.\n§ 2º - Se o docente efetivo acumular dois cargos de Magistério Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas, os limites previstos deverão ser cumpridos para cada um dos cargos.\n§ 3º - Quando, porém, em um dos cargos o número de aulas da disciplina não atingir o limite minimo, poderá o professor ultrapassar no outro êsse limite, de forma a completar, como aulas ordinárias, o total exigido para ambos os cargos.\n"
+      },
+      "art-0015": {
+       "label": "Artigo 15",
+       "kind": "article",
+       "text": "Artigo 15 - Aos docentes dos estabelecimentos de Ensino Secundário e Normal, Industrial e de Economia Doméstica e Artes Aplicadas poderá ser atribuída a regência de aulas teóricas, práticas, teórico-práticas, observadas as respectivas especialidades e o regime de trabalho estatuído.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Não poderão ser lotados cargos de professor que não comportem o número mínimo de aulas a seguir especificadas:\nI - 14 (quatorze) aulas semanais para as disciplinas do Ensino Secundário e Normal e para as de Cultura Geral e Práticas Educativas e aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas;\nII - 20 (vinte) aulas semanais para as disciplinas de oficina de Cultura Técnica do Ensino Industrial e Economia Doméstica e Artes Aplicadas.\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - Não serão consideradas, para efeito de acumulação de cargos, as aulas excedentes ministradas pelos professores efetivos de que trata esta lei.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18 - As aulas excedentes, ministradas pelos professôres secundários e pelos professôres de Cultura Geral e Práticas Educativas e aulas teóricas de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, serão pagas na base de 1/100 (um cem avos) das referências de vencimentos dos respectivos cargos.\n"
+      },
+      "art-0019": {
+       "label": "Artigo 19",
+       "kind": "article",
+       "text": "Artigo 19 - As aulas excedentes, dos professôres de aulas de oficina de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas, serão pagas na base de 1/150 (um cento e cinquenta avos) das referências de vencimentos dos respectivos cargos.\n"
+      },
+      "art-0020": {
+       "label": "Artigo 20",
+       "kind": "article",
+       "text": "Artigo 20 - Os admitidos nos têrmos dos artigos 3º e 4º desta lei serão pagos na conformidade da tabela anexa, parte integrante desta lei.\n"
+      },
+      "art-0021": {
+       "label": "Artigo 21",
+       "kind": "article",
+       "text": "Artigo 21 - Aos admitidos nos têrmos dos artigos 3º e 4º desta lei aplica-se o disposto nos artigos 1º e 2º da Lei n. 5.067, de 23 de dezembro de 1958.\n"
+      },
+      "art-0022": {
+       "label": "Artigo 22",
+       "kind": "article",
+       "text": "Artigo 22 - A retribuição, por dia de trabalho realizado, dos substitutos efetivos e regentes interinos do ensino primário, corresponderá a 1/30 (um trinta avos) do valor da referência do cargo de Professor Primário.\n"
+      },
+      "art-0023": {
+       "label": "Artigo 23",
+       "kind": "article",
+       "text": "Artigo 23 - Ficam criados, na Tabela II, da Parte Permanente do Quadro do Ensino, destinados à Secretaria da Educação, os cargos:\nI - 5 (cinco) de Diretor, referência 65;\nII - 172 (cento e setenta e dois) de Orientador Educacional, referência 55.\n§ 1º - O provimento, em caráter efetivo, dos cargos de Orientador Educacional, criados por esta lei e dos já existentes na Secretaria da Educação, será feito mediante processo de habilitação e seleção entre os elementos de formação universitária portadores de:\na) diploma de curso de especialização em Orientação Educacional, com duração mínima de um (1) ano realizado em Faculdade de Filosofia, Ciências e Letras, oficial ou reconhecida, ou\nb) certificados de cursos de especialização equivalente aos previstos na letra anterior, obtidos em escolas superiores estrangeiras, se aceitos por Banca Examinadora.\n§ 2º - Os candidatos poderão ainda ser submetidos a exame de personalidade, realizado por Banco Examinadora especial por instituição científica ou por especialistas de reconhecida idoneidade, de acôrdo com o que dispuser o regulamento.\n"
+      },
+      "art-0024": {
+       "label": "Artigo 24",
+       "kind": "article",
+       "text": "Artigo 24 - As Tabelas e Partes, denominações e referências dos cargos do Quadro do Ensino, ficam alteradas na seguinte conformidade:\nI - de direção de estabelecimentos de ensino da Secretaria da Educação a que se refere o artigo 1º desta lei e do Instituto Pedagógico do Ensino Industrial:\na) Diretor Superintendente, referência 64 para 70;\nb) Diretor, referência 60 para 70;\nc) Diretor, referência 58, não abrangido pelo artigo 34 da Lei n. 5.588, de 27 de janeiro de 1960, para a referência 70;\nd) Diretor Administrativo, referência 49, a que se refere o artigo 5º da Lei n.5.567, de 15 de janeiro de 1960, para a referência 65;\ne) Diretor, referência 51 e 53 para 65; e\nf) Vice-Diretor, referência 46 para 53.\nII - de direção de estabelecimento de Ensino Elementar, da Secretaria da Educação:\na) Diretor de Grupo Escolar, referência 45 para 50;\nb) Diretor de Jardim de Infância, referência 45 para 50;\nc) Diretor de Escola Primaria, referência 45 para 50; e\nd) Diretor de Curso Primário Anexo, referência 43 para 50.\nIII - Da Tabela II, da Parte Permanente do Quadro do Ensino:\n1. Do Ensino Secundário e Normal:\na) Professor Secundário, referência 41 para 53;\nb) Orientador Educacional, referência 36 e 38 para 55;\n2. Do Departamento do Ensino Profissional:\na) 9 (nove) de Auxiliar de Ensino referência 22 para 53;\nb) 11 (onze) de Dietista referência 36 para Técnico em Dietética, referência 39;\nc) Mestre, referências 34, 36 e 38 e Mestre de Música, referência 31, para Professor, referência 53;\nd) Orientador Educacional, referências 36 e 38, para referência 55; e\ne) Professor, referências 31, 36 e 41 para 53.\n3. Do Ensino Primário:\na) Professor Primário, referência 30 para 36;\nb) Secretário de Delegacia de Ensino, referência 45 para 50;\nc) Inspetor Escolar, referência 51 para 61;\nd) Inspetor de Ensino Rural, referência 51 para 61;\ne) Delegado de Ensino, referência 63 para 72;\nf) Técnico de Ensino Primário, referência 45 para 50;\ng) Técnico de Educação Pré-Primária, referência 46 para 53;\nh) Chefe de Serviço, referência 65 para 75;\ni) Assistente Técnico do Ensino Rural, referência 65 para 75;\nj) Técnico de Educação de Cegos, referência 48 para 55; e\nl) Assistente de Educação de Cegos, referência 38 para 45.\nIV - Da Tabela II, da Parte Permanente, para a Tabela I, da Parte Suplementar:\n1. Do Ensino Secundário e Normal:\na) Auxiliar de Ensino, referência 28 para 36;\nb) Auxiliar de Inspetor, referência 22 para 30;\nc) Assistente Administrativo, referência 39 para 45;\nd) Assistente de Diretor Superintendente e Assistente de Diretor, ambos da referência 46 para 53;\ne) Inspetor Auxiliar, referência 26 para 34;\nf) Preparador, referência 36 para 41;\ng) Professor, referências 31, 34, 36 e 41, para 53; e\nh) Professor Inspetor, referência 36 para 41.\n2. Do Departamento do Ensino Profissional:\na) Auxiliar de Ensino, referências 22 e 26 para 36;\nb) Auxiliar de Orientação Profissional, referência 36 para 40; e\nc) Professor Inspetor, referência 36 para 41.\n3. Do Ensino Primário:\nInspetor de Desenho, referência 49 para 61.\nV - Da Tabela I, da Parte Suplementar:\nDepartamento do Ensino Profissional:\na) Fiscal, referência 26, para Auxiliar de Ensino, referência 36;\nb) Professor Fiscal de Internato, referência 34 para 40.\n§ 1º - O disposto no item III, 2, \"a\", aplica-se aos cargos cujos atuais ocupantes efetivos ingressaram no magistério para exercer, anteriormente aos Decretos-Leis n. 15.297, 15.400 e 16.599, respectivamente, de 12 e 27 de dezembro de 1945, e 30 de dezembro de 1946, cargos ou funções de Mestre e Mestre Auxiliar.\n§ 2º - Passam a fixar-se na referência 36 os vencimentos dos cargos de Professor, do Quadro do Ensino e dos Quadros das Secretarias de Estado, de referência inferior a 36 e não abrangidos pelos itens III e IV dêste artigo.\n§ 3º - Os cargos de Mestre, do Departamento dos Institutos Penais do Estado, da Secretaria da Justiça e Negócios do Interior, passam da referência 38 para a 53.\n"
+      },
+      "art-0025": {
+       "label": "Artigo 25",
+       "kind": "article",
+       "text": "Artigo 25 - Passam a integrar a Tabela I, da Parte Suplementar, do Quadro do Ensino, com a denominação alterada para Auxiliar do Ensino, referência 36, os cargos do Quadro da Secretaria da Educação:\n1. Da Parte Permanente, Tabelas II, III e V:\na) 7 (sete) cargos de Artífice, sendo 1 (um) da referência 31, 1 (um) referência 28 e 5 (cinco) referência 22;\nb) 11 (onze) cargos de Atendentes, referência 19; 6 (seis) cargos de Trabalhador, referência 15.\n§ 1º - Os cargos de Artífice a que alude êste artigo são os não abrangidos pela transformação determinada pelo artigo 9º da Lei n. 5.567, de 15 de janeiro de 1960, e os cargos de Atendente são os ocupados em caráter efetivo por funcionários do Departamento do Ensino Profissional.\n§ 2º - Os cargos de Trabalhador de que trata o artigo correspondem aos de Forneiro, classificados como Trabalhador pelo Decreto-lei n. 14.138, de 18 de agôsto de 1944.\n"
+      },
+      "art-0026": {
+       "label": "Artigo 26",
+       "kind": "article",
+       "text": "Artigo 26 - Os cargos de Assistente, referência 31, da Tabela I da Parte Suplementar do Quadro da Secretaria da Educação, passam a denominar-se Assistente de Diretor, com os vencimentos fixados na referência 50.\n"
+      },
+      "art-0027": {
+       "label": "Artigo 27",
+       "kind": "article",
+       "text": "Artigo 27 - No ensino Médio e Profissional haverá Orientadores Técnicos para o planejamento, orientação ou assistência técnica na organização de cursos de aperfeiçoamento de professôres.\n§ 1º - Os trabalhos de orientação técnica serão desempenhados por:\na) Extranumerários, contratados mediante processo de habilitação e seleção entre elementos de formação universitária, com 2 (dois) anos, no mínimo, de experiência na especialidade exigida; e\nb) Professôres efetivos, do ensino de grau médio, da Secretaria da Educação, que contem, pelo menos, 2 (dois) anos de efetivo exercício no cargo.\n§ 2º - Os Professores a que se refere a letra \"b\" do parágrafo anterior serão postos à disposição dos órgãos de Ensino referidos no \"caput\" do artigo, sem prejuizo de vencimento, nos têrmos da legislação vigente, e farão jús à gratificação mensal, arbitrada pelo Governador, mediante proposta devidamente justificada do Secretário da Educação.\n"
+      },
+      "art-0028": {
+       "label": "Artigo 28",
+       "kind": "article",
+       "text": "Artigo 28 - A gratificação \"pro labore\" de que trata o artigo 35, da Lei n. 5.588, de 27 de janeiro de 1960, passa a ser fixada na seguinte conformidade:\na) Cr$ 15.000,00 (quinze mil cruzeiros) mensais aos Diretores da referência 65; e\nb) Cr$ 20.000,00 (vinte mil cruzeiros) mensais aos Diretores da referência 70.\n"
+      },
+      "art-0029": {
+       "label": "Artigo 29",
+       "kind": "article",
+       "text": "Artigo 29 - A gratificação \"pro labore\" de Assistente de Diretor, a que alude o artigo 1º da Lei n. 5.082, de 29 de dezembro de 1958, alterado pelo artigo 36, da Lei n. 5.588, de 27 de janeiro de 1960, é fixada em Cr$ 15.000,00 (quinze mil cruzeiros) mensais.\n"
+      },
+      "art-0030": {
+       "label": "Artigo 30",
+       "kind": "article",
+       "text": "Artigo 30 - Fica elevado para Cr$ 9.000,00 (nove mil cruzeiros) mensais o \"pro labore\" instituído pela Lei n. 6.000, de 30 de dezembro de 1960, aos diretores de grupos escolares, estendendo-se essa vantagem, nas mesmas bases e condições estabelecidas naquela lei, aos cargos de Diretor de Curso Primário Anexo, Diretor de Escola Primária e Diretor de Jardim de Infância, da Secretaria da Educação.\n"
+      },
+      "art-0031": {
+       "label": "Artigo 31",
+       "kind": "article",
+       "text": "Artigo 31 - Os cargos de Orientador Educacional criados por esta lei e os já existentes na Secretaria da Educação, vagos, serão providos por titulares de cargos de Técnico de Educação, que satisfizerem as exigências do parágrafo 1º do artigo 23, e habilitados, e classificados, segundo dispuser regulamento, em concurso de títulos.\n§ 1º - O concurso de títulos de que trata êste artigo será realizado dentro de 90 (noventa) dias, a partir da vigência desta lei.\n§ 2º - Após a realização do concurso de títulos, o provimento dos cargos de Orientador Educacional será feito na forma prevista no parágrafo 1º do artigo 23.\n"
+      },
+      "art-0032": {
+       "label": "Artigo 32",
+       "kind": "article",
+       "text": "Artigo 32 - Os cargos de Diretor, referência 65, criados pelo artigo 23 serão providos, em caráter efetivo, por Diretores, admitidos para função diretiva de Cursos Práticos de Ensino Profissional, criados pelo Decreto-lei n. 16.108, de 14 de setembro de 1946, transformados em Escolas Artesanais pela Lei n. 2.663, de 21 de janeiro de 1954.\n"
+      },
+      "art-0033": {
+       "label": "Artigo 33",
+       "kind": "article",
+       "text": "Artigo 33 - Para provimento dos cargos de Mestre, Orientador Educacional e Professor, do Departamento de Ensino Profissional, da Secretaria da Educação, já postos em concurso, não se aplicam as disposições dos artigos 2º e 23.\n"
+      },
+      "art-0034": {
+       "label": "Artigo 34",
+       "kind": "article",
+       "text": "Artigo 34 - Quando, por conveniência do Ensino, dois estabelecimentos do mesmo nivel estiverem por determinação da Administração funcionando no mesmo local ou fundidos em um só, não se aplicam a êles os preceitos da Lei n. 5.595, de 9 de abril de 1960, modificada pela Lei n. 6.051, de 3 de fevereiro de 1961.\n"
+      },
+      "art-0035": {
+       "label": "Artigo 35",
+       "kind": "article",
+       "text": "Artigo 35 - O disposto nesta lei é extensivo, nas mesmas bases e condições, aos inativos.\n"
+      },
+      "art-0036": {
+       "label": "Artigo 36",
+       "kind": "article",
+       "text": "Artigo 36 - Os títulos dos servidores que tiverem sua situação alterada por esta lei, serão apostilados pelas autoridades competentes da Secretaria da Educação, processando-se, contudo, o pagamento de acôrdo com os níveis nela fixados, independentemente de sua averbação na Secretaria da Fazenda.\n"
+      },
+      "art-0037": {
+       "label": "Artigo 37",
+       "kind": "article",
+       "text": "Artigo 37 - O Chefe do Poder Executivo, dentro de 90 (noventa) dias, contados da publicação, expedirá regulamento desta lei.\n"
+      },
+      "art-0038": {
+       "label": "Artigo 38",
+       "kind": "article",
+       "text": "Artigo 38 - Para atender às despesas com a execução da presente lei, fica o Poder Executivo autorizado a abrir, na Secretaria da Fazenda, créditos até o limite de Cr$ 2.840.000.000,00 (dois bilhões e oitocentos e quarenta milhões de cruzeiros), suplementares às verbas próprias do orçamento.\nParágrafo único - Os valores dos presentes créditos serão cobertos com os recursos provenientes do produto de operações de créditos que a Secretaria da Fazenda fica autorizada a realizar, nos têrmos da legislação em vigor\n"
+      },
+      "art-0039": {
+       "label": "Artigo 39",
+       "kind": "article",
+       "text": "Artigo 39 - Esta lei entrará em vigor a partir de 1º de abril de 1962, exceto o disposto no artigo 22, cuja vigência é fixada para 1º de janeiro de 1963.\n"
+      },
+      "art-0040": {
+       "label": "Artigo 40",
+       "kind": "article",
+       "text": "Artigo 40 - Revogam-se as disposições em contrário, e, especialmente, o artigo 11 e respectivos parágrafos da Lei n. 6.067, de 25 de maio de 1961.\nAssembléia Legislativa do Estado de São Paulo, aos 15 de junho de 1962.\na) Conceição da Costa Neves, Presidente em exercício\nPublicada na Secretaria da Assembléia Legislativa do Estado de São Paulo, aos 15 de junho de 1962.\na) Francisco Carlos, Diretor Geral, Substituto\nTABELA A QUE SE REFERE O ARTIGO 20 DA LEI N. 6.812, DE 15 DE JUNHO DE 1962\nO pessoal admitido nos têrmos dos artigos 8º e 4º será pago na seguinte conformidade:\nI - 1/3 (um terço) do valor da referência de vencimento correspondente ao cargo de Professor Secundário, nos casos em que o número de aulas for igual ou inferior aos seguintes limites:\na) - 27 (vinte e sete) aulas mensais - para as aulas do Ensino Secundário e Normal e para as de Cultura Geral, Prática Educativa e aulas teóricas de Cultura Técnica do Ensino Industrial, Economia Doméstica e Artes Aplicadas;\nb) - 37 (trinta e sete) aulas mensais - para as aulas da oficina de Cultura Técnica do Ensino Industrial e de Economia Doméstica e Artes Aplicadas.\nII - Quando o número de aulas exceder os limites previstos no ítem I, a parte fixa será acrescida de uma retribuição variável, proporcional ao número de aulas excedentes efetivamente dadas, calculando-se a aula excedente em frações do valor correspondentes à referência de vencimento do cargo de Professor Secundário, na seguinte conformidade:\n1 - Para os casos referidos na letra \"a\" do ítem I:\na) de 28 (vinte e oito) a 81 (oitenta e uma) aulas mensais, 1/81 (um oitenta e um avos);\nb) acima de 81 (oitenta e uma) aulas 1/100 (um cem avos).\n2 - Para casos referidos na letra \"b\"\" do item II:\na) - de 38 (trinta e oito) a 110 (cento e dez) aulas, 1/110 (um cento e dez avos);\nb) - acima de 110 (cento e dez) aulas, 1/150 (um cento e cinquenta avos).\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06815",
+   "short": "Lei 6815/1962",
+   "title": "Lei nº 6.815, de 20/06/1962 (DENOMINA \"CAPITÃO LEOVIGILDO SILVÉRIO GOMES DOS REIS\", AO GINÁSIO DE SÃO JOSÉ DO BARREIRO.)",
+   "url": "https://www.al.sp.gov.br/norma/42086",
+   "first_law": "lei-1962-06815",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-06-21",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6815-20.06.1962.html",
+     "sha256": "dffb341a114b1513ee68a76430727114c06085f158b14a4b400222cc480f641d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.815, DE 20 DE JUNHO DE 1962\nDá denominação ao Ginásio Estadual de São José do Barreiro\nO VICE-GOVERNADOR DO ESTADO DE SÃO PAULO EM EXERCÍCIO NO CARGO DE GOVERNADOR:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica denominado \"Capitão Leovigildo S.\nGomes dos Reis\" o Ginásio Estadual de São José do\nBarreiro.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 20 de junho de 1962.\nJOSÉ PORPHYRIO DA PAZ, Vice-Governador, em exercício\nSolon Borges dos Reis\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do govêrno, aos 20 de junho de 1962.\nJoão de Siqueira Campos\nDiretor Geral, Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06819",
+   "short": "Lei 6819/1962",
+   "title": "Lei nº 6.819, de 04/07/1962 (Declara de utilidade pública a Associação Santo Agostinho (A.S.A.), com sede nesta Capital)",
+   "url": "https://www.al.sp.gov.br/norma/42090",
+   "first_law": "lei-1962-06819",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6819-04.07.1962.html",
+     "sha256": "60ba34c252cde45084d50835a4c7d8b2197a489c23a138ca7c4245d671366ea0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.819, DE 4 DE JULHO DE 1962\nDeclara de utilidade pública a Associação Santo Agostinho (A.S.A.), com sede nesta Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a Associação Santo Agostinho (A.S.A.), com sede nesta Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho\nRespondendo pelo expediente da Secretaria da Justiça\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 4 de julho de 1962.\nFioravante Zampol\nDiretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06823",
+   "short": "Lei 6823/1962",
+   "title": "Lei nº 6.823, de 04/07/1962 (DENOMINA \"PROFESSOR BENEDITO NASCIMENTO ROSAS\" AO GRUPO ESCOLAR DE VILA CENTENÁRIO, EM PINHAL.)",
+   "url": "https://www.al.sp.gov.br/norma/42096",
+   "first_law": "lei-1962-06823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6823-04.07.1962.html",
+     "sha256": "2208596d7eebee7d183265b1c217233156d0ece7ef55bf71ddf4a7943e11d996",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.823, DE 4 DE JULHO DE 1962\nDá denominação ao Grupo Escolar de Vila Centenário, em Pinhal\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Professor Benedito\nNascimento Rosas\" o Grupo Escolar de Vila Centenário,\nmunicípio de Pinhal.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 4 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nSolon Borges dos Reis\nPublicada na Diretoria Geral da Secretaria do Estado dos Negócios do Govêrno, aos 4 de julho de 1962.\nFioravante Zampol\nDiretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06825",
+   "short": "Lei 6825/1962",
+   "title": "Lei nº 6.825, de 05/07/1962 (Isenta de impostos as carretas rebocadas por tratores, nas condições que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/42098",
+   "first_law": "lei-1962-06825",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-07",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6825-05.07.1962.html",
+     "sha256": "691db3294e7bdff0e928414dc91114065761017d7d8b39e4c868afbceb48dddb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.825, DE 5 DE JULHO DE 1962\nIsenta de impostos as carretas rebocadas por tratores, nas condições que especifica\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam isentas de impostos as carretas\nrebocadas por tratores, desde que tenham até a capacidade\nmáxima de 3 toneladas.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Para os fins do artigo anterior, é\nnecessário que as carretas bem como os respectivos tratores\nsejam registrados nas Casas da Lavoura da região a que estiver\ncompreendida a propriedade rural a que as mesmas sirvam.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Para o imediato cumprimento da presente lei o\nPoder Executivo regulamentará as suas normas, de modo a que de\npronto os lavradores do Estado possam se beneficiar dos favores\nconcedidos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 5 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nLuciano Vasconcelos de Carvalho\nUrbano de Andrade Junqueira\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 6 de julho de 1962.\nFioravante Zampol\nDiretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06847",
+   "short": "Lei 6847/1962",
+   "title": "Lei nº 6.847, de 18/07/1962 (DENOMINA \"ALBERTO DE AZEVEDO\" AO FÓRUM DE FRANCA.)",
+   "url": "https://www.al.sp.gov.br/norma/42124",
+   "first_law": "lei-1962-06847",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6847-18.07.1962.html",
+     "sha256": "d298155854bba46df885a876d49d04a3162199aab4069d8fb44c1177bc69e68e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.847, DE 18 DE JULHO DE 1962\nDá denominação ao Forum de Franca\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa decreta e\neu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica denominado \"Alberto de Azevedo\" o Forum de Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho, respondendo p/ expediente da Secretaria da Justiça\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 18 de julho de 1962.\nFioravante Zampol\nDiretor Geral\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06848",
+   "short": "Lei 6848/1962",
+   "title": "Lei nº 6.848, de 18/07/1962 (Declara de utilidade pública a Santa Casa de Misericórdia de Igarapava)",
+   "url": "https://www.al.sp.gov.br/norma/42125",
+   "first_law": "lei-1962-06848",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6848-18.07.1962.html",
+     "sha256": "2aff7d23735c0926ce4f2a9da682913aee1f4bdfc4eec6995a11a8377333a66e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.848, DE 18 DE JULHO DE 1962\nDeclara de utilidade pública a Santa Casa de Misericórdia de Igarapava\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica declarada como de utilidade pública a Santa Casa de Misericórdia de Igarapava.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Revogam-se as disposições em contrário.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho, respondendo p/ expediente da Secretaria da Justiça\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios o Govêrno, aos 18 de julho de 1962.\nFioravante Zampol\nDiretor Geral\nLEI N. 6.848, DE 18 DE JULHO DE 1962\nRetificação\nNo prêambulo das leis - onde se lê:\nFaço saber que a Assembléia Legislativa decreta e eu promulto a seguinte lei:\nLeia-se:\nFaço sabe que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06849",
+   "short": "Lei 6849/1962",
+   "title": "Lei nº 6.849, de 18/07/1962 (Declara de utilidade pública o Lar Beneficente Sírio, da Capital)",
+   "url": "https://www.al.sp.gov.br/norma/42126",
+   "first_law": "lei-1962-06849",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6849-18.07.1962.html",
+     "sha256": "d3a18c056b65772cbf9d456558fd98f8398515393c36806d98c781f0657e1737",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.849, DE 18 DE JULHO DE 1962\nDeclara de utilidade pública o Lar Beneficente Sirio, da Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar Beneficente Sírio, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nRuy Rebello Pinho, respondendo p/ expediente da Secretaria da Justiça\nPublicado na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 18 de julho de 1962.\nFioravante Zampol\nDiretor Geral\nLEI N. 6.849, DE 18 DE JULHO DE 1962\nRetificação\nNo prêambulo das leis - onde se lê:\nFaço saber que a Assembléia Legislativa decreta e eu promulto a seguinte lei:\nLeia-se:\nFaço sabe que a Assembléia Legislativa decreta e eu promulgo a seguinte lei;\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1962-06855",
+   "short": "Lei 6855/1962",
+   "title": "Lei nº 6.855, de 18/07/1962 (DENOMINA \"ISAAC VILELA DE ANDRADE\" AO GRUPO ESCOLAR DO DISTRITO DE RESTINGA, MUNICÍPIO DE FRANCA.)",
+   "url": "https://www.al.sp.gov.br/norma/42134",
+   "first_law": "lei-1962-06855",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1962-07-19",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1962/lei-6855-18.07.1962.html",
+     "sha256": "42d49ca80d8c61217f8343340d6f73e0db505ddda26822f654218583ac02b5ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 6.855, DE 18 DE JULHO DE 1962\nDá a denominação de\n\"Isaac Vilela de Andrade\" ao Grupo Escolar do distrito de Restinga,\nmunicípio de Franca\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Isaac Vilela de Andrade\" o Grupo Escolar do distrito de Restinga, município de Franca.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio do Govêrno do Estado de São Paulo, aos 18 de julho de 1962.\nCARLOS ALBERTO A. DE CARVALHO PINTO\nSolon Borges dos Reis\nPublicada na Diretoria Geral da Secretaria de Estado dos Negócios do Govêrno, aos 18 de julho de 1962.\nFioravante Zampol\nDiretor Geral\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}

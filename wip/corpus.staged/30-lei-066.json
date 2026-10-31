@@ -1,0 +1,2335 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-10-31",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "50 acts in this part, 50 source pages."
+  }
+ ],
+ "laws": {
+  "lei-1974-00315": {
+   "label": "Lei nº 315, de 08/07/1974",
+   "title": "Declara de utilidade pública a Irmandade da Santa Casa de Misericórdia de Osvaldo Cruz, com sede em Osvaldo Cruz",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36008",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00316": {
+   "label": "Lei nº 316, de 08/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Maria Pilar Ortega Garcia\" ao Grupo Escolar de Nova Canaã, em Três Fronteiras.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36032",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00317": {
+   "label": "Lei nº 317, de 08/07/1974",
+   "title": "Dá denominação de EEPSG \"João Brenbatti Calvoso\" ao Instituto Estadual de Educação de Andradina.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00318": {
+   "label": "Lei nº 318, de 08/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. José Calvitti Filho\" ao 2º Ginásio Estadual de Vila Humaitá, em Santo André.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00319": {
+   "label": "Lei nº 319, de 08/07/1974",
+   "title": "Declara de utilidade pública o Lar São Vicente de Paulo, com sede em Dois Córregos",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00320": {
+   "label": "Lei nº 320, de 08/07/1974",
+   "title": "Declara de utilidade pública o Lar de Assistência ao Menor, com sede em Cachoeira Paulista",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00321": {
+   "label": "Lei nº 321, de 08/07/1974",
+   "title": "Dá denominação de EEPSG \"Líbero de Almeida Silvares\" ao Instituto de Educação Estadual de Fernandópolis.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00322": {
+   "label": "Lei nº 322, de 08/07/1974",
+   "title": "Dá denominação de EEPG \"Dr. Amadeu Mendes\" ao Ginásio Estadual de Apiaí.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00323": {
+   "label": "Lei nº 323, de 08/07/1974",
+   "title": "Declara de utilidade pública o Centro de Hemofílicos do Estado de São Paulo, com sede na Capital\r\n",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36209",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00324": {
+   "label": "Lei nº 324, de 08/07/1974",
+   "title": "Declara de utilidade pública o Clube de Paraquedismo de Limeira",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36232",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00325": {
+   "label": "Lei nº 325, de 08/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Eliza Raquel Macedo de Souza\" ao Grupo Escolar de Vila Chabilândia, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00326": {
+   "label": "Lei nº 326, de 08/07/1974",
+   "title": "Complementa a pensão mensal percebida por dona Esther Ferreira Moreira.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00327": {
+   "label": "Lei nº 327, de 08/07/1974",
+   "title": "Concede pensão mensal ao Bel. Nilton Sampaio ",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00328": {
+   "label": "Lei nº 328, de 08/07/1974",
+   "title": "Revoga a <a target='_blank' class='anotacao-link' href='/norma/29720'>Lei n. 1.393, de 21 de dezembro de 1951</a>, que declara de utilidade pública a Sociedade dos Motoristas de Piracicaba",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36329",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00329": {
+   "label": "Lei nº 329, de 08/07/1974",
+   "title": "Concede pensão mensal a dona Olaia da Silva Lopes",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36353",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00330": {
+   "label": "Lei nº 330, de 08/07/1974",
+   "title": "Autoriza a Fazenda do Estado a alienar, por doação, à Fundação Legião Brasileira de Assistência - LBA, imóvel situado no Município de Marília",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36383",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00331": {
+   "label": "Lei nº 331, de 08/07/1974",
+   "title": "Dá denominação de EEPG \"Monsenhor Magi\" ao Grupo Escolar do Jardim São Paulo, em Americana.",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36408",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00332": {
+   "label": "Lei nº 332, de 08/07/1974",
+   "title": "Autoriza a Fazenda do Estado a ceder, em comodato, à Cooperativa Central de Bananicultores do Estado de São Paulo, imóvel situado no Município de Santos",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00333": {
+   "label": "Lei nº 333, de 08/07/1974",
+   "title": "Cria, na Justiça Militar do Estado, as Terceira e Quarta Auditorias, reorganiza os serviços auxiliares do Tribunal de Justiça Militar e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00334": {
+   "label": "Lei nº 334, de 08/07/1974",
+   "title": "Eleva para até 20% o limite a que se refere o Artigo 6.º da <a target='_blank' class='anotacao-link' href='/norma/30839'>Lei n. 183, de 10 de dezembro de 1973</a>",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36479",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00335": {
+   "label": "Lei nº 335, de 08/07/1974",
+   "title": "Reajusta os valores da escala de vencimentos e salários dos Quadros que especifica",
+   "kind": "law",
+   "enacted": "1974-07-08",
+   "published": "1974-07-09",
+   "url": "https://www.al.sp.gov.br/norma/36503",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00336": {
+   "label": "Lei nº 336, de 10/07/1974",
+   "title": "Declara de utilidade pública o Colégio \"Campos Salles\", com sede na Capital",
+   "kind": "law",
+   "enacted": "1974-07-10",
+   "published": "1974-07-11",
+   "url": "https://www.al.sp.gov.br/norma/36527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00337": {
+   "label": "Lei nº 337, de 10/07/1974",
+   "title": "Revoga  o artigo 3º da  <a target='_blank' class='anotacao-link' href='/norma/45934'>Lei n. 9.854, de 2 de outubro de 1967</a>, e institui, como letra do Hino Oficial do Estado de São Paulo o poema  «Hino dos Bandeirantes».",
+   "kind": "law",
+   "enacted": "1974-07-10",
+   "published": "1974-07-11",
+   "url": "https://www.al.sp.gov.br/norma/36551",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00338": {
+   "label": "Lei nº 338, de 15/07/1974",
+   "title": "Dá denominação de \"Dr. Alexandre Kalil Yazbek\" ao Centro de Saúde do Jabaquara, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-15",
+   "published": "1974-07-16",
+   "url": "https://www.al.sp.gov.br/norma/36574",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00339": {
+   "label": "Lei nº 339, de 15/07/1974",
+   "title": "Dá denominação de EEPG \"Joaquim Eugênio de Lima Netto\" ao Ginásio Estadual de Penha de França, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-15",
+   "published": "1974-07-16",
+   "url": "https://www.al.sp.gov.br/norma/36598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00340": {
+   "label": "Lei nº 340, de 15/07/1974",
+   "title": "Cria cargos previstos na Resolução n. 1, de 29 de dezembro de 1971, do Tribunal de Justiça do Estado e dá providências correlatas",
+   "kind": "law",
+   "enacted": "1974-07-15",
+   "published": "1974-07-16",
+   "url": "https://www.al.sp.gov.br/norma/36630",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00341": {
+   "label": "Lei nº 341, de 15/07/1974",
+   "title": "Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de São José do Rio Preto",
+   "kind": "law",
+   "enacted": "1974-07-15",
+   "published": "1974-07-16",
+   "url": "https://www.al.sp.gov.br/norma/36655",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00342": {
+   "label": "Lei nº 342, de 17/07/1974",
+   "title": "Dá denominação de \"Adelino Peters\" ao estabelecimento de ensino designado por Ginásio Industrial Estadual de 1º Grau de Penápolis.",
+   "kind": "law",
+   "enacted": "1974-07-17",
+   "published": "1974-07-18",
+   "url": "https://www.al.sp.gov.br/norma/36681",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00343": {
+   "label": "Lei nº 343, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Lincoln Feliciano\" ao Grupo Escolar de Vila Nova Cubatão, em Cubatão.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36706",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00345": {
+   "label": "Lei nº 345, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Levi Carneiro\" ao Ginásio Estadual  da Chácara Tanai, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36754",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00346": {
+   "label": "Lei nº 346, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Geralda Berthola Facca\" ao Grupo Escolar do Jardim do Lago, em Jundiaí.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00347": {
+   "label": "Lei nº 347, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Nelson Cabrini\" ao 2º Ginásio Estadual  de Marília.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36800",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00348": {
+   "label": "Lei nº 348, de 22/07/1974",
+   "title": "Dá denominação de EEPSG \"Dona Vitu Giorgi\" ao Colégio Estadual de Oriente.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00349": {
+   "label": "Lei nº 349, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Cassio da Costa Vidigal\" ao Grupo Escolar da Vila Paulistana, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00350": {
+   "label": "Lei nº 350, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Independência\" ao 6º Ginásio Estadual de Osasco.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36938",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00351": {
+   "label": "Lei nº 351, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Dr. Nehif Antonio\" ao Grupo Escolar de Vila Maria, em Guará.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36962",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00352": {
+   "label": "Lei nº 352, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Dalzira Barros Martins\" ao 2º Grupo Escolar de Serrana.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/36986",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00353": {
+   "label": "Lei nº 353, de 22/07/1974",
+   "title": "Dá denominação de EEPSG \"Juventino Nogueira Ramos\" ao Colégio e Escola Normal Estadual de Guaraçaí.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37011",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00354": {
+   "label": "Lei nº 354, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Mário Martins de Almeida\" à Unidade Integrada de 1º Grau - Grupo Escolar de Vila do Tanque - 4º Ginásio Estadual  de São Bernardo do Campo.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37035",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00355": {
+   "label": "Lei nº 355, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Olga Benatti\" ao Grupo Escolar de Vila Bela, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37060",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00356": {
+   "label": "Lei nº 356, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Joanina Bianchi Bonsegno Carvalho\" ao Grupo Escolar de Vila Iracema, em General Salgado.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00357": {
+   "label": "Lei nº 357, de 22/07/1974",
+   "title": "Dá denominação de EEPSG \"Luiz Elias Attiê\" ao Colégio Estadual de Cerqueira Cesar, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00358": {
+   "label": "Lei nº 358, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Professor  Adelino José da Silva D'Azevedo\" ao Ginásio Estadual do Bairro de Santa Adélia, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/46934",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00359": {
+   "label": "Lei nº 359, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Ermelinda Silveira Machado\" ao Grupo Escolar de Vila São José, em Itu.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37151",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00360": {
+   "label": "Lei nº 360, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Jacques Maritain\" à Unidade Integrada de 1º Grau - Grupo Escolar de Vila Natália Marte - Ginásio Estadual  de Vila Natália Marte, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00361": {
+   "label": "Lei nº 361, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Leopoldo Santana\" ao Grupo Escolar do Jardim Lídia, na Capital.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37201",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00362": {
+   "label": "Lei nº 362, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Madre Odette de Souza Carvalho\" ao Ginásio Estadual de Embu.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37222",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00363": {
+   "label": "Lei nº 363, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Profª Tereza Castilho Teno Baldo\" ao Ginásio Estadual de Pacaembu.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00364": {
+   "label": "Lei nº 364, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Comendador Oliveira Gomes\" ao Ginásio Estadual de Cachoeira Paulista.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1974-00365": {
+   "label": "Lei nº 365, de 22/07/1974",
+   "title": "Dá denominação de EEPG \"Prof. Abimael Carlos de Campos\" ao Ginásio Estadual do Bairro do Rio Acima, em Votorantim.",
+   "kind": "law",
+   "enacted": "1974-07-22",
+   "published": "1974-07-23",
+   "url": "https://www.al.sp.gov.br/norma/37289",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1974-00315",
+   "short": "Lei 315/1974",
+   "title": "Lei nº 315, de 08/07/1974 (Declara de utilidade pública a Irmandade da Santa Casa de Misericórdia de Osvaldo Cruz, com sede em Osvaldo Cruz)",
+   "url": "https://www.al.sp.gov.br/norma/36008",
+   "first_law": "lei-1974-00315",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-315-08.07.1974.html",
+     "sha256": "1f882256596b9e10b073c8bf367a4b2c0e1004d2525fff3c801646bcb32872b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 315, DE 8 DE JULHO\nDE 1974\nDeclara de utilidade pública\na Irmandade da Santa Casa de Misericórdia de Osvaldo Cruz, com sede em Osvaldo Cruz\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa\ndecreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - É declarada de\nutilidade pública a Irmandade da Santa Casa de Misericórdia de Osvaldo Cruz,\ncom sede em Osvaldo\nCruz.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho\nde 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira\nJúnior\nSecretário da Justiça\nLary Ramos Coutinho\nRespondendo pelo Expediente\nda Secretaria da Promoção Socia.\nPublicada na Assessoria Técnico-Legislativa, aos\n8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00316",
+   "short": "Lei 316/1974",
+   "title": "Lei nº 316, de 08/07/1974 (Dá denominação de EEPG \"Profª Maria Pilar Ortega Garcia\" ao Grupo Escolar de Nova Canaã, em Três Fronteiras.)",
+   "url": "https://www.al.sp.gov.br/norma/36032",
+   "first_law": "lei-1974-00316",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-316-08.07.1974.html",
+     "sha256": "fcc81c2dfcd109199b0304986eef525b2b23bdf94846fbfe23752abb1f9cb8f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 316, DE 8 DE JULHO\nDE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau «Prof.ª Maria Pilar Ortega Garcia» ao Grupo Escolar\nde Nova Canaan, em Três\nFronteiras\nO GOVERNADOR DO ESTADO DE\nSÃO PAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.° - Passa a\ndenominar-se Escola Estadual de 1.° Grau «Prof.ª Maria Pilar Ortega Garcia» o\nGrupo Escolar de Nova Canaan, em Três Fronteiras.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.° - Esta lei\nentrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de\njulho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de\njulho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00317",
+   "short": "Lei 317/1974",
+   "title": "Lei nº 317, de 08/07/1974 (Dá denominação de EEPSG \"João Brenbatti Calvoso\" ao Instituto Estadual de Educação de Andradina.)",
+   "url": "https://www.al.sp.gov.br/norma/36055",
+   "first_law": "lei-1974-00317",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-317-08.07.1974.html",
+     "sha256": "b931f145e2e199b60103b0dd3dba1556076ddc14a94e586b90aee2c2e7d1446d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 317, DE 8 DE JULHO DE 1974\nDá a denominação de Escola Estadual de 1.º e 2.º Graus \"João Brembatti Calvoso\" ao Instituto de Educação Estadual de Andradina.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º e 2.º Graus \"João Brembatti Calvoso\" o Instituto de Educação Estadual de Andradína.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 8 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00318",
+   "short": "Lei 318/1974",
+   "title": "Lei nº 318, de 08/07/1974 (Dá denominação de EEPG \"Prof. José Calvitti Filho\" ao 2º Ginásio Estadual de Vila Humaitá, em Santo André.)",
+   "url": "https://www.al.sp.gov.br/norma/36080",
+   "first_law": "lei-1974-00318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-318-08.07.1974.html",
+     "sha256": "c28fb50e76506eb25c73484b0f475b476394de2935777c35c08bb70e33161a0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 318, DE 8 DE JULHO DE 1974\nDá a denominação de Escola Estadual de 1.º Grau \"Prof. José Calvitti Filho\" ao 2.º Ginásio Estadual de Vila Humaitá, em Santo André\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau \"Prof. José Calvitti Filho\" o 2.º Ginásio Estadual de Vila Humaitá, em Santo André.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, aos 8 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 318, DE 8 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau «Prof. José Calvitti Filho» ao 2.º Ginásio\nEstadual de Vila Humaitá, em Santo André\nNa Ementa\nOnde se lê:\n«... Prof.ª José ...»\nLeia-se:\n«... Prof. José ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00319",
+   "short": "Lei 319/1974",
+   "title": "Lei nº 319, de 08/07/1974 (Declara de utilidade pública o Lar São Vicente de Paulo, com sede em Dois Córregos)",
+   "url": "https://www.al.sp.gov.br/norma/36105",
+   "first_law": "lei-1974-00319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-319-08.07.1974.html",
+     "sha256": "424dabca37da250fe2fc30bc4b4f773a6931e8dbc50e14e5b7ab3fe96d05646d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N.319, DE\n8 DE\nJULHO DE 1974\nDeclara de utilidade pública o Lar São Vicente de\nPaulo de Dois Córregos, com sede em\nDois Córregos\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\nArtigo\n1.º - É declarado de utilidade pública o Lar São Vicente do Paulo de Dois\nCórregos, com sede em Dois Córregos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar\nMariz de Oliveira Júnior\nSecretário\nda Justiça\nLary\nRamos Coutinho\nRespondendo pelo Expediente da Secretaria\nda Promoção Social\nPublicada\nna Assessoria Técnico-Legislativa, aos 8 de julho de\n1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00320",
+   "short": "Lei 320/1974",
+   "title": "Lei nº 320, de 08/07/1974 (Declara de utilidade pública o Lar de Assistência ao Menor, com sede em Cachoeira Paulista)",
+   "url": "https://www.al.sp.gov.br/norma/36136",
+   "first_law": "lei-1974-00320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-320-08.07.1974.html",
+     "sha256": "dd0b8c1a09be769e0e0f00b7e8d031a001e10c48a53fc9aa99b57025c8281b9c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 320, DE 8 DE JULHO DE 1974\nDeclara de utilidade pública o Lar de Assistência ao Menor, com sede\nem Cachoeira Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber\nque a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Lar de Assistência ao Menor, com sede em Cachoeira\nPaulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em\nvigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da\nJustiça\nLary Ramos Coutinho\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00321",
+   "short": "Lei 321/1974",
+   "title": "Lei nº 321, de 08/07/1974 (Dá denominação de EEPSG \"Líbero de Almeida Silvares\" ao Instituto de Educação Estadual de Fernandópolis.)",
+   "url": "https://www.al.sp.gov.br/norma/36161",
+   "first_law": "lei-1974-00321",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-321-08.07.1974.html",
+     "sha256": "41fafcdb5075a4d2d4f437e2e5a7ff4f2941a4c16f5736e837934311137de50b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 321, DE 8 DE JULHO DE\n1974\nDá\na\ndenominação de Escola\nEstadual de 1.º e 2.º Graus \"Líbero de\nAlmeida Silvares\" ao Instituto\nde Educação Estadual de Fernandópolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço\nsaber que a\nAssembléia Legislativa\ndecreta e eu\npromulgo a seguinte lei:\nArtigo\n1.º - Passa a denominar-se\nEscola Estadual de 1.º e 2.° Graus \"Líbero de Almeida\nSilvares\" o\nInstituto de Educação Estadual de Fernandópolis.\nArtigo\n2.º - Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos\nBandeirantes,\n8 de\njulho\nde 1974.\nLAUDO\nNATEL\nPaulo\nGomes Romeo\nSecretário da Educação\nPublicada\nna Assessoria Técnico-Legislativa,\naos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00322",
+   "short": "Lei 322/1974",
+   "title": "Lei nº 322, de 08/07/1974 (Dá denominação de EEPG \"Dr. Amadeu Mendes\" ao Ginásio Estadual de Apiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/36185",
+   "first_law": "lei-1974-00322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-322-08.07.1974.html",
+     "sha256": "e23cd06f598206c825f75c4b9596c1cc0e17e8312bdd3b92760090f0f133d460",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 322, DE 8 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau \"Dr. Amadeu Mendes\" ao Ginásio Estadual de\nApiaí\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se Escola Estadual de 1.° Grau \"Dr. Amadeu Mendes\" o\nGinásio Estadual de Apiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de\njulho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário\nda Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00323",
+   "short": "Lei 323/1974",
+   "title": "Lei nº 323, de 08/07/1974 (Declara de utilidade pública o Centro de Hemofílicos do Estado de São Paulo, com sede na Capital\r\n)",
+   "url": "https://www.al.sp.gov.br/norma/36209",
+   "first_law": "lei-1974-00323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-323-08.07.1974.html",
+     "sha256": "ac34ab7ac936e72891e7e64b53a7f11fc0e8800e959a078868dbdcf166567100",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 323, DE 8 DE JULHO DE\n1974\nDeclara de utilidade pública o Centro de Hemofílicos do Estado de São\nPaulo, com sede na Capital\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de\nutilidade pública o Centro de\nHemofílicos do Estado de São\nPaulo, com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta\nlei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nLary Ramos Coutinho\nRespondendo pelo Expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00324",
+   "short": "Lei 324/1974",
+   "title": "Lei nº 324, de 08/07/1974 (Declara de utilidade pública o Clube de Paraquedismo de Limeira)",
+   "url": "https://www.al.sp.gov.br/norma/36232",
+   "first_law": "lei-1974-00324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-324-08.07.1974.html",
+     "sha256": "3b03d22ad2da3865c63374cd2bb04810174769f07c5d9943f36cc83f951f2890",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 324, DE 8 DE JULHO DE 1974\nDeclara\nde utilidade pública o Clube de Paraquedismo de Limeira\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que\na Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\nArtigo\n1.º - É declarado de utilidade pública o Clube de Paraquedismo de Limeira, com sede em Limeira.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei\nentrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO\nNATEL\nWaldemar\nMariz de Oliveira Júnior\nSecretário da\nJustiça\nPublicada\nna Assessoria\nTécnico-Legíslativa,\naos 8 de julho de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00325",
+   "short": "Lei 325/1974",
+   "title": "Lei nº 325, de 08/07/1974 (Dá denominação de EEPG \"Profª Eliza Raquel Macedo de Souza\" ao Grupo Escolar de Vila Chabilândia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36256",
+   "first_law": "lei-1974-00325",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-325-08.07.1974.html",
+     "sha256": "1caef73fadb8d77a4ab9e92f9203ec89231c4114f2e20e887a3aedfa4c089ddd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 325, DE 8 DE JULHO\nDE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau «Prof.ª\nEliza Rachel Macedo de Souza» ao\nGrupo Escolar de Vila Chabilândia, na Capital\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia\nLegislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º\nGrau «Prof.ª Eliza Rachel Macedo de Souza» o Grupo Escolar de Vila Chabilândia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta\nlei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00326",
+   "short": "Lei 326/1974",
+   "title": "Lei nº 326, de 08/07/1974 (Complementa a pensão mensal percebida por dona Esther Ferreira Moreira.)",
+   "url": "https://www.al.sp.gov.br/norma/36280",
+   "first_law": "lei-1974-00326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-326-08.07.1974.html",
+     "sha256": "3ca3e187e5f72545b36914e3d34747be2464f6ab65b6eafaa5a9b1a8f3fedd49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 326, DE 8 DE JULHO DE 1974\nComplementa a pensão mensal percebida por dona Esther Ferreira Moreira\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É\nconcedida, em caráter excepcional e a título da\ncomplementação da pensão mensal que já vem\nsendo percebida nos termos da legislação em vigor, por\ndona Esther Ferreira Moreira, progenitora de Octávio\nGonçalves Moreira Junior, ex-ocupante do cargo de Delegado de\nPolícia Substituto, da Tabela I, da Parte Permanente, do Quadro\nda Secretaria da Segurança Pública, lotado no Departamento\nde Ordem Política e Social - DOPS, a importância\ncorrespondente a 25% (vinte e cinco por cento) sobre a mesma base em\nque incide o cálculo dessa pensão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - As despesas\ndecorrentes da execução desta lei correrão à conta\ndas dotações consignadas no Código 3. 0. 0. 0. -\n3. 2. 0. 0 - 3. 2. 3. 2 - \"Despesas Correntes - Transferências\nCorrentes - Pensionistas\" do Orçamento - Programa do Instituto\nde Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 326, DE 8 DE JULHO DE 1974\nComplementa a pensão mensal percebida por dona Esther Ferreira Moreira\nOnde se lê:\n«Carlos Antonio Rocca, Secretário da Fazenda\nPublicada ...»\nLeia-se:\n«Carlos Antonio Rocca, Secretário da Fazenda\nAntonio Erasmo Dias, Secretário da Segurança Pública\nCiro Albuquerque, Secretário do Trabalho e Administração\nPublicada ...»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00327",
+   "short": "Lei 327/1974",
+   "title": "Lei nº 327, de 08/07/1974 (Concede pensão mensal ao Bel. Nilton Sampaio )",
+   "url": "https://www.al.sp.gov.br/norma/36305",
+   "first_law": "lei-1974-00327",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/original-lei-327-08.07.1974.html",
+     "sha256": "0c24348c3818487303ac48eed97b2430f66463dcb30e323d478b11108ecc0621",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 327, DE 08 DE JULHO DE 1974\nConcede pensão mensal ao Bel. Nilton Sampaio\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É concedida, em caráter excepcional, ao bel. Nilton Sampaio, ex-ocupante do cargo de Delegado de Polícia, Substituto, da Tabela 3 da Parte Permanente, do Quadro da Secretaria da Segurança Pública, pensão mensal correspondente ao valor da referência \"CD-4\" da escala de vencimentos do funcionalismo público civil de Estado.\nParágrafo único - A pensão de que trata este artigo será mantida enquanto perdurar a incapacidade do beneficiário, que ficará obrigado a qualquer tempo, a critério do Departamento Médico do Serviço Civil do Estado, a submeter-se à inspeção médica, para a verificação da constância desse estado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - A despesa decorrente da execução desta lei correrá à conta dos recursos consignados no código 3.0.0.0 - 3.2.0.0 - 3.2.3.2 - Despesas Correntes - Transferências Correntes - Pensionistas do Orçamento-Programa do Instituto da Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - Esta lei entrará em vigor na data de sua publicação.\nPalácio aos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nCiro Albuquerque\nSecretário de Trabalho e Administração.\nPublicada na Assessória Técnico-Legislativo, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00328",
+   "short": "Lei 328/1974",
+   "title": "Lei nº 328, de 08/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/36329",
+   "first_law": "lei-1974-00328",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-328-08.07.1974.html",
+     "sha256": "9161aa19c1668b58234fc5dc182a1fc0e09fe8914c6d5affa2cbc7a371b45efb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 328, DE 8 DE JULHO DE 1974\nRevoga a Lei n. 1.393, de 21 de dezembro de 1951, que declara de\nutilidade pública a Sociedade dos Motoristas de Piracicaba\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica revogada a Lei n. 1.393, de 21 de dezembro de 1951.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça.\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00329",
+   "short": "Lei 329/1974",
+   "title": "Lei nº 329, de 08/07/1974 (Concede pensão mensal a dona Olaia da Silva Lopes)",
+   "url": "https://www.al.sp.gov.br/norma/36353",
+   "first_law": "lei-1974-00329",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-329-08.07.1974.html",
+     "sha256": "a3dc4b0f205ad9f2c3ccbd0c2dc175b4b8b916a074b5380c2ca3040e916d841d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 329, DE 8 DE JULHO DE 1974\nConcede pensão mensal a dona Olaia da Silva Lopes\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nÉ concedida, em caráter excepcional, a dona Olaia da\nSilva Lopes, viúva de Antonio Henrique Lopes, ex-servidor da\nSecretaria da Agricultura, pensão mensal intransferível,\ncorrespondente ao valor do padrão \"1-A\", da escala de\nvencimentos do funcionalismo público civil do Estado.\nParágrafo único - A pensão de que trata este artigo será paga enquanto perdurar o estado de viuvez da beneficiária.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- As despesas decorrentes da execução desta lei\ncorrerão por conta das dotações consignadas no\nCódigo 3.0.0.0 - 3.2.0.0 - 3.2.3.2 - \"Despesas Correntes -\nTransferências Correntes - Pensionistas\", do Orçamento -\nPrograma do Instituto de Previdência do Estado.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda.\nCiro Albuquerque\nSecretário do Trabalho e Administração.\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00330",
+   "short": "Lei 330/1974",
+   "title": "Lei nº 330, de 08/07/1974 (Autoriza a Fazenda do Estado a alienar, por doação, à Fundação Legião Brasileira de Assistência - LBA, imóvel situado no Município de Marília)",
+   "url": "https://www.al.sp.gov.br/norma/36383",
+   "first_law": "lei-1974-00330",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-330-08.07.1974.html",
+     "sha256": "81a370b8d45729b2af21735d4e89a5560a489982af0578a92f024dfc2b25c2c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 330, DE 8 DE JULHO DE 1974\nAutoriza a Fazenda do Estado a\nalienar, por doação, à Fundação Legião Brasileira de Assistência - LBA,\nimóvel situado no Município de Marília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nFica a Fazenda do Estado autorizada a alienar, por doação, à Fundação Legião\nBrasileira de Assistência - LBA, imóvel situado no\nMunicípio de\nMarília, com 980,91m² (novecentos e oitenta metros\nquadrados e noventa\ne um decímetros quadrados), caracterizado no Desenho n.°\n3875, da\nProcuradoria Geral do Estado assim confrontado:\nInicia-se\nno ponto\n«A», situado no alinhamento da Rua Cel. José Braz, e\na 35,30m (trinta\ne cinco metros e trinta centímetros) do cruzamento deste\ndetalhamento\ncom o da Rua 24 de Dezembro. Do ponto «A», segue na\ndistância de 30,70m (trinta metros e setenta centímetros), pelo alinhamento da Rua\nCel.\nJosé Braz até o ponto «B»; daí,\ndeflete à direita e segue em linha\nreta, na distância de 33m (trinta e três metros),\nconfrontando com o\nlote n.° 6 (seis), até o ponto «C», daí,\ndeflete à direita e segue em\nlinha reta na distância de 22m (vinte e dois metros),\nconfrontando com\no lote n. 7 (sete), até o ponto «D»;\ndaí, deflete à direita e segue em\nlinha reta na distância de 3,70m (três metros e setenta\ncentímetros),\naté o ponto «E»; daí, deflete à\nesquerda e segue em linha reta, na distância de 8,70m (oito\nmetros e setenta centímetros), até o ponto\n«F»; daí, deflete à direita e segue em linha\nreta, na distância de 29,30m (vinte e nove metros e trinta\ncentímetros), até o ponto «A», início\nda presente descrição, confrontando, no ponto\n«D» até o ponto «A» com área de\nGrupo Escolar.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 330, DE 8 DE JULHO DE 1974\nAutoriza a Fazenda do Estado a\nalienar, por doação, à Fundação Legião Brasileira de Assistência - LBA,\nimóvel situado no Município de Marília\nArtigo 1.º -\nOnde se lê:\n«... assim confrontado; .... ponto «C»; da deflete ... ponto «F»; da deflete ...»\nLeia-se:\n«... assim descrito e confrontado: ... ponto «C»;\ndaí deflete ... ponto «F»; daí deflete\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00331",
+   "short": "Lei 331/1974",
+   "title": "Lei nº 331, de 08/07/1974 (Dá denominação de EEPG \"Monsenhor Magi\" ao Grupo Escolar do Jardim São Paulo, em Americana.)",
+   "url": "https://www.al.sp.gov.br/norma/36408",
+   "first_law": "lei-1974-00331",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-331-08.07.1974.html",
+     "sha256": "f00b6c91dd6f4f17611143aa5114f6d765d1eab0d871a1d2330f6c3654ad858e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 331, DE 8 DE JULHO DE 1974\nDá a denominação de Escola Estadual de 1.°\nGrau «Monsenhor Magi» ao Grupo Escolar do Jardim São\nPaulo, em Americana.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se Escola Estadual de 1.° Grau «Monsenhor\nMagi» o Grupo Escolar do Jardim São Paulo, em\nAmericana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua\npublicação.\nPalácio dos Bandeirantes, 8 de julho de\n1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00332",
+   "short": "Lei 332/1974",
+   "title": "Lei nº 332, de 08/07/1974 (Autoriza a Fazenda do Estado a ceder, em comodato, à Cooperativa Central de Bananicultores do Estado de São Paulo, imóvel situado no Município de Santos)",
+   "url": "https://www.al.sp.gov.br/norma/36432",
+   "first_law": "lei-1974-00332",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-332-08.07.1974.html",
+     "sha256": "f846d3049cd8bad5cfaf899f70965d531500973d65d1e490d37c8e179725c4ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 332, DE 8 DE JULHO DE 1974\nAutoriza a Fazenda do\nEstado a ceder, em comodato, à cooperativa Central de\nBananicultores do Estado de São Paulo, imóvel situado\nno Município de Santos\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nFica a Fazenda do Estado autorizada a ceder, em comodato, pelo prazo\nde 20 (vinte) anos, à Cooperativa Central de Bananicultores do\nEstado de São Paulo, imóvel, parte de área\nmaior, situada no Município de Santos, à Rua Silva\nJardim n.° 95, esquina com a Rua Antenor da Rocha Leite,\ndestinado à instalação do Entreposto da Banana,\ncaracterizado no desenho n.° 3.907, da Procuradoria Geral do\nEstado, constituído de prédio e terreno, assim descrito\ne confrontando:\nInicia no ponto «A» situado no\nalinhamento da Rua Antenor da Rocha Leite; deste ponto, segue por\neste alinhamento na distância de 104,20m (cento e quatro metros\ne vinte centímetros), até o ponto \"B\",\nsituado no alinhamento do armazém da Companhia Docas de\nSantos; deste ponto, segue por este alinhamento na distância de\n63,59m (sessenta e três metros e cinquenta e nove centímetros),\naté o ponto \"C\"; deste ponto, segue numa distância\ncalculada de 99,29m (noventa e nove metros e vinte e nove\ncentímetros), até o ponto «D»; deste ponto,\nsegue uma distância calculada de 9,60m (nove metros e sessenta\ncentímetros), até o ponto «E»; deste ponto,\nsegue numa distância calculada de 18,25m (dezoito metros e\nvinte e cinco centímetros), até o ponto \"F\",\ndeste ponto, segue pelo alinhamento da Rua Silva Jardim numa\ndistância calculada de 50,15m (cinquenta metros e quinze\ncentímetros), até o ponto \"G\", deste ponto,\nsegue na distância de 4,24m (quatro metros e vinte e quatro\ncentímetros), até o ponto \"A\", onde tiveram\ninício as divisas, encerrando a área de\n6.871,50m² (seis mil e oitocentos e setenta e um metros\nquadrados e cinquenta decímetros quadrados). O terreno contém\na área construída de 7.877,89m² (sete mil e\noitocentos e setenta e sete metros quadrados e oitenta e nove\ndecímetros quadrados).\nArtigo\n2.º - Do contrato deverão\nconstar cláusulas, termos e condições que\nassegurem a efetiva utilização do imóvel para o\nfim a que se destina e que impeçam sua transferência, a\nqualquer título estipulando-se que, em caso de inadimplemento,\nserá o ajuste rescindido independentemente de indenização\npor benfeitorias realizadas.\nArtigo\n3.º - O imóvel a que se\nrefere esta lei será restituído ao Estado,\nindependentemente de indenização por quaisquer\nbenfeitorias, ao término do prazo contratual.\nArtigo\n4.º - Esta lei entrará\nem vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 8 de julho de 1974.\nLAUDO\nNATEL\nWaldemar Mariz de Oliveira\nJúnior\nSecretário da Justiça\nRubens\nde Araujo Dias\nSecretário da Agricultura\nPublicada\nna Assessoria Técnico-Legislativa, aos 8 de julho de\n1974.\nNelson Petersen da Costa\nDiretor\nAdministrativo - Subst.\nLEI N.\n332, DE 8 DE JULHO DE 1974\nAutoriza\na Fazenda do Estado a ceder, em comodato, à Cooperativa\nCentral de Bananicultores do Estado de São Paulo, imóvel\nsituado no Município de Santos\nArtigo\n1.º -\nOnde se lê:\ndistância de 63,50m (sessenta ...)»\nLeia-se:\n«... distância de 63,59m\n(sessenta ...)»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00333",
+   "short": "Lei 333/1974",
+   "title": "Lei nº 333, de 08/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/36454",
+   "first_law": "lei-1974-00333",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-333-08.07.1974.html",
+     "sha256": "40811cb8913f8e818895a3b5e1e7a5909ba106acfaeeaadbc8e5747bb39c43dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI\nN. 333, DE 8 DE JULHO DE 1974\nCria, na Justiça\nMilitar do Estado, as Terceira e Quarta Auditorias, reorganiza os\nserviços auxiliares do Tribunal de Justiça Militar e dá\nprovidências correlatas\nO GOVERNADOR DO ESTADO DE SÃO\nPAULO:\nFaço saber que a Assembléia Legislativa\ndecreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Os\nserviços auxiliares do Tribunal de Justiça Militar do\nEstado serão realizados pelos seguintes órgãos\nadministrativos:\nI - Gabinete do Presente e dos Juízes;\nII\n- Secretaria.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Integrarão o\nGabinete do Presidente e dos Juízes, 1 (um) Auxiliar de\nGabinete e 1 (um) Secretário de Gabinete da\nPresidência.\nParágrafo único - A\ncompetência e o funcionamento do Gabinete do Presidente e dos\nJuízes serão estabelecidos em portaria do Presidente,\nna forma prevista pelo Regimento Interno.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º -\nA Secretaria será dirigida por um Secretário\nDiretor Geral, nomeado em comissão pelo Presidente, após\naprovação do Tribunal.\nParágrafo único\n- O cargo de Secretário Diretor Geral só poderá\nser provido por bacharel em Direito, formado há mais de 5\n(cinco) anos.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - A Corregedoria Geral será\nexercida, em rodízio, por um dos Juízes do Tribunal, na\nforma estabelecida no Regimento Interno.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º -\nFica criado na Parte Permanente do Quadro da Justiça um cargo\nde Auditor de Justiça Militar, padrão \"E\",\ncom as funções de auxiliar da Corregedoria Geral,\ncumulativamente com as funções de juiz corregedor\npermanente dos serviços judiciários, afetos à\nJustiça Militar, dos Presídios e das Execuções\nCriminais.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - A Secretaria do Tribunal de\nJustiça Militar do Estado terá a seguinte estrutura:\nI\n- Diretoria de Serviço Administrativo:\na) Seção\nde Administração;\nb) Seção do\nPessoal;\nc) Setor de Material;\nd) Setor de\nTransportes;\ne) Setor de Zeladoria;\nf) Setor de\nManutenção;\nII - Diretoria de Serviço\nde Expediente:\na) Seção de Expediente e\nComunicações;\nb) Seção de\nDistribuição Geral;\nIII - Diretoria de\nServiço Judiciário:\na) Seção de\nProtocolo Judicial de 2.ª Instância;\nb) Seção\nde Passagem de Autos;\nc) Seção de Julgamento\ne Processamento;\nIV - Diretoria de Serviço Técnico\nde Contabilidade:\na) Seção Técnica de\nContabilidade;\nb) Seção Técnica de\nExecução Orçamentária;\nc) Seção\nde Finanças.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Ressalvada a situação\npessoal do seu atual ocupante, fica transformado um cargo de Diretor\n(Serviço), referência \"CD-7\", da Tabela I, da\nParte Permanente, do Quadro da Secretaria do Tribunal de Justiça\nMilitar, em cargo de Diretor Técnico (Serviço Nível\n1), referência \"CD-9\", das mesmas Tabela e Parte, do\nreferido Quadro, destinado à Diretoria de Serviço\nTécnico de Contabilidade criada pelo artigo\nanterior.\nParágrafo único - Para o\nprovimento do cargo ora transformado será exigida habilitação\nprofissional de Contador, nos termos da legislação\nvigente.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Os cargos de direção\ndo Quadro do Tribunal de Justiça Militar, de provimento em\nComissão, são de livre nomeação do\nPresidente do Tribunal de Justiça Militar.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º\n- Ficam criados na Parte Permanente, do Quadro da Secretaria do\nTribunal de Justiça Militar do Estado, os seguintes cargos:\nI\n- Na Tabela I:\na) 1 (um) de Auxiliar de Gabinete,\nreferência \"CD-4\";\nb) 1 (um) de Secretário\ndo Gabinete da Presidência, referência \"CD-4\";\nII\n- Na Tabela II:\na) 2 (dois) de Contador Chefe,\nreferência 23;\nb) 1 (um) de de Chefe de Seção\n(Pessoal), referência \"19\";\nc) 1 (um) de\nChefe de Seção (Comunicações), referência\n\"19\";\nd) 5 (cinco) de Chefe de Seção\n(Administração), referência \"19\";\ne)\n1 (um) de Chefe de Seção (Finanças), referência\n\"19\";\nf) 1 (um) de Encarregado de Setor\n(Material), referência \"16\";\ng) 1 (um) de\nEncarregado de Setor (Transportes), referência \"16\";\nh)\n1 (um) de Encarregado de Setor (Manutenção),\nreferência \"16\";\ni) 1 (um) de Zelador,\nreferência \"12\";\nIII - Na Tabela III:\na)\n1 (um) de Bibliotecário, referência \"20\";\nb)\n1 (um) de Contador, referência \"20\";\nc) 1\n(um) de Taquígrafo, referência \"15\";\nd)\n2 (dois) de Técnico de Contabilidade, referência\n\"15\";\ne) 40 (quarenta) de Escriturário\n(Nível I), referência \"11\";\nf) 1\n(um) de Mecânico de Máquinas de Escritório,\nreferência \"10\";\ng) 12 (doze) de Motorista,\nreferência \"10\";\nh) 2 (dois) de Reparador\nGeral, referência \"10\";\ni) 10 (dez) de\nContínuo-Porteiro, referência \"5\".\nParágrafo\núnico - Fica criada à classe de Escriturário\n(Nível I), a classe de Estagiário, referência\n\"9\", composta de tantos cargos quantos forem os da\nreferência \"11\", para atender ao disposto no Artigo\n27 e seus parágrafos do Decreto-lei Complementar n. 11, de 2\nde março de 1970.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - A competência\ndas unidades da Secretaria do Tribunal de Justiça Militar ora\ncriadas, bem como o seu funcionamento e a distribuição\ndos cargos serão fixados através de ato do Presidente,\nconforme previsto no Regimento Interno do Tribunal de Justiça\nMilitar do Estado.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - Ficam criadas, com sede na\nCapital do Estado, as Terceira e Quarta Auditorias da Justiça\nMilitar.\nParágrafo único - Funcionarão\njunto a cada uma das Auditorias criadas 1 (um) Suplente de Auditor e\n1 (um) Adjunto de Promotor, designados pelo Presidente do Tribunal de\nJustiça Militar, aos quais se aplicam as disposições\nda Lei n. 5.048, de 22 de dezembro de 1958.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - As\nAuditorias ora criadas terão competência idêntica\nà das já existentes, com exclusão da parte de\nCorregedoria e Execuções Criminais.\n"
+      },
+      "art-0013": {
+       "label": "Artigo 13",
+       "kind": "article",
+       "text": "Artigo 13 -\nA distribuição de feitos, entre as quatro Auditorias,\nse fará na forma alternada, observando-se a ordem cronológica\nde entrada na Justiça Militar.\n"
+      },
+      "art-0014": {
+       "label": "Artigo 14",
+       "kind": "article",
+       "text": "Artigo 14 - Ficam\ncriados na Parte Permanente do Quadro da Justiça os seguintes\ncargos:\nI - 1 (um) de Promotor Substituto de 2.ª\nInstância, padrão \"E\";\nII - 2 (dois)\nde Auditor de Justiça Militar, padrão \"E\";\nIII\n- 2 (dois) de Promotor de Justiça Militar, padrão\n«E»;\nIV - 2 (dois) de Escrivão\n(Diretor-Serviço Nível II), referência \"CD-7\"\nna Tabela II;\nV - 10 (dez) de 3.º Escrevente,\nreferência \"14\", na Tabela III;\nVI - 2\n(dois) de Oficial de Justiça, referência \"16\"\nna Tabela III.\n§ 1.º - O cargo de Promotor\nSubstituto de 2.ª Instância da Justiça Militar do\nEstado, criado por este artigo, será provido mediante concurso\nde títulos e provas a ser realizado pelo Tribunal de Justiça\nMilitar do Estado na forma prevista na legislação em\nvigor.\n§ 2.º - Ao cargo de Promotor Substituto de\n2.ª Instância da Justiça Militar do Estado incumbem\nas atribuições próprias ao Ministério\nPúblico de segunda instância.\n§ 3.º\n- Os cargos criados nos incisos II a VI deste artigo destinam-se às\nTerceira e Quarta Auditorias aos serviços de correção\ne Cartórios.\n§ 4.º - Os cargos de\nEscrevente e de Oficial de Justiça, criados nos incisos V e VI\ndeste artigo serão providos mediante concurso a ser realizado\npelo Tribunal de Justiça Militar do Estado, na forma de\nlegislação em vigor.\n"
+      },
+      "art-0015-a": {
+       "label": "Artigo 15 - A",
+       "kind": "article",
+       "text": "Artigo 15 - A\nProcuradoria Geral do Estado designará até doze\nProcuradores do Estado para, em caráter permanente,\nfuncionarem como advogados de ofício junto às Justiça\nMilitar do Estado.\n"
+      },
+      "art-0016": {
+       "label": "Artigo 16",
+       "kind": "article",
+       "text": "Artigo 16 - Aplica-se à Justiça\nMilitar do Estado, no que couber, o Decreto-lei federal n. 1.003, de\n21 de outubro de 1969 (Lei da Organização Judiciária\nMilitar).\n"
+      },
+      "art-0017": {
+       "label": "Artigo 17",
+       "kind": "article",
+       "text": "Artigo 17 - As despesas provenientes da execução\ndesta lei correrão à conta das dotações\nconsignadas no Código 06 - Tribunal de Justiça Militar\n- Código 01 - Unidade Orçamentária - Elemento\n3.1.1.0 - Pessoal - do Orçamento-Programa.\n"
+      },
+      "art-0018": {
+       "label": "Artigo 18",
+       "kind": "article",
+       "text": "Artigo 18\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 8 de julho de 1971.\nLAUDO NATEL\nWaldemar\nMariz de Oliveira Junior\nSecretário da Justiça\nCarlos\nAntonio Rocca\nSecretário da Fazenda\nPublicada na\nAssessoria Técnico-Legislativa, aos 8 de julho de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n333, DE 8 DE JULHO DE 1974\nCria, na\nJustiça Militar do Estado, as Terceira e Quarta Auditorias,\nreorganiza os serviços auxiliares do Tribunal de Justiça\nMilitar e dá providências correlatas\nArtigo 14 -\nOnde se lê: «I - 1 (um) Promotor ...»\nLeia-se:\n«I - 1 (um) de Promotor ... »\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00334",
+   "short": "Lei 334/1974",
+   "title": "Lei nº 334, de 08/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/36479",
+   "first_law": "lei-1974-00334",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-334-08.07.1974.html",
+     "sha256": "d006f43e3a946f12c9c635376017f695cb432842a777f8be3075c499617f1212",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 334, DE 8 DE JULHO DE\n1974\nEleva\npara até 20% o limite a que se refere o Artigo 6.º da Lei\nn. 183, de 10 de dezembro de 1973\nO\nGOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber\nque Assembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Fica elevado para até 20%\n(vinte por cento) sobre o valor da receita prevista na Lei n. 183, de\n10 de dezembro de 1973, o limite de até 10% (dez por cento) a\nque se refere o Artigo 6.º da mesma lei.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º\n- Esta lei entrará em vigor na data de sua publicação.\nPalácio\ndos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nWaldemar\nMariz de Oliveira Junior\nSecretário da Justiça\nCarlos\nAntonio Rocca\nSecretário da Fazenda\nRubens de Araújo\nDias\nSecretário da Agricultura\nJosé\nMeiches\nSecretário dos Serviços e Obras\nPúblicas\nFlávio Prestes\nRespondendo pelo\nExpediente da Secretaria dos Transportes\nPaulo Gomes\nRomero\nSecretário da Educação\nAntonio\nErasmo Dias\nSecretário da Segurança Pública\nLary\nRamos Coutinho\nRespondendo pelo Expediente da Secretaria da\nPromoção Social\nCiro Albuquerque\nSecretário\ndo Trabalho de Administração\nGetúlio Lima\nJunior\nRespondendo pelo Expediente da Secretaria da Saúde\nSérgio\nBaptista Zacarelli\nSecretário de Economia e\nPlanejamento\nHugo Lacorte Vitale\nSecretário do\nInterior\nPedro de Magalhães Padilha\nSecretário de\nCultura, Esportes e Turismo\nHenri Couri Aidar\nSecretário\nde Estado Chefe da Casa Civil\nPublicada na Assessoria\nTécnico-Legislativa, aos 8 de julho de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n334, DE 8 DE JULHO DE 1974\nEleva\npara até 20% o limite a que se refere o Artigo 6.º da Lei\nn. 183, de 10 de dezembro de 1973\nOnde se lê:\n«... Rubens\nAraújo Días, Secretário da Fazenda»\nLeia-se:\nRubens Araújo Días, Secretário da Agricultura»\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00335",
+   "short": "Lei 335/1974",
+   "title": "Lei nº 335, de 08/07/1974 (Reajusta os valores da escala de vencimentos e salários dos Quadros que especifica)",
+   "url": "https://www.al.sp.gov.br/norma/36503",
+   "first_law": "lei-1974-00335",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-09",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-335-08.07.1974.html",
+     "sha256": "53a781ef9f6ec4177bcbd8bd585c4138665690ac51d40b68c7f7a69e644af9d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 335, DE 08 DE JULHO DE 1974\nReajusta os valores da escala de vencimentos e salários dos Quadros que especifica\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os valores das escalas de vencimentos e salários fixados nos incisos I e II do artigo 1º da Lei n. 134, de 11 de julho de 1973, para os servidores da Estrada de Ferro Campos do Jordão e para os integrantes dos Quadros Especiais de que trata o artigo 13 do Decreto-lei de 18 de setembro de 1969, com a redação dada por Lei de 10 de dezembro de 1970, observado e disposto no parágrafo único desse artigo, ficam reajustados na seguinte conformidade:\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Os valores do salário-família e do salário-esposa, concedidos nos termos da legislação em vigor, passam a ser fixados em Cr$ 30,00 (trinta cruzeiros).\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - O disposto nesta lei se aplica aos inativos da Estrada da Ferro Campos do Jordão e dos Quadros Especiais de que trata o artigo 1º inclusive aos que passaram à inatividade anteriormente à instituição destes Quadros.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As despesas decorrentes da aplicação desta lei serão atendidas mediante créditos suplementares a serem abertos na Secretaria da Fazenda às Secretarias de Cultura, Esportes e Turismo e dos Transportes, até o limite de Cr$ 98.681.000,00 (noventa e oito milhões, seiscentos e oitenta e um cruzeiros).\nParágrafo único - Os créditos de que trata este artigo serão cobertos com recursos provenientes do produto de operações de crédito que Secretaria da Fazenda fica autorizada a realizar nos termos da legislação em vigor.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - Esta lei entrara em vigor na data de sua publicação, retroagindo seus efeitos a 1º de julho de 1974, exceto quando ao disposto no artigo 2º, cujos efeitos retroagirão a 1º de janeiro desse mesmo ano.\nPalácio dos Bandeirantes, 8 de julho de 1974.\nLAUDO NATEL\nCarlos Antonio Rocca\nSecretário da Fazenda\nPedro de Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo\nFlavio Prestes\nRespondendo pelo Expediente da Secretaria dos Transportes.\nPublicada na Assessoria Tecnico-Legislativa, aos 8 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00336",
+   "short": "Lei 336/1974",
+   "title": "Lei nº 336, de 10/07/1974 (Declara de utilidade pública o Colégio \"Campos Salles\", com sede na Capital)",
+   "url": "https://www.al.sp.gov.br/norma/36527",
+   "first_law": "lei-1974-00336",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-11",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-336-10.07.1974.html",
+     "sha256": "85539e259d216edb9a97a865cd30f1cf55daaee6a0f8e3d6da8cbe30e311828e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 336, DE 10 DE JULHO DE 1974\nDeclara de utilidade pública o Colégio «Campos Salles», com sede na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarado de utilidade pública o Colégio «Campos Salles», com sede na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1974.\nLAUDO NATEL\nWaldomiro Mariz de Oliveira Júnior\nSecretário da Justiça\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1974.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00337",
+   "short": "Lei 337/1974",
+   "title": "Lei nº 337, de 10/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/36551",
+   "first_law": null,
+   "earlier_laws": [
+    "lei-1974-00337"
+   ],
+   "versions": [
+    {
+     "from": "1974-07-17",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-337-10.07.1974.html",
+     "sha256": "58ea4883ebb59d179bd2b37a2c9180253994a9c74e550bbe8a21750457309380",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 337, DE 10 DE JULHO DE 1974\nRevoga o artigo 3º da Lei n. 9.854, de 2 de outubro de 1967, e institui, como letra do Hino Oficial do Estado de São Paulo o poema «Hino dos Bandeirantes».\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - É revogado o artigo 3º da Lei n. 9.854, de 2 de outubro de 1967, que dispõe sobre a instituição do Hino Oficial do Estado de São Paulo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Fica estabelecida como letra do Hino Oficial do Estado de São Paulo o poema «Hino dos Bandeirantes», da lavra do dr. Guilherme de Almeida, nos termos da cessão de direitos autorais, feita ao Governo do Estado de São Paulo, por dona Belkiss Barrozo de Almeida, na qualidade de viúva e única herdeira do «Príncipe dos Poetas».\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - É instituída, como Hino Oficial do Estado de São Paulo, a seguinte letra:\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "## HINO DOS BANDEIRANTES\n## Guilherme de Almeida\n## Paulista, pára um só instante\n## dos teus quatro séculos ante\n## a tua terra sem fronteiras,\n## o teu São Paulo das «bandeiras»!\n## Deixa atrás o presente:\n## Olha o passado à frente!\n## Vem com Martim Afonso a São Vicente!\n## Galga a Serra do Mar! Além, lá no alto,\n## Bartira sonha sossegadamente\n## na sua rede virgem do Planalto,\n## Espreita-a entre a folhagem de esmeralda;\n## beija-lhe a Cruz de Estrelas da grinalda!\n## Agora, esculta! Aí vem, moendo o cascalho,\n## botas-de-nove-léguas, João Ramalho,\n## vem subindo a roupeta.......\n## de Nóbrega e de Anchieta.\n## Contempla os Campos de Piratininga!\n## Este é o Colégio. Adiante está o sertão.\n## Vai! Segue a «entrada»! Enfrenta! Avança! Investe!\n## Norte-Sul-Este-Oeste,\n## em «bandeira» ou «monção»,\n## doma os índios bravios;\n## rompe a selva, abre minas, vara rios;\n## no leito da jazida\n## acorda a pedraria adormecida;\n## retorce os braços rijos\n## e tira o ouro dos seus esconderijos!\n## Bateia, escorre a ganga,\n## lavra, planta, povoai\n## Depois, volta à garoa!\n## e adivinha através dessa cortina\n## na tardinha enfeitada de miçanga,\n## a Sagrada Colina\n## ao Grito do Ipiranga!\n## Entreabre agora os véus!\n## Do Cafezal, Senhor dos Horizontes,\n## verás fluir por plainos, vales, montes,\n## usinas, gares, silos, cáis, arranha-céus!\nArtigo 4º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 10 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPedro Magalhães Padilha\nSecretário de Cultura, Esportes e Turismo.\nPublicada na Assessoria Técnico-Legislativa, aos 10 de julho de 1974.\nNelson Peterson da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     },
+     "note": "Text in force as consolidated by ALESP; the act (Lei nº 337, de 10/07/1974) was altered 1 time(s) by the dates the portal cites, the latest on 1974-07-17."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00338",
+   "short": "Lei 338/1974",
+   "title": "Lei nº 338, de 15/07/1974 (Dá denominação de \"Dr. Alexandre Kalil Yazbek\" ao Centro de Saúde do Jabaquara, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36574",
+   "first_law": "lei-1974-00338",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-338-15.07.1974.html",
+     "sha256": "84cdd3c50fa207ee2e55a8020cdb2213a0bd1841d65634a9a5b39316b274a3e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 338, DE 15 DE JULHO DE 1974\nDá a denominação de \"Dr. Alexandre Kalil Yazbek\" ao Centro de Saúde do Jabaquara, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Dr. Alexandre Kalil Yazbek\" o Centro de Saúde do Jabaquara, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1974.\nLAUDO NATEL\nGetúlio Lima Júnior\nRespondendo pelo Expediente da Secretaria da Saúde\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00339",
+   "short": "Lei 339/1974",
+   "title": "Lei nº 339, de 15/07/1974 (Dá denominação de EEPG \"Joaquim Eugênio de Lima Netto\" ao Ginásio Estadual de Penha de França, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36598",
+   "first_law": "lei-1974-00339",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-339-15.07.1974.html",
+     "sha256": "2c0c8ef742bbd84481d3fbf3a0b4717428d8832eb1db3236221091127553a4dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 339, DE 15 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau \"Joaquim Eugênio de Lima Netto\" ao Ginásio\nEstadual de Penha de França, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO;\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Joaquim Eugênio de Lima Netto\" o Ginásio Estadual de Penha de França,\nna Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00340",
+   "short": "Lei 340/1974",
+   "title": "Lei nº 340, de 15/07/1974 (Cria cargos previstos na Resolução n. 1, de 29 de dezembro de 1971, do Tribunal de Justiça do Estado e dá providências correlatas)",
+   "url": "https://www.al.sp.gov.br/norma/36630",
+   "first_law": "lei-1974-00340",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-340-15.07.1974.html",
+     "sha256": "4999bc83d8ee79c46156be1b1b39a909226279230d3663c8a362bc85413d3303",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 340, DE 15 DE JULHO DE 1974\nCria cargos previstos na\nResolução n. 1, de 29 de dezembro de 1971, do Tribunal de Justiça do\nEstado e dá providências correlatas\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Ficam criados, na Parte Permanente do Quadro da Justiça, os seguintes cargos:\nI - 3 (três) de Juiz de Direito, padrão \"E\" classificados em\nentrância especial, para as 6.ª e 7.ª Varas da Fazenda Estadual e 2.ª\nVara de Registros Públicas da Comarca da Capital;\nII - 1 (um) de Juiz de Direito, padrão \"D\" classificado\nem terceira entrância, para a 4.ª Vara da Comarca de\nSão José dos Campos;\nIII - 1 (um) de Curador de Registros Públicos, padrão \"E\"\nclassificado em entrância especial, para a 2.ª Vara de Registros\nPúblicos da Comarca da Capital;\nIV - 1 (um) de Promotor Público, padrão \"D\",\nclassificado em terceira entrância para a 4.ª Vara da\nComarca de São José dos Campos\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Ficam criados, na Comarca da Capital, os 6.° e 7.°\nOficios da Fazenda Estadual e o 2.° Oficio de Registros Públicos, para\nservirem, respectivamente, junto às Varas da mesma denominação e\nnumeração ordinal a que alude o inciso I do artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3",
+       "kind": "article",
+       "text": "Artigo 3.º - Ficam criados, na Parte Permanente do Quadro da\nJustiça os seguintes cargos e serem lotados nos Oficios de que trata o\nArtigo 2.°:\nI - 3 (três) de Diretor (Serviço - Nível II), referência \"CD-7\";\nII - 6 (seis) de 1.° Escrevente, referência \"18\";\nIII - 12 doze) de 2.° Escrevente, referência \"16\";\nIV - 36 (trinta e seis) de 3.° Escrevente, referência \"14\";\nV - 30 (trinta) de Oficial de Justiça, referência \"16' ;\nVI - 3 (três) de Fiel, referência \"8\"\nParágrafo único - A lotação de cada um dos Oficios de Justiça será composta dos seguintes cargos:\n1 (um) de Diretor (Serviço - Nível II);\n2 (dois) de 1.° Escrevente;\n4 (quatro) de 2.° Escrevente;\n12 (doze) de 3.° Escrevente;\n1 (um)de Fiel;\n10 (dez) de Oficial de Justiça;\n1 (um) de Contínuo-Porteiro.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4",
+       "kind": "article",
+       "text": "Artigo 4.º - Ficam criados, nas Comarcas de Araraquara e de São\nJosé dos Campos respectivamente, os 3.° e 4.° Cartórios de Notas e\nOfícios de Justiça\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5",
+       "kind": "article",
+       "text": "Artigo 5.º - Ficam criados, na Parte Permanente do Quadro da\nJustiça 15 (quinze) cargos de Oficial de Justiça, referência \"16\", dos\nquais 5 (cinco) serão lotados na Comarca de Araraquara e 10 (dez) na de\nSão José dos Campos.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6",
+       "kind": "article",
+       "text": "Artigo 6.º - Ficam criados, na Parte Permanente do Quadro da Secretaria do Tribunal de Justiça, os seguintes cargos:\nI - 3 (três) de Contínuo-Porteiro, referência\n\"5\", a serem lotados nos Ofícios a que se refere o Artigo\n2.°;\nII - 4 (quatro) de Contínuo-Porteiro, referência \"5\", e 6 (seis)\nde Servente, referência \"4\", a serem lotados nas Comarcas de Araraquara\ne de São José dos Campos, na proporção de metade para cada uma.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7",
+       "kind": "article",
+       "text": "Artigo 7.º - Fica retificada para Cartórios de Notas e Oficios\nde Justiça a denominação dos 4.°, 5.° e 6.° Cartórios de Santo André,\ncriados pelo Artigo 2.° da Lei n. 198, de 29 de abril de 1974.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8",
+       "kind": "article",
+       "text": "Artigo 8.º - Vetado.\n"
+      },
+      "art-0009": {
+       "label": "Artigo 9",
+       "kind": "article",
+       "text": "Artigo 9.º - Vetado.\n"
+      },
+      "art-0010": {
+       "label": "Artigo 10",
+       "kind": "article",
+       "text": "Artigo 10 - Vetado.\nI - Vetado.\nII - Vetado.\n"
+      },
+      "art-0011": {
+       "label": "Artigo 11",
+       "kind": "article",
+       "text": "Artigo 11 - As despesas decorrentes da execução desta lei serão\natendidas mediante crédito suplementar que o Poder Executivo fica\nautorizado a abrir na Secretaria da Fazenda ao Tribunal de Justiça e à\nSecretaria da Justiça, até o limite de Cr$ 2.600,000,00 (dois milhões e\nseiscentos mil cruzeiros).\nParágrafo único - O crédito de que trata este artigo será\ncoberto com recursos provenientes do produto de operações de crédito\nque a Secretaria Fazenda fica autorizada a realizar, nos termos da\nlegislação em vigor.\n"
+      },
+      "art-0012": {
+       "label": "Artigo 12",
+       "kind": "article",
+       "text": "Artigo 12 - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça.\nCarlos Antonio Rocca\nSecretário da Fazenda\nPublicada na Assessoria Técnico-Legislativa, aos 16 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00341",
+   "short": "Lei 341/1974",
+   "title": "Lei nº 341, de 15/07/1974 (Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de São José do Rio Preto)",
+   "url": "https://www.al.sp.gov.br/norma/36655",
+   "first_law": "lei-1974-00341",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-16",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-341-15.07.1974.html",
+     "sha256": "8a422338759e11032a80bba42f65617662e5750ebc4715948f540f59c61a4042",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 341, DE 15 DE JULHO DE 1974\nDeclara de utilidade\npública a APAE - Associação de Pais e Amigos dos\nExcepcionais de São José do Rio Preto\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - É declarada de utilidade pública a APAE -\nAssociação de Pais e Amigos dos Excepcionais de São José do Rio Preto,\ncom sede em São José do Rio Preto.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 15 de julho de 1974.\nLAUDO NATEL\nWaldemar Mariz de Oliveira Júnior\nSecretário da Justiça\nLary Ramos Coutinho\nRespondendo pelo expediente da Secretaria da Promoção Social\nPublicada na Assessoria Técnico-Legislativa, aos 15 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00342",
+   "short": "Lei 342/1974",
+   "title": "Lei nº 342, de 17/07/1974 (Dá denominação de \"Adelino Peters\" ao estabelecimento de ensino designado por Ginásio Industrial Estadual de 1º Grau de Penápolis.)",
+   "url": "https://www.al.sp.gov.br/norma/36681",
+   "first_law": "lei-1974-00342",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-18",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-342-17.07.1974.html",
+     "sha256": "09f9d54a69e1541a5639f53ef9e9fe54e2f66d7878764b35225d22f958081f5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 342, DE 17 DE JULHO DE 1974\nDá a denominação de \"Adelino Peters\" ao\nGinásio Industrial Estadual de 1.º Grau de Penápolis\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu\npromulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se \"Adelino Peters\" o\nestabelecimento de ensino de 1.º Grau designado por Ginásio\nIndustrial\nEstadual de Penápolis.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de\nsua publicação.\nPalácio dos Bandeirantes, 17\nde julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 17 de julho de\n1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00343",
+   "short": "Lei 343/1974",
+   "title": "Lei nº 343, de 22/07/1974 (Dá denominação de EEPG \"Lincoln Feliciano\" ao Grupo Escolar de Vila Nova Cubatão, em Cubatão.)",
+   "url": "https://www.al.sp.gov.br/norma/36706",
+   "first_law": "lei-1974-00343",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-343-22.07.1974.html",
+     "sha256": "02615882531a2fc90c2454e6ba6445c0f361070523fc44eb56f663cdfb51e83c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 343, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \" Lincoln\nFeliciano\" ao Grupo Escolar de Vila Nova Cubatão, em\nCubatão\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Lincoln Feliciano\" o Grupo Escolar de Vila Nova\nCubatão, em Cubatão.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00345",
+   "short": "Lei 345/1974",
+   "title": "Lei nº 345, de 22/07/1974 (Dá denominação de EEPG \"Levi Carneiro\" ao Ginásio Estadual  da Chácara Tanai, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36754",
+   "first_law": "lei-1974-00345",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-345-22.07.1974.html",
+     "sha256": "aea13705619b48a481764ae604cbf6934beeb4683d57e1dfcebb1f78b320fff0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 345, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Levi\nCarneiro\" ao Ginásio Estadual da Chácara Tanai, na\nCapital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Levi Carneiro\" o Ginásio Estadual da\nChácara Tanai, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00346",
+   "short": "Lei 346/1974",
+   "title": "Lei nº 346, de 22/07/1974 (Dá denominação de EEPG \"Profª Geralda Berthola Facca\" ao Grupo Escolar do Jardim do Lago, em Jundiaí.)",
+   "url": "https://www.al.sp.gov.br/norma/36777",
+   "first_law": "lei-1974-00346",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-346-22.07.1974.html",
+     "sha256": "cfac7feb1e64c92091844ee7e83861e780aa5b661a80b47b3d504b0f7beed9bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 346, DE 22 DE JULHO DE 1974\nDá a\ndenominação de \"Prof.ª Geralda Berthola Facca\" ao\nGrupo Escolar do Jardim do Lago, em Jundiaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte iei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof.ª Geralda Berthola Facca\" o Grupo Escolar do Jardim do Lago, em\nJundiaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00347",
+   "short": "Lei 347/1974",
+   "title": "Lei nº 347, de 22/07/1974 (Dá denominação de EEPG \"Prof. Nelson Cabrini\" ao 2º Ginásio Estadual  de Marília.)",
+   "url": "https://www.al.sp.gov.br/norma/36800",
+   "first_law": "lei-1974-00347",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-347-22.07.1974.html",
+     "sha256": "fbd63a24595b82291f12d91162eae9b9d295d11c45d5a5bbcda426a42d2ab3ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 347, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.º Grau\n\"Professor Nelson Cabrini\" ao 2.º Ginásio Estadual de\nMarília\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se Escola Estadual de 1.º Grau \"Prof. Nelson\nCabrini\" o 2.º Ginásio Estadual de Marília.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 347, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau\n\"Professor Nelson Cabrini\" ao 2.º Ginásio Estadual de\nMarília\nLeia-se como segue e não como foi publicado.\nArtigo 1.º -\n\"... \"Prof. Nelson Cabrini\" o 2.º...\"\nArtigo 2.º -\n\" ... entrará em vigor...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00348",
+   "short": "Lei 348/1974",
+   "title": "Lei nº 348, de 22/07/1974 (Dá denominação de EEPSG \"Dona Vitu Giorgi\" ao Colégio Estadual de Oriente.)",
+   "url": "https://www.al.sp.gov.br/norma/36825",
+   "first_law": "lei-1974-00348",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-348-22.07.1974.html",
+     "sha256": "f983706a6e69634ef4c03e501f4a5da9a47beec4e46abd3c98cab48c95425631",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 348, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º e 2.º\nGraus \"Dona Vitu Giorgi\" ao Colégio Estadual de Oriente.\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º e 2.º Graus \"Dona Vitu Giorgi\" o Colégio Estadual de Oriente.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 348, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual do 1.º e 2.º\nGraus \"Dona Vito Giorgi\" ao Colégio Estadual de Oriente\nLeia-se como segue e não como foi publicado.\nArtigo 2.º -\n\". . . entrará em vigor ...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00349",
+   "short": "Lei 349/1974",
+   "title": "Lei nº 349, de 22/07/1974 (Dá denominação de EEPG \"Cassio da Costa Vidigal\" ao Grupo Escolar da Vila Paulistana, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/36877",
+   "first_law": "lei-1974-00349",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-349-22.07.1974.html",
+     "sha256": "78c54ee429445e0e1540c2882e2741dfb327a0edf924f2cd96aa72192fb764b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 349, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Cassio da\nCosta Vidigal\" ao Grupo Escolar de Vila Paulistana, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° Grau \"Cassio da Costa Vidigal\" o Grupo Escolar de Vila\nPaulistana, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00350",
+   "short": "Lei 350/1974",
+   "title": "Lei nº 350, de 22/07/1974 (Dá denominação de EEPG \"Independência\" ao 6º Ginásio Estadual de Osasco.)",
+   "url": "https://www.al.sp.gov.br/norma/36938",
+   "first_law": "lei-1974-00350",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-350-22.07.1974.html",
+     "sha256": "c2218ad1419f8b7a0b642eef6fa88c87f499de1368e7bae66873290a51aeb86c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 350, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau\n\"Independência\" ao 6.° Ginásio Estadual de Osasco\nO GOVERNADOR DO ESTADO DE SÃO PAULO.\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Independência\" o 6.° Ginásio Estadual de Osasco.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará m vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00351",
+   "short": "Lei 351/1974",
+   "title": "Lei nº 351, de 22/07/1974 (Dá denominação de EEPG \"Dr. Nehif Antonio\" ao Grupo Escolar de Vila Maria, em Guará.)",
+   "url": "https://www.al.sp.gov.br/norma/36962",
+   "first_law": "lei-1974-00351",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-351-22.07.1974.html",
+     "sha256": "93f5f1271cbfd8224fc2044ff098f194c2289bf7388208769bc313915c0176fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 351, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Dr. Nehif\nAntonio\" ao Grupo Escolar de Vila Maria, em Guará\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Dr. Nehif Antonio\" o Grupo Escolar de Vila Maria, em Guará.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Asessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00352",
+   "short": "Lei 352/1974",
+   "title": "Lei nº 352, de 22/07/1974 (Dá denominação de EEPG \"Profª Dalzira Barros Martins\" ao 2º Grupo Escolar de Serrana.)",
+   "url": "https://www.al.sp.gov.br/norma/36986",
+   "first_law": "lei-1974-00352",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-352-22.07.1974.html",
+     "sha256": "a5a23f642fa78d6507e2c85b2872be8b18152741309c06e5a419a7aa5bb60745",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 352, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nDalzira Barros Martins\" ao 2.° Grupo Escolar de Serrana\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Dalzira Barros Martins\" o 2.° Grupo Escolar de Serrana.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na date de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00353",
+   "short": "Lei 353/1974",
+   "title": "Lei nº 353, de 22/07/1974 (Dá denominação de EEPSG \"Juventino Nogueira Ramos\" ao Colégio e Escola Normal Estadual de Guaraçaí.)",
+   "url": "https://www.al.sp.gov.br/norma/37011",
+   "first_law": "lei-1974-00353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-353-22.07.1974.html",
+     "sha256": "8a031965f89958934c4362031b7fdc41464d377fa2d2e8e74f82685ef70e8ccb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 353, DE 22 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° e 2.° Graus \"Juventino Nogueira Ramos\" ao Colégio e\nEscola Normal Estadual de Guaraçaí\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° e 2.°\nGraus \"Juventino Nogueira Ramos\" o Colégio e Escola Normal Estadual de\nGuaraçaí.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de Julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00354",
+   "short": "Lei 354/1974",
+   "title": "Lei nº 354, de 22/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/37035",
+   "first_law": "lei-1974-00354",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-354-22.07.1974.html",
+     "sha256": "e5a45137c0116f3d02592f493b99afa4299878aa5ab4911cb3ad605c00769580",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 354, DE 22 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau \"Mário Martins de Almeida\" à Unidade lntegrada de\n1.° Grau - Grupo Escolar da Vila do Tanque -\n4.° Ginásio Estadual de\nSão Bernardo do Campo\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Mário Martins de Almeida\" a Unidade Integrada de 1.° Grau - Grupo\nEscolar da Vila do Tanque - 4.° Ginásio Estadual de São Bernardo do\nCampo.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00355",
+   "short": "Lei 355/1974",
+   "title": "Lei nº 355, de 22/07/1974 (Dá denominação de EEPG \"Profª Olga Benatti\" ao Grupo Escolar de Vila Bela, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37060",
+   "first_law": "lei-1974-00355",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-355-22.07.1974.html",
+     "sha256": "0b4a12537136e3f03e1890d8cb7efb39c11c254cb661cb55cdd9ddfa18183e4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 355, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.° Grau\n\"Prof.ª Olga Benatti\" ao Grupo Escolar de Vila Bela, na Capital\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Prof.ª Olga Benatti\" o Grupo Escolar de Vila Bela, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00356",
+   "short": "Lei 356/1974",
+   "title": "Lei nº 356, de 22/07/1974 (Dá denominação de EEPG \"Profª Joanina Bianchi Bonsegno Carvalho\" ao Grupo Escolar de Vila Iracema, em General Salgado.)",
+   "url": "https://www.al.sp.gov.br/norma/37083",
+   "first_law": "lei-1974-00356",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-356-22.07.1974.html",
+     "sha256": "fff6f864dd4ea40d5d15d2515becfe6e5bf1794dce0d76be52182fbbb67843e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 356, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.° Grau \"Prof.ª Joanita Bianchi\nBonsegno Carvalho\" ao Grupo Escolar de Vila Iracema, em General Salgado\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se Escola Estadual de 1.° Grau \"Prof.ª Joanita Bianchi\nBonsegno Carvalho\" o Grupo Escolar de Vila Iracema, em General\nSalgado.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publcação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Esducação\nPublicado na Assesoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00357",
+   "short": "Lei 357/1974",
+   "title": "Lei nº 357, de 22/07/1974 (Dá denominação de EEPSG \"Luiz Elias Attiê\" ao Colégio Estadual de Cerqueira Cesar, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37105",
+   "first_law": "lei-1974-00357",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-357-22.07.1974.html",
+     "sha256": "367b4f852d11aeee118ba911f64e39414cdd1f00f3ea2cf08ba13abf6528cdfa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 357, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° e 2.° Graus\n\"Luiz Elias Attie\" ao Colégio Estadual de Cerqueira Cesar, na\nCapital\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.° e 2.° Graus \"Luiz Elias Attie\" o Colégio Estadual de\nCerqueira Cesar, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicado na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00358",
+   "short": "Lei 358/1974",
+   "title": "Lei nº 358, de 22/07/1974 (Dá denominação de EEPG \"Professor  Adelino José da Silva D'Azevedo\" ao Ginásio Estadual do Bairro de Santa Adélia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/46934",
+   "first_law": "lei-1974-00358",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-358-22.07.1974.html",
+     "sha256": "d704a02ef5c1e945e9d6bede128e7452de6859cc4c5231f4acd7532c5d327755",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 358, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nAdelino José da Silva D'Azevedo\" ao Ginásio Estadual do\nBairro de Santa Adélia, na Capital\nO Governador do Estado de São Paulo:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º -\nPassa a denominar-se Escola Estadual de 1.° Grau \"Prof. Adelino\nJosé da Silva D'Azevedo\" o Ginásio Estadual do Bairro de\nSanta Adélia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 358, DE 22 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.º Grau \"Prof. Adelino José da Silva D'Azevedo\" ao Ginásio\nEstadual do Bairro de Santa Adélia, na Capital.\nRetificação\nArtigo 1.º -\nOnde se lê:\n\"...Santa Adélia, na Captial.\"\nLeia-se:\n\"...Santa Adélia, na Capital.\"\nOnde se lê:\n\"publicado na...\"\nLeia-se:\n\"...Publicada na...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00359",
+   "short": "Lei 359/1974",
+   "title": "Lei nº 359, de 22/07/1974 (Dá denominação de EEPG \"Profª Ermelinda Silveira Machado\" ao Grupo Escolar de Vila São José, em Itu.)",
+   "url": "https://www.al.sp.gov.br/norma/37151",
+   "first_law": "lei-1974-00359",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-359-22.07.1974.html",
+     "sha256": "63fc5a982bfccadb1a0a014926c4c70de2f246d138e46b5aed3a096e3dd0cfc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 359, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.ª\nErmelinda Silveira Machado\" ao Grupo Escolar de Vila São\nJosé, em Itú\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau\n\"Prof.ª Ermelinda Silveira Machado\" o Grupo Escolar de Vila São José,\nem Itu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00360",
+   "short": "Lei 360/1974",
+   "title": "Lei nº 360, de 22/07/1974",
+   "url": "https://www.al.sp.gov.br/norma/37178",
+   "first_law": "lei-1974-00360",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-360-22.07.1974.html",
+     "sha256": "0090bf17cfcbc5df24afff6036b5cadbeee6e89be8dfda7b8390036bc8c67f1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 360, DE 22 DE JULHO DE 1974\nDá a denominação de Escola\nEstadual de 1.° Grau \"Jacques Maritain\" à Unidade Integrada de 1.° Grau\n- Grupo Escolar\nde Vila Natália Marte-Ginásio Estadual de Vila\nNatália Marte, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estaaual de 1.° Grau\n\"Jacques Maritain\" a Unidade Integrada de 1.° Grau - Grupo Escolar de\nVila Natália Marte-Ginásio Estadual de Vila Natália Marte, na\nCapital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00361",
+   "short": "Lei 361/1974",
+   "title": "Lei nº 361, de 22/07/1974 (Dá denominação de EEPG \"Prof. Leopoldo Santana\" ao Grupo Escolar do Jardim Lídia, na Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/37201",
+   "first_law": "lei-1974-00361",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-361-22.07.1974.html",
+     "sha256": "8513170ab229cceb7b5982ad55adbb8fd824f6a0d0da69fdfa002993108c815e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 361, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Prof.\nLeopoldo Santana\" ao Grupo Escolar do Jardim Lídia, na Capital\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de\n1.º Grau \"Prof. Leopoldo Santana\" o Grupo Escolar do Jardim\nLídia, na Capital.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00362",
+   "short": "Lei 362/1974",
+   "title": "Lei nº 362, de 22/07/1974 (Dá denominação de EEPG \"Madre Odette de Souza Carvalho\" ao Ginásio Estadual de Embu.)",
+   "url": "https://www.al.sp.gov.br/norma/37222",
+   "first_law": "lei-1974-00362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-362-22.07.1974.html",
+     "sha256": "5eb6629cd83fb2210f87d2b184de9b4618ff5eb35891dcfecb021400a2d9d1d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 362, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.° Grau \"Madre\nOdette de Souza Carvalho\" ao Ginásio Estadual de Embu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.° Grau \"Madre Odette de Souza Carvalho\" o Ginásio Estadual de Embu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Substituto\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00363",
+   "short": "Lei 363/1974",
+   "title": "Lei nº 363, de 22/07/1974 (Dá denominação de EEPG \"Profª Tereza Castilho Teno Baldo\" ao Ginásio Estadual de Pacaembu.)",
+   "url": "https://www.al.sp.gov.br/norma/37243",
+   "first_law": "lei-1974-00363",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-363-22.07.1974.html",
+     "sha256": "d51cbd6e255d6a79e7b3cc0257631b086e930bbb8b9eb43c63b0b91b65f5134c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 363, DE 22 DE JULHO DE 1974\nDá\na deniminação de Escola Estadual de 1.º Grau \"Prof.ª\nTereza Castilho Teno Baldo\" ao Ginásio Estadual de Pacaembu\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a\ndenominar-se a Escola Estadual de 1.º Grau \"Professora Tereza\nCastilho Teno Baldo\" o Ginásio Estadual de Pacaembu.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nPalácio dos Bandeirantes, 22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico-Legilativa, aos 22 de julho de 1974\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 363, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Prof.ª\nTereza Castilho Teno Baldo\" ao Ginásio Estadual de Pacaembu\nOnde se lê:\n\"Publicado na...\"\nLeia-se:\n\"Publicada na...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00364",
+   "short": "Lei 364/1974",
+   "title": "Lei nº 364, de 22/07/1974 (Dá denominação de EEPG \"Comendador Oliveira Gomes\" ao Ginásio Estadual de Cachoeira Paulista.)",
+   "url": "https://www.al.sp.gov.br/norma/37266",
+   "first_law": "lei-1974-00364",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-364-22.07.1974.html",
+     "sha256": "23366c5043a35ed8934000210498df76a42c1df3f4115668e5d6fd27c4288eeb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 364, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.º Grau \"Com.\nOliveira Gomes\" ao Ginásio Estadual de Cachoeira Paulista\nO GOVERNADOR DO ESTADO DE SÃO PAULO:\nFaço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se Escola Estadual de 1.º Grau \"Com. Oliveira Gomes\" o Ginásio Estadual de Cachoeira Paulista.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2",
+       "kind": "article",
+       "text": "Artigo 2.º - Esta lei entrará em vigor na data de sua publicação.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário da Educação\nPublicada na Assessoria Técnico -Legislativa, aos 22 de julho de 1974.\nNelson Petersen da Costa\nDiretor Administrativo - Subst.\nLEI N. 364, DE 22 DE JULHO DE 1974\nDá a\ndenominação de Escola Estadual de 1.º Grau \"Com.\nOliveira Gomes\" ao Ginásio Estadual de Cachoeira Paulista\nOnde se lê:\n\"Publicado na. ..\"\nLeia-se:\n\"Publicada na...\"\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lei-1974-00365",
+   "short": "Lei 365/1974",
+   "title": "Lei nº 365, de 22/07/1974 (Dá denominação de EEPG \"Prof. Abimael Carlos de Campos\" ao Ginásio Estadual do Bairro do Rio Acima, em Votorantim.)",
+   "url": "https://www.al.sp.gov.br/norma/37289",
+   "first_law": "lei-1974-00365",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1974-07-23",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1974/lei-365-22.07.1974.html",
+     "sha256": "21b412d3041c82515026ef955ba66c284389fd5dd30424e9df012caaaae440c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "LEI N. 365, DE 22 DE JULHO DE\n1974\nDá\na denominação de Escola Estadual de 1.º Grau\n\"Prof. Abimael Carlos de Campos \" ao Ginásio\nEstadual do Bairro do Rio Acima, em Votorantim\nO GOVERNADOR DO\nESTADUAL DE SÃO PAULO:\nFaço saber que a\nAssembléia Legislativa decreta e eu promulgo a seguinte\nlei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1",
+       "kind": "article",
+       "text": "Artigo 1.º - Passa a denominar-se a Escola\nEstadual de 1.° Grau \"Prof. Abimael Carlos de Campos\" o\nGinásio Estadual do Bairro do Rio Acima, em Votorantim.\nArtigo\n2.º - Esta lei entrará em vigor na data\nde sua publicação.\nPalácio dos Bandeirantes,\n22 de julho de 1974.\nLAUDO NATEL\nPaulo Gomes Romeo\nSecretário\nda Educação\nPublicada na Assessoria\nTécnico-Legislativa, aos 22 de julho de 1974.\nNelson\nPetersen da Costa\nDiretor Administrativo - Subst.\nLEI N.\n365, DE 22 DE JULHO DE 1974\nDá\na denominação de Escola Estadual de 1.º Grau\n\"Prof. Abimael Carlos de Campos\" ao Ginásio Estadual\ndo Bairro do Rio Acima, em Votorantim\nOnde se lê:\n\"Publicado na...\"\nLeia-se:\n\"Publicada na...\"\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}
