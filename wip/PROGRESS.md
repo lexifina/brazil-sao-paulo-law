@@ -23,3 +23,14 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
   parts 364-404 (3,641 acts clean) -> main c4a1772 (23:51); parts 191-363 (12,267 acts clean) -> main 3cda5b7 (00:34).
   parse.py now skips parts that already have .PUBLISH (a later --today never rewrites them) and leaves out the PDF-only
   Leis (e.g. Lei 16.812/2018, a budget amendment with no HTML text). Rebuild now ~30 min; keep batches >= 2,000 Leis.
+- 10-31: parts 149-190 -> main 5f777e9 (03:47); parts 101-148 -> main 86b31e0 (09:27). Fetch finished 10-31 ("done
+  21816"); all 413 Lei parts parsed; full local verify of everything: 21,766 acts clean, audit [].
+  parse.py: numberless Leis (nuNorma "0", 1970-72) are lei-YYYY-sn-<idNorma> ("Lei s/n de dd/mm/yyyy"); lettered
+  numbers keep the letter (lei-1965-08659-a, Lei 8659-A/1965). No published slug changed.
+- Alan (via composer): batches of ~6 parts. Unpublished parts 001-100 wait in corpus.staged/ (out of corpus.d, so the
+  autopush never builds them unpublished); %TEMP%\sp-driver\driver.py moves 6 at a time back with PUBLISH after
+  check_letters + verify_parts_local on a shadow copy (%TEMP%\sp-shadow) of published + the batch, then waits for
+  main (log %TEMP%\sp-driver\log.txt). 095-100 -> main d25e1b8 (10-31 23:12). Each pass ~7 h now: an older Lei
+  rewrites the whole history, so every pass rebuilds ~17k acts and re-pushes all ~33k tags.
+- fetch.py (coordinator rule 10-31): >= 3 s between requests, <= 5,000 requests per host per UTC day
+  (.cache/daily.json, waits for the next UTC day), any challenge stops it for good (.cache/STOPPED).
