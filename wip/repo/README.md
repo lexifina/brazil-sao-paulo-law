@@ -10,10 +10,10 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 | Folder | Act | Versions |
 | --- | --- | ---: |
 | `constituicao/` | Constituição do Estado de São Paulo (5 October 1989), text in force | 1 |
-| `lc-<year>-<number>/` | the Leis Complementares that ALESP lists as not expressly revoked ("sem revogação expressa"), added part by part | 1 each |
-| `lei-<year>-<number>/` | the ordinary Leis that ALESP lists as not expressly revoked, added part by part, the newest first | 1 each |
+| `lc-<year>-<number>/` | the Leis Complementares that ALESP lists as not expressly revoked ("sem revogação expressa") | 1 each |
+| `lei-<year>-<number>/` | the ordinary Leis that ALESP lists as not expressly revoked; also `lei-<year>-sn-<ALESP id>/` for the numberless Leis of 1970-1972 | 1 each |
 
-**Partial:** every Lei Complementar ALESP lists as not expressly revoked is in (1,173 acts); the ordinary Leis are being added part by part, so the history may still gain earlier commits.
+**Complete for what it covers:** the Constituição, every Lei Complementar (1,172) and every ordinary Lei (20,593) that ALESP lists as not expressly revoked. 49 listed Leis have no text page at ALESP, or only a PDF (budget tables), and are left out.
 
 An act ALESP shows no alteration for is given **as enacted**, credited to the act itself. An altered act is given **only as its text in force**, credited to ALESP as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one. Decrees and the Emendas Constitucionais as acts are not included yet.
 
