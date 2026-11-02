@@ -34,3 +34,9 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
   rewrites the whole history, so every pass rebuilds ~17k acts and re-pushes all ~33k tags.
 - fetch.py (coordinator rule 10-31): >= 3 s between requests, <= 5,000 requests per host per UTC day
   (.cache/daily.json, waits for the next UTC day), any challenge stops it for good (.cache/STOPPED).
+- 11-01: 089-094 -> main 4f44a8f (10:10). Then (coordinator/Alan: one final batch, since each pass is a ~7 h full
+  rebuild) 001-088 verified together (check_letters 4,400 versions 0 mismatches; shadow build 21,766 acts clean,
+  audit []) and PUBLISHed at once with the README "Partial" -> "Complete for what it covers" in the same build:
+  main 68610da (11:05), 21,765 commits (21,766 versions; lc-2015-1272 on futuro). All 413 Lei parts published;
+  claim scripts/world-law/claims/brazil-sao-paulo-law.txt deleted. 49 listed Leis have no HTML text (left out).
+- Next (not started): Emendas Constitucionais; real history from the struck-through wordings.
