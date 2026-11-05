@@ -40,3 +40,14 @@ Private. Source: ALESP (www.al.sp.gov.br; API baleg-api-prd.al.sp.gov.br). Gate:
   main 68610da (11:05), 21,765 commits (21,766 versions; lc-2015-1272 on futuro). All 413 Lei parts published;
   claim scripts/world-law/claims/brazil-sao-paulo-law.txt deleted. 49 listed Leis have no HTML text (left out).
 - Next (not started): Emendas Constitucionais; real history from the struck-through wordings.
+
+## 2026-11-05 20:05 UTC: assembly-runner (gitlaw-scraper-hp-omen, lexifina-75 runner wave; Alan 11-05)
+- Owned by scripts/world-law/assembly-runner (claim, REASSIGNED, gpt-workers/hold-repos). One unattended runner for MG/SP/GO/PA,
+  one request in flight per host through gitlaw_common/fetch_scheduler; supervisor entry "brazil-assembly" (runners.json).
+- Collector: parse.py --only <series> writes the completed parts (new series only; published parts never rewritten) and the
+  runner marks each <part>.PUBLISH.pending; review.py (separate process) runs check_letters.py, a slug/law-key collision check,
+  a shadow build of the new parts + check.py + audit_push, then writes the hash-bound .PUBLISH. autopush publishes.
+- Series: MG lei/ldl/del/dec (30-lei, 32-ldl, 34-del, 40-dec; list = the 10-30 sitemap, kept fixed); SP dl/decreto (35-dl,
+  40-decreto; records added to .cache/index-more.jsonl); GO lei/ld/dec (30-lei, 32-ld, 40-decreto; .cache/<series>-index.json);
+  PA lei (30-lei; .cache/lei-index.json, a Lei is judged only once every later Lei is retrieved).
+- Status: scripts/world-law/assembly-runner/status.json, log runner.log; stop: create assembly-runner/STOP.
