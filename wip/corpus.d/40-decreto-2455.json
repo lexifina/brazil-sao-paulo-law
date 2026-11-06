@@ -1,0 +1,875 @@
+{
+ "country": {
+  "code": "BR-SP",
+  "name": "São Paulo",
+  "slug": "brazil-sao-paulo",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP)",
+   "email": "alesp@al.sp.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. São Paulo laws almost always say \"Esta lei entra em vigor na data de sua publicação\"; this record dates each act as enacted by its publication in the Diário Oficial (the Constituição by its promulgation).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual: texto original and texto com alterações of each norma",
+   "url": "https://www.al.sp.gov.br/legislacao",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Assembleia Legislativa do Estado de São Paulo (ALESP), Legislação Estadual, www.al.sp.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "16 acts in this part, 16 source pages."
+  }
+ ],
+ "laws": {
+  "decreto-2026-70942": {
+   "label": "Decreto nº 70.942, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Fazenda e Planejamento, visando ao atendimento de Despesas de Capital.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70943": {
+   "label": "Decreto nº 70.943, de 27/10/2026",
+   "title": "Dispõe sobre abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Segurança Pública, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70944": {
+   "label": "Decreto nº 70.944, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Agricultura e Abastecimento, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213056",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70945": {
+   "label": "Decreto nº 70.945, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal no Instituto Pesos e Medidas do Estado de São Paulo - IPEM/SP, visando ao atendimento de Despesas de Capital.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213057",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70946": {
+   "label": "Decreto nº 70.946, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Cultura, Economia e Indústria Criativas, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70947": {
+   "label": "Decreto nº 70.947, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Justiça e Cidadania, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213059",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70948": {
+   "label": "Decreto nº 70.948, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Esportes, visando ao atendimento de Despesas Correntes e de Capital.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213060",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70949": {
+   "label": "Decreto nº 70.949, de 27/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento da Seguridade Social na Fundação de Atendimento Socioeducativo ao Adolescente - FUNDAÇÃO CASA, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-27",
+   "published": "2026-10-28",
+   "url": "https://www.al.sp.gov.br/norma/213061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70950": {
+   "label": "Decreto nº 70.950, de 28/10/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Procuradoria Geral do Estado, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-10-28",
+   "published": "2026-10-29",
+   "url": "https://www.al.sp.gov.br/norma/213069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70951": {
+   "label": "Decreto nº 70.951, de 03/11/2026",
+   "title": "Dispõe sobre abertura de crédito suplementar ao Orçamento Fiscal em Diversos Órgãos da Administração Pública, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-03",
+   "url": "https://www.al.sp.gov.br/norma/213071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70952": {
+   "label": "Decreto nº 70.952, de 03/11/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal no Ministério Público, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-03",
+   "url": "https://www.al.sp.gov.br/norma/213072",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70953": {
+   "label": "Decreto nº 70.953, de 03/11/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Fundação para Desenvolvimento da Educação - FDE, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-03",
+   "url": "https://www.al.sp.gov.br/norma/213073",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70954": {
+   "label": "Decreto nº 70.954, de 03/11/2026",
+   "title": "Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Educação, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-03",
+   "url": "https://www.al.sp.gov.br/norma/213074",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70955": {
+   "label": "Decreto nº 70.955, de 03/11/2026",
+   "title": "Dispõe sobre abertura de crédito suplementar ao Orçamento da Seguridade Social no Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, visando ao atendimento de Despesas Correntes.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-03",
+   "url": "https://www.al.sp.gov.br/norma/213075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70956": {
+   "label": "Decreto nº 70.956, de 03/11/2026",
+   "title": "Altera a classificação institucional da Secretaria da Fazenda e Planejamento nos Sistemas de Administração Financeira e Orçamentária do Estado.",
+   "kind": "law",
+   "enacted": "2026-11-03",
+   "published": "2026-11-04",
+   "url": "https://www.al.sp.gov.br/norma/213076",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "decreto-2026-70957": {
+   "label": "Decreto nº 70.957, de 04/11/2026",
+   "title": "Dispõe sobre abertura de crédito suplementar ao Orçamento da Seguridade Social no Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo - USP, visando ao atendimento de Despesas com Pessoal e Encargos Sociais.",
+   "kind": "law",
+   "enacted": "2026-11-04",
+   "published": "2026-11-05",
+   "url": "https://www.al.sp.gov.br/norma/213079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "decreto-2026-70942",
+   "short": "Decreto 70942/2026",
+   "title": "Decreto nº 70.942, de 27/10/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Fazenda e Planejamento, visando ao atendimento de Despesas de Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/213054",
+   "first_law": "decreto-2026-70942",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70942-27.10.2026.html",
+     "sha256": "488a1a0d08fc05022ac552e073e5888cb74af4e638e6b9f94f240e0377c938e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.942, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Fazenda e Planejamento, visando ao atendimento de Despesas de Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 1.395.479,00 (um milhão, trezentos e noventa e cinco mil, quatrocentos e setenta e nove reais), suplementar ao orçamento da Secretaria da Fazenda e Planejamento, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70943",
+   "short": "Decreto 70943/2026",
+   "title": "Decreto nº 70.943, de 27/10/2026 (Dispõe sobre abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Segurança Pública, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213055",
+   "first_law": "decreto-2026-70943",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70943-27.10.2026.html",
+     "sha256": "fa55f2b625fbcd5f12f895105eb59de63526f63346885370e7047cceec9fcea9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.943, DE 27 DE OUTUBRO DE 2026\nDispõe sobre abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Segurança Pública, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 416.130,00 (quatrocentos e dezesseis mil e cento e trinta reais), suplementar ao orçamento da Secretaria da Segurança Pública, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70944",
+   "short": "Decreto 70944/2026",
+   "title": "Decreto nº 70.944, de 27/10/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Agricultura e Abastecimento, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213056",
+   "first_law": "decreto-2026-70944",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70944-27.10.2026.html",
+     "sha256": "6be17213b93775d4999325ab9c9f8cb7eef35722144786b763b37c56850d7793",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.944, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Agricultura e Abastecimento, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 370.351,00 (trezentos e setenta mil e trezentos e cinquenta e um reais), suplementar ao orçamento da Secretaria de Agricultura e Abastecimento, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70945",
+   "short": "Decreto 70945/2026",
+   "title": "Decreto nº 70.945, de 27/10/2026",
+   "url": "https://www.al.sp.gov.br/norma/213057",
+   "first_law": "decreto-2026-70945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70945-27.10.2026.html",
+     "sha256": "4acf45813fc1401b723ab253e5d8bde16cef30a9d7d6c5348efaece3f7647441",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.945, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal no Instituto Pesos e Medidas do Estado de São Paulo - IPEM/SP, visando ao atendimento de Despesas de Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 246.954,00 (duzentos e quarenta e seis mil e novecentos e cinquenta e quatro reais), suplementar ao orçamento do Instituto Pesos e Medidas do Estado de São Paulo - IPEM/SP, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70946",
+   "short": "Decreto 70946/2026",
+   "title": "Decreto nº 70.946, de 27/10/2026",
+   "url": "https://www.al.sp.gov.br/norma/213058",
+   "first_law": "decreto-2026-70946",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70946-27.10.2026.html",
+     "sha256": "a5fb57b6362b17755dfcab1eae824952a6e0b76baf9d4eee81190dfca4e46904",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.946, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Cultura, Economia e Indústria Criativas, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 8.000.000,00 (oito milhões de reais), suplementar ao orçamento da Secretaria da Cultura, Economia e Indústria Criativas, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70947",
+   "short": "Decreto 70947/2026",
+   "title": "Decreto nº 70.947, de 27/10/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Justiça e Cidadania, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213059",
+   "first_law": "decreto-2026-70947",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70947-27.10.2026.html",
+     "sha256": "fe9c3963037f384f9c481cad6216473908cb12e0a6b9e13e67e099dc34a25591",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.947, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Justiça e Cidadania, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 4.801.500,00 (quatro milhões, oitocentos e um mil e quinhentos reais), suplementar ao orçamento da Secretaria da Justiça e Cidadania, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70948",
+   "short": "Decreto 70948/2026",
+   "title": "Decreto nº 70.948, de 27/10/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Esportes, visando ao atendimento de Despesas Correntes e de Capital.)",
+   "url": "https://www.al.sp.gov.br/norma/213060",
+   "first_law": "decreto-2026-70948",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70948-27.10.2026.html",
+     "sha256": "42da81d698d259c6a68304db43fe970519a88ca69944bf4857574e911dd2c204",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.948, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria de Esportes, visando ao atendimento de Despesas Correntes e de Capital.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta :\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 1.074.714,00 (um milhão e setenta e quatro mil e setecentos e quatorze reais), suplementar ao orçamento da Secretaria de Esportes, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70949",
+   "short": "Decreto 70949/2026",
+   "title": "Decreto nº 70.949, de 27/10/2026",
+   "url": "https://www.al.sp.gov.br/norma/213061",
+   "first_law": "decreto-2026-70949",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-28",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70949-27.10.2026.html",
+     "sha256": "783f68bc4357faee3f19630ff997570e52ff5463fd2afc7d74173cf3241b2a2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.949, DE 27 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento da Seguridade Social na Fundação de Atendimento Socioeducativo ao Adolescente - FUNDAÇÃO CASA, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 103.274,00 (cento e três mil e duzentos e setenta e quatro reais), suplementar ao orçamento da Fundação de Atendimento Socioeducativo ao Adolescente - FUNDAÇÃO CASA, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70950",
+   "short": "Decreto 70950/2026",
+   "title": "Decreto nº 70.950, de 28/10/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Procuradoria Geral do Estado, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213069",
+   "first_law": "decreto-2026-70950",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-29",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70950-28.10.2026.html",
+     "sha256": "bd775cc8da7f4e9a4484f7d4f48a68a5783db67e47a8a0d593448d959562ffa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.950, DE 28 DE OUTUBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Procuradoria Geral do Estado, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 60.600.000,00 (sessenta milhões e seiscentos mil reais), suplementar ao orçamento da Procuradoria Geral do Estado, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70951",
+   "short": "Decreto 70951/2026",
+   "title": "Decreto nº 70.951, de 03/11/2026 (Dispõe sobre abertura de crédito suplementar ao Orçamento Fiscal em Diversos Órgãos da Administração Pública, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213071",
+   "first_law": "decreto-2026-70951",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70951-03.11.2026.html",
+     "sha256": "5a6c8e4afafbdf2eb07ad68856cb1c2ddb4f648cb7522125c86c55afe39f3287",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.951, DE 03 DE NOVEMBRO DE 2026\nDispõe sobre abertura de crédito suplementar ao Orçamento Fiscal em Diversos Órgãos da Administração Pública, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 200.000.000,00 (duzentos milhões de reais), suplementar ao orçamento de Diversos Órgãos da Administração Publica, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso II, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação, retroagindo seus efeitos a 16 de outubro de 2026.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70952",
+   "short": "Decreto 70952/2026",
+   "title": "Decreto nº 70.952, de 03/11/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal no Ministério Público, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213072",
+   "first_law": "decreto-2026-70952",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70952-03.11.2026.html",
+     "sha256": "92ea10f4f24cce7f8cd326053141aa3fd6bd0fb07825f3177dad7bd61ff0c0d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.952, DE 03 DE NOVEMBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal no Ministério Público, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 20.000.000,00 (vinte milhões de reais), suplementar ao orçamento do Ministério Público, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70953",
+   "short": "Decreto 70953/2026",
+   "title": "Decreto nº 70.953, de 03/11/2026",
+   "url": "https://www.al.sp.gov.br/norma/213073",
+   "first_law": "decreto-2026-70953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70953-03.11.2026.html",
+     "sha256": "e76c16f1f1e865172a214dba40444b374e93a5dec448a18a9e40356282a80ccf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.953, DE 03 DE NOVEMBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Fundação para Desenvolvimento da Educação - FDE, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 100.000.000,00 (cem milhões de reais), suplementar ao orçamento da Fundação para Desenvolvimento da Educação - FDE, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70954",
+   "short": "Decreto 70954/2026",
+   "title": "Decreto nº 70.954, de 03/11/2026 (Dispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Educação, visando ao atendimento de Despesas Correntes.)",
+   "url": "https://www.al.sp.gov.br/norma/213074",
+   "first_law": "decreto-2026-70954",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70954-03.11.2026.html",
+     "sha256": "9bf1f0cbcc4a310f352f92af9e01d3fa3d2651ed70353b8ce6339a4b720a78f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.954, DE 03 DE NOVEMBRO DE 2026\nDispõe sobre a abertura de crédito suplementar ao Orçamento Fiscal na Secretaria da Educação, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 30.288.666,00 (trinta milhões, duzentos e oitenta e oito mil, seiscentos e sessenta e seis reais), suplementar ao orçamento da Secretaria da Educação, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70955",
+   "short": "Decreto 70955/2026",
+   "title": "Decreto nº 70.955, de 03/11/2026",
+   "url": "https://www.al.sp.gov.br/norma/213075",
+   "first_law": "decreto-2026-70955",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-03",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70955-03.11.2026.html",
+     "sha256": "f3bfb9cc91455ec070830a4866e7cd612b4b9f176987859ebdd3ad685580cacc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.955, DE 03 DE NOVEMBRO DE 2026\nDispõe sobre abertura de crédito suplementar ao Orçamento da Seguridade Social no Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, visando ao atendimento de Despesas Correntes.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026, e em conformidade com o Decreto n° 70.043, de 30 de outubro de 2025,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 500.000,00 (quinhentos mil reais), suplementar ao orçamento do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70956",
+   "short": "Decreto 70956/2026",
+   "title": "Decreto nº 70.956, de 03/11/2026 (Altera a classificação institucional da Secretaria da Fazenda e Planejamento nos Sistemas de Administração Financeira e Orçamentária do Estado.)",
+   "url": "https://www.al.sp.gov.br/norma/213076",
+   "first_law": "decreto-2026-70956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-04",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70956-03.11.2026.html",
+     "sha256": "0e6a289780cd094d67d6a985e2446e5f2d1263a5f466a4b4603f169818d66bb6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.956, DE 03 DE NOVEMBRO DE 2026\nAltera a classificação institucional da Secretaria da Fazenda e Planejamento nos Sistemas de Administração Financeira e Orçamentária do Estado.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, com fundamento no artigo 6° do Decreto-Lei n° 233, de 28 de abril de 1970, que estabelece normas para a estruturação dos Sistemas de Administração Financeira e Orçamentária do Estado, e à vista do disposto no Decreto n° 70.756, de 14 de julho de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Os dispositivos adiante relacionados do Decreto 69.362, de 19 de fevereiro de 2025, passam a vigorar com a seguinte redação:\nI - do artigo 2°\na) o inciso VI:\n\"VI - Escola Fazendária do Estado de São Paulo - FAZESP;\";(NR)\nb) o inciso VIII:\n\"VIII - Unidade Gestora de Projetos da Escola Fazendária do Estado de São Paulo - UGP FAZESP.\";(NR)\nII - do artigo 5°, o inciso VI:\n\"VI - Diretoria Geral de Contabilidade - DGCont;\".(NR)\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Este decreto entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário, em especial o inciso XIV do artigo 1° do Decreto 69.362, de 19 de fevereiro de 2025.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "slug": "decreto-2026-70957",
+   "short": "Decreto 70957/2026",
+   "title": "Decreto nº 70.957, de 04/11/2026",
+   "url": "https://www.al.sp.gov.br/norma/213079",
+   "first_law": "decreto-2026-70957",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-11-05",
+     "source_url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2026/decreto-70957-04.11.2026.html",
+     "sha256": "1da96f6271dabd373f7e244f1b19e521b4125fa0653fe021029534adee69a27e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# DECRETO N° 70.957, DE 04 DE NOVEMBRO DE 2026\nDispõe sobre abertura de crédito suplementar ao Orçamento da Seguridade Social no Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo - USP, visando ao atendimento de Despesas com Pessoal e Encargos Sociais.\nO GOVERNADOR DO ESTADO DE SÃO PAULO, no uso de suas atribuições legais, considerando o disposto na Lei n° 18.178, de 16 de julho de 2025, e na Lei n° 18.387, de 6 de janeiro de 2026,\nDecreta:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1°",
+       "kind": "article",
+       "text": "Artigo 1° - Fica aberto um crédito de R$ 17.265.396,00 (dezessete milhões, duzentos e sessenta e cinco mil, trezentos e noventa e seis reais), suplementar ao orçamento do Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo - USP, observando-se as classificações Institucional, Econômica, Funcional e Programática, conforme a Tabela 1, anexa.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - O crédito aberto pelo artigo anterior será coberto com recursos a que alude o inciso III, do § 1°, do artigo 43, da Lei federal n° 4.320, de 17 de março de 1964, de conformidade com a legislação discriminada na Tabela 3, anexa.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Fica alterada a Programação Orçamentária da Despesa do Estado, estabelecida pelo Anexo, de que trata o artigo 8°, do Decreto n° 70.333, de 12 de janeiro de 2026, de conformidade com a Tabela 2, anexa.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Este decreto entra em vigor na data de sua publicação.\nTARCÍSIO DE FREITAS\nNerylson Lima da Silva\nSamuel Yoshiaki Oliveira Kinoshita\n"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "An act the portal shows no alteration for is given as enacted (ALESP \"texto original\"), credited to the act itself and dated by its publication in the Diário Oficial. An altered act is given only as the text in force (ALESP \"texto com alterações\"), credited to ALESP as the oldest version available and dated by the latest date among the alterations the portal cites (its alteration notes, its \"última atualização\" line and the constitutional actions it lists). The wordings in between are not reconstructed, so no earlier version is given rather than a wrong one.",
+  "The text in force leaves out what the portal strikes through (earlier wordings) and its alteration notes (paragraphs in italics starting with \"-\", such as \"- Caput com redação dada pela ...\"); markers such as \"(NR)\" that are part of the text are kept. Anything struck through in a \"texto original\" page is left out too.",
+  "One file per Artigo (articles of the Ato das Disposições Transitórias as adt-*); headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the title, the ementa and the preamble. Text after the last article (place, date, signatures) stays with the last article.",
+  "Tables are one line per row, cells separated by \" | \"; images are left out."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALESP pages."
+ ]
+}
