@@ -219,7 +219,7 @@ DECISIONS = [
     'preamble. Text after the last article (place, date, signatures) stays with the last article.',
     'Tables are one line per row, cells separated by " | "; images are left out.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the ALESP pages."]
 
 
