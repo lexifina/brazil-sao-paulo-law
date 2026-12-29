@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `constituicao/` | Constituição do Estado de São Paulo (5 October 1989), text in force | 1 |
+| `constitution/constituicao/` | Constituição do Estado de São Paulo (5 October 1989), text in force | 1 |
 | `lc-<year>-<number>/` | the Leis Complementares that ALESP lists as not expressly revoked ("sem revogação expressa") | 1 each |
 | `lei-<year>-<number>/` | the ordinary Leis that ALESP lists as not expressly revoked; also `lei-<year>-sn-<ALESP id>/` for the numberless Leis of 1970-1972 | 1 each |
 | `decreto-lei-<year>-<number>/`, `decreto-lei-complementar-<year>-<number>/` | the Decretos-Leis and Decretos-Leis Complementares that ALESP lists as not expressly revoked (being added) | 1 each |
